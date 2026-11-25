@@ -40,6 +40,24 @@ The 28 GitHub branch heads match the cloned tracking refs. A content audit of th
 python -m scripts.metabolic_v12_git_asset_audit --repo . --out "$OUT/v12-git-assets.json"
 ```
 
+### Replay with custody of the original inputs
+
+The data custodian can run the original `replay` in its current environment and return the aggregate JSON. Where the fitting data can be transferred, the custodian can instead derive a fitting kernel bundle on the same environment. It verifies the published scope, split and protected-registry fingerprints and the original assays before loading fitting labels. It writes nested-fold Gram and cross-kernel matrices, selected fitting targets, fitting labels, grouped fold assignments and ordered integer donor codes. The bundle contains no RNA profiles, individual frozen embedding vectors, original row or donor identifiers, or project development or test outcomes. The kernels and labels still carry participant-level information and should travel only through the approved data-access channel. The exported receipt records the custodian's source verification.
+
+```bash
+python -m metacompass.metabolic_v12_kernel_bundle export \
+  --release "$V12_RELEASE" --scope "$V12_SCOPE" --frozen "$BULKFORMER_CACHE" \
+  --out "$OUT/v12-fitting-kernels"
+# Receive the completed.json SHA-256 separately from the bundle.
+python -m metacompass.metabolic_v12_kernel_bundle replay \
+  --bundle "$V12_FITTING_KERNELS" --receipt-sha256 "$CUSTODIAN_RECEIPT_SHA256" \
+  --out "$OUT/v12-fitting-kernel-replay.json"
+```
+
+Pass `--legacy-packet "$BULKFORMER_INPUT_PACKET"` when exporting the historical CUDA cache. The receiver checks every package fingerprint before decoding numeric values. It verifies the documented panel identities and target orders, checks donor grouping within and across panels and repeats selection, fitting, scoring and the paired donor bootstrap. Inner assignments are saved before replacing donor identifiers, so the same identity-derived folds and bootstrap draw order are preserved. Local verification relies on the custodian to attest how the kernels were derived from the original sources. Access to the original inputs is needed to independently verify that link.
+
+A simulated v1.2 transfer with 48 fitting donors and 128 targets reproduced the prior tuning, scores and paired intervals exactly. The exported files repeated byte for byte, and a changed panel failed before numeric arrays opened. On all four measured Washington heart panels, the derived-kernel path reproduced each of the seven methods' forecasts and selected settings elementwise. This check verifies that the refactored readout preserves the public-data computation. The original custodian bundle remains outstanding. [Washington RNA](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334029) · [Washington assays](https://www.metabolomicsworkbench.org/rest/study/study_id/ST005210/summary)
+
 ### Public SKCM source trace
 
 The PDC RP, HILIC and lipidome study versions each list 158 aliquots and 316 runs. The existing specimen rules give 105 unambiguous case and sample submitter ID pairs per study. Querying open STAR file metadata and checking each file's associated GDC entity recovers the same 104 unique primary tumor RNA file joins across all three studies. The additional PDC case lookup reproduces all 158 aliquots and supplies zero GDC sample UUIDs. The join therefore uses the archived specification's case and sample submitter IDs. Applying the code's default rule for newly added donors to the 104 candidates gives 64 fitting, 16 inner validation and 24 outer development donors. All three totals match the six v1 panel receipts, and the fitting total matches the v1.2 reference. The historical assignments and protected registry are needed to verify membership before decoding fitting outcomes. [RP metabolome](https://pdc.cancer.gov/pdc/study/PDC000739) · [HILIC metabolome](https://pdc.cancer.gov/pdc/study/PDC000740) · [Lipidome](https://pdc.cancer.gov/pdc/study/PDC000741) · [GDC metadata API](https://docs.gdc.cancer.gov/API/Users_Guide/Search_and_Retrieval/) · [v1 split receipt](../../expanded-corpus-v1/release_summary.json)
@@ -239,6 +257,26 @@ python -m metacompass.metabolic_cardiac_transfer score --query "$SYDNEY" \
 python -m scripts.metabolic_cardiac_paper_audit --washington "$GEO_HEART_METADATA" --query "$SYDNEY" \
   --prebulk "$PREBULK_SAMPLE_MAP" --washington-spec configs/metabolic-heart-kernel.json \
   --query-spec "$spec" --out "$OUT/sydney-paper-prebulk.json"
+```
+
+#### Within-phenotype ranking diagnostic
+
+The retrospective protocol in `07b9830` fixes both forecast locks and the source assays. No new fitting or target selection was performed. For each observed target, the covariance of pooled prediction and measurement ranks was decomposed into within-group and between-group terms using the registered age and sex labels. Each term retains the pooled Spearman denominator. Conditional Spearman is the correlation of the two sets of ranks after subtracting their respective group means. The conditional summary uses the same targets across all four columns of forecasts. [Sydney assay metadata and age groups](https://doi.org/10.21228/M8N42X) · [Sydney cohort description](https://doi.org/10.1111/acel.70219)
+
+| Sydney assay and forecasts | Pooled ρ | Between age–sex groups | Within age–sex groups | Conditional ρ |
+|---|---:|---:|---:|---:|
+| Positive Ridge and Latest fusion | 0.1514 | 0.1393 | 0.0121 | 0.0127 |
+| Positive strongest RNA control | 0.1380 | 0.1283 | 0.0097 | 0.0122 |
+| Positive paper fusion | 0.1158 | 0.1111 | 0.0048 | −0.0016 |
+| Negative Ridge and either fusion | 0.0652 | 0.0588 | 0.0063 | 0.0109 |
+| Negative strongest RNA control | 0.0717 | 0.0608 | 0.0109 | 0.0228 |
+
+All 13 positive and 14 negative targets remained eligible. The four age–sex strata contained 6, 4, 4 and 2 donors. For the positive Ridge diagnostic, 739,836 of 829,440 exact donor permutations were at least as extreme as the observed conditional correlation, giving two-sided p = 0.892. Each permutation moved whole forecast rows jointly across targets within strata with the same observation mask. The age-only Ridge conditional correlation was 0.0486 in the positive assay. The small age–sex cells and retrospective analysis constrain the individual-level interpretation of the pooled correlation. The decomposition describes the current cohort and does not identify a causal effect of age or sex. [Restricted permutation methodology](https://doi.org/10.1016/j.neuroimage.2014.01.060)
+
+```bash
+python -m scripts.metabolic_cardiac_phenotype_audit --query "$SYDNEY" \
+  --latest "$OUT/sydney-locked" --paper "$OUT/sydney-paper-locked" \
+  --spec-path configs/metabolic-cardiac-phenotype-audit.json --out "$OUT/sydney-phenotype-audit.json"
 ```
 
 ### CMUH cohort

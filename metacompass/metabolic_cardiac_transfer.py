@@ -260,9 +260,7 @@ def deposited_positive_json(path, study, analysis, unit, aliquots, features):
     }
 
 
-def score(query, lock, spec_path, out):
-    if out.exists():
-        raise FileExistsError(out)
+def locked_inputs(query, lock, spec_path):
     spec = registered(spec_path, query)
     locked = read_json(lock / "completed.json")
     roster, factors = query_roster(query)
@@ -284,18 +282,29 @@ def score(query, lock, spec_path, out):
                 or design["fit_analysis"] != fit):
             raise ValueError(f"Prediction coordinates disagree with locked assay identities for {test}")
         prepared[test] = (samples, design["targets"], values)
+    return spec, roster, factors, prepared
+
+
+def measured_assay(query, spec, factors, annotations, analysis, samples, targets):
+    detected = {r["metabolite_name"] for r in annotations if r["analysis_id"] == analysis}
+    args = (spec["query_study"], analysis, spec["query_outcome_unit"], set(factors), detected)
+    if analysis == spec["primary"][1]:
+        data, source = deposited_positive_json(query / f"{analysis}.mwtab.json", *args)
+    else:
+        data, source = deposited_outcomes(query / f"{analysis}.mwtab.txt", *args)
+        source["format"] = "Workbench mwTab text"
+    return data.loc[samples, [r["query_feature"] for r in targets]].to_numpy(), source
+
+
+def score(query, lock, spec_path, out):
+    if out.exists():
+        raise FileExistsError(out)
+    spec, roster, factors, prepared = locked_inputs(query, lock, spec_path)
 
     panels, sources = {}, {}
     annotations = list(read_json(query / "ST003104-metabolites.json").values())
     for analysis, (samples, targets, values) in prepared.items():
-        detected = {r["metabolite_name"] for r in annotations if r["analysis_id"] == analysis}
-        args = (spec["query_study"], analysis, spec["query_outcome_unit"], set(factors), detected)
-        if analysis == spec["primary"][1]:
-            data, sources[analysis] = deposited_positive_json(query / f"{analysis}.mwtab.json", *args)
-        else:
-            data, sources[analysis] = deposited_outcomes(query / f"{analysis}.mwtab.txt", *args)
-            sources[analysis]["format"] = "Workbench mwTab text"
-        truth = data.loc[samples, [r["query_feature"] for r in targets]].to_numpy()
+        truth, sources[analysis] = measured_assay(query, spec, factors, annotations, analysis, samples, targets)
         slices = {"all": np.ones(len(samples), dtype=bool),
                   **{group: np.array([roster[s]["age_group"] == group for s in samples]) for group in ("old", "young")}}
         evaluations = {}

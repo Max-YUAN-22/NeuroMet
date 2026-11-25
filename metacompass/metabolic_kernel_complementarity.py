@@ -22,6 +22,7 @@ from metacompass.v71_train import correlation
 
 
 SEED = 3019
+INNER_LABEL = "round2-kernel-selection"
 MIXTURES = ("frozen", "rank", "rbf", "projection")
 CONTRASTS = {
     "frozen_vs_raw": ("raw_frozen", "raw"),
@@ -69,12 +70,18 @@ def matched_mixture(raw, auxiliary, weight):
     return raw if matched is None else tuple(block / (1. + weight) for block in mix(raw, matched, weight))
 
 
-def fit_outer(x, q, auxiliary, auxiliary_query, projection, y, donors, inherited):
-    """Select settings on inner fitting folds, then predict outer RNA without its labels."""
-    episodes, penalties = [], {}
-    for train, val in grouped_splits(donors, "round2-kernel-selection"):
+def kernel_inputs(x, q, auxiliary, auxiliary_query, projection, donors):
+    inner = []
+    for train, val in grouped_splits(donors, INNER_LABEL):
         a, b = (auxiliary[train], auxiliary[val]) if auxiliary is not None else (None, None)
-        views = kernel_bank(x[train], x[val], a, b, projection)
+        inner.append((train, val, kernel_bank(x[train], x[val], a, b, projection)))
+    return kernel_bank(x, q, auxiliary, auxiliary_query, projection), inner
+
+
+def fit_kernels(final_views, inner_views, y, donors, inherited):
+    """Select and fit readouts on the exact fold-specific kernels and fitting labels."""
+    episodes, penalties = [], {}
+    for train, val, views in inner_views:
         anchor = scale(y[train], inherited)
         truth, validation = (transform(y[mask], anchor, inherited) for mask in (train, val))
         episodes.append((views, truth, validation, donors[train]))
@@ -85,7 +92,7 @@ def fit_outer(x, q, auxiliary, auxiliary_query, projection, y, donors, inherited
     alpha, _ = choose(penalties, (1., 0.))
 
     weights, inner_losses = {}, {}
-    active = MIXTURES if auxiliary is not None else MIXTURES[1:]
+    active = MIXTURES if "frozen" in final_views else MIXTURES[1:]
     for name in active:
         scores = {}
         for weight in COEFFICIENTS:
@@ -104,11 +111,11 @@ def fit_outer(x, q, auxiliary, auxiliary_query, projection, y, donors, inherited
     controls = [(inner_losses[name][weights[name]], name) for name in MIXTURES[1:]
                 if inner_losses[name][weights[name]] is not None]
     best_rna = min(controls)[1] if controls else None
-    views = kernel_bank(x, q, auxiliary, auxiliary_query, projection)
+    views = final_views
     anchor = scale(y, inherited)
     train = transform(y, anchor, inherited)
     methods = {"raw": views["raw"]}
-    if auxiliary is not None:
+    if "frozen" in views:
         methods["frozen"] = match_trace(views["raw"], views["frozen"]) or views["frozen"]
     methods.update({f"raw_{name}": matched_mixture(views["raw"], views[name], weight)
                     for name, weight in weights.items()})
@@ -125,22 +132,44 @@ def fit_outer(x, q, auxiliary, auxiliary_query, projection, y, donors, inherited
                        "centered_alignment": alignment}
 
 
-def fitting_oof(x, auxiliary, y, donors, folds, inherited=False):
-    if set(folds) != {0, 1, 2} or len(set(zip(donors, folds, strict=True))) != len(set(donors)):
+def fit_outer(x, q, auxiliary, auxiliary_query, projection, y, donors, inherited):
+    """Select settings on inner fitting folds, then predict outer RNA without its labels."""
+    return fit_kernels(*kernel_inputs(x, q, auxiliary, auxiliary_query, projection, donors), y, donors, inherited)
+
+
+def check_outer(donors, folds):
+    if (folds.shape != donors.shape or set(folds) != {0, 1, 2}
+            or len(set(zip(donors, folds, strict=True))) != len(set(donors))):
         raise ValueError("Each donor must belong to exactly one of the three outer folds")
+
+
+def oof_kernel_inputs(x, auxiliary, donors, folds):
+    check_outer(donors, folds)
     rng = np.random.default_rng(SEED)
     width = auxiliary.shape[1] if auxiliary is not None else min(768, x.shape[1])
     projection = rng.normal(size=(x.shape[1], width)).astype(np.float32)
-    forecasts, details = {}, {}
     for fold in range(3):
         query = folds == fold
         train = ~query
         a, b = (auxiliary[train], auxiliary[query]) if auxiliary is not None else (None, None)
-        results, settings = fit_outer(x[train], x[query], a, b, projection, y[train], donors[train], inherited)
+        yield kernel_inputs(x[train], x[query], a, b, projection, donors[train])
+
+
+def oof_from_kernels(y, donors, folds, inherited, kernels_by_fold):
+    check_outer(donors, folds)
+    forecasts, details = {}, {}
+    for fold, (views, episodes) in zip(range(3), kernels_by_fold, strict=True):
+        query = folds == fold
+        train = ~query
+        results, settings = fit_kernels(views, episodes, y[train], donors[train], inherited)
         for method, result in results.items():
             forecasts.setdefault(method, np.full(y.shape, np.nan))[query] = result
         details[fold] = {"fit_donors": len(set(donors[train])), "query_donors": len(set(donors[query])), **settings}
     return forecasts, details
+
+
+def fitting_oof(x, auxiliary, y, donors, folds, inherited=False):
+    return oof_from_kernels(y, donors, folds, inherited, oof_kernel_inputs(x, auxiliary, donors, folds))
 
 
 def common_predictions(y, donors, forecasts):
@@ -259,27 +288,36 @@ def synthetic_pilot(nboot):
                              "seeds": rows} for name, rows in cases.items()}}
 
 
-def replay(release, scope, frozen, nboot, legacy_packet=None):
-    reference = v12_evidence()
+def verified_fitting_inputs(release, scope, frozen, legacy_packet, reference):
     verified = audit_v12(release, scope, frozen, legacy_packet, reference=reference)
     if not verified["ready"]:
         raise ValueError("The original v1.2 inputs could not be verified. Run preflight for the exact files.")
     contract, receipt, inputs = bulkformer_replay_inputs(release, scope, frozen)
+    return verified, contract, receipt, inputs
+
+
+def replay_scores(panels, contract, nboot):
+    if not panels:
+        raise ValueError("No original fitting panels were loaded")
+    design = (study_groups(contract, panels), contract["task_by_panel"], contract["selection_weights"], nboot)
+    result = summarize(panels, *design)
+    donor_means = summarize({p: donor_mean_predictions(versions) for p, versions in panels.items()}, *design)
+    return {"donor_mean_sensitivity": donor_means, **result}
+
+
+def replay(release, scope, frozen, nboot, legacy_packet=None):
+    reference = v12_evidence()
+    verified, contract, receipt, inputs = verified_fitting_inputs(release, scope, frozen, legacy_packet, reference)
     panels, details = {}, {}
     for p, auxiliary, folds in inputs:
         check_panel(p, reference[1]["panels"][p.name])
         forecasts, details[p.name] = fitting_oof(p.x_fit, auxiliary, p.y_fit, p.fit_donors, folds,
                                                   p.inherited_transform)
         panels[p.name] = common_predictions(p.y_fit, p.fit_donors, forecasts)
-    if not panels:
-        raise ValueError("No original fitting panels were loaded")
-    design = (study_groups(contract, panels), contract["task_by_panel"], contract["selection_weights"], nboot)
-    result = summarize(panels, *design)
-    donor_means = summarize({p: donor_mean_predictions(versions) for p, versions in panels.items()}, *design)
     return {"scope": "original fitting-only OOF", "scope_sha256": file_digest(scope / "contract.json"),
             "frozen_feature_sha256": receipt["feature_sha256"],
             "frozen_rows_sha256": file_digest(frozen / "rows.npy"), "folds": details,
-            "verified_inputs": verified, "donor_mean_sensitivity": donor_means, **result}
+            "verified_inputs": verified, **replay_scores(panels, contract, nboot)}
 
 
 def main():

@@ -1,0 +1,23 @@
+{
+  "timing": "exploratory_after_main_sydney_results",
+  "primary_panel": "AN005082",
+  "primary_permutation_method": "ridge",
+  "strata": ["age", "age_sex"],
+  "tail": "two-sided absolute rank correlation",
+  "maximum_exact_permutations": 1000000,
+  "permutation_rule": "One whole donor prediction row permutation, shared over targets, within each age-sex and joint assay missingness block.",
+  "pooled_support": "At least eight observed donors, nonconstant truth and finite predictions for every model. The within and between covariance contributions retain the pooled Spearman denominator.",
+  "conditional_support": "Use one common target set with positive residual rank variance in measured truth and all models. Restrict permutation inference to the positive assay Ridge age-sex analysis. Report other decompositions descriptively.",
+  "baseline_protocols_sha256": {
+    "latest": "a57099269ea7f0de03bde8f18fc649c8dda3366e03a90bef65abb133e851fb11",
+    "paper": "3801a6b51fdc269c0cee44a29a7d4b3d9d68464bc3f0c04f0c1c8874e060be8f"
+  },
+  "forecast_lock_sha256": {
+    "latest": "a8302efead376ed6bb0589bd3fc5c8d3606b082a55882c6a0a8036692f87b424",
+    "paper": "18213e57e36d70ab04352da73e6ca084a74d4ce4bf406d5d6340657dc84439ab"
+  },
+  "assay_source_sha256": {
+    "AN005082.mwtab.json": "6184f882c1925f362903ae4eb173566e2b30eac04d41346d2cf1d40ac465da57",
+    "AN005083.mwtab.txt": "b7cf7a10cce64441ce3ca178281aed7b8a792b256f90bda114e455ab4f2218fe"
+  }
+}

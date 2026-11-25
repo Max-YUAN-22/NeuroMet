@@ -1,0 +1,17 @@
+{
+  "direct": {
+    "matched_gene_instances": 2358,
+    "exact_degree_fraction": 0.816793893129771,
+    "mean_absolute_degree_difference": 0.8244274809160306
+  },
+  "reaction": {
+    "matched_gene_instances": 6450,
+    "exact_degree_fraction": 0.906046511627907,
+    "mean_absolute_degree_difference": 1.2590697674418605
+  },
+  "pathway": {
+    "matched_gene_instances": 14976,
+    "exact_degree_fraction": 0.6917067307692307,
+    "mean_absolute_degree_difference": 2.2640224358974357
+  }
+}

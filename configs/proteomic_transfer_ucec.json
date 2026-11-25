@@ -1,0 +1,10 @@
+{
+  "anchor": "PDC000125", "external": "PDC000439", "scope": "ucec_only",
+  "seed": 3019, "split_seed": 202411, "validation_fraction": 0.2, "threads": 4,
+  "batch_size": 24, "width": 32, "teacher_epochs": 3, "student_epochs": 5,
+  "lr": 0.001, "min_protein_samples": 10, "ridge_penalty": 10, "temperature": 0.2,
+  "contrasts": {
+    "glycolytic_vs_respiratory_proteins": ["R-HSA-70171", "R-HSA-611105"],
+    "cholesterol_synthesis_vs_fatty_acid_oxidation_proteins": ["R-HSA-191273", "R-HSA-77289"]
+  }
+}

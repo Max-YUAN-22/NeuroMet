@@ -1,0 +1,53 @@
+{
+  "version": "external-paper-v2",
+  "base_pr_sha": "7395b03897fa0ad2e33542184b484b33fba57c2f",
+  "phase": "locked_preflight_only",
+  "rna_only": true,
+  "bootstrap_draws": 2000,
+  "locked_sources": ["CPTAC", "CPTAC_val", "RC18", "RC20", "CAMP_original", "CCLE", "NCI60"],
+  "true_external_transfer": {
+    "inference": "fixed train-fitted coefficients and RNA transform; open no query outcome during inference",
+    "strict_targets": "Frozen common exact chemical identities and supported training endpoints",
+    "runs": ["GAZE_frozen_RC18", "GAZE_frozen_RC20"],
+    "requires": ["frozen_model_sha256", "donor_overlap_clearance", "chemistry_axis_sha256", "rna_units_verified", "explicit_final_evaluation_authorization"]
+  },
+  "paper_native_retraining": {
+    "unitedmet": {
+      "source_sha": "a9a5a5c3d8980eab90843d47d3e7d32948e319fc",
+      "data": "10.5281/zenodo.11286535",
+      "outer_rotations": {
+        "CPTAC": ["CPTAC_val", "RC18", "RC20"],
+        "CPTAC_val": ["CPTAC", "RC18", "RC20"],
+        "RC18": ["CPTAC", "CPTAC_val", "RC20"],
+        "RC20": ["CPTAC", "CPTAC_val", "RC18"]
+      },
+      "split_policy": "Use exact publication split; retain all RNA-visible rows. Separately report donor-collapsed sensitivity and any author-row censoring.",
+      "author": "Official unweighted Plackett-Luce, native TIC; query cohort RNA visible; query metabolite block completely blank",
+      "comparators": ["Raw RNA Ridge", "GPR v1", "GPR v2", "MetaRidge"],
+      "author_inference_lane": "transductive",
+      "comparator_inference_lane": "inductive",
+      "rank_only": true,
+      "posterior_draws": 1000,
+      "max_steps_cli_default": 2000,
+      "latent_dimension_cli_default": 30,
+      "parameter_rule": "Confirm publication settings from author manifests and freeze training-only choices before final use."
+    },
+    "gaze": {
+      "release": "v2026.11.11",
+      "phase_1": "Use author train and validation manifest for epoch selection.",
+      "phase_2": "Refit development on author 615 profiles with fixed epochs. RC18 and RC20 excluded from both phases.",
+      "official": "reproducibility/new_run.py --experiment multihop_main; worker.py --task 5 for cohort-only transfer",
+      "holdout": ["RC18", "RC20"],
+      "lomo_separate": true,
+      "rank_only": false
+    },
+    "metab8d": {
+      "official_task": "NCI60 re-fitted feature importance association for CCLE-selected features",
+      "status": "blocked_by_source_masks_and_cell_line_exposure_for_common_abundance_comparison"
+    },
+    "corto": {
+      "official_cross_data_task": "CCLE to NCI60 and NCI60 to CCLE; mra normalized enrichment, Pearson primary, minsize 10",
+      "status": "blocked_by_source_masks_license_and_cell_line_exposure"
+    }
+  }
+}

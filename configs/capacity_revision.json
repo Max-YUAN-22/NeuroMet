@@ -1,0 +1,23 @@
+{
+  "seed": 3019,
+  "threads": 3,
+  "epochs": 24,
+  "minimum_final_epochs": 24,
+  "patience": 8,
+  "staged_epoch": 3,
+  "min_delta": 0.0005,
+  "foundation_lr_ratio": 0.15,
+  "scheduler": {"factor": 0.5, "patience": 4, "min_lr": 0.000001},
+  "settings": {"family": "sparse", "batch": 64, "lr": 0.001, "weight_decay": 0.003, "dropout": 0.05, "foundation": "frozen", "recipe": "local"},
+  "recipes": {"local": {"abundance": 1.0, "residual": 0.6, "program": 0.45, "global": 0.03, "local": 0.5, "rna": 0.3}},
+  "arms": [
+    {"id": "compact_static", "width": 64, "layers": 2, "routing": "static", "supervision": "paired"},
+    {"id": "wide_static", "width": 384, "layers": 6, "routing": "static", "supervision": "paired"},
+    {"id": "wide_adaptive", "width": 384, "layers": 6, "routing": "adaptive", "supervision": "paired"},
+    {"id": "wide_adaptive_rna", "width": 384, "layers": 6, "routing": "adaptive", "supervision": "rna"}
+  ],
+  "probe_epochs": 16,
+  "readout_width": 16,
+  "clinical_reference_fold": "PDAC",
+  "clinical_head_budget": 2144
+}

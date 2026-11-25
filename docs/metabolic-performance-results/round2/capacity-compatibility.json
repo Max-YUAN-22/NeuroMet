@@ -1,0 +1,263 @@
+{
+  "role": "One real batch per stage on CPU. Compatibility evidence only.",
+  "runs": {
+    "medium": {
+      "pretrain": {
+        "environment": {
+          "torch": "2.10.0",
+          "numpy": "2.5.5",
+          "device": "arm",
+          "precision": "fp32",
+          "slurm_job": null,
+          "parameters": {
+            "registers": 768,
+            "gene_tokens": 933888,
+            "program_pool": 117888,
+            "trunk": 1485504,
+            "global_skip": 457488,
+            "panel_offsets": 7488,
+            "target_offsets": 1494336,
+            "entity_projection": 62208,
+            "descriptor_encoder": 296448,
+            "gene_query": 9408,
+            "program_read": 148224,
+            "local_query": 9216,
+            "local_key": 2304,
+            "local_value": 9216,
+            "interactions": 463545,
+            "residual_heads": 192
+          },
+          "total_parameters": 5498121,
+          "data_setup_seconds": 10.330087875016034,
+          "trainable_parameters": 5498121
+        },
+        "best": [
+          1,
+          1
+        ],
+        "history": [
+          {
+            "step": 1,
+            "train_huber": 0.3911852538585663,
+            "rank_targets_per_update": 0.0,
+            "measured_profiles_per_second": 13.29885143823345,
+            "seconds_cumulative": 1.2068368326872587,
+            "seconds_validation": 0.00360895786434412,
+            "exposure": {
+              "rna": {
+                "labels": 252,
+                "profiles": 16,
+                "donors": 16,
+                "targets": 16,
+                "target_exposure_quantiles": [
+                  14.0,
+                  15.0,
+                  16.0,
+                  16.0,
+                  16.0
+                ]
+              }
+            },
+            "peak_cuda_allocated": null,
+            "monitor": {}
+          }
+        ]
+      },
+      "posttrain": {
+        "environment": {
+          "torch": "2.10.0",
+          "numpy": "2.5.5",
+          "device": "arm",
+          "precision": "fp32",
+          "slurm_job": null,
+          "parameters": {
+            "registers": 768,
+            "gene_tokens": 933888,
+            "program_pool": 117888,
+            "trunk": 1485504,
+            "global_skip": 457488,
+            "panel_offsets": 7488,
+            "target_offsets": 1494336,
+            "entity_projection": 62208,
+            "descriptor_encoder": 296448,
+            "gene_query": 9408,
+            "program_read": 148224,
+            "local_query": 9216,
+            "local_key": 2304,
+            "local_value": 9216,
+            "interactions": 463545,
+            "residual_heads": 192
+          },
+          "total_parameters": 5498121,
+          "data_setup_seconds": 10.291913165710866,
+          "trainable_parameters": 5498121
+        },
+        "best": [
+          -0.4809663355350494,
+          1
+        ],
+        "history": [
+          {
+            "step": 1,
+            "train_huber": 0.4427095055580139,
+            "rank_targets_per_update": 128.0,
+            "measured_profiles_per_second": 9.848505621235317,
+            "seconds_cumulative": 2.3480962910689414,
+            "seconds_validation": 0.7233787924051285,
+            "exposure": {
+              "abundance": {
+                "labels": 2048,
+                "profiles": 16,
+                "donors": 16,
+                "targets": 128,
+                "target_exposure_quantiles": [
+                  16.0,
+                  16.0,
+                  16.0,
+                  16.0,
+                  16.0
+                ]
+              }
+            },
+            "peak_cuda_allocated": null,
+            "monitor": {
+              "encoder_internal_huber": {
+                "abundance": 0.5100262973989759,
+                "lipid": 0.4131597578525543
+              }
+            }
+          }
+        ]
+      }
+    },
+    "large": {
+      "pretrain": {
+        "environment": {
+          "torch": "2.10.0",
+          "numpy": "2.5.5",
+          "device": "arm",
+          "precision": "fp32",
+          "slurm_job": null,
+          "parameters": {
+            "registers": 1536,
+            "gene_tokens": 1253376,
+            "program_pool": 321792,
+            "trunk": 9471744,
+            "global_skip": 914976,
+            "panel_offsets": 14976,
+            "target_offsets": 2988672,
+            "entity_projection": 124416,
+            "descriptor_encoder": 1182720,
+            "gene_query": 24960,
+            "program_read": 591360,
+            "local_query": 24576,
+            "local_key": 4096,
+            "local_value": 24576,
+            "interactions": 1839465,
+            "residual_heads": 384
+          },
+          "total_parameters": 18783625,
+          "data_setup_seconds": 10.280741000082344,
+          "trainable_parameters": 18783625
+        },
+        "best": [
+          1,
+          1
+        ],
+        "history": [
+          {
+            "step": 1,
+            "train_huber": 0.37798529863357544,
+            "rank_targets_per_update": 0.0,
+            "measured_profiles_per_second": 4.667816027665272,
+            "seconds_cumulative": 3.428222249727696,
+            "seconds_validation": 0.00039250031113624573,
+            "exposure": {
+              "rna": {
+                "labels": 252,
+                "profiles": 16,
+                "donors": 16,
+                "targets": 16,
+                "target_exposure_quantiles": [
+                  14.0,
+                  15.0,
+                  16.0,
+                  16.0,
+                  16.0
+                ]
+              }
+            },
+            "peak_cuda_allocated": null,
+            "monitor": {}
+          }
+        ]
+      },
+      "posttrain": {
+        "environment": {
+          "torch": "2.10.0",
+          "numpy": "2.5.5",
+          "device": "arm",
+          "precision": "fp32",
+          "slurm_job": null,
+          "parameters": {
+            "registers": 1536,
+            "gene_tokens": 1253376,
+            "program_pool": 321792,
+            "trunk": 9471744,
+            "global_skip": 914976,
+            "panel_offsets": 14976,
+            "target_offsets": 2988672,
+            "entity_projection": 124416,
+            "descriptor_encoder": 1182720,
+            "gene_query": 24960,
+            "program_read": 591360,
+            "local_query": 24576,
+            "local_key": 4096,
+            "local_value": 24576,
+            "interactions": 1839465,
+            "residual_heads": 384
+          },
+          "total_parameters": 18783625,
+          "data_setup_seconds": 10.149504999630153,
+          "trainable_parameters": 18783625
+        },
+        "best": [
+          -0.4848862305283546,
+          1
+        ],
+        "history": [
+          {
+            "step": 1,
+            "train_huber": 0.4432140588760376,
+            "rank_targets_per_update": 128.0,
+            "measured_profiles_per_second": 7.064116165566015,
+            "seconds_cumulative": 4.034781249705702,
+            "seconds_validation": 1.769710584077984,
+            "exposure": {
+              "abundance": {
+                "labels": 2048,
+                "profiles": 16,
+                "donors": 16,
+                "targets": 128,
+                "target_exposure_quantiles": [
+                  16.0,
+                  16.0,
+                  16.0,
+                  16.0,
+                  16.0
+                ]
+              }
+            },
+            "peak_cuda_allocated": null,
+            "monitor": {
+              "encoder_internal_huber": {
+                "abundance": 0.5101663001946041,
+                "lipid": 0.425899401307106
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

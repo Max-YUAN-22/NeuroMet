@@ -1,0 +1,1479 @@
+{
+  "0:2:3019:3019:met:metabolic-program-full/0": {
+    "curves": {
+      "environment": {
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "bf16",
+        "slurm_job": "29405",
+        "parameters": {
+          "registers": 384,
+          "gene_tokens": 618496,
+          "program_pool": 46656,
+          "trunk": 224544,
+          "global_skip": 304992,
+          "panel_offsets": 3744,
+          "target_offsets": 747168,
+          "entity_projection": 31104,
+          "descriptor_encoder": 74496,
+          "gene_query": 3168,
+          "program_read": 37248,
+          "local_query": 3072,
+          "local_key": 1024,
+          "local_value": 3072,
+          "interactions": 128169,
+          "residual_heads": 128
+        },
+        "total_parameters": 2227465,
+        "data_setup_seconds": 26.669584335759282,
+        "trainable_parameters": 2227465
+      },
+      "best": [
+        -0.460351550579071,
+        600
+      ],
+      "history": [
+        {
+          "step": 300,
+          "train_huber": 0.3873681746423244,
+          "rank_targets_per_update": 127.86428571428571,
+          "measured_profiles_per_second": 222.76639186165943,
+          "seconds_cumulative": 14.784431535750628,
+          "seconds_validation": 0.08758541196584702,
+          "exposure": {
+            "abundance": {
+              "labels": 250880,
+              "profiles": 1960,
+              "donors": 73,
+              "targets": 6503,
+              "target_exposure_quantiles": [
+                5.0,
+                9.0,
+                31.0,
+                80.0,
+                199.0
+              ]
+            },
+            "lipid": {
+              "labels": 160214,
+              "profiles": 1260,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                15.0,
+                57.0,
+                104.0,
+                173.0,
+                270.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1173961728,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5117952695914677,
+              "lipid": 0.3550608605146408
+            }
+          }
+        },
+        {
+          "step": 600,
+          "train_huber": 0.3417630970974763,
+          "rank_targets_per_update": 127.92,
+          "measured_profiles_per_second": 221.26149136470556,
+          "seconds_cumulative": 29.607874609529972,
+          "seconds_validation": 0.08636420220136642,
+          "exposure": {
+            "abundance": {
+              "labels": 501760,
+              "profiles": 3920,
+              "donors": 73,
+              "targets": 6941,
+              "target_exposure_quantiles": [
+                5.0,
+                21.0,
+                54.0,
+                150.0,
+                344.0
+              ]
+            },
+            "lipid": {
+              "labels": 320468,
+              "profiles": 2520,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                52.0,
+                128.8,
+                205.5,
+                330.0,
+                502.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1173961728,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5099899257932391,
+              "lipid": 0.3445286750793457
+            }
+          }
+        },
+        {
+          "step": 900,
+          "train_huber": 0.29733510394891105,
+          "rank_targets_per_update": 127.93333333333334,
+          "measured_profiles_per_second": 219.76907697072136,
+          "seconds_cumulative": 44.54945697262883,
+          "seconds_validation": 0.08581330068409443,
+          "exposure": {
+            "abundance": {
+              "labels": 752640,
+              "profiles": 5880,
+              "donors": 73,
+              "targets": 6988,
+              "target_exposure_quantiles": [
+                5.0,
+                36.0,
+                81.0,
+                221.0,
+                468.0
+              ]
+            },
+            "lipid": {
+              "labels": 480686,
+              "profiles": 3780,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                104.0,
+                205.0,
+                301.0,
+                483.0,
+                675.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1173961728,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5192622329507556,
+              "lipid": 0.348907008767128
+            }
+          }
+        },
+        {
+          "step": 1200,
+          "train_huber": 0.24917636061708132,
+          "rank_targets_per_update": 127.92333333333333,
+          "measured_profiles_per_second": 218.2025904409302,
+          "seconds_cumulative": 59.5239087510854,
+          "seconds_validation": 0.08693585731089115,
+          "exposure": {
+            "abundance": {
+              "labels": 1003520,
+              "profiles": 7840,
+              "donors": 73,
+              "targets": 6992,
+              "target_exposure_quantiles": [
+                5.0,
+                54.0,
+                108.0,
+                291.0,
+                597.0
+              ]
+            },
+            "lipid": {
+              "labels": 640892,
+              "profiles": 5040,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                171.0,
+                288.0,
+                400.0,
+                635.1000000000001,
+                887.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1173961728,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5159513184002468,
+              "lipid": 0.3390165716409683
+            }
+          }
+        },
+        {
+          "step": 1500,
+          "train_huber": 0.21953241385519504,
+          "rank_targets_per_update": 127.91666666666667,
+          "measured_profiles_per_second": 222.6845733379611,
+          "seconds_cumulative": 74.2073527816683,
+          "seconds_validation": 0.08307917416095734,
+          "exposure": {
+            "abundance": {
+              "labels": 1254400,
+              "profiles": 9800,
+              "donors": 73,
+              "targets": 6994,
+              "target_exposure_quantiles": [
+                18.0,
+                72.0,
+                132.0,
+                362.6999999999998,
+                730.0
+              ]
+            },
+            "lipid": {
+              "labels": 801114,
+              "profiles": 6300,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                233.0,
+                366.0,
+                493.0,
+                793.1000000000001,
+                1007.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1173961728,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.529963514634541,
+              "lipid": 0.35375136137008667
+            }
+          }
+        },
+        {
+          "step": 1800,
+          "train_huber": 0.19143204284211,
+          "rank_targets_per_update": 127.9,
+          "measured_profiles_per_second": 216.0829902495945,
+          "seconds_cumulative": 89.38214844837785,
+          "seconds_validation": 0.0856323093175888,
+          "exposure": {
+            "abundance": {
+              "labels": 1505280,
+              "profiles": 11760,
+              "donors": 73,
+              "targets": 6994,
+              "target_exposure_quantiles": [
+                26.0,
+                90.0,
+                157.0,
+                432.0,
+                817.0
+              ]
+            },
+            "lipid": {
+              "labels": 961334,
+              "profiles": 7560,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                306.0,
+                450.9,
+                586.0,
+                949.0,
+                1153.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1173961728,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5203068426677159,
+              "lipid": 0.35143759846687317
+            }
+          }
+        }
+      ]
+    },
+    "checkpoint_sha256": "1c2b85ac216f3ed836047b2d107f42ace2e815fa8bc24830f1ff47ce57f79eba",
+    "data": {
+      "prepared": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+      "split": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+      "scope": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+      "strata": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d",
+      "protected_registry": "6f1ec243179da2c6d537b77c3c200cff23c8507fafd5a230531f7fafd1141bc9",
+      "train_panels": "d46152b078265d4b6fcb5be1c213e53558f519171a08572aea1cb1e3a954c476",
+      "added_assays": {
+        "BeatAML2_ex_vivo_AUC.npz": "8ad064441b87ac69ce0e1c04c8798bca69409c062e180ce386d292663696e7d5",
+        "Cherkaoui_Medium1_FIA.npz": "aeffc841aa3d8a99dabaaebaaf4b0483ab64c74ba583c5bfaa2485bfa41f5016",
+        "PDC000465_CDAP.npz": "7129f7bf2fe6f5accf2e57d6e178ddb89b26c3e23a0240fc3ea58f9c24377eea",
+        "PDC000544_measured_peak_area.npz": "83d09c760f6df6c1792ce2e8439f1ebdd83d1324f7f03e69d98257507f21ba41",
+        "PDC000614_CDAP.npz": "40d310c60681a2656d3b7c1886570f7fd4f584a3297571e6230f67ddd035998a",
+        "PDC000615_CDAP.npz": "ac5c7b6f80a433aadbe14779eb81c0892c5c38346c692058a3037aeaadde853c",
+        "PDC000733_TMT_phosphosite.npz": "74933a9ef91ce5d970b5a1dd161ff93b9822bea293f514e44db61a11449d2b39",
+        "PDC000739_RP_Negative.npz": "110ea03c1860f605bb57d5b38ed2ad6f61633f09118d6b83d4b339aaa1851ed5",
+        "PDC000739_RP_Positive.npz": "d0ff46b52c1038277399711f36ec917b9e074d1317c2a41e688f98233c9aad3e",
+        "PDC000740_HILIC_Negative.npz": "4e6ec7de609e88007b614fa2999fb0941756bd0d3abf917befbbb1c177c5295a",
+        "PDC000740_HILIC_Positive.npz": "3f165ef729d398f37351c4ba764da90c82e4f4ba871eee1192767e9d0ff5688d",
+        "PDC000741_Negative.npz": "4208b853892b83d918689a62c1c635bdb0f088f98822fd87a1c047004679c5a5",
+        "PDC000741_Positive.npz": "76f5594e261737b6eb37fd9ea4516685295b87a773eb8b46f9fe88772f972d2e",
+        "PDC000742_DIA_protein.npz": "070522f7c17cc1e390aba845f275363a40a0068a1da46712ee610c56d7a7dca1",
+        "PRISM.npz": "ab791ce81242760b1f6ee834d62b9ed18ada5548c5c81907379653f0ef441975",
+        "PRISM_recovered.npz": "7f509b0f6446cd6bf2bcf1d1cd7bcbd8be44fd47a6bdb4128b974f5d659358d7",
+        "ProCan.npz": "4332a06df4244ef826e06dd2c04dcc1548590e0bbf72beb02b88d2e32384b3d8",
+        "ProCan_recovered.npz": "48a91ce5d5121155586f4e32aa0b9d0106e80faed579caa65e124b59ffe66bd3",
+        "TCGA_RPPA_Vial.npz": "147d84cbf6c8e0aaf61ac0960b3a9647913d8c48fd7ea9557d01ec461c45bae8",
+        "TCGA_RPPA_WeakPair.npz": "80df909695d5eff3cc052026aae8569eaad0d13c06e2f16dabe1c5ce83696ffd"
+      },
+      "descriptor_axes": {
+        "DepMap__dependency": "2f9d25b20edd45272d0f66076b23944e9d295bd39b01ca93454e4991a643d9ce",
+        "DLBCL__abundance": "1bc6fdb83711041384027e485a6e14a2bbec1b8df5d50a79e617bce821f6e492",
+        "FUSCC__abundance": "21502094f9a02834c61f271eef4a38e65c6842d1a81eca9ce69341f1f9f8520d",
+        "PDC000125__protein": "49b2f786443089c885fafe560bab6a4dbb06e1b5dc6f4163e05b9007fd90496b",
+        "PDC000120__protein": "d70c5b14832f32714dbb7cd171c4cb3e596b9e90baaee3d5f9bc49c7acfea354",
+        "PDC000116__protein": "a9abb35c753ff79c3c8278302e31271d0535e989e6833756abb4ece0a43f07e2",
+        "PDC000118__protein": "c65e9c68a99496dbf852bb70fa715cb2d512b2b66d3619f52af91490914ab6a1",
+        "PDC000127__protein": "ac8f0a624746e26a741ed3af0bb8496ba4937b95939c27ff0dee96030c307da7",
+        "PDC000221__protein": "d7dbaa520ef8878335a3621b90ce6e1841099685708de5ed400dba279f6dfc6c",
+        "PDC000234__protein": "bc806a4db1e1dacbf665fc3d68314fc71d592a0a9a8364bc0b4a4481e0c11981",
+        "PDC000153__protein": "93fc2bb30c6cd4cac57a1ce89fd1c5dde5f95f1aeb10bc8add1a10bda22ab133",
+        "PDC000113__protein": "0e628614466588305b8c50b2898ef0b799366b9b587d1c5a0ea7fd0913a578e3",
+        "PDC000173__protein": "75e23c0f60add4ab201f3ef035b702f34c7bccb7d8424918af096e9ea0c39668",
+        "PDC000434__protein": "2fd76a823e414693a6af24e56ca21e2728669ef6ad991d71043983f40c2a1502",
+        "PDC000464__protein": "849ce4b559fd420038b687565dcb3e98da495ca623869cf7c2c3ae9f2f01bdea",
+        "PDC000204__protein": "7a1737c28b7812a40cdd34dec69c581fd1af9cbba18aa2158903d856b72ba326",
+        "PDC000248__protein": "e8860c0a7010461bf275aa3401df8d046e0648814690843a89e716b3fa0a1ce7",
+        "PDC000270__protein": "df5063c479b272c3644c75ad3c64f709288ce9521963ff94921e2fd84ac43478",
+        "PDC000446__protein": "75fd25a166ba1b0d1483a084b236e3c48cafd82b360dcc19aa62b791f8980db0",
+        "BeatAML2_ex_vivo_AUC": "6cbdb324817eea2c10905e52316976bc8c109f6aaf7358a1c4cd40461e528d29",
+        "Cherkaoui_Medium1_FIA": "1a5b800fe515560f091183dd0ab9c4b089435e694c08c379733f1417cf478cbd",
+        "PDC000465_CDAP": "740f6b357ffb1f92acfe6d0138960645dce30c54b6907565940dac5aa5cc6aca",
+        "PDC000544_measured_peak_area": "32b0206e2a06a265b51e87ea3d0152c7bd51b95cd40c53e34e47ee6a5e583df4",
+        "PDC000614_CDAP": "ee1936e419dc8c2a6bff88b46ecf226f4365eb2695f802b730a46ad06f17d78e",
+        "PDC000615_CDAP": "910ed4171c7ba0cb03f6a45f68446aef6462bf9740f43f7fe509ff0ba339905b",
+        "PDC000733_TMT_phosphosite": "cf61f876a0e2e1bb5443b6de21c3eb370097dde310144072137ac6b160aa37c2",
+        "PDC000739_RP_Negative": "83c057ba20bc65bf8716fae29ff6ec545448cd5592295422439f44f4c2d789a1",
+        "PDC000739_RP_Positive": "d8c2011d2f5f230e38c43e0e652c64fd40234fbc0b8b957ef53eb064c8b7638c",
+        "PDC000740_HILIC_Negative": "273dca3f2af654174f35a3bb239df8b784d66a2491cd1d69043731a5636e5f01",
+        "PDC000740_HILIC_Positive": "9f0db8bfcc2fd906c0c2989ae4c26e4b8d02433d45598697229a60336b364c15",
+        "PDC000741_Negative": "3511f42da2030e689887c4a359742d773bdc8f568c18e1b4e742e7a53ac28d52",
+        "PDC000741_Positive": "ac45c53cb983fd131e4e8aac24b9583d6f3deaaadd6e223b39deb5bf580ef105",
+        "PDC000742_DIA_protein": "9f39f6feeb4d80de921e1be93dde227757ba789bba16b436083f44f83a091adb",
+        "PRISM": "8836967dd8e0a0ea7de98aca18dac5b59a32b31097e174eb2d5bddbca83fe0d3",
+        "PRISM_recovered": "32d211d019b8cd9c2dd4a08a8516a326c96d80c260c0af019adb399a5c9ec8e1",
+        "ProCan": "98f76305958f547ff03d7e5a9f7b9b0896a49d5c3d70139000772a6b57d078ba",
+        "ProCan_recovered": "dc447c5cf64fea8bfa0397505f5fbfe97a0346e4755e2d7617fdefdd210b4a9f",
+        "TCGA_RPPA_Vial": "0897809d70a90a3f7c77b8c8f66c58238ab89eef6c96b85ea5ab5b2da468c7c6",
+        "TCGA_RPPA_WeakPair": "3620aa8dc2d330b030efef2475eeaafd4b9662f6c38583521583f1eff0f3b281"
+      },
+      "feature_metadata": {
+        "Cherkaoui_Medium1_FIA": "012b52610bb337511e14cb5e0258c457edf8398ae3da8faa3bbd7988726072a7",
+        "PDC000739_RP_Negative": "1b053f57faa408f481658f2706c5adc65bea9b3824aa5916794a766422da6fdd",
+        "PDC000739_RP_Positive": "5c3a1c57f96b3ee3f06f89564277d0dc7a79185410537de9a621fc9c1d3ce0fe",
+        "PDC000740_HILIC_Negative": "2282dba52d461dc1ce9912b9ce577fcbf78350f97694f9fb885750101af198d7",
+        "PDC000740_HILIC_Positive": "8497018890a1ae0c2843e28a08c50f1f041d609e3a90a0606f6bbb2659df5d44",
+        "PDC000741_Negative": "7d8c6501547bfd06bb7a54f902a4a74f8f3895395df05a8156874d66cfa3a37d",
+        "PDC000741_Positive": "a74bd878266ba14799ab6f26858b4d9dd3799f4c9a37b85b976c100709d5755f"
+      },
+      "probe_ids": "8edb833259d9617b8a59f8b5a70ed14b32ef591cec8f983a6dc8731c4d904189",
+      "gene_axis": "a93accc9a436780ee3da5bc2475539748d504caaebbc1b7adf3b2f48157d433c"
+    },
+    "fit_donor_sha256": "d43d1c31194ce6574e3c31b2b45879fd4cfe33613a117207875e488e485bd117"
+  },
+  "0:2:3019:3019:met:metabolic-program-full/1": {
+    "curves": {
+      "environment": {
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "bf16",
+        "slurm_job": "29405",
+        "parameters": {
+          "registers": 384,
+          "gene_tokens": 618496,
+          "program_pool": 46656,
+          "trunk": 224544,
+          "global_skip": 304992,
+          "panel_offsets": 3744,
+          "target_offsets": 588000,
+          "entity_projection": 31104,
+          "descriptor_encoder": 74496,
+          "gene_query": 3168,
+          "program_read": 37248,
+          "local_query": 3072,
+          "local_key": 1024,
+          "local_value": 3072,
+          "interactions": 128169,
+          "residual_heads": 128
+        },
+        "total_parameters": 2068297,
+        "data_setup_seconds": 26.327980684116483,
+        "trainable_parameters": 2068297
+      },
+      "best": [
+        -0.5881364047527313,
+        300
+      ],
+      "history": [
+        {
+          "step": 300,
+          "train_huber": 0.38380480940852846,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 301.7129353445966,
+          "seconds_cumulative": 15.612568594515324,
+          "seconds_validation": 0.07638418301939964,
+          "exposure": {
+            "abundance": {
+              "labels": 341981,
+              "profiles": 2680,
+              "donors": 72,
+              "targets": 5209,
+              "target_exposure_quantiles": [
+                14.0,
+                16.0,
+                64.0,
+                124.0,
+                214.0
+              ]
+            },
+            "lipid": {
+              "labels": 244629,
+              "profiles": 1920,
+              "donors": 16,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                16.0,
+                96.0,
+                160.0,
+                256.0,
+                368.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1170443776,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5969989980970111,
+              "lipid": 0.5674570202827454
+            }
+          }
+        },
+        {
+          "step": 600,
+          "train_huber": 0.31104067623615267,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 301.1248337654042,
+          "seconds_cumulative": 31.14626239053905,
+          "seconds_validation": 0.07458780705928802,
+          "exposure": {
+            "abundance": {
+              "labels": 684030,
+              "profiles": 5360,
+              "donors": 72,
+              "targets": 5468,
+              "target_exposure_quantiles": [
+                16.0,
+                48.0,
+                112.0,
+                228.0,
+                368.0
+              ]
+            },
+            "lipid": {
+              "labels": 489319,
+              "profiles": 3840,
+              "donors": 16,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                96.0,
+                208.0,
+                304.0,
+                496.0,
+                656.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1170443776,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.6445895220552172,
+              "lipid": 0.6040497124195099
+            }
+          }
+        },
+        {
+          "step": 900,
+          "train_huber": 0.22908948910733065,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 312.18526078237807,
+          "seconds_cumulative": 46.06954842247069,
+          "seconds_validation": 0.05814710818231106,
+          "exposure": {
+            "abundance": {
+              "labels": 1026044,
+              "profiles": 8040,
+              "donors": 72,
+              "targets": 5494,
+              "target_exposure_quantiles": [
+                16.0,
+                80.0,
+                160.0,
+                336.0,
+                504.0
+              ]
+            },
+            "lipid": {
+              "labels": 733997,
+              "profiles": 5760,
+              "donors": 16,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                192.0,
+                335.40000000000003,
+                450.0,
+                736.0,
+                960.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1170443776,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.6368359455040523,
+              "lipid": 0.5968981087207794
+            }
+          }
+        },
+        {
+          "step": 1200,
+          "train_huber": 0.1744226436689496,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 330.97155369781376,
+          "seconds_cumulative": 60.15784875117242,
+          "seconds_validation": 0.07350004836916924,
+          "exposure": {
+            "abundance": {
+              "labels": 1368050,
+              "profiles": 10720,
+              "donors": 72,
+              "targets": 5496,
+              "target_exposure_quantiles": [
+                16.0,
+                112.0,
+                208.0,
+                440.0,
+                642.0
+              ]
+            },
+            "lipid": {
+              "labels": 978647,
+              "profiles": 7680,
+              "donors": 16,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                288.0,
+                448.0,
+                608.0,
+                960.0,
+                1184.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1170443776,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.6451787650585175,
+              "lipid": 0.6020428836345673
+            }
+          }
+        },
+        {
+          "step": 1500,
+          "train_huber": 0.14037703117355704,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 300.7918500123599,
+          "seconds_cumulative": 75.71865313127637,
+          "seconds_validation": 0.07370560429990292,
+          "exposure": {
+            "abundance": {
+              "labels": 1710031,
+              "profiles": 13400,
+              "donors": 72,
+              "targets": 5497,
+              "target_exposure_quantiles": [
+                32.0,
+                137.60000000000036,
+                256.0,
+                544.0,
+                800.0
+              ]
+            },
+            "lipid": {
+              "labels": 1223269,
+              "profiles": 9600,
+              "donors": 16,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                351.0,
+                576.0,
+                752.0,
+                1200.0,
+                1440.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1170443776,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.6455934132848468,
+              "lipid": 0.5970422029495239
+            }
+          }
+        }
+      ]
+    },
+    "checkpoint_sha256": "be87c092d6388b0ef4b1c6914124ee220d3d8bb5b682e15c13c17e8964839389",
+    "data": {
+      "prepared": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+      "split": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+      "scope": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+      "strata": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d",
+      "protected_registry": "6f1ec243179da2c6d537b77c3c200cff23c8507fafd5a230531f7fafd1141bc9",
+      "train_panels": "d46152b078265d4b6fcb5be1c213e53558f519171a08572aea1cb1e3a954c476",
+      "added_assays": {
+        "BeatAML2_ex_vivo_AUC.npz": "8ad064441b87ac69ce0e1c04c8798bca69409c062e180ce386d292663696e7d5",
+        "Cherkaoui_Medium1_FIA.npz": "aeffc841aa3d8a99dabaaebaaf4b0483ab64c74ba583c5bfaa2485bfa41f5016",
+        "PDC000465_CDAP.npz": "7129f7bf2fe6f5accf2e57d6e178ddb89b26c3e23a0240fc3ea58f9c24377eea",
+        "PDC000544_measured_peak_area.npz": "83d09c760f6df6c1792ce2e8439f1ebdd83d1324f7f03e69d98257507f21ba41",
+        "PDC000614_CDAP.npz": "40d310c60681a2656d3b7c1886570f7fd4f584a3297571e6230f67ddd035998a",
+        "PDC000615_CDAP.npz": "ac5c7b6f80a433aadbe14779eb81c0892c5c38346c692058a3037aeaadde853c",
+        "PDC000733_TMT_phosphosite.npz": "74933a9ef91ce5d970b5a1dd161ff93b9822bea293f514e44db61a11449d2b39",
+        "PDC000739_RP_Negative.npz": "110ea03c1860f605bb57d5b38ed2ad6f61633f09118d6b83d4b339aaa1851ed5",
+        "PDC000739_RP_Positive.npz": "d0ff46b52c1038277399711f36ec917b9e074d1317c2a41e688f98233c9aad3e",
+        "PDC000740_HILIC_Negative.npz": "4e6ec7de609e88007b614fa2999fb0941756bd0d3abf917befbbb1c177c5295a",
+        "PDC000740_HILIC_Positive.npz": "3f165ef729d398f37351c4ba764da90c82e4f4ba871eee1192767e9d0ff5688d",
+        "PDC000741_Negative.npz": "4208b853892b83d918689a62c1c635bdb0f088f98822fd87a1c047004679c5a5",
+        "PDC000741_Positive.npz": "76f5594e261737b6eb37fd9ea4516685295b87a773eb8b46f9fe88772f972d2e",
+        "PDC000742_DIA_protein.npz": "070522f7c17cc1e390aba845f275363a40a0068a1da46712ee610c56d7a7dca1",
+        "PRISM.npz": "ab791ce81242760b1f6ee834d62b9ed18ada5548c5c81907379653f0ef441975",
+        "PRISM_recovered.npz": "7f509b0f6446cd6bf2bcf1d1cd7bcbd8be44fd47a6bdb4128b974f5d659358d7",
+        "ProCan.npz": "4332a06df4244ef826e06dd2c04dcc1548590e0bbf72beb02b88d2e32384b3d8",
+        "ProCan_recovered.npz": "48a91ce5d5121155586f4e32aa0b9d0106e80faed579caa65e124b59ffe66bd3",
+        "TCGA_RPPA_Vial.npz": "147d84cbf6c8e0aaf61ac0960b3a9647913d8c48fd7ea9557d01ec461c45bae8",
+        "TCGA_RPPA_WeakPair.npz": "80df909695d5eff3cc052026aae8569eaad0d13c06e2f16dabe1c5ce83696ffd"
+      },
+      "descriptor_axes": {
+        "DepMap__dependency": "2f9d25b20edd45272d0f66076b23944e9d295bd39b01ca93454e4991a643d9ce",
+        "DLBCL__abundance": "1bc6fdb83711041384027e485a6e14a2bbec1b8df5d50a79e617bce821f6e492",
+        "FUSCC__abundance": "21502094f9a02834c61f271eef4a38e65c6842d1a81eca9ce69341f1f9f8520d",
+        "PDC000125__protein": "49b2f786443089c885fafe560bab6a4dbb06e1b5dc6f4163e05b9007fd90496b",
+        "PDC000120__protein": "d70c5b14832f32714dbb7cd171c4cb3e596b9e90baaee3d5f9bc49c7acfea354",
+        "PDC000116__protein": "a9abb35c753ff79c3c8278302e31271d0535e989e6833756abb4ece0a43f07e2",
+        "PDC000118__protein": "c65e9c68a99496dbf852bb70fa715cb2d512b2b66d3619f52af91490914ab6a1",
+        "PDC000127__protein": "ac8f0a624746e26a741ed3af0bb8496ba4937b95939c27ff0dee96030c307da7",
+        "PDC000221__protein": "d7dbaa520ef8878335a3621b90ce6e1841099685708de5ed400dba279f6dfc6c",
+        "PDC000234__protein": "bc806a4db1e1dacbf665fc3d68314fc71d592a0a9a8364bc0b4a4481e0c11981",
+        "PDC000153__protein": "93fc2bb30c6cd4cac57a1ce89fd1c5dde5f95f1aeb10bc8add1a10bda22ab133",
+        "PDC000113__protein": "0e628614466588305b8c50b2898ef0b799366b9b587d1c5a0ea7fd0913a578e3",
+        "PDC000173__protein": "75e23c0f60add4ab201f3ef035b702f34c7bccb7d8424918af096e9ea0c39668",
+        "PDC000434__protein": "2fd76a823e414693a6af24e56ca21e2728669ef6ad991d71043983f40c2a1502",
+        "PDC000464__protein": "849ce4b559fd420038b687565dcb3e98da495ca623869cf7c2c3ae9f2f01bdea",
+        "PDC000204__protein": "7a1737c28b7812a40cdd34dec69c581fd1af9cbba18aa2158903d856b72ba326",
+        "PDC000248__protein": "e8860c0a7010461bf275aa3401df8d046e0648814690843a89e716b3fa0a1ce7",
+        "PDC000270__protein": "df5063c479b272c3644c75ad3c64f709288ce9521963ff94921e2fd84ac43478",
+        "PDC000446__protein": "75fd25a166ba1b0d1483a084b236e3c48cafd82b360dcc19aa62b791f8980db0",
+        "BeatAML2_ex_vivo_AUC": "6cbdb324817eea2c10905e52316976bc8c109f6aaf7358a1c4cd40461e528d29",
+        "Cherkaoui_Medium1_FIA": "1a5b800fe515560f091183dd0ab9c4b089435e694c08c379733f1417cf478cbd",
+        "PDC000465_CDAP": "740f6b357ffb1f92acfe6d0138960645dce30c54b6907565940dac5aa5cc6aca",
+        "PDC000544_measured_peak_area": "32b0206e2a06a265b51e87ea3d0152c7bd51b95cd40c53e34e47ee6a5e583df4",
+        "PDC000614_CDAP": "ee1936e419dc8c2a6bff88b46ecf226f4365eb2695f802b730a46ad06f17d78e",
+        "PDC000615_CDAP": "910ed4171c7ba0cb03f6a45f68446aef6462bf9740f43f7fe509ff0ba339905b",
+        "PDC000733_TMT_phosphosite": "cf61f876a0e2e1bb5443b6de21c3eb370097dde310144072137ac6b160aa37c2",
+        "PDC000739_RP_Negative": "83c057ba20bc65bf8716fae29ff6ec545448cd5592295422439f44f4c2d789a1",
+        "PDC000739_RP_Positive": "d8c2011d2f5f230e38c43e0e652c64fd40234fbc0b8b957ef53eb064c8b7638c",
+        "PDC000740_HILIC_Negative": "273dca3f2af654174f35a3bb239df8b784d66a2491cd1d69043731a5636e5f01",
+        "PDC000740_HILIC_Positive": "9f0db8bfcc2fd906c0c2989ae4c26e4b8d02433d45598697229a60336b364c15",
+        "PDC000741_Negative": "3511f42da2030e689887c4a359742d773bdc8f568c18e1b4e742e7a53ac28d52",
+        "PDC000741_Positive": "ac45c53cb983fd131e4e8aac24b9583d6f3deaaadd6e223b39deb5bf580ef105",
+        "PDC000742_DIA_protein": "9f39f6feeb4d80de921e1be93dde227757ba789bba16b436083f44f83a091adb",
+        "PRISM": "8836967dd8e0a0ea7de98aca18dac5b59a32b31097e174eb2d5bddbca83fe0d3",
+        "PRISM_recovered": "32d211d019b8cd9c2dd4a08a8516a326c96d80c260c0af019adb399a5c9ec8e1",
+        "ProCan": "98f76305958f547ff03d7e5a9f7b9b0896a49d5c3d70139000772a6b57d078ba",
+        "ProCan_recovered": "dc447c5cf64fea8bfa0397505f5fbfe97a0346e4755e2d7617fdefdd210b4a9f",
+        "TCGA_RPPA_Vial": "0897809d70a90a3f7c77b8c8f66c58238ab89eef6c96b85ea5ab5b2da468c7c6",
+        "TCGA_RPPA_WeakPair": "3620aa8dc2d330b030efef2475eeaafd4b9662f6c38583521583f1eff0f3b281"
+      },
+      "feature_metadata": {
+        "Cherkaoui_Medium1_FIA": "012b52610bb337511e14cb5e0258c457edf8398ae3da8faa3bbd7988726072a7",
+        "PDC000739_RP_Negative": "1b053f57faa408f481658f2706c5adc65bea9b3824aa5916794a766422da6fdd",
+        "PDC000739_RP_Positive": "5c3a1c57f96b3ee3f06f89564277d0dc7a79185410537de9a621fc9c1d3ce0fe",
+        "PDC000740_HILIC_Negative": "2282dba52d461dc1ce9912b9ce577fcbf78350f97694f9fb885750101af198d7",
+        "PDC000740_HILIC_Positive": "8497018890a1ae0c2843e28a08c50f1f041d609e3a90a0606f6bbb2659df5d44",
+        "PDC000741_Negative": "7d8c6501547bfd06bb7a54f902a4a74f8f3895395df05a8156874d66cfa3a37d",
+        "PDC000741_Positive": "a74bd878266ba14799ab6f26858b4d9dd3799f4c9a37b85b976c100709d5755f"
+      },
+      "probe_ids": "8edb833259d9617b8a59f8b5a70ed14b32ef591cec8f983a6dc8731c4d904189",
+      "gene_axis": "a93accc9a436780ee3da5bc2475539748d504caaebbc1b7adf3b2f48157d433c"
+    },
+    "fit_donor_sha256": "37538c768a1ddf30b11b7e23f18510fb4036a7070074baf799bcb86cdd788ef7"
+  },
+  "1:2:3019:3019:met:metabolic-program-full/0": {
+    "curves": {
+      "environment": {
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "bf16",
+        "slurm_job": "29405",
+        "parameters": {
+          "registers": 384,
+          "gene_tokens": 618496,
+          "program_pool": 46656,
+          "trunk": 224544,
+          "global_skip": 304992,
+          "panel_offsets": 3744,
+          "target_offsets": 582912,
+          "entity_projection": 31104,
+          "descriptor_encoder": 74496,
+          "gene_query": 3168,
+          "program_read": 37248,
+          "local_query": 3072,
+          "local_key": 1024,
+          "local_value": 3072,
+          "interactions": 128169,
+          "residual_heads": 128
+        },
+        "total_parameters": 2063209,
+        "data_setup_seconds": 26.43630844913423,
+        "trainable_parameters": 2063209
+      },
+      "best": [
+        -0.4615331197778384,
+        300
+      ],
+      "history": [
+        {
+          "step": 300,
+          "train_huber": 0.3641735155135393,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 271.96364523896574,
+          "seconds_cumulative": 15.334917891770601,
+          "seconds_validation": 0.07226348109543324,
+          "exposure": {
+            "abundance": {
+              "labels": 305920,
+              "profiles": 2390,
+              "donors": 69,
+              "targets": 5123,
+              "target_exposure_quantiles": [
+                14.0,
+                14.0,
+                56.0,
+                112.0,
+                219.0
+              ]
+            },
+            "lipid": {
+              "labels": 212465,
+              "profiles": 1680,
+              "donors": 14,
+              "targets": 1459,
+              "target_exposure_quantiles": [
+                14.0,
+                84.0,
+                140.0,
+                224.0,
+                322.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1169852416,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.49802420536677044,
+              "lipid": 0.37638725340366364
+            }
+          }
+        },
+        {
+          "step": 600,
+          "train_huber": 0.2898250050346057,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 271.101100534199,
+          "seconds_cumulative": 30.594012619927526,
+          "seconds_validation": 0.06940214522182941,
+          "exposure": {
+            "abundance": {
+              "labels": 611840,
+              "profiles": 4780,
+              "donors": 69,
+              "targets": 5382,
+              "target_exposure_quantiles": [
+                14.0,
+                42.0,
+                98.0,
+                221.0,
+                376.0
+              ]
+            },
+            "lipid": {
+              "labels": 424997,
+              "profiles": 3360,
+              "donors": 14,
+              "targets": 1459,
+              "target_exposure_quantiles": [
+                98.0,
+                181.60000000000002,
+                266.0,
+                434.0,
+                574.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1169852416,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5117942243814468,
+              "lipid": 0.3457248955965042
+            }
+          }
+        },
+        {
+          "step": 900,
+          "train_huber": 0.21462017310162385,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 269.0223873643232,
+          "seconds_cumulative": 45.92964890785515,
+          "seconds_validation": 0.06894374452531338,
+          "exposure": {
+            "abundance": {
+              "labels": 917760,
+              "profiles": 7170,
+              "donors": 69,
+              "targets": 5408,
+              "target_exposure_quantiles": [
+                14.0,
+                70.0,
+                140.0,
+                315.0,
+                516.0
+              ]
+            },
+            "lipid": {
+              "labels": 637435,
+              "profiles": 5040,
+              "donors": 14,
+              "targets": 1459,
+              "target_exposure_quantiles": [
+                168.0,
+                280.0,
+                392.0,
+                644.0,
+                840.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1169852416,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5202246208985647,
+              "lipid": 0.3719053119421005
+            }
+          }
+        },
+        {
+          "step": 1200,
+          "train_huber": 0.16298072531819344,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 271.6610463954078,
+          "seconds_cumulative": 61.10585420951247,
+          "seconds_validation": 0.06866540387272835,
+          "exposure": {
+            "abundance": {
+              "labels": 1223680,
+              "profiles": 9560,
+              "donors": 69,
+              "targets": 5410,
+              "target_exposure_quantiles": [
+                14.0,
+                84.0,
+                182.0,
+                421.0,
+                657.0
+              ]
+            },
+            "lipid": {
+              "labels": 849970,
+              "profiles": 6720,
+              "donors": 14,
+              "targets": 1459,
+              "target_exposure_quantiles": [
+                252.0,
+                384.8,
+                518.0,
+                840.0,
+                1036.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1169852416,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5291816840569178,
+              "lipid": 0.3621917814016342
+            }
+          }
+        },
+        {
+          "step": 1500,
+          "train_huber": 0.12211638887723288,
+          "rank_targets_per_update": 128.0,
+          "measured_profiles_per_second": 272.4231106611708,
+          "seconds_cumulative": 76.24285457283258,
+          "seconds_validation": 0.06872493587434292,
+          "exposure": {
+            "abundance": {
+              "labels": 1529600,
+              "profiles": 11950,
+              "donors": 69,
+              "targets": 5411,
+              "target_exposure_quantiles": [
+                28.0,
+                112.0,
+                224.0,
+                518.0,
+                824.0
+              ]
+            },
+            "lipid": {
+              "labels": 1062434,
+              "profiles": 8400,
+              "donors": 14,
+              "targets": 1459,
+              "target_exposure_quantiles": [
+                336.0,
+                490.0,
+                644.0,
+                1050.0,
+                1260.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1169852416,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5292103191216787,
+              "lipid": 0.3788532614707947
+            }
+          }
+        }
+      ]
+    },
+    "checkpoint_sha256": "6b3b07f99da644e3e91e6eddcdf7b77543133bd96674d03684767cc4e3f60f06",
+    "data": {
+      "prepared": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+      "split": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+      "scope": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+      "strata": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d",
+      "protected_registry": "6f1ec243179da2c6d537b77c3c200cff23c8507fafd5a230531f7fafd1141bc9",
+      "train_panels": "d46152b078265d4b6fcb5be1c213e53558f519171a08572aea1cb1e3a954c476",
+      "added_assays": {
+        "BeatAML2_ex_vivo_AUC.npz": "8ad064441b87ac69ce0e1c04c8798bca69409c062e180ce386d292663696e7d5",
+        "Cherkaoui_Medium1_FIA.npz": "aeffc841aa3d8a99dabaaebaaf4b0483ab64c74ba583c5bfaa2485bfa41f5016",
+        "PDC000465_CDAP.npz": "7129f7bf2fe6f5accf2e57d6e178ddb89b26c3e23a0240fc3ea58f9c24377eea",
+        "PDC000544_measured_peak_area.npz": "83d09c760f6df6c1792ce2e8439f1ebdd83d1324f7f03e69d98257507f21ba41",
+        "PDC000614_CDAP.npz": "40d310c60681a2656d3b7c1886570f7fd4f584a3297571e6230f67ddd035998a",
+        "PDC000615_CDAP.npz": "ac5c7b6f80a433aadbe14779eb81c0892c5c38346c692058a3037aeaadde853c",
+        "PDC000733_TMT_phosphosite.npz": "74933a9ef91ce5d970b5a1dd161ff93b9822bea293f514e44db61a11449d2b39",
+        "PDC000739_RP_Negative.npz": "110ea03c1860f605bb57d5b38ed2ad6f61633f09118d6b83d4b339aaa1851ed5",
+        "PDC000739_RP_Positive.npz": "d0ff46b52c1038277399711f36ec917b9e074d1317c2a41e688f98233c9aad3e",
+        "PDC000740_HILIC_Negative.npz": "4e6ec7de609e88007b614fa2999fb0941756bd0d3abf917befbbb1c177c5295a",
+        "PDC000740_HILIC_Positive.npz": "3f165ef729d398f37351c4ba764da90c82e4f4ba871eee1192767e9d0ff5688d",
+        "PDC000741_Negative.npz": "4208b853892b83d918689a62c1c635bdb0f088f98822fd87a1c047004679c5a5",
+        "PDC000741_Positive.npz": "76f5594e261737b6eb37fd9ea4516685295b87a773eb8b46f9fe88772f972d2e",
+        "PDC000742_DIA_protein.npz": "070522f7c17cc1e390aba845f275363a40a0068a1da46712ee610c56d7a7dca1",
+        "PRISM.npz": "ab791ce81242760b1f6ee834d62b9ed18ada5548c5c81907379653f0ef441975",
+        "PRISM_recovered.npz": "7f509b0f6446cd6bf2bcf1d1cd7bcbd8be44fd47a6bdb4128b974f5d659358d7",
+        "ProCan.npz": "4332a06df4244ef826e06dd2c04dcc1548590e0bbf72beb02b88d2e32384b3d8",
+        "ProCan_recovered.npz": "48a91ce5d5121155586f4e32aa0b9d0106e80faed579caa65e124b59ffe66bd3",
+        "TCGA_RPPA_Vial.npz": "147d84cbf6c8e0aaf61ac0960b3a9647913d8c48fd7ea9557d01ec461c45bae8",
+        "TCGA_RPPA_WeakPair.npz": "80df909695d5eff3cc052026aae8569eaad0d13c06e2f16dabe1c5ce83696ffd"
+      },
+      "descriptor_axes": {
+        "DepMap__dependency": "2f9d25b20edd45272d0f66076b23944e9d295bd39b01ca93454e4991a643d9ce",
+        "DLBCL__abundance": "1bc6fdb83711041384027e485a6e14a2bbec1b8df5d50a79e617bce821f6e492",
+        "FUSCC__abundance": "21502094f9a02834c61f271eef4a38e65c6842d1a81eca9ce69341f1f9f8520d",
+        "PDC000125__protein": "49b2f786443089c885fafe560bab6a4dbb06e1b5dc6f4163e05b9007fd90496b",
+        "PDC000120__protein": "d70c5b14832f32714dbb7cd171c4cb3e596b9e90baaee3d5f9bc49c7acfea354",
+        "PDC000116__protein": "a9abb35c753ff79c3c8278302e31271d0535e989e6833756abb4ece0a43f07e2",
+        "PDC000118__protein": "c65e9c68a99496dbf852bb70fa715cb2d512b2b66d3619f52af91490914ab6a1",
+        "PDC000127__protein": "ac8f0a624746e26a741ed3af0bb8496ba4937b95939c27ff0dee96030c307da7",
+        "PDC000221__protein": "d7dbaa520ef8878335a3621b90ce6e1841099685708de5ed400dba279f6dfc6c",
+        "PDC000234__protein": "bc806a4db1e1dacbf665fc3d68314fc71d592a0a9a8364bc0b4a4481e0c11981",
+        "PDC000153__protein": "93fc2bb30c6cd4cac57a1ce89fd1c5dde5f95f1aeb10bc8add1a10bda22ab133",
+        "PDC000113__protein": "0e628614466588305b8c50b2898ef0b799366b9b587d1c5a0ea7fd0913a578e3",
+        "PDC000173__protein": "75e23c0f60add4ab201f3ef035b702f34c7bccb7d8424918af096e9ea0c39668",
+        "PDC000434__protein": "2fd76a823e414693a6af24e56ca21e2728669ef6ad991d71043983f40c2a1502",
+        "PDC000464__protein": "849ce4b559fd420038b687565dcb3e98da495ca623869cf7c2c3ae9f2f01bdea",
+        "PDC000204__protein": "7a1737c28b7812a40cdd34dec69c581fd1af9cbba18aa2158903d856b72ba326",
+        "PDC000248__protein": "e8860c0a7010461bf275aa3401df8d046e0648814690843a89e716b3fa0a1ce7",
+        "PDC000270__protein": "df5063c479b272c3644c75ad3c64f709288ce9521963ff94921e2fd84ac43478",
+        "PDC000446__protein": "75fd25a166ba1b0d1483a084b236e3c48cafd82b360dcc19aa62b791f8980db0",
+        "BeatAML2_ex_vivo_AUC": "6cbdb324817eea2c10905e52316976bc8c109f6aaf7358a1c4cd40461e528d29",
+        "Cherkaoui_Medium1_FIA": "1a5b800fe515560f091183dd0ab9c4b089435e694c08c379733f1417cf478cbd",
+        "PDC000465_CDAP": "740f6b357ffb1f92acfe6d0138960645dce30c54b6907565940dac5aa5cc6aca",
+        "PDC000544_measured_peak_area": "32b0206e2a06a265b51e87ea3d0152c7bd51b95cd40c53e34e47ee6a5e583df4",
+        "PDC000614_CDAP": "ee1936e419dc8c2a6bff88b46ecf226f4365eb2695f802b730a46ad06f17d78e",
+        "PDC000615_CDAP": "910ed4171c7ba0cb03f6a45f68446aef6462bf9740f43f7fe509ff0ba339905b",
+        "PDC000733_TMT_phosphosite": "cf61f876a0e2e1bb5443b6de21c3eb370097dde310144072137ac6b160aa37c2",
+        "PDC000739_RP_Negative": "83c057ba20bc65bf8716fae29ff6ec545448cd5592295422439f44f4c2d789a1",
+        "PDC000739_RP_Positive": "d8c2011d2f5f230e38c43e0e652c64fd40234fbc0b8b957ef53eb064c8b7638c",
+        "PDC000740_HILIC_Negative": "273dca3f2af654174f35a3bb239df8b784d66a2491cd1d69043731a5636e5f01",
+        "PDC000740_HILIC_Positive": "9f0db8bfcc2fd906c0c2989ae4c26e4b8d02433d45598697229a60336b364c15",
+        "PDC000741_Negative": "3511f42da2030e689887c4a359742d773bdc8f568c18e1b4e742e7a53ac28d52",
+        "PDC000741_Positive": "ac45c53cb983fd131e4e8aac24b9583d6f3deaaadd6e223b39deb5bf580ef105",
+        "PDC000742_DIA_protein": "9f39f6feeb4d80de921e1be93dde227757ba789bba16b436083f44f83a091adb",
+        "PRISM": "8836967dd8e0a0ea7de98aca18dac5b59a32b31097e174eb2d5bddbca83fe0d3",
+        "PRISM_recovered": "32d211d019b8cd9c2dd4a08a8516a326c96d80c260c0af019adb399a5c9ec8e1",
+        "ProCan": "98f76305958f547ff03d7e5a9f7b9b0896a49d5c3d70139000772a6b57d078ba",
+        "ProCan_recovered": "dc447c5cf64fea8bfa0397505f5fbfe97a0346e4755e2d7617fdefdd210b4a9f",
+        "TCGA_RPPA_Vial": "0897809d70a90a3f7c77b8c8f66c58238ab89eef6c96b85ea5ab5b2da468c7c6",
+        "TCGA_RPPA_WeakPair": "3620aa8dc2d330b030efef2475eeaafd4b9662f6c38583521583f1eff0f3b281"
+      },
+      "feature_metadata": {
+        "Cherkaoui_Medium1_FIA": "012b52610bb337511e14cb5e0258c457edf8398ae3da8faa3bbd7988726072a7",
+        "PDC000739_RP_Negative": "1b053f57faa408f481658f2706c5adc65bea9b3824aa5916794a766422da6fdd",
+        "PDC000739_RP_Positive": "5c3a1c57f96b3ee3f06f89564277d0dc7a79185410537de9a621fc9c1d3ce0fe",
+        "PDC000740_HILIC_Negative": "2282dba52d461dc1ce9912b9ce577fcbf78350f97694f9fb885750101af198d7",
+        "PDC000740_HILIC_Positive": "8497018890a1ae0c2843e28a08c50f1f041d609e3a90a0606f6bbb2659df5d44",
+        "PDC000741_Negative": "7d8c6501547bfd06bb7a54f902a4a74f8f3895395df05a8156874d66cfa3a37d",
+        "PDC000741_Positive": "a74bd878266ba14799ab6f26858b4d9dd3799f4c9a37b85b976c100709d5755f"
+      },
+      "probe_ids": "8edb833259d9617b8a59f8b5a70ed14b32ef591cec8f983a6dc8731c4d904189",
+      "gene_axis": "a93accc9a436780ee3da5bc2475539748d504caaebbc1b7adf3b2f48157d433c"
+    },
+    "fit_donor_sha256": "7d321db3d5a52de6a50ecb8954f9889bf8c269d30c98fee3376ef316f8e24cae"
+  },
+  "1:2:3019:3019:met:metabolic-program-full/1": {
+    "curves": {
+      "environment": {
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "NVIDIA A100-SXM4-40GB",
+        "precision": "bf16",
+        "slurm_job": "29405",
+        "parameters": {
+          "registers": 384,
+          "gene_tokens": 618496,
+          "program_pool": 46656,
+          "trunk": 224544,
+          "global_skip": 304992,
+          "panel_offsets": 3744,
+          "target_offsets": 764256,
+          "entity_projection": 31104,
+          "descriptor_encoder": 74496,
+          "gene_query": 3168,
+          "program_read": 37248,
+          "local_query": 3072,
+          "local_key": 1024,
+          "local_value": 3072,
+          "interactions": 128169,
+          "residual_heads": 128
+        },
+        "total_parameters": 2244553,
+        "data_setup_seconds": 26.12136734649539,
+        "trainable_parameters": 2244553
+      },
+      "best": [
+        -0.39649271667003627,
+        900
+      ],
+      "history": [
+        {
+          "step": 300,
+          "train_huber": 0.3808542563979115,
+          "rank_targets_per_update": 127.25,
+          "measured_profiles_per_second": 206.5835024187357,
+          "seconds_cumulative": 15.064150895923376,
+          "seconds_validation": 0.08312326297163963,
+          "exposure": {
+            "abundance": {
+              "labels": 235492,
+              "profiles": 1862,
+              "donors": 77,
+              "targets": 6657,
+              "target_exposure_quantiles": [
+                4.0,
+                8.0,
+                24.0,
+                76.0,
+                187.0
+              ]
+            },
+            "lipid": {
+              "labels": 151880,
+              "profiles": 1200,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                12.0,
+                52.0,
+                97.0,
+                166.10000000000014,
+                264.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.4554060995578766,
+              "lipid": 0.29498179256916046
+            }
+          }
+        },
+        {
+          "step": 600,
+          "train_huber": 0.33527309094866115,
+          "rank_targets_per_update": 126.62333333333333,
+          "measured_profiles_per_second": 205.2289176925515,
+          "seconds_cumulative": 30.19268859550357,
+          "seconds_validation": 0.07998988777399063,
+          "exposure": {
+            "abundance": {
+              "labels": 469728,
+              "profiles": 3714,
+              "donors": 77,
+              "targets": 7245,
+              "target_exposure_quantiles": [
+                4.0,
+                16.0,
+                48.0,
+                142.0,
+                308.0
+              ]
+            },
+            "lipid": {
+              "labels": 303779,
+              "profiles": 2400,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                48.0,
+                120.0,
+                196.0,
+                316.0,
+                488.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.45858035343033926,
+              "lipid": 0.2724418342113495
+            }
+          }
+        },
+        {
+          "step": 900,
+          "train_huber": 0.29299820482730865,
+          "rank_targets_per_update": 127.06666666666666,
+          "measured_profiles_per_second": 300.51115097869297,
+          "seconds_cumulative": 40.57027875632048,
+          "seconds_validation": 0.0591680184006691,
+          "exposure": {
+            "abundance": {
+              "labels": 703213,
+              "profiles": 5560,
+              "donors": 77,
+              "targets": 7329,
+              "target_exposure_quantiles": [
+                4.0,
+                28.0,
+                68.0,
+                206.0,
+                429.0
+              ]
+            },
+            "lipid": {
+              "labels": 455628,
+              "profiles": 3600,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                96.0,
+                192.0,
+                284.0,
+                460.0,
+                652.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.44981518387794495,
+              "lipid": 0.2720736265182495
+            }
+          }
+        },
+        {
+          "step": 1200,
+          "train_huber": 0.24816804197927317,
+          "rank_targets_per_update": 126.92,
+          "measured_profiles_per_second": 204.03178759110983,
+          "seconds_cumulative": 55.83051593974233,
+          "seconds_validation": 0.08052507601678371,
+          "exposure": {
+            "abundance": {
+              "labels": 935094,
+              "profiles": 7393,
+              "donors": 77,
+              "targets": 7341,
+              "target_exposure_quantiles": [
+                4.0,
+                40.0,
+                92.0,
+                272.0,
+                572.0
+              ]
+            },
+            "lipid": {
+              "labels": 607495,
+              "profiles": 4800,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                156.0,
+                268.0,
+                376.0,
+                604.1000000000001,
+                860.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.4570711553096771,
+              "lipid": 0.2853637784719467
+            }
+          }
+        },
+        {
+          "step": 1500,
+          "train_huber": 0.21519991705814998,
+          "rank_targets_per_update": 127.17666666666666,
+          "measured_profiles_per_second": 206.43551516670115,
+          "seconds_cumulative": 70.71546139195561,
+          "seconds_validation": 0.07861561514437199,
+          "exposure": {
+            "abundance": {
+              "labels": 1166232,
+              "profiles": 9221,
+              "donors": 77,
+              "targets": 7342,
+              "target_exposure_quantiles": [
+                12.0,
+                56.0,
+                112.0,
+                338.0,
+                704.0
+              ]
+            },
+            "lipid": {
+              "labels": 759390,
+              "profiles": 6000,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                212.0,
+                341.8,
+                468.0,
+                756.0,
+                972.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.4706743998186929,
+              "lipid": 0.2885645180940628
+            }
+          }
+        },
+        {
+          "step": 1800,
+          "train_huber": 0.19086832822610936,
+          "rank_targets_per_update": 126.80333333333333,
+          "measured_profiles_per_second": 208.52723009671743,
+          "seconds_cumulative": 85.53367776051164,
+          "seconds_validation": 0.08004589378833771,
+          "exposure": {
+            "abundance": {
+              "labels": 1399678,
+              "profiles": 11067,
+              "donors": 77,
+              "targets": 7344,
+              "target_exposure_quantiles": [
+                16.0,
+                72.0,
+                132.0,
+                406.0,
+                814.0
+              ]
+            },
+            "lipid": {
+              "labels": 911234,
+              "profiles": 7200,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                257.0,
+                420.0,
+                556.0,
+                908.0,
+                1108.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.4747889254774366,
+              "lipid": 0.28410789370536804
+            }
+          }
+        },
+        {
+          "step": 2100,
+          "train_huber": 0.1683876052002112,
+          "rank_targets_per_update": 127.04666666666667,
+          "measured_profiles_per_second": 206.231760755249,
+          "seconds_cumulative": 100.46384058706462,
+          "seconds_validation": 0.07999074831604958,
+          "exposure": {
+            "abundance": {
+              "labels": 1631503,
+              "profiles": 12900,
+              "donors": 77,
+              "targets": 7344,
+              "target_exposure_quantiles": [
+                24.0,
+                80.0,
+                152.0,
+                470.0,
+                913.0
+              ]
+            },
+            "lipid": {
+              "labels": 1063055,
+              "profiles": 8400,
+              "donors": 20,
+              "targets": 1460,
+              "target_exposure_quantiles": [
+                331.0,
+                496.0,
+                644.0,
+                1048.0,
+                1320.0
+              ]
+            }
+          },
+          "peak_cuda_allocated": 1174764544,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.475737248148237,
+              "lipid": 0.29498517513275146
+            }
+          }
+        }
+      ]
+    },
+    "checkpoint_sha256": "bbe374e79ec090a9868e3dcaf6c65968b7b7404f08934950070d80dd69930e72",
+    "data": {
+      "prepared": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+      "split": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+      "scope": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+      "strata": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d",
+      "protected_registry": "6f1ec243179da2c6d537b77c3c200cff23c8507fafd5a230531f7fafd1141bc9",
+      "train_panels": "d46152b078265d4b6fcb5be1c213e53558f519171a08572aea1cb1e3a954c476",
+      "added_assays": {
+        "BeatAML2_ex_vivo_AUC.npz": "8ad064441b87ac69ce0e1c04c8798bca69409c062e180ce386d292663696e7d5",
+        "Cherkaoui_Medium1_FIA.npz": "aeffc841aa3d8a99dabaaebaaf4b0483ab64c74ba583c5bfaa2485bfa41f5016",
+        "PDC000465_CDAP.npz": "7129f7bf2fe6f5accf2e57d6e178ddb89b26c3e23a0240fc3ea58f9c24377eea",
+        "PDC000544_measured_peak_area.npz": "83d09c760f6df6c1792ce2e8439f1ebdd83d1324f7f03e69d98257507f21ba41",
+        "PDC000614_CDAP.npz": "40d310c60681a2656d3b7c1886570f7fd4f584a3297571e6230f67ddd035998a",
+        "PDC000615_CDAP.npz": "ac5c7b6f80a433aadbe14779eb81c0892c5c38346c692058a3037aeaadde853c",
+        "PDC000733_TMT_phosphosite.npz": "74933a9ef91ce5d970b5a1dd161ff93b9822bea293f514e44db61a11449d2b39",
+        "PDC000739_RP_Negative.npz": "110ea03c1860f605bb57d5b38ed2ad6f61633f09118d6b83d4b339aaa1851ed5",
+        "PDC000739_RP_Positive.npz": "d0ff46b52c1038277399711f36ec917b9e074d1317c2a41e688f98233c9aad3e",
+        "PDC000740_HILIC_Negative.npz": "4e6ec7de609e88007b614fa2999fb0941756bd0d3abf917befbbb1c177c5295a",
+        "PDC000740_HILIC_Positive.npz": "3f165ef729d398f37351c4ba764da90c82e4f4ba871eee1192767e9d0ff5688d",
+        "PDC000741_Negative.npz": "4208b853892b83d918689a62c1c635bdb0f088f98822fd87a1c047004679c5a5",
+        "PDC000741_Positive.npz": "76f5594e261737b6eb37fd9ea4516685295b87a773eb8b46f9fe88772f972d2e",
+        "PDC000742_DIA_protein.npz": "070522f7c17cc1e390aba845f275363a40a0068a1da46712ee610c56d7a7dca1",
+        "PRISM.npz": "ab791ce81242760b1f6ee834d62b9ed18ada5548c5c81907379653f0ef441975",
+        "PRISM_recovered.npz": "7f509b0f6446cd6bf2bcf1d1cd7bcbd8be44fd47a6bdb4128b974f5d659358d7",
+        "ProCan.npz": "4332a06df4244ef826e06dd2c04dcc1548590e0bbf72beb02b88d2e32384b3d8",
+        "ProCan_recovered.npz": "48a91ce5d5121155586f4e32aa0b9d0106e80faed579caa65e124b59ffe66bd3",
+        "TCGA_RPPA_Vial.npz": "147d84cbf6c8e0aaf61ac0960b3a9647913d8c48fd7ea9557d01ec461c45bae8",
+        "TCGA_RPPA_WeakPair.npz": "80df909695d5eff3cc052026aae8569eaad0d13c06e2f16dabe1c5ce83696ffd"
+      },
+      "descriptor_axes": {
+        "DepMap__dependency": "2f9d25b20edd45272d0f66076b23944e9d295bd39b01ca93454e4991a643d9ce",
+        "DLBCL__abundance": "1bc6fdb83711041384027e485a6e14a2bbec1b8df5d50a79e617bce821f6e492",
+        "FUSCC__abundance": "21502094f9a02834c61f271eef4a38e65c6842d1a81eca9ce69341f1f9f8520d",
+        "PDC000125__protein": "49b2f786443089c885fafe560bab6a4dbb06e1b5dc6f4163e05b9007fd90496b",
+        "PDC000120__protein": "d70c5b14832f32714dbb7cd171c4cb3e596b9e90baaee3d5f9bc49c7acfea354",
+        "PDC000116__protein": "a9abb35c753ff79c3c8278302e31271d0535e989e6833756abb4ece0a43f07e2",
+        "PDC000118__protein": "c65e9c68a99496dbf852bb70fa715cb2d512b2b66d3619f52af91490914ab6a1",
+        "PDC000127__protein": "ac8f0a624746e26a741ed3af0bb8496ba4937b95939c27ff0dee96030c307da7",
+        "PDC000221__protein": "d7dbaa520ef8878335a3621b90ce6e1841099685708de5ed400dba279f6dfc6c",
+        "PDC000234__protein": "bc806a4db1e1dacbf665fc3d68314fc71d592a0a9a8364bc0b4a4481e0c11981",
+        "PDC000153__protein": "93fc2bb30c6cd4cac57a1ce89fd1c5dde5f95f1aeb10bc8add1a10bda22ab133",
+        "PDC000113__protein": "0e628614466588305b8c50b2898ef0b799366b9b587d1c5a0ea7fd0913a578e3",
+        "PDC000173__protein": "75e23c0f60add4ab201f3ef035b702f34c7bccb7d8424918af096e9ea0c39668",
+        "PDC000434__protein": "2fd76a823e414693a6af24e56ca21e2728669ef6ad991d71043983f40c2a1502",
+        "PDC000464__protein": "849ce4b559fd420038b687565dcb3e98da495ca623869cf7c2c3ae9f2f01bdea",
+        "PDC000204__protein": "7a1737c28b7812a40cdd34dec69c581fd1af9cbba18aa2158903d856b72ba326",
+        "PDC000248__protein": "e8860c0a7010461bf275aa3401df8d046e0648814690843a89e716b3fa0a1ce7",
+        "PDC000270__protein": "df5063c479b272c3644c75ad3c64f709288ce9521963ff94921e2fd84ac43478",
+        "PDC000446__protein": "75fd25a166ba1b0d1483a084b236e3c48cafd82b360dcc19aa62b791f8980db0",
+        "BeatAML2_ex_vivo_AUC": "6cbdb324817eea2c10905e52316976bc8c109f6aaf7358a1c4cd40461e528d29",
+        "Cherkaoui_Medium1_FIA": "1a5b800fe515560f091183dd0ab9c4b089435e694c08c379733f1417cf478cbd",
+        "PDC000465_CDAP": "740f6b357ffb1f92acfe6d0138960645dce30c54b6907565940dac5aa5cc6aca",
+        "PDC000544_measured_peak_area": "32b0206e2a06a265b51e87ea3d0152c7bd51b95cd40c53e34e47ee6a5e583df4",
+        "PDC000614_CDAP": "ee1936e419dc8c2a6bff88b46ecf226f4365eb2695f802b730a46ad06f17d78e",
+        "PDC000615_CDAP": "910ed4171c7ba0cb03f6a45f68446aef6462bf9740f43f7fe509ff0ba339905b",
+        "PDC000733_TMT_phosphosite": "cf61f876a0e2e1bb5443b6de21c3eb370097dde310144072137ac6b160aa37c2",
+        "PDC000739_RP_Negative": "83c057ba20bc65bf8716fae29ff6ec545448cd5592295422439f44f4c2d789a1",
+        "PDC000739_RP_Positive": "d8c2011d2f5f230e38c43e0e652c64fd40234fbc0b8b957ef53eb064c8b7638c",
+        "PDC000740_HILIC_Negative": "273dca3f2af654174f35a3bb239df8b784d66a2491cd1d69043731a5636e5f01",
+        "PDC000740_HILIC_Positive": "9f0db8bfcc2fd906c0c2989ae4c26e4b8d02433d45598697229a60336b364c15",
+        "PDC000741_Negative": "3511f42da2030e689887c4a359742d773bdc8f568c18e1b4e742e7a53ac28d52",
+        "PDC000741_Positive": "ac45c53cb983fd131e4e8aac24b9583d6f3deaaadd6e223b39deb5bf580ef105",
+        "PDC000742_DIA_protein": "9f39f6feeb4d80de921e1be93dde227757ba789bba16b436083f44f83a091adb",
+        "PRISM": "8836967dd8e0a0ea7de98aca18dac5b59a32b31097e174eb2d5bddbca83fe0d3",
+        "PRISM_recovered": "32d211d019b8cd9c2dd4a08a8516a326c96d80c260c0af019adb399a5c9ec8e1",
+        "ProCan": "98f76305958f547ff03d7e5a9f7b9b0896a49d5c3d70139000772a6b57d078ba",
+        "ProCan_recovered": "dc447c5cf64fea8bfa0397505f5fbfe97a0346e4755e2d7617fdefdd210b4a9f",
+        "TCGA_RPPA_Vial": "0897809d70a90a3f7c77b8c8f66c58238ab89eef6c96b85ea5ab5b2da468c7c6",
+        "TCGA_RPPA_WeakPair": "3620aa8dc2d330b030efef2475eeaafd4b9662f6c38583521583f1eff0f3b281"
+      },
+      "feature_metadata": {
+        "Cherkaoui_Medium1_FIA": "012b52610bb337511e14cb5e0258c457edf8398ae3da8faa3bbd7988726072a7",
+        "PDC000739_RP_Negative": "1b053f57faa408f481658f2706c5adc65bea9b3824aa5916794a766422da6fdd",
+        "PDC000739_RP_Positive": "5c3a1c57f96b3ee3f06f89564277d0dc7a79185410537de9a621fc9c1d3ce0fe",
+        "PDC000740_HILIC_Negative": "2282dba52d461dc1ce9912b9ce577fcbf78350f97694f9fb885750101af198d7",
+        "PDC000740_HILIC_Positive": "8497018890a1ae0c2843e28a08c50f1f041d609e3a90a0606f6bbb2659df5d44",
+        "PDC000741_Negative": "7d8c6501547bfd06bb7a54f902a4a74f8f3895395df05a8156874d66cfa3a37d",
+        "PDC000741_Positive": "a74bd878266ba14799ab6f26858b4d9dd3799f4c9a37b85b976c100709d5755f"
+      },
+      "probe_ids": "8edb833259d9617b8a59f8b5a70ed14b32ef591cec8f983a6dc8731c4d904189",
+      "gene_axis": "a93accc9a436780ee3da5bc2475539748d504caaebbc1b7adf3b2f48157d433c"
+    },
+    "fit_donor_sha256": "c26da8c7ae36bcb8a49969d27bfbef7424200fa52474579a582105276b14aa87"
+  }
+}

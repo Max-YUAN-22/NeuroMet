@@ -1,0 +1,125 @@
+{
+  "config": {
+    "primary_cohorts": [
+      "Gide",
+      "Rose"
+    ],
+    "sensitivity_cohorts": [
+      "Gide",
+      "Rose",
+      "Hugo"
+    ],
+    "seed": 202411,
+    "threads": 3,
+    "epochs": 25,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "residual_l2": 0.02,
+    "width": 32,
+    "heads": 4,
+    "matched_c": 0.1,
+    "elastic_c": 0.1,
+    "elastic_l1_ratio": 0.5,
+    "bootstrap_replicates": 500
+  },
+  "device": "cpu",
+  "git_revision": null,
+  "checkpoint_sha256": "63291a3b802ab1fd9f7d89bba3359f99df3823f180f092a229c5dfa3832d39a5",
+  "stage_a_sha256": "b23a431abbcbd1971dd8d8ad9edd2d41135e2f49b3b2754cc8645d3cfbdccead",
+  "stage_b_sha256": "4894094e8914b7486ed0d844b78d914fdac1899e215ae3322c07d9c2acf61e9e",
+  "capacity_checkpoint_sha256": "14ecf7f49f3965a830994350b35864b0924eb70a58615f560585eebb19d9d23b",
+  "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+  "compass_pt_sha256": "4fd174b45be816f3b1b3da32541a1c99d76771b37744a3292da977b2e0f71234",
+  "cohorts": {
+    "Gide": {
+      "clinical_sha256": {
+        "example": "68fe1ca9eef5ed09e09d9f703df8699d1c46eea78fe6ee6d9eb9ca372fc666ec",
+        "standard": "df453d91f5bd6a411cc50517d2d0005174eeddeae69489a2ffd3d2d42615f0a4"
+      },
+      "namespace": "Gide::trial-arm (PD1 or ipiPD1)::source numeric ID",
+      "arm_qualified_patients": 73,
+      "tpm_sha256": "7c18506350ebff9f121987526399fca86d3d7dce04953136bda7b03bbbefa745",
+      "rna_units": "official COMPASS example TPM",
+      "n": 73,
+      "n_positive": 40,
+      "measured_metabolic_symbols": 2560
+    },
+    "Rose": {
+      "matched_samples": 89,
+      "exact_gene_symbols": 15651,
+      "missing_unmeasured_zero_filled": [
+        "ACOD1",
+        "AGAP9",
+        "AK6",
+        "ALKAL1",
+        "ALKAL2",
+        "ASB3",
+        "CBWD6",
+        "IRAG2",
+        "NBPF20",
+        "NSG1",
+        "OTULINL",
+        "PLSCR3",
+        "SHISAL2A",
+        "STBD1",
+        "STING1",
+        "TAFA5",
+        "TMIGD3",
+        "VSIR",
+        "WARS1",
+        "YARS1",
+        "ZNF670-ZNF695"
+      ],
+      "tpm_sha256": "c7ebf750cc6e6ba967bba9a733c47572a53daaaff9fcf041e5ab4641ef615894",
+      "clinical_sha256": "70dd3f978f3af3d6ca7b4df877870efd5e4bd19da37a508d59d99e09aa9163b8",
+      "geo_sha256": "ea242fbb98aa104c384a97a3d1f0baaa938031e91a5a3872b065982d73b1bf72",
+      "policy_sha256": "e5cb6cbcf5eaf50799dee013bdb8f3f0918a329bb2b0ec88eabec13603d875a9",
+      "cancer_code": 1,
+      "rna_units": "published Rose TPM",
+      "n": 89,
+      "n_positive": 16,
+      "measured_metabolic_symbols": 2559
+    },
+    "Hugo": {
+      "workbook_sha256": "ae3b044f23a0a4cd2859da36726a220856c35216a169c17f93dfc3bd20b04de6",
+      "clinical_sha256": "06a55aa5893b6d6b557adbd928a99815d32a6b710344ddd8559bffef11a1fe90",
+      "mapped_compass_symbols": 15624,
+      "zero_filled_compass_symbols": 48,
+      "original_genes": 25268,
+      "ambiguous_case_exclusions": 1,
+      "rna_units": "TPM via whole-table FPKM sum per sample; exploratory conversion",
+      "n": 25,
+      "n_positive": 13,
+      "measured_metabolic_symbols": 2557
+    }
+  },
+  "official_loco": {
+    "Gide": {
+      "status": "evaluated",
+      "sha256": "83f4b1dd1068713c50bb78ea0b3ee8586049da357f19ebb9bec9f6dbbfcee851",
+      "exposure": "Official PFT excluding Gide; reference only"
+    },
+    "Rose": {
+      "status": "evaluated",
+      "sha256": "528fc175ed27a5709cffbe502cbb3034cea127b19096175dcfccd28e66dbb850",
+      "exposure": "Official PFT excluding Rose; reference only"
+    },
+    "Hugo": {
+      "status": "evaluated",
+      "sha256": "bbd5d5f5de885bbdbcabf8948dce8b914c5681caac21ca7f305a3ca0a6a85964",
+      "exposure": "Official PFT excluding Hugo; FPKM-converted RNA reference only"
+    }
+  },
+  "external_scores": {},
+  "unavailable_external_comparators": [
+    "IRnet/Gide",
+    "IRnet/Rose",
+    "IRnet/Hugo",
+    "TIDE/Gide",
+    "TIDE/Rose",
+    "TIDE/Hugo"
+  ],
+  "prior_nonzero_pairs": 154,
+  "patient_linkage": "cohort IDs and exact RNA duplicate check",
+  "torch": "2.10.0"
+}

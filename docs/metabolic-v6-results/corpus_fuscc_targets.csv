@@ -1,0 +1,595 @@
+Peak no.,HMDB ID,ChEBI ID,KEGG ID,PubChem ID,source_name,target_key,resolution,source_reported_nonmissing
+M268T169_POS,HMDB0000050,16335.0,C00212,60961.0,Adenosine,camp:M555,unique_identifier_bridge,258
+M253T43_NEG,HMDB0003229,28716.0,C08362,445638.0,cis-9-Palmitoleic acid,camp:M33447,unique_identifier_bridge,258
+M71T296_NEG,HMDB0001882,16016.0,C00184,670.0,Dihydroxyacetone,camp:M35963,unique_identifier_bridge,258
+M348T421_POS,HMDB0000045,16027.0,C00020,6083.0,Adenosine monophosphate (AMP),fuscc-local:M348T421_POS,cohort_local,258
+M255T43_3_NEG,HMDB0000220,15756.0,C00249,985.0,Palmitic acid,camp:M1336,unique_identifier_bridge,258
+M210T432_NEG,HMDB0001511,17287.0,C02305,587.0,Phosphocreatine,ccle-local:phosphocreatine,exact_unique_alias,258
+M269T379_POS,HMDB0000481,,,,Allopurinol riboside,fuscc-local:M269T379_POS,cohort_local,258
+M122T214_NEG,HMDB0001488,15940.0,C00253,938.0,Nicotinate,camp:M1504,unique_identifier_bridge,258
+M133T489_POS,HMDB0000214,15729.0,C00077,6262.0,Ornithine,camp:M1493,unique_identifier_bridge,258
+M337T39_NEG,HMDB0002068,28792.0,C08316,5281116.0,Erucic acid,camp:M1552,unique_identifier_bridge,258
+M298T69_POS,HMDB0001173,17509.0,C00170,439176.0,S-Methyl-5'-thioadenosine,camp:M1419,unique_identifier_bridge,258
+M244T397_POS,HMDB0000089,17562.0,C00475,6175.0,Cytidine,camp:M514,unique_identifier_bridge,258
+M90T335_POS,HMDB0000161,16977.0,C00041,5950.0,L-Alanine,camp:M1126,unique_identifier_bridge,258
+M385T401_POS,HMDB0000939,16680.0,C00021,439155.0,S-Adenosyl-L-homocysteine,camp:M15948,unique_identifier_bridge,258
+M606T425_NEG,HMDB0000290,16264.0,C00043,445675.0,UDP-N-acetylglucosamine,camp:M35162,unique_identifier_bridge,258
+M171T424_NEG,HMDB0000126,15978.0,C00093,439162.0,Glycerol 3-phosphate,camp:M15365,unique_identifier_bridge,258
+M148T271_NEG,HMDB0000696,16643.0,C00073,6137.0,L-Methionine,camp:M1302,unique_identifier_bridge,258
+M116T307_POS,HMDB0000162,17203.0,C00148,145742.0,L-Proline,camp:M1898,unique_identifier_bridge,258
+M281T42_NEG,HMDB0000207,16196.0,C00712,445639.0,Oleic acid,fuscc-local:M281T42_NEG,cohort_local,258
+M61T102_POS,HMDB0000294,16199.0,C00086,1176.0,Urea,camp:M1670,unique_identifier_bridge,258
+M161T65_POS,HMDB0003459,16576.0,C00993,5460362.0,D-Alanyl-D-alanine (D-Ala-D-Ala),camp:M15129,unique_identifier_bridge,258
+M147T505_POS,HMDB0000716,30913.0,C00408,439227.0,L-Pipecolic acid,camp:M1444,unique_identifier_bridge,258
+M227T44_NEG,HMDB0000806,28875.0,C06424,11005.0,Myristic acid,camp:M1365,unique_identifier_bridge,258
+M365T39_NEG,HMDB0002368,44247.0,C08323,5281120.0,Nervonic acid,camp:M41820,unique_identifier_bridge,258
+M204T324_POS,HMDB0000201,,C02571,1.0,Acetylcarnitine,camp:M32198,unique_identifier_bridge,258
+M282T274_POS,HMDB0004044,21891.0,,102175.0,N6-methyladenosine,camp:M37114,exact_unique_alias,258
+M175T501_POS,HMDB0000517,16467.0,C00062,6322.0,L-Arginine,camp:M1638,unique_identifier_bridge,258
+M161T519_POS,HMDB0002038,17604.0,C02728,164795.0,N6-Methyl-L-lysine,fuscc-local:M161T519_POS,cohort_local,258
+M189T508_POS,HMDB0001325,17311.0,C03793,440120.0,"N6,N6,N6-Trimethyl-L-lysine",camp:M1498,unique_identifier_bridge,258
+M279T42_2_NEG,HMDB0000673,17351.0,C01595,5280450.0,Linoleic acid,camp:M1105,unique_identifier_bridge,258
+M319T332_NEG,HMDB0006330,35374.0,C00636,644175.0,D-Mannose 1-phosphate,fuscc-local:M319T332_NEG,cohort_local,258
+M448T200_NEG,HMDB0000637,,C05466,22833540.0,Glycochenodeoxycholate,camp:M32346,unique_identifier_bridge,258
+M123T51_POS,HMDB0001406,17154.0,C00153,936.0,Nicotinamide,camp:M594,unique_identifier_bridge,258
+M182T307_NEG,HMDB0001565,18132.0,C00588,1014.0,Phosphorylcholine,camp:M34396,unique_identifier_bridge,258
+M613T432_NEG,HMDB0001176,16556.0,C00128,448209.0,Cytidine monophosphate N-acetylneuraminic acid,camp:M36831,unique_identifier_bridge,258
+M735T142_POS,HMDB0000564,,C00157,452110.0,PC(16:0/16:0),fuscc-local:M735T142_POS,cohort_local,258
+M282T252_NEG,HMDB0000133,16750.0,C00387,6802.0,Guanosine,camp:M1573,unique_identifier_bridge,258
+M349T438_POS,HMDB0000175,17202.0,C00130,8582.0,Inosine 5'-monophosphate (IMP),camp:M2133,unique_identifier_bridge,258
+M300T433_NEG,HMDB0001367,16264.0,C04256,445675.0,N-Acetylglucosamine 1-phosphate,fuscc-local:M300T433_NEG,ambiguous_or_conflicting_identifiers,258
+M147T365_POS,HMDB0000641,18050.0,C00064,5961.0,L-Glutamine,camp:M53,unique_identifier_bridge,258
+M258T207_POS,HMDB0240577,,,,3-methylcytidine,camp:M35132,exact_unique_alias,258
+M166T249_POS,HMDB0000159,17295.0,C00079,6140.0,L-Phenylalanine,camp:M64,unique_identifier_bridge,258
+M428T136_POS,HMDB0000848,,,6426855.0,Stearoylcarnitine,camp:M34409,exact_unique_alias,258
+M245T160_POS,HMDB0000296,16704.0,C00299,6029.0,Uridine,camp:M606,unique_identifier_bridge,258
+M522T379_POS,HMDB0001262,,C01835,439586.0,Maltotriose,camp:M15877,unique_identifier_bridge,258
+M809T132_POS,HMDB0000593,,,,"1,2-dioleoyl-sn-glycero-3-phosphatidylcholine",fuscc-local:M809T132_POS,cohort_local,258
+M795T131_POS,HMDB0001348,17636.0,C00550,5283588.0,Sphingomyelin (d18:1/18:0),camp:M19503,unique_identifier_bridge,258
+M124T285_NEG,HMDB0000251,15891.0,C00245,1123.0,Taurine,camp:M2125,unique_identifier_bridge,258
+M428T447_POS,HMDB0001341,16761.0,C00008,6022.0,Adenosine 5'-diphosphate (ADP),camp:M3108,unique_identifier_bridge,258
+M111T82_NEG,HMDB0000300,17568.0,C00106,1174.0,Uracil,camp:M605,unique_identifier_bridge,258
+M137T169_POS,HMDB0000157,17368.0,C00262,790.0,Hypoxanthine,camp:M3127,unique_identifier_bridge,258
+M524T177_POS,HMDB0010384,,,,1-Stearoyl-sn-glycerol 3-phosphocholine,fuscc-local:M524T177_POS,multiple_peaks_same_identity,258
+M277T451_POS,HMDB0011737,,C05282,92865.0,gamma-L-Glutamyl-L-glutamic acid,fuscc-local:M277T451_POS,cohort_local,258
+M239T296_2_NEG,HMDB0000169,4208.0,C00159,18950.0,D-Mannose,camp:M584,unique_identifier_bridge,258
+M304T314_NEG,HMDB0011691,,,53481030.0,"Cytidine 2',3'-cyclic phosphate",fuscc-local:M304T314_NEG,cohort_local,258
+M293T423_POS,HMDB0015109,,C00284,6049.0,EDTA,fuscc-local:M293T423_POS,cohort_local,258
+M613T483_POS,HMDB0003337,17858.0,C00127,975.0,Glutathione disulfide,camp:M27727,unique_identifier_bridge,258
+M203T476_POS,HMDB0001539,,C03626,,"NG,NG-dimethyl-L-arginine(ADMA)",fuscc-local:M203T476_POS,cohort_local,258
+M136T161_POS,HMDB0000034,16708.0,C00147,190.0,Adenine,camp:M554,unique_identifier_bridge,258
+M114T300_NEG,HMDB0003411,16313.0,C00763,8988.0,D-Proline,fuscc-local:M114T300_NEG,cohort_local,258
+M163T42_NEG,HMDB0000205,30851.0,C00166,997.0,Phenylpyruvate,camp:M566,unique_identifier_bridge,258
+M267T210_NEG,HMDB0000195,17596.0,C00294,6021.0,Inosine,camp:M1123,unique_identifier_bridge,258
+M400T145_POS,HMDB0000222,17490.0,C02990,11953816.0,L-Palmitoylcarnitine,camp:M22189,unique_identifier_bridge,258
+M146T388_NEG,HMDB0000148,16015.0,C00025,33032.0,L-Glutamate,camp:M57,unique_identifier_bridge,258
+M142T451_POS,HMDB0000224,17553.0,C00346,1015.0,O-Phosphoethanolamine,camp:M1600,unique_identifier_bridge,258
+M176T383_POS,HMDB0000904,16349.0,C00327,9750.0,L-Citrulline,camp:M2132,unique_identifier_bridge,258
+M207T247_NEG,HMDB0000684,16946.0,C00328,161166.0,L-Kynurenine,camp:M15140,unique_identifier_bridge,258
+M258T238_POS,HMDB0000086,16870.0,C00670,71920.0,Glycerophosphocholine,camp:M15990,unique_identifier_bridge,258
+M129T434_NEG,HMDB0000634,17626.0,C02226,643798.0,Citraconic acid,fuscc-local:M129T434_NEG,cohort_local,258
+M156T391_POS,HMDB0000177,15971.0,C00135,6274.0,L-Histidine,camp:M59,unique_identifier_bridge,258
+M285T407_POS,HMDB0028884,,,,His-Glu,fuscc-local:M285T407_POS,cohort_local,258
+M233T432_POS,HMDB0029123,,,,Val-Asp,fuscc-local:M233T432_POS,cohort_local,258
+M73T381_NEG,HMDB0000237,30768.0,C00163,1032.0,Propionic acid,camp:MPropionate,unique_identifier_bridge,258
+M130T506_POS,HMDB0005960,,,,D-Pipecolinic acid,fuscc-local:M130T506_POS,cohort_local,258
+M565T437_NEG,HMDB0000286,,C00029,,Uridine diphosphate glucose(UDP-D-Glucose),fuscc-local:M565T437_NEG,cohort_local,258
+M199T45_2_NEG,HMDB0000638,30805.0,C02679,3893.0,Dodecanoic acid,camp:M1645,unique_identifier_bridge,258
+M182T222_POS,HMDB0000158,17895.0,C00082,6057.0,L-Tyrosine,camp:M1299,unique_identifier_bridge,258
+M216T386_POS,HMDB0059660,16929.0,,5459861.0,sn-Glycerol 3-phosphoethanolamine,camp:M37455,unique_identifier_bridge,258
+M152T364_POS,HMDB0000267,18183.0,C01879,7405.0,L-Pyroglutamic acid,camp:M1494,unique_identifier_bridge,258
+M283T42_NEG,HMDB0000827,28842.0,C01530,5281.0,Stearic acid,camp:M1358,unique_identifier_bridge,258
+M452T187_NEG,HMDB0011503,,,,1-Palmitoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine,fuscc-local:M452T187_NEG,cohort_local,258
+M223T204_NEG,HMDB0029196,,C02522,,D-Quinovose,fuscc-local:M223T204_NEG,cohort_local,258
+M118T341_NEG,HMDB0000167,16857.0,C00188,6288.0,L-Threonine,camp:M1284,unique_identifier_bridge,258
+M121T114_NEG,HMDB0001870,30746.0,C00180,243.0,Benzoic acid,camp:M15778,unique_identifier_bridge,258
+M399T453_POS,HMDB0001185,15414.0,C00019,16757548.0,S-Adenosylmethionine,camp:M15915,unique_identifier_bridge,258
+M231T244_POS,HMDB0029013,,,,Pro-Asp,fuscc-local:M231T244_POS,cohort_local,258
+M255T43_POS,HMDB0014789,4728.0,C07819,3182.0,Dyphylline,fuscc-local:M255T43_POS,cohort_local,258
+M308T366_NEG,HMDB0000230,45744.0,C00270,445063.0,N-Acetylneuraminic acid,camp:M1592,unique_identifier_bridge,258
+M170T145_POS,HMDB0000001,27596.0,C01152,64969.0,1-Methylhistidine,camp:M30460,exact_unique_alias,258
+M177T83_POS,HMDB0029032,,,,Ser-Ala,fuscc-local:M177T83_POS,cohort_local,258
+M228T203_POS,HMDB0000014,15698.0,C00881,13711.0,Deoxycytidine,camp:M15949,unique_identifier_bridge,258
+M237T40_POS,HMDB0028988,,,,Phe-Ala,fuscc-local:M237T40_POS,cohort_local,258
+M118T233_POS,HMDB0000738,16881.0,C00463,798.0,Indole,fuscc-local:M118T233_POS,cohort_local,258
+M205T249_POS,HMDB0000929,16828.0,C00078,6305.0,L-Tryptophan,camp:M54,unique_identifier_bridge,258
+M422T426_POS,HMDB0000295,17659.0,C00015,6031.0,Uridine 5'-diphosphate (UDP),camp:M5345,unique_identifier_bridge,258
+M811T49_POS,HMDB0008038,,,,1-Stearoyl-2-oleoyl-sn-glycerol 3-phosphocholine (SOPC),fuscc-local:M811T49_POS,cohort_local,258
+M748T44_NEG,HMDB0010574,,,,1-Palmitoyl-2-oleoyl-phosphatidylglycerol,fuscc-local:M748T44_NEG,cohort_local,258
+M117T364_NEG,HMDB0000254,15741.0,C00042,1110.0,Succinate,camp:M1437,unique_identifier_bridge,258
+M332T410_POS,HMDB0000905,17713.0,C00360,12599.0,2'-Deoxyadenosine 5'-monophosphate (dAMP),fuscc-local:M332T410_POS,cohort_local,258
+M139T283_POS,HMDB0000301,30817.0,C00785,736715.0,Urocanic acid,camp:M607,unique_identifier_bridge,258
+M789T181_NEG,HMDB0010163,,,,2-Oleoyl-1-stearoyl-sn-glycero-3-phosphoserine,fuscc-local:M789T181_NEG,cohort_local,258
+M274T417_POS,,,,,5-Hydroxymethylcytidine,fuscc-local:M274T417_POS,cohort_local,258
+M328T236_NEG,HMDB0000058,17489.0,C00575,6076.0,"Adenosine 3',5'-cyclic phosphate (cAMP)",fuscc-local:M328T236_NEG,cohort_local,258
+M89T227_NEG,HMDB0000190,17385.0,C00186,9378.0,DL-lactate,fuscc-local:M89T227_NEG,ambiguous_or_conflicting_identifiers,258
+M302T441_POS,HMDB0001062,15784.0,C00357,440996.0,N-Acetyl-D-Glucosamine 6-Phosphate,camp:M15107,unique_identifier_bridge,258
+M118T267_POS,HMDB0000043,17750.0,C00719,247.0,Betaine,camp:M3141,unique_identifier_bridge,258
+M248T414_POS,HMDB0028961,,,,Lys-Thr,fuscc-local:M248T414_POS,cohort_local,258
+M149T303_NEG,HMDB0003402,1127735.0,C00476,736172.0,D-Lyxose,fuscc-local:M149T303_NEG,cohort_local,258
+M166T358_POS,HMDB0002005,144365.0,C05588,21100.0,DL-Methionine sulfoxide,fuscc-local:M166T358_POS,cohort_local,258
+M179T296_NEG,HMDB0003345,17925.0,C00267,79025.0,Alpha-D-Glucose,fuscc-local:M179T296_NEG,cohort_local,258
+M187T330_POS,HMDB0029010,,,,Pro-Ala,fuscc-local:M187T330_POS,cohort_local,258
+M166T280_NEG,HMDB0000232,16675.0,C03722,1066.0,Quinolinate,camp:M1899,unique_identifier_bridge,258
+M102T227_POS,HMDB0001252,15710.0,C00576,249.0,Betaine aldehyde,camp:M15499,unique_identifier_bridge,258
+M145T211_POS,HMDB0002284,,,189087.0,N-Acetylcadaverine,fuscc-local:M145T211_POS,cohort_local,258
+M150T146_POS,HMDB0032538,28621.0,C06771,7618.0,Triethanolamine,camp:M22202,exact_unique_alias,258
+M112T373_POS,HMDB0000870,18295.0,C00388,774.0,Histamine,camp:M1574,unique_identifier_bridge,258
+M231T194_POS,HMDB0029130,,,,Val-Ile,fuscc-local:M231T194_POS,cohort_local,258
+M464T243_NEG,HMDB0000138,29746.0,C01921,23617285.0,Glycocholic acid,camp:M18476,unique_identifier_bridge,258
+M662T422_NEG,HMDB0000902,15846.0,C00003,5893.0,Nicotinamide adenine dinucleotide (NAD),camp:M5278,unique_identifier_bridge,258
+M132T356_POS,HMDB0000064,16919.0,C00300,586.0,Creatine,camp:M27718,unique_identifier_bridge,258
+M253T143_POS,HMDB0000071,28997.0,C05512,65058.0,Deoxyinosine,camp:M15076,unique_identifier_bridge,258
+M496T175_POS,HMDB0010382,,,,1-Palmitoyl-sn-glycero-3-phosphocholine,camp:M33955,unique_identifier_bridge,258
+M276T410_POS,HMDB0028719,,,,Arg-Thr,fuscc-local:M276T410_POS,cohort_local,258
+M228T314_NEG,HMDB0003045,4828.0,C05570,5351619.0,Ergothioneine,camp:M37459,exact_unique_alias,258
+M323T431_NEG,HMDB0000288,16695.0,C00105,6030.0,Uridine 5'-monophosphate (UMP),camp:M2856,unique_identifier_bridge,258
+M391T45_NEG,HMDB0000626,28834.0,C04483,222528.0,Deoxycholic acid,camp:M1114,unique_identifier_bridge,258
+M364T452_POS,HMDB0001397,17345.0,C00144,6804.0,Guanosine 5'-monophosphate (GMP),camp:M2849,unique_identifier_bridge,258
+M786T390_POS,HMDB0001248,16238.0,C00016,643975.0,Flavin adenine dinucleotide (FAD),camp:M2134,unique_identifier_bridge,258
+M489T434_POS,HMDB0001413,16436.0,C00307,13804.0,Cytidine 5'-diphosphocholine (CDP-choline),camp:M34418,unique_identifier_bridge,258
+M195T348_NEG,HMDB0000625,33198.0,C00257,10690.0,D-gluconate,camp:M587,unique_identifier_bridge,258
+M664T427_POS,HMDB0001179,18304.0,C00857,165491.0,Nicotinic acid adenine dinucleotide (NAAD),camp:M15725,unique_identifier_bridge,258
+M174T183_NEG,HMDB0000812,21547.0,C01042,65065.0,N-Acetyl-L-aspartic acid,camp:M22185,unique_identifier_bridge,258
+M127T361_NEG,HMDB0000079,27468.0,C00906,93556.0,Dihydrothymine,camp:M1418,unique_identifier_bridge,258
+M133T368_POS,HMDB0000168,17196.0,C00152,6267.0,L-Asparagine,camp:M11398,unique_identifier_bridge,258
+M153T84_POS,HMDB0004193,27410.0,C05842,69698.0,N1-Methyl-2-pyridone-5-carboxamide,camp:M40469,unique_identifier_bridge,258
+M243T293_POS,HMDB0028894,,,,His-Ser,fuscc-local:M243T293_POS,cohort_local,258
+M232T430_POS,HMDB0004224,7101.0,C05933,440849.0,N-(omega)-Hydroxyarginine,fuscc-local:M232T430_POS,cohort_local,258
+M130T67_POS,HMDB0029444,,,,.beta.-Homoproline,fuscc-local:M130T67_POS,cohort_local,258
+M141T333_NEG,HMDB0000225,15753.0,C00322,71.0,2-Oxoadipic acid,fuscc-local:M141T333_NEG,cohort_local,258
+M227T298_POS,HMDB0028878,,,,His-Ala,fuscc-local:M227T298_POS,cohort_local,258
+M219T402_POS,HMDB0006248,50619.0,,440103.0,5-L-Glutamyl-L-alanine,fuscc-local:M219T402_POS,cohort_local,258
+M189T278_POS,HMDB0000759,,C02155,,Leu-Gly,camp:M34398,unique_identifier_bridge,258
+M296T166_1_POS,HMDB0001983,17319.0,C05198,439182.0,5'-Deoxyadenosine,fuscc-local:M296T166_1_POS,cohort_local,258
+M271T411_POS,HMDB0028881,,,,His-Asp,fuscc-local:M271T411_POS,cohort_local,258
+M132T394_NEG,HMDB0006483,17364.0,C00402,83887.0,D-Aspartic acid,fuscc-local:M132T394_NEG,cohort_local,258
+M338T33_POS,,,,,Erucamide,fuscc-local:M338T33_POS,cohort_local,258
+M369T443_NEG,,17173.0,C01182,151261.0,"D-Ribulose 1,5-bisphosphate",camp:M35855,unique_identifier_bridge,258
+M269T43_NEG,HMDB0002259,32365.0,,10465.0,Heptadecanoic acid,camp:M1121,unique_identifier_bridge,258
+M305T437_POS,HMDB0001067,200472.0,C12270,5255.0,N-Acetylaspartylglutamate (NAAG),fuscc-local:M305T437_POS,cohort_local,258
+M267T286_POS,HMDB0029005,,,,Phe-Thr,fuscc-local:M267T286_POS,cohort_local,258
+M339T442_NEG,HMDB0001058,16905.0,C00354,172313.0,"D-Fructose 1,6-bisphosphate",camp:M46896,unique_identifier_bridge,258
+M146T351_POS,HMDB0003464,15728.0,C01035,500.0,4-Guanidinobutyric acid,fuscc-local:M146T351_POS,cohort_local,258
+M126T332_POS,HMDB0000898,29009.0,C05127,3614.0,1-Methylhistamine,camp:M43831,unique_identifier_bridge,258
+M104T364_NEG,HMDB0003406,383437.0,C00740,259325.0,DL-Serine,fuscc-local:M104T364_NEG,cohort_local,258
+M217T210_POS,HMDB0029140,,,,Val-Val,fuscc-local:M217T210_POS,cohort_local,258
+M152T275_POS,HMDB0000403,62462.0,,76900.0,2-Hydroxyadenine,fuscc-local:M152T275_POS,cohort_local,258
+M168T101_POS,HMDB0001545,17310.0,C00250,1050.0,Pyridoxal (Vitamin B6),camp:M1651,unique_identifier_bridge,258
+M304T441_POS,HMDB0028708,,,,Arg-Glu,fuscc-local:M304T441_POS,cohort_local,258
+M134T396_POS,HMDB0000191,17053.0,C00049,5960.0,L-Aspartate,camp:M15996,unique_identifier_bridge,258
+M252T167_POS,HMDB0000101,17256.0,C00559,13730.0,Deoxyadenosine,camp:M1553,unique_identifier_bridge,258
+M135T319_NEG,HMDB0000943,,C01620,,L-Threonate,camp:M27738,unique_identifier_bridge,258
+M245T408_POS,HMDB0029016,,,,Pro-Glu,fuscc-local:M245T408_POS,cohort_local,258
+M173T229_POS,HMDB0011178,,,,Pro-Gly,camp:M40703,unique_identifier_bridge,258
+M188T505_POS,HMDB0000182,18019.0,C00047,5962.0,L-Lysine,camp:M1301,unique_identifier_bridge,258
+M162T293_POS,HMDB0000883,16414.0,C00183,6287.0,L-Valine,camp:M1649,unique_identifier_bridge,258
+M215T283_POS,HMDB0029030,,,,Pro-Val,fuscc-local:M215T283_POS,cohort_local,258
+M180T193_NEG,HMDB0014797,51041.0,D07058,71158.0,Acamprosate,fuscc-local:M180T193_NEG,cohort_local,258
+M262T413_POS,HMDB0028718,,,,Arg-Ser,fuscc-local:M262T413_POS,cohort_local,258
+M219T41_POS,HMDB0001238,17697.0,C00978,903.0,N-Acetylserotonin,fuscc-local:M219T41_POS,cohort_local,258
+M244T358_POS,HMDB0029015,,,,Pro-Gln,fuscc-local:M244T358_POS,cohort_local,258
+M243T437_NEG,HMDB0001265,28319.0,C02985,439871.0,L-Fucose-1-phosphate,fuscc-local:M243T437_NEG,cohort_local,258
+M181T290_NEG,HMDB0004136,48300.0,C16884,169019.0,D-Threitol,fuscc-local:M181T290_NEG,cohort_local,258
+M606T438_POS,HMDB0001163,15820.0,C00096,18396.0,Guanosine diphosphate mannose,camp-local:COAD:GDP-mannose,unique_identifier_bridge,258
+M288T326_POS,HMDB0028901,,,,Ile-Arg,fuscc-local:M288T326_POS,cohort_local,258
+M347T340_NEG,HMDB0011688,,C01151,9947823.0,"D-Ribose 1,5-bisphosphate",fuscc-local:M347T340_NEG,cohort_local,258
+M290T439_POS,HMDB0028705,,,,Arg-Asp,fuscc-local:M290T439_POS,cohort_local,258
+M215T45_NEG,HMDB0000387,36206.0,,94216.0,3-Hydroxydodecanoic acid,fuscc-local:M215T45_NEG,cohort_local,258
+M265T218_POS,HMDB0006344,17884.0,C04148,92258.0,Alpha-N-Phenylacetyl-L-glutamine,camp:M35126,unique_identifier_bridge,258
+M131T321_POS,HMDB0002064,17768.0,C02714,122356.0,N-Acetylputrescine,camp:M37496,unique_identifier_bridge,258
+M588T445_NEG,HMDB0001095,17009.0,C00325,439211.0,GDP-L-Fucose,fuscc-local:M588T445_NEG,cohort_local,258
+M223T255_POS,HMDB0028995,,,,Phe-Gly,fuscc-local:M223T255_POS,cohort_local,258
+M327T41_NEG,HMDB0002183,28125.0,C06429,445580.0,"(4Z,7Z,10Z,13Z,16Z,19Z)-4,7,10,13,1 6,19-Docosahexaenoic acid",camp:M19323,unique_identifier_bridge,258
+M74T364_NEG,HMDB0000123,15428.0,C00037,750.0,Glycine,camp:M11777,unique_identifier_bridge,258
+M241T290_NEG,HMDB0011632,18202.0,C01507,5460044.0,L-Iditol,fuscc-local:M241T290_NEG,multiple_peaks_same_identity,258
+M179T385_NEG,HMDB0000211,17268.0,C00137,,myo-Inositol,camp:M19934,exact_unique_alias,258
+M104T365_POS,HMDB0000112,16865.0,C00334,119.0,4-Aminobutyric acid,camp:M1416,unique_identifier_bridge,258
+M212T26_NEG,HMDB0000682,43355.0,,10258.0,Indoxyl sulfate,camp:M27672,unique_identifier_bridge,258
+M73T52_NEG,HMDB0000119,16891.0,C00048,760.0,Glyoxylate,fuscc-local:M73T52_NEG,cohort_local,258
+M283T274_POS,HMDB0029115,,,,Tyr-Thr,fuscc-local:M283T274_POS,cohort_local,258
+M291T457_POS,HMDB0000052,15682.0,C03406,16950.0,Argininosuccinic acid,camp:M15497,unique_identifier_bridge,258
+M146T385_POS,,,,,(3-Carboxypropyl)trimethylammonium cation,fuscc-local:M146T385_POS,cohort_local,258
+M106T367_POS,HMDB0000187,17115.0,C00065,5951.0,L-Serine,camp:M1648,unique_identifier_bridge,258
+M247T371_POS,HMDB0029126,,,,Val-Glu,fuscc-local:M247T371_POS,cohort_local,258
+M246T359_POS,HMDB0029023,,,,Pro-Met,fuscc-local:M246T359_POS,cohort_local,258
+M367T39_NEG,HMDB0002003,28866.0,C08320,11197.0,Tetracosanoic acid,camp:M1364,unique_identifier_bridge,258
+M324T256_POS,HMDB0000095,,C00055,,Cytidine 5'-monophosphate,camp:M2372,unique_identifier_bridge,258
+M162T315_POS,HMDB0000062,11060.0,C00318,2724480.0,L-Carnitine,camp:M15500,unique_identifier_bridge,258
+M295T344_2_POS,HMDB0000594,,,558649.0,gamma-L-Glutamyl-L-phenylalanine,fuscc-local:M295T344_2_POS,cohort_local,258
+M179T293_POS,HMDB0000078,4047.0,C01419,439498.0,Cysteinylglycine,camp:M35637,unique_identifier_bridge,258
+M313T40_POS,HMDB0031074,,,,1-Palmitoylglycerol,fuscc-local:M313T40_POS,cohort_local,258
+M258T171_POS,,20607.0,,92918.0,2'-O-methylcytidine,camp:M57554,exact_unique_alias,258
+M162T402_POS,HMDB0000510,37024.0,C00956,469.0,DL-2-Aminoadipic acid,camp:M6146,unique_identifier_bridge,258
+M130T263_NEG,HMDB0000687,15603.0,C00123,6106.0,L-Leucine,camp:M60,unique_identifier_bridge,258
+M235T140_POS,HMDB0028893,,,,His-Pro,fuscc-local:M235T140_POS,cohort_local,258
+M227T411_POS,HMDB0000033,15727.0,C00386,439224.0,L-Carnosine,camp:M1768,unique_identifier_bridge,258
+M131T364_POS,HMDB0000779,25998.0,,3848.0,DL-3-Phenyllactic acid,camp:M22130,unique_identifier_bridge,258
+M579T469_NEG,HMDB0000935,17200.0,C00167,17473.0,Uridine 5'-diphosphoglucuronic acid (UDP-D-glucuronate),camp:M2763,unique_identifier_bridge,258
+M136T292_POS,HMDB0000073,18243.0,C03758,681.0,Dopamine,fuscc-local:M136T292_POS,cohort_local,258
+M106T327_POS,HMDB0004437,28123.0,C06772,8113.0,Diethanolamine,fuscc-local:M106T327_POS,cohort_local,258
+M277T441_POS,HMDB0000279,16927.0,C00449,160556.0,L-Saccharopine,camp:M1495,unique_identifier_bridge,258
+M429T28_NEG,HMDB0001893,,C02477,2117.0,alpha-Tocopherol (Vitamin E),camp:M1561,unique_identifier_bridge,258
+M246T369_POS,HMDB0029132,,,,Val-Lys,fuscc-local:M246T369_POS,cohort_local,258
+M102T390_POS,HMDB0036458,,C01234,133503.0,1-Aminocyclopropanecarboxylic acid,fuscc-local:M102T390_POS,cohort_local,258
+M188T380_NEG,HMDB0001138,12575.0,C00624,185.0,N-Acetyl-L-glutamate,camp:M15720,unique_identifier_bridge,258
+M319T256_POS,HMDB0028897,,,,His-Tyr,fuscc-local:M319T256_POS,cohort_local,258
+M229T432_NEG,HMDB0001473,16108.0,C00111,668.0,Dihydroxyacetone phosphate,camp:M15522,unique_identifier_bridge,258
+M468T181_POS,HMDB0010379,,,,1-Myristoyl-sn-glycero-3-phosphocholine,fuscc-local:M468T181_POS,cohort_local,258
+M133T397_NEG,HMDB0000156,30797.0,C00149,222656.0,L-Malic acid,camp:M1303,unique_identifier_bridge,258
+M120T249_POS,HMDB0000306,15760.0,C00483,5610.0,Tyramine,fuscc-local:M120T249_POS,cohort_local,258
+M229T238_POS,HMDB11174,,,,Ile-Pro,fuscc-local:M229T238_POS,cohort_local,258
+M544T177_POS,HMDB0002815,,,,1-Oleoyl-sn-glycero-3-phosphocholine,fuscc-local:M544T177_POS,cohort_local,258
+M165T277_NEG,HMDB0002107,,C01606,,"1,2-Benzenedicarboxylic acid",fuscc-local:M165T277_NEG,cohort_local,258
+M192T252_POS,HMDB0000763,27823.0,C05635,1826.0,5-Hydroxyindoleacetate,camp:M437,unique_identifier_bridge,258
+M246T361_POS,HMDB0028702,,,,Arg-Ala,fuscc-local:M246T361_POS,cohort_local,258
+M267T345_POS,HMDB0028821,,,,Glu-His,fuscc-local:M267T345_POS,cohort_local,258
+M181T269_NEG,HMDB0000755,17385.0,C03672,9378.0,Hydroxyphenyllactic acid,camp:M32197,unique_identifier_bridge,258
+M243T236_NEG,HMDB0000767,17802.0,C02067,15047.0,Pseudouridine,camp:M33442,exact_unique_alias,258
+M218T428_POS,HMDB0028692,,,,Ala-Lys,fuscc-local:M218T428_POS,cohort_local,258
+M151T240_NEG,HMDB0002917,1305691.0,C00379,6912.0,Xylitol,camp:M4966,unique_identifier_bridge,258
+M186T187_NEG,HMDB0000734,,,15030923.0,Indoleacrylic acid,fuscc-local:M186T187_NEG,cohort_local,258
+M300T36_POS,HMDB0002100,,C16512,,Palmitoyl ethanolamide,camp:M38165,unique_identifier_bridge,258
+M465T24_NEG,HMDB0000653,,C18043,,Cholesteryl sulfate,fuscc-local:M465T24_NEG,cohort_local,258
+M203T44_POS,HMDB0028922,,,,Leu-Ala,fuscc-local:M203T44_POS,cohort_local,258
+M206T61_POS,HMDB0004231,895821.0,C05944,4678.0,Pantothenol,fuscc-local:M206T61_POS,cohort_local,258
+M401T358_NEG,HMDB0000258,17992.0,C00089,5988.0,Sucrose,camp:M1519,unique_identifier_bridge,258
+M169T44_POS,HMDB0012897,,C20157,,Norharmane,fuscc-local:M169T44_POS,cohort_local,258
+M263T230_POS,HMDB11177,,,,Phe-Pro,fuscc-local:M263T230_POS,cohort_local,258
+M326T35_POS,HMDB0002088,116103.0,,5283454.0,N-Oleoylethanolamine,camp:M38102,unique_identifier_bridge,258
+M218T268_NEG,HMDB0000210,7916.0,C00864,988.0,Pantothenate,camp:M1508,unique_identifier_bridge,258
+M149T249_POS,HMDB0000930,35697.0,C00423,444539.0,trans-cinnamate,fuscc-local:M149T249_POS,cohort_local,258
+M189T46_POS,HMDB0029120,,,,Val-Ala,fuscc-local:M189T46_POS,cohort_local,258
+M583T391_POS,HMDB0001008,17033.0,C00500,5353439.0,Biliverdin,camp:M2137,unique_identifier_bridge,258
+M204T383_POS,HMDB0028846,,,,Gly-Lys,fuscc-local:M204T383_POS,cohort_local,258
+M689T482_POS,HMDB0003553,17164.0,C01613,439531.0,Stachyose,fuscc-local:M689T482_POS,cohort_local,258
+M245T263_POS,HMDB0028933,,C11332,,Leu-Leu,camp:M36756,unique_identifier_bridge,258
+M204T355_NEG,HMDB0002205,488363.0,C16511,177491.0,L-homocysteic acid,fuscc-local:M204T355_NEG,cohort_local,258
+M244T413_POS,HMDB0028959,,,,Lys-Pro,fuscc-local:M244T413_POS,cohort_local,258
+M203T231_POS,HMDB0028691,,,,Ala-Leu,fuscc-local:M203T231_POS,cohort_local,258
+M296T188_NEG,HMDB0001563,19062.0,,96373.0,1-methylguanosine,fuscc-local:M296T188_NEG,cohort_local,258
+M272T441_POS,HMDB0029011,,,,Pro-Arg,fuscc-local:M272T441_POS,cohort_local,258
+M187T304_NEG,HMDB0006029,,,25561.0,alpha-N-Acetyl-L-glutamine,fuscc-local:M187T304_NEG,cohort_local,258
+M290T392_POS,HMDB0028747,,,,Asp-Arg,fuscc-local:M290T392_POS,cohort_local,258
+M277T43_NEG,HMDB0003073,,C06426,,"all cis-(6,9,12)-Linolenic acid",fuscc-local:M277T43_NEG,cohort_local,258
+M462T482_NEG,HMDB0000536,15919.0,C03794,440122.0,Adenylsuccinic acid,camp:M18360,unique_identifier_bridge,258
+M283T147_POS,,,,,2'-O-methylinosine,fuscc-local:M283T147_POS,cohort_local,258
+M303T41_NEG,HMDB0001043,15843.0,C00219,444899.0,Arachidonic Acid (peroxide free),camp:M1110,unique_identifier_bridge,258
+M298T193_POS,HMDB0005862,19702.0,,3035422.0,2-Methylguanosine,fuscc-local:M298T193_POS,cohort_local,258
+M112T203_POS,HMDB0000630,16040.0,C00380,597.0,Cytosine,camp:M573,unique_identifier_bridge,258
+M227T252_POS,HMDB0000206,17752.0,C02727,92832.0,N6-Acetyl-L-lysine,fuscc-local:M227T252_POS,cohort_local,258
+M510T186_POS,HMDB0011149,,,,1-O-Octadecyl-sn-glyceryl-3-phosphorylcholine,fuscc-local:M510T186_POS,cohort_local,258
+M269T290_POS,HMDB0028888,,,,His-Ile,fuscc-local:M269T290_POS,cohort_local,258
+M91T107_NEG,HMDB0000131,17522.0,C00116,753.0,Glycerol,camp:M15122,unique_identifier_bridge,258
+M245T191_POS,HMDB11179,,,,Pro-Phe,fuscc-local:M245T191_POS,cohort_local,258
+M207T149_NEG,HMDB0000227,25351.0,C00418,449.0,Mevalonic acid,fuscc-local:M207T149_NEG,cohort_local,258
+M193T380_NEG,HMDB0000127,42717.0,C00191,444791.0,D-Glucuronate,camp:M15443,unique_identifier_bridge,258
+M364T425_POS,,,,97217.0,2'-O-methylguanosine,camp:M36811,exact_unique_alias,258
+M213T316_2_POS,HMDB0028885,,,,His-Gly,fuscc-local:M213T316_2_POS,cohort_local,258
+M285T222_POS,HMDB0000299,18107.0,C01762,64959.0,Xanthosine,camp:M15136,unique_identifier_bridge,258
+M229T394_NEG,HMDB0001555,18335.0,C00647,1053.0,Pyridoxamine 5'-phosphate,camp:M3138,unique_identifier_bridge,258
+M169T21_NEG,HMDB0000426,15584.0,C00815,1081.0,Citramalic acid,fuscc-local:M169T21_NEG,cohort_local,258
+M243T455_POS,HMDB0001078,49728.0,C00275,439198.0,D-Mannose-6-phosphate,camp:M1469,unique_identifier_bridge,258
+M101T326_POS,HMDB0002362,,,,"DL-2,4-Diaminobutyric acid",fuscc-local:M101T326_POS,cohort_local,258
+M211T286_NEG,HMDB0000618,17797.0,C00199,53477706.0,D-Ribulose 5-phosphate,fuscc-local:M211T286_NEG,ambiguous_or_conflicting_identifiers,258
+M125T138_NEG,HMDB0000262,17821.0,C00178,1135.0,Thymine,camp:M604,unique_identifier_bridge,258
+M137T286_POS,HMDB0000699,16797.0,C02918,457.0,1-Methylnicotinamide,camp:M27665,unique_identifier_bridge,258
+M341T442_NEG,HMDB0000163,47937.0,C00208,10991489.0,D-Maltose,camp:M15806,unique_identifier_bridge,258
+M338T364_POS,HMDB0028721,,,,Arg-Tyr,fuscc-local:M338T364_POS,cohort_local,258
+M167T21_NEG,HMDB0000484,30816.0,C06672,8468.0,Vanillic acid,fuscc-local:M167T21_NEG,cohort_local,258
+M209T313_NEG,,,C00552,13708642.0,meso-Tartaric acid,fuscc-local:M209T313_NEG,cohort_local,258
+M147T385_NEG,HMDB0000694,32797.0,C03196,439939.0,(S)-2-Hydroxyglutarate,fuscc-local:M147T385_NEG,cohort_local,258
+M322T328_POS,HMDB0028716,,,,Arg-Phe,fuscc-local:M322T328_POS,cohort_local,258
+M176T191_NEG,HMDB0001015,16552.0,C03145,6995182.0,N-Formylmethionine,camp:M2829,exact_unique_alias,258
+M172T189_NEG,HMDB0011756,17786.0,C02710,70912.0,Acetyl-DL-Leucine,camp:M1587,unique_identifier_bridge,258
+M505T380_POS,HMDB0003213,397485.0,C00492,10542.0,Raffinose,camp:M586,exact_unique_alias,258
+M628T177_POS,HMDB0007170,,,6438587.0,1-Stearoyl-2-arachidonoyl-sn-glycerol,fuscc-local:M628T177_POS,cohort_local,258
+M166T173_POS,HMDB0015451,,C01575,,(-)-Ephedrine,fuscc-local:M166T173_POS,cohort_local,258
+M186T39_POS,HMDB0033700,,,6438070.0,Jasmine lactone,fuscc-local:M186T39_POS,cohort_local,258
+M271T42_NEG,HMDB0006294,55329.0,C18218,7058075.0,16-Hydroxypalmitic acid,camp:M39609,unique_identifier_bridge,258
+M117T71_NEG,HMDB0000202,30860.0,C02170,487.0,Methylmalonic acid,camp:M1496,unique_identifier_bridge,258
+M263T39_NEG,HMDB0003332,,,3035420.0,3-Methoxy-4-Hydroxyphenylglycol Sulfate,fuscc-local:M263T39_NEG,cohort_local,258
+M160T288_POS,HMDB0000754,37084.0,,69362.0,3-Hydroxyisovaleric acid,camp:M12129,unique_identifier_bridge,258
+M324T35_POS,HMDB0012252,64032.0,,5283446.0,Linoleoyl ethanolamide,camp:M52608,unique_identifier_bridge,258
+M160T376_POS,HMDB0031404,15773.0,C00571,7965.0,Cyclohexylamine,camp:MCyclohexylamine,exact_unique_alias,258
+M330T291_POS,HMDB0011616,17489.0,,6076.0,"Adenosine 2',3'-cyclic monophosphate",fuscc-local:M330T291_POS,cohort_local,258
+M232T364_POS,HMDB0028835,,,,Gly-Arg,fuscc-local:M232T364_POS,cohort_local,258
+M151T212_NEG,HMDB0000786,28315.0,C07599,4644.0,Oxypurinol,fuscc-local:M151T212_NEG,cohort_local,258
+M138T35_NEG,HMDB0002658,16168.0,C01020,72924.0,6-Hydroxynicotinic acid,fuscc-local:M138T35_NEG,cohort_local,258
+M300T86_POS,HMDB0000252,16393.0,C00319,5353955.0,Sphingosine,camp:M17747,unique_identifier_bridge,258
+M548T443_POS,,,,,1-Eicosatrienoyl-sn-glycero-3-phosphoethanolamine,fuscc-local:M548T443_POS,cohort_local,258
+M213T341_NEG,HMDB0001213,16493.0,C11437,443201.0,1-Deoxy-D-xylulose 5-phosphate,fuscc-local:M213T341_NEG,cohort_local,258
+M170T258_POS,HMDB0001537,317612.0,D05294,4624.0,6-Hydroxydopamine,fuscc-local:M170T258_POS,cohort_local,258
+M105T297_NEG,HMDB0000139,32398.0,C00258,439194.0,Glyceric acid,camp:M1572,unique_identifier_bridge,258
+M268T43_2_POS,HMDB0002000,27781.0,C08322,5281119.0,Myristoleic acid,fuscc-local:M268T43_2_POS,cohort_local,258
+M277T358_NEG,HMDB0034367,,,,gamma-Glutamyl-L-methionine,fuscc-local:M277T358_NEG,cohort_local,258
+M117T141_NEG,HMDB0000354,37051.0,,160471.0,2-Methyl-3-hydroxybutyric acid,fuscc-local:M117T141_NEG,cohort_local,258
+M241T421_POS,HMDB0000192,16283.0,C00491,67678.0,L-Cystine,camp:M39512,unique_identifier_bridge,258
+M131T121_NEG,HMDB0000746,44510.0,,83697.0,Hydroxyisocaproic acid,fuscc-local:M131T121_NEG,cohort_local,258
+M179T226_NEG,HMDB0001266,10295.0,C00247,441484.0,L-Sorbose,fuscc-local:M179T226_NEG,cohort_local,258
+M129T29_NEG,HMDB0000695,48430.0,C00233,70.0,ketoisocaproic acid,camp:M22116,unique_identifier_bridge,258
+M227T345_POS,HMDB0004983,9349.0,C11142,6213.0,Dimethyl sulfone,fuscc-local:M227T345_POS,cohort_local,258
+M241T229_POS,HMDB0001316,,C00345,,6-Phospho-D-gluconate,camp:M15442,unique_identifier_bridge,258
+M230T417_POS,HMDB0029012,,,,Pro-Asn,fuscc-local:M230T417_POS,cohort_local,258
+M149T177_NEG,HMDB0000283,16988.0,C00121,5779.0,D-Ribose,camp:M12080,unique_identifier_bridge,258
+M221T270_POS,HMDB0029071,,,,Thr-Thr,fuscc-local:M221T270_POS,cohort_local,258
+M306T507_POS,HMDB0028967,,,,Met-Arg,fuscc-local:M306T507_POS,cohort_local,258
+M276T448_POS,HMDB0004207,,,,Glu-Lys,fuscc-local:M276T448_POS,cohort_local,258
+M112T161_NEG,HMDB0000562,16737.0,C00791,588.0,Creatinine,camp:M513,unique_identifier_bridge,258
+M148T93_POS,HMDB0003011,17981.0,C00979,99478.0,O-Acetyl-L-serine,fuscc-local:M148T93_POS,cohort_local,258
+M269T169_POS,HMDB0028891,,,,His-Met,fuscc-local:M269T169_POS,cohort_local,258
+M311T40_NEG,HMDB0002212,28822.0,C06425,10467.0,Arachidic acid,camp:M1118,unique_identifier_bridge,258
+M261T432_POS,HMDB0028946,,,,Lys-Asn,fuscc-local:M261T432_POS,cohort_local,258
+M167T385_2_NEG,HMDB0000289,17775.0,C00366,1175.0,Uric acid,camp:M1604,unique_identifier_bridge,258
+M201T23_NEG,HMDB0001964,17395.0,C01481,1549111.0,Caffeic Acid,fuscc-local:M201T23_NEG,cohort_local,258
+M191T96_NEG,HMDB0000639,1139229.0,C00879,607.0,D-Galactarate,fuscc-local:M191T96_NEG,cohort_local,258
+M274T447_NEG,HMDB0001376,15925.0,C04442,3080745.0,3-Deoxy-2-keto-6-phosphogluconic acid,fuscc-local:M274T447_NEG,cohort_local,258
+M444T446_POS,HMDB0001201,17552.0,C00035,8977.0,Guanosine 5'-diphosphate (GDP),camp:M2848,unique_identifier_bridge,258
+M87T365_POS,HMDB0003407,16583.0,C00741,650.0,Diacetyl,fuscc-local:M87T365_POS,cohort_local,258
+M289T427_POS,HMDB0029066,,,,Thr-Lys,fuscc-local:M289T427_POS,cohort_local,258
+M321T30_NEG,HMDB0001530,16298.0,C00644,130418.0,D-Mannitol 1-phosphate,fuscc-local:M321T30_NEG,cohort_local,258
+M104T327_POS,HMDB0000092,17724.0,C01026,673.0,Dimethylglycine,camp:M5086,unique_identifier_bridge,258
+M189T382_2_POS,HMDB0000446,,,,N.alpha.-Acetyl-L-lysine,camp:M36751,unique_identifier_bridge,258
+M482T186_POS,HMDB0011130,,,,1-Stearoyl-2-hydroxy-sn-glycero-3-phosphoethanolamine,fuscc-local:M482T186_POS,cohort_local,258
+M163T204_NEG,HMDB0000174,2181.0,C01019,17106.0,L-Fucose,camp:M15821,unique_identifier_bridge,258
+M354T34_POS,HMDB0000801,16285.0,C01607,26840.0,Phytanic acid,fuscc-local:M354T34_POS,ambiguous_or_conflicting_identifiers,258
+M361T39_POS,HMDB0005096,,,,Arachidonoylglycine,fuscc-local:M361T39_POS,cohort_local,258
+M261T96_NEG,HMDB0000783,,,98681.0,Propionylglycine,fuscc-local:M261T96_NEG,cohort_local,258
+M401T38_POS,HMDB0000501,,,,7-Oxocholesterol,fuscc-local:M401T38_POS,cohort_local,258
+M134T45_POS,HMDB0000239,16709.0,C00314,1054.0,Pyridoxine,camp:M608,unique_identifier_bridge,258
+M219T361_POS,HMDB0028938,,,,Leu-Ser,fuscc-local:M219T361_POS,cohort_local,258
+M285T379_POS,HMDB0000732,,C02794,,3-Hydroxykynurenine,camp:M22110,unique_identifier_bridge,258
+M258T303_NEG,HMDB0001109,7125.0,C06156,440272.0,D-Glucosamine 1-phosphate (Glucosamine-1P),camp:M15741,unique_identifier_bridge,258
+M288T481_POS,HMDB0028903,,,,Ile-Asp,fuscc-local:M288T481_POS,cohort_local,258
+M284T379_POS,HMDB0028902,,,,Ile-Asn,fuscc-local:M284T379_POS,cohort_local,258
+M198T335_POS,HMDB0000816,17150.0,C00988,529.0,Phosphoglycolic acid,fuscc-local:M198T335_POS,cohort_local,258
+M378T258_NEG,HMDB0001066,15694.0,C03451,440018.0,S-Lactoylglutathione,camp:M15731,unique_identifier_bridge,258
+M174T323_POS,HMDB0001250,28884.0,C07565,904.0,N-Phenylacetamide,fuscc-local:M174T323_POS,cohort_local,258
+M336T428_POS,HMDB0000489,,C04540,,N-Acetylglucosaminylasparagine,camp:M48149,unique_identifier_bridge,258
+M144T97_POS,HMDB0001514,5417.0,C00329,439213.0,Glucosamine,camp:M18534,unique_identifier_bridge,258
+M86T330_POS,HMDB0031654,37081.0,,10932.0,3-Aminobutanoic acid,fuscc-local:M86T330_POS,cohort_local,258
+M404T215_POS,HMDB0005768,,C02993,,Tyr-Arg,fuscc-local:M404T215_POS,cohort_local,258
+M151T62_POS,HMDB0031213,16236.0,C14687,702.0,2-Ethoxyethanol,fuscc-local:M151T62_POS,cohort_local,258
+M173T434_NEG,HMDB0000072,32805.0,C00417,643757.0,cis-Aconitate,camp:M12025,unique_identifier_bridge,258
+M176T258_POS,HMDB0001645,18347.0,C01933,21236.0,L-Norleucine,fuscc-local:M176T258_POS,cohort_local,258
+M341T40_POS,HMDB0031075,,,,1-Stearoyl-rac-glycerol,fuscc-local:M341T40_POS,cohort_local,258
+M114T321_POS,HMDB0001901,,C02378,,6-Aminocaproic acid,fuscc-local:M114T321_POS,cohort_local,258
+M161T296_2_NEG,HMDB0003418,,C00795,,D-Tagatose,fuscc-local:M161T296_2_NEG,cohort_local,258
+M146T38_POS,HMDB0000895,15355.0,C01996,187.0,Acetylcholine,camp:M18790,unique_identifier_bridge,258
+M359T295_NEG,HMDB0000660,28645.0,C00095,439709.0,D-Fructose,camp:M31266,unique_identifier_bridge,258
+M157T177_NEG,HMDB0000462,15676.0,C01551,204.0,Allantoin,camp:M1107,unique_identifier_bridge,258
+M275T440_POS,HMDB0029044,,,,Ser-Lys,fuscc-local:M275T440_POS,cohort_local,258
+M281T223_POS,HMDB0029118,,,,Tyr-Val,fuscc-local:M281T223_POS,cohort_local,258
+M369T35_POS,HMDB0001170,17168.0,C01189,65728.0,Lathosterol,camp:M39864,unique_identifier_bridge,258
+M186T108_POS,HMDB0001129,63154.0,C00645,11096158.0,N-Acetylmannosamine,camp:M15060,exact_unique_alias,258
+M104T293_POS,HMDB0000097,15354.0,C00114,305.0,Choline,camp:M15506,unique_identifier_bridge,258
+M193T164_NEG,HMDB0002545,16085.0,C00333,15592253.0,D-galacturonic acid,fuscc-local:M193T164_NEG,cohort_local,258
+M115T55_NEG,HMDB0000134,18012.0,C00122,444972.0,Fumarate,camp:M1643,unique_identifier_bridge,258
+M261T408_POS,HMDB0028906,,,,Ile-Glu,fuscc-local:M261T408_POS,cohort_local,258
+M168T287_POS,HMDB0001868,,,,2-Hydroxy-5-methoxybenzoic acid,fuscc-local:M168T287_POS,cohort_local,258
+M147T292_POS,HMDB0002035,32374.0,C00811,637542.0,4-Hydroxycinnamic acid,fuscc-local:M147T292_POS,cohort_local,258
+M781T41_NEG,HMDB0007972,,,,2-Oleoyl-1-palmitoyl-sn-glycero-3-phosphocholine(PC(16:0/18:1(9Z))),fuscc-local:M781T41_NEG,cohort_local,258
+M257T138_NEG,HMDB0004813,,,316991.0,3-Methyluridine,fuscc-local:M257T138_NEG,cohort_local,258
+M149T365_POS,HMDB0006961,27957.0,C05235,8299.0,Hydroxyacetone,fuscc-local:M149T365_POS,cohort_local,258
+M192T45_POS,HMDB0000646,17535.0,C00259,439195.0,L-Arabinose,camp:M575,unique_identifier_bridge,258
+M157T202_POS,HMDB0003357,16543.0,C00437,439232.0,N2-Acetyl-L-ornithine,fuscc-local:M157T202_POS,cohort_local,258
+M210T211_NEG,HMDB0000715,18344.0,C01717,3845.0,Kynurenic acid,fuscc-local:M210T211_NEG,cohort_local,258
+M345T433_POS,HMDB0029029,,,,Pro-Tyr,fuscc-local:M345T433_POS,cohort_local,258
+M137T36_NEG,HMDB0000500,30763.0,C00156,135.0,4-Hydroxybenzoate,fuscc-local:M137T36_NEG,cohort_local,258
+M130T387_NEG,HMDB0000766,40992.0,,88064.0,N-Acetyl-L-alanine,fuscc-local:M130T387_NEG,cohort_local,258
+M320T252_NEG,HMDB0006049,37788.0,C06501,30819.0,O-Phosphotyrosine,fuscc-local:M320T252_NEG,cohort_local,258
+M241T44_NEG,HMDB0000826,,C16537,13849.0,Pentadecanoic Acid,camp:M1361,unique_identifier_bridge,258
+M555T46_NEG,HMDB0001388,27432.0,C06427,5280934.0,alpha-Linolenic acid,camp:M34035,unique_identifier_bridge,258
+M225T365_POS,HMDB0039238,,C11263,,6-Benzylaminopurine,fuscc-local:M225T365_POS,cohort_local,258
+M159T114_NEG,HMDB0000753,,,11509.0,3-Hexanone,fuscc-local:M159T114_NEG,cohort_local,258
+M187T45_NEG,HMDB0002203,,,26612.0,3-Hydroxycapric acid,fuscc-local:M187T45_NEG,cohort_local,258
+M149T41_NEG,HMDB0000750,,,86957.0,3-Hydroxymandelic acid,fuscc-local:M149T41_NEG,cohort_local,258
+M182T332_POS,HMDB0015563,128477.0,C07414,4688.0,Pargyline,fuscc-local:M182T332_POS,cohort_local,258
+M173T307_NEG,HMDB0000076,15901.0,C00429,649.0,Dihydrouracil,camp:M1559,unique_identifier_bridge,258
+M168T371_POS,HMDB0002024,16974.0,C02835,96215.0,Imidazoleacetic acid,camp:M32349,unique_identifier_bridge,258
+M206T364_POS,HMDB0000881,217069.0,C02470,5699.0,Xanthurenic acid,fuscc-local:M206T364_POS,ambiguous_or_conflicting_identifiers,258
+M110T400_POS,HMDB0001525,16069.0,C01589,795.0,Imidazole,fuscc-local:M110T400_POS,cohort_local,258
+M272T425_POS,HMDB0028960,,,,Lys-Ser,fuscc-local:M272T425_POS,cohort_local,258
+M372T45_1_POS,HMDB0014813,41774.0,C07108,2733526.0,Tamoxifen,fuscc-local:M372T45_1_POS,cohort_local,258
+M263T28_NEG,HMDB0000273,17748.0,C00214,5789.0,Thymidine,camp:M39539,unique_identifier_bridge,258
+M219T79_NEG,HMDB0000291,16523.0,,71077.0,DL-Vanillylmandelic acid,fuscc-local:M219T79_NEG,ambiguous_or_conflicting_identifiers,258
+M115T367_NEG,HMDB0000176,18300.0,C01384,444266.0,Maleic acid,fuscc-local:M115T367_NEG,cohort_local,258
+M233T407_NEG,HMDB0000532,40410.0,,10972.0,Acetylglycine,fuscc-local:M233T407_NEG,cohort_local,258
+M244T203_POS,HMDB0001860,25858.0,C13747,4687.0,"1,7-Dimethylxanthine",fuscc-local:M244T203_POS,cohort_local,258
+M303T471_POS,HMDB0028947,,,,Lys-Asp,fuscc-local:M303T471_POS,cohort_local,258
+M228T252_NEG,HMDB0000860,266653.0,,152323.0,Phenylpropionylglycine,fuscc-local:M228T252_NEG,cohort_local,258
+M134T334_POS,HMDB0000310,,,,Methyl acetoacetate,fuscc-local:M134T334_POS,cohort_local,258
+M159T273_POS,HMDB0013716,,C01799,,DL-Norvaline,fuscc-local:M159T273_POS,cohort_local,258
+M232T202_POS,HMDB0028948,,,,Lys-Cys,fuscc-local:M232T202_POS,cohort_local,258
+M669T252_NEG,HMDB0003249,28527.0,C05625,5280805.0,Rutin,fuscc-local:M669T252_NEG,cohort_local,258
+M260T520_POS,HMDB0028955,,,,Lys-Leu,fuscc-local:M260T520_POS,cohort_local,258
+M191T45_POS,HMDB0000842,18386.0,C06325,7124.0,Quinaldic acid,fuscc-local:M191T45_POS,cohort_local,258
+M294T424_POS,HMDB0028919,,,,Ile-Tyr,fuscc-local:M294T424_POS,cohort_local,258
+M343T357_POS,HMDB0029028,,,,Pro-Trp,fuscc-local:M343T357_POS,cohort_local,258
+M175T281_POS,HMDB0028854,,,,Gly-Val,fuscc-local:M175T281_POS,cohort_local,258
+M342T214_POS,HMDB0028914,,,,Ile-Phe,fuscc-local:M342T214_POS,cohort_local,258
+M342T410_POS,HMDB0029039,,,,Ser-Gly,fuscc-local:M342T410_POS,cohort_local,258
+M263T222_POS,HMDB0028991,,,,Phe-Asp,fuscc-local:M263T222_POS,cohort_local,258
+M309T452_POS,HMDB0029008,,,,Phe-Val,fuscc-local:M309T452_POS,cohort_local,258
+M542T161_POS,HMDB0028913,,,,Ile-Met,fuscc-local:M542T161_POS,cohort_local,258
+M201T326_POS,HMDB0028916,,,,Ile-Ser,fuscc-local:M201T326_POS,cohort_local,258
+M719T50_POS,HMDB0008927,,,,1-Palmitoyl-2-oleoyl-sn-glycero-3-phosphoethanolamine,fuscc-local:M719T50_POS,cohort_local,258
+M298T237_POS,HMDB0028895,,,,His-Thr,fuscc-local:M298T237_POS,cohort_local,258
+M315T329_POS,HMDB0028962,,,,Lys-Trp,fuscc-local:M315T329_POS,cohort_local,258
+M213T44_NEG,HMDB0000910,32365.0,C17076,10465.0,Tridecanoic acid (Tridecylic acid),fuscc-local:M213T44_NEG,ambiguous_or_conflicting_identifiers,258
+M405T395_POS,HMDB0029026,,,,Pro-Ser,fuscc-local:M405T395_POS,cohort_local,258
+M246T519_POS,HMDB0028964,,,,Lys-Val,fuscc-local:M246T519_POS,cohort_local,258
+M261T191_NEG,HMDB0014787,63581.0,C07312,18283.0,Stavudine,fuscc-local:M261T191_NEG,cohort_local,258
+M259T238_POS,HMDB0062179,,C04663,,Acadesine (Drug),fuscc-local:M259T238_POS,cohort_local,258
+M197T245_POS,HMDB0001432,17431.0,C00179,199.0,Agmatine,camp:M15496,unique_identifier_bridge,258
+M103T188_NEG,HMDB0000990,15343.0,C00084,177.0,Acetaldehyde,fuscc-local:M103T188_NEG,cohort_local,258
+M286T164_POS,HMDB0028848,,,,Gly-Phe,camp:M33954,unique_identifier_bridge,258
+M239T295_POS,HMDB0029105,,,,Tyr-Gly,fuscc-local:M239T295_POS,cohort_local,258
+M269T399_POS,HMDB0028900,,,,Ile-Ala,fuscc-local:M269T399_POS,cohort_local,258
+M137T43_POS,HMDB0013751,,C02502,,2(1H)-Pyridinone,fuscc-local:M137T43_POS,cohort_local,258
+M282T268_NEG,,19065.0,,65095.0,3'-O-Methylinosine,fuscc-local:M282T268_NEG,cohort_local,258
+M198T42_POS,HMDB0059861,,,,9-Decen-1-ol,fuscc-local:M198T42_POS,cohort_local,258
+M326T41_POS,HMDB0013676,545917.0,,9338.0,"2,6-Dihydroxybenzoic acid",camp:M63042,exact_unique_alias,258
+M148T322_POS,HMDB0000017,17405.0,C00847,6723.0,4-Pyridoxic acid,fuscc-local:M148T322_POS,cohort_local,258
+M270T44_POS,HMDB0029098,,,,Tyr-Ala,fuscc-local:M270T44_POS,cohort_local,258
+M104T125_POS,HMDB0000452,,C02356,,L-2-Aminobutyric acid,camp-local:COAD:2AB,unique_identifier_bridge,258
+M211T256_POS,HMDB0000482,28837.0,C06423,379.0,Caprylic acid,fuscc-local:M211T256_POS,cohort_local,258
+M335T430_POS,HMDB0000229,16171.0,C00455,14180.0,Nicotinamide ribotide,camp:M22152,unique_identifier_bridge,258
+M328T214_POS,HMDB0029007,,,,Phe-Tyr,fuscc-local:M328T214_POS,cohort_local,258
+M351T244_NEG,HMDB0004448,,,,.beta.-Estradiol 3-sulfate,fuscc-local:M351T244_NEG,cohort_local,258
+M346T391_POS,HMDB0029112,,,,Tyr-Phe,fuscc-local:M346T391_POS,cohort_local,258
+M427T427_POS,HMDB0029111,,,,Tyr-Met,fuscc-local:M427T427_POS,cohort_local,258
+M287T371_POS,HMDB0029133,,,,Val-Met,fuscc-local:M287T371_POS,cohort_local,258
+M290T384_POS,HMDB0014712,16684.0,C01479,,Atropine,fuscc-local:M290T384_POS,cohort_local,258
+M1032T444_POS,HMDB0001322,15534.0,C00510,5280355.0,Oleoyl-CoA,fuscc-local:M1032T444_POS,cohort_local,258
+M199T270_POS,HMDB0000959,,,,N-Tigloylglycine,fuscc-local:M199T270_POS,cohort_local,258
+M178T184_NEG,HMDB0000714,18089.0,C01586,464.0,Hippuric acid,camp:M15753,unique_identifier_bridge,258
+M123T292_POS,HMDB0029599,,C12518,,Glutaraldehyde,fuscc-local:M123T292_POS,cohort_local,258
+M405T431_POS,HMDB0029047,,,,Ser-Pro,fuscc-local:M405T431_POS,cohort_local,258
+M125T463_POS,HMDB0000549,,C01770,,4-Hydroxybutanoic acid lactone,fuscc-local:M125T463_POS,cohort_local,258
+M361T391_POS,HMDB0015202,8461.0,C07404,4927.0,Promethazine,fuscc-local:M361T391_POS,cohort_local,258
+M222T255_POS,HMDB0000215,506227.0,C00140,439174.0,N-Acetyl-D-glucosamine,fuscc-local:M222T255_POS,cohort_local,258
+M395T26_NEG,HMDB0000774,,C18044,20845972.0,pregnenolone sulfate,camp:M32619,unique_identifier_bridge,258
+M292T426_POS,HMDB0001049,17515.0,C00669,123938.0,Gamma-Glutamylcysteine,camp:M1778,unique_identifier_bridge,258
+M255T328_POS,HMDB0034219,28548.0,C03844,,D-Pinitol,fuscc-local:M255T328_POS,cohort_local,258
+M415T479_POS,HMDB0029416,,C03884,,L-NG-Monomethylarginine,fuscc-local:M415T479_POS,cohort_local,258
+M245T368_NEG,HMDB0011172,,,5317736.0,gamma-L-Glutamyl-L-valine,fuscc-local:M245T368_NEG,cohort_local,258
+M313T42_POS,HMDB0013302,,,,Phe-Phe,fuscc-local:M313T42_POS,cohort_local,258
+M87T123_NEG,HMDB0000243,32816.0,C00022,1060.0,Pyruvate,camp:M48990,unique_identifier_bridge,258
+M253T217_POS,HMDB0003192,2030.0,C04051,9679.0,5-Amino-4-carbamoylimidazole (AICA),fuscc-local:M253T217_POS,cohort_local,258
+M202T233_POS,HMDB0002466,30764.0,C00587,7420.0,3-Hydroxybenzoate,fuscc-local:M202T233_POS,cohort_local,258
+M295T201_POS,HMDB0028941,,,,Leu-Tyr,fuscc-local:M295T201_POS,cohort_local,258
+M406T366_POS,HMDB0001542,,C00611,,N-Acetyl-D-lactosamine,fuscc-local:M406T366_POS,cohort_local,258
+M218T250_POS,HMDB0028686,,,,Ala-Glu,fuscc-local:M218T250_POS,cohort_local,258
+M275T35_POS,HMDB0028956,,,,Lys-Lys,fuscc-local:M275T35_POS,cohort_local,258
+M185T61_POS,HMDB0000022,742324.0,C05587,1669.0,3-Methoxytyramine,fuscc-local:M185T61_POS,cohort_local,258
+M764T158_NEG,,,,,"1,2-Distearoyl-sn-glycerol 3-phosphate",fuscc-local:M764T158_NEG,cohort_local,258
+M217T362_POS,HMDB0004620,,,,N-.alpha.-Acetyl-L-arginine,fuscc-local:M217T362_POS,cohort_local,258
+M287T313_POS,HMDB0000866,201465.0,C01657,68310.0,N-Acetyl-L-tyrosine,camp:M32390,unique_identifier_bridge,258
+M300T340_NEG,HMDB0000027,15372.0,C00272,1125.0,Tetrahydrobiopterin,fuscc-local:M300T340_NEG,cohort_local,258
+M201T320_2_NEG,HMDB0000792,41865.0,C08277,5192.0,Sebacic acid,camp:M32398,unique_identifier_bridge,258
+M265T387_POS,HMDB0029134,,,,Val-Phe,fuscc-local:M265T387_POS,cohort_local,258
+M146T292_POS,HMDB0000011,17066.0,C01089,92135.0,(R)-3-Hydroxybutyric acid,camp:M542,unique_identifier_bridge,258
+M335T387_NEG,HMDB0000130,44747.0,C00544,780.0,Homogentisic acid,fuscc-local:M335T387_NEG,cohort_local,258
+M246T247_POS,HMDB0014901,50673.0,C07190,1349907.0,Methimazole,fuscc-local:M246T247_POS,cohort_local,258
+M173T238_POS,HMDB0000925,15724.0,C01104,1145.0,Trimethylamine N-oxide,camp:M40406,exact_unique_alias,258
+M233T201_POS,HMDB0001389,16796.0,C01598,896.0,Melatonin,fuscc-local:M233T201_POS,cohort_local,258
+M260T386_POS,HMDB0001586,16077.0,C00103,439165.0,alpha-D-Glucose 1-phosphate,camp:M15561,unique_identifier_bridge,258
+M180T187_POS,HMDB0000719,15699.0,C00263,12647.0,L-homoserine,camp:M23642,unique_identifier_bridge,258
+M283T368_POS,HMDB0014620,3647.0,C06906,2726.0,Chlorpromazine,fuscc-local:M283T368_POS,cohort_local,258
+M147T361_NEG,HMDB0002050,4593.0,C00975,,Dihydroxyfumarate,fuscc-local:M147T361_NEG,cohort_local,258
+M274T353_POS,HMDB0029121,,,,Val-Arg,fuscc-local:M274T353_POS,cohort_local,258
+M268T326_POS,HMDB0005923,,,107461.0,N4-Acetylcytidine,camp:M35130,exact_unique_alias,258
+M72T294_POS,HMDB0031641,33135.0,,31268.0,Pyrrolidine,fuscc-local:M72T294_POS,cohort_local,258
+M269T191_POS,HMDB0003224,28816.0,C01801,22833604.0,2'-Deoxy-D-ribose,fuscc-local:M269T191_POS,cohort_local,258
+M173T121_NEG,HMDB0000094,30769.0,C00158,311.0,Citrate,camp:M1564,unique_identifier_bridge,258
+M280T205_POS,HMDB0029139,,,,Val-Tyr,fuscc-local:M280T205_POS,cohort_local,258
+M148T44_POS,HMDB0004089,36575.0,C05653,101399.0,Formylanthranilic acid,fuscc-local:M148T44_POS,cohort_local,258
+M164T38_POS,HMDB0000509,,,,"3,3-Dimethylacrylic acid",fuscc-local:M164T38_POS,cohort_local,258
+M177T296_NEG,HMDB0003466,17587.0,C01040,439373.0,L-Gulonic gamma-lactone,camp:M33454,unique_identifier_bridge,258
+M252T364_POS,HMDB0028739,,,,Asn-Pro,fuscc-local:M252T364_POS,cohort_local,258
+M237T43_POS,HMDB0000151,16469.0,C00951,5757.0,beta-Estradiol,fuscc-local:M237T43_POS,cohort_local,258
+M163T78_POS,HMDB0001020,16269.0,C02846,949.0,"N,N-Dimethylaniline",fuscc-local:M163T78_POS,cohort_local,258
+M241T393_POS,HMDB0000194,18323.0,C01262,112072.0,L-Anserine,fuscc-local:M241T393_POS,cohort_local,258
+M337T41_NEG,HMDB0001517,18406.0,C04677,65110.0,5'-Phosphoribosyl-5-amino-4-imidazolecarboxamide (AICAR),fuscc-local:M337T41_NEG,cohort_local,258
+M249T191_POS,HMDB0028700,,,,Ala-Val,fuscc-local:M249T191_POS,cohort_local,258
+M262T425_POS,HMDB0029035,,,,Ser-Asp,fuscc-local:M262T425_POS,cohort_local,258
+M298T292_POS,HMDB0029122,,,,Val-Asn,fuscc-local:M298T292_POS,cohort_local,258
+M206T169_NEG,HMDB0000512,16259.0,C03519,74839.0,N-Acetyl-L-phenylalanine,fuscc-local:M206T169_NEG,cohort_local,258
+M317T390_POS,HMDB0003869,,,,.gamma.-L-Glu-.epsilon.-L-Lys,camp:M33934,unique_identifier_bridge,258
+M199T166_NEG,HMDB0001494,15350.0,C00227,186.0,Acetyl phosphate,fuscc-local:M199T166_NEG,cohort_local,258
+M328T75_POS,HMDB0000053,16422.0,C00280,6128.0,Androstendione,fuscc-local:M328T75_POS,cohort_local,258
+M230T257_POS,HMDB0001991,48991.0,C16353,68374.0,7-Methylxanthine,fuscc-local:M230T257_POS,cohort_local,258
+M274T382_POS,HMDB0028722,,,,Arg-Val,fuscc-local:M274T382_POS,cohort_local,258
+M317T544_POS,HMDB0029055,,,,Thr-Arg,fuscc-local:M317T544_POS,cohort_local,258
+M128T30_NEG,HMDB0000617,,C01546,,2-Furoic acid,fuscc-local:M128T30_NEG,cohort_local,258
+M194T471_POS,HMDB0002092,50616.0,C00490,796.0,Itaconic acid,camp:M35962,unique_identifier_bridge,258
+M279T184_NEG,HMDB0000472,28171.0,C01017,144.0,5-Hydroxytryptophan,fuscc-local:M279T184_NEG,cohort_local,258
+M173T45_2_NEG,HMDB0001851,18403.0,C00532,439255.0,L-Arabitol,fuscc-local:M173T45_2_NEG,cohort_local,258
+M319T445_POS,HMDB0028706,,,,Arg-Cys,fuscc-local:M319T445_POS,cohort_local,258
+M138T425_POS,HMDB0001123,30754.0,C00108,227.0,Anthranilic acid (Vitamin L1),fuscc-local:M138T425_POS,cohort_local,258
+M524T289_POS,HMDB0001178,16960.0,C00301,192.0,ADP-ribose,camp:M558,unique_identifier_bridge,258
+M295T45_2_NEG,,,C01114,,"L-Arabinono-1,4-lactone",fuscc-local:M295T45_2_NEG,cohort_local,258
+M194T241_POS,HMDB0000402,35128.0,C02504,5280523.0,2-Isopropylmalic acid,fuscc-local:M194T241_POS,cohort_local,258
+M215T206_NEG,HMDB0002541,15895.0,C01115,151006.0,"L-Galactono-1,4-lactone",fuscc-local:M215T206_NEG,cohort_local,258
+M170T166_NEG,HMDB0013593,,C00265,439196.0,Dithiothreitol (DTT),fuscc-local:M170T166_NEG,cohort_local,258
+M228T37_POS,HMDB0014631,24564.0,D02841,2123.0,Altretamine,fuscc-local:M228T37_POS,cohort_local,258
+M238T386_POS,HMDB0015154,,C06850,,Bethanechol cation,fuscc-local:M238T386_POS,cohort_local,258
+M214T363_POS,HMDB0000953,,,6453952.0,Suberylglycine,camp:M35419,unique_identifier_bridge,258
+M381T281_POS,HMDB0028918,,,,Ile-Trp,fuscc-local:M381T281_POS,cohort_local,258
+M315T414_POS,HMDB0003701,15890.0,C03114,675.0,Dimethylbenzimidazole,fuscc-local:M315T414_POS,cohort_local,258
+M335T355_NEG,HMDB0003409,16118.0,C00757,2353.0,Berberine,fuscc-local:M335T355_NEG,cohort_local,258
+M229T25_NEG,HMDB0001548,52742.0,C00117,439167.0,D-Ribose 5-phosphate,fuscc-local:M229T25_NEG,cohort_local,258
+M200T339_NEG,,,C01118,,O-Succinyl-L-homoserine,fuscc-local:M200T339_NEG,cohort_local,258
+M338T40_POS,HMDB0005998,,C14748,,20-Hydroxyarachidonic acid,fuscc-local:M338T40_POS,cohort_local,258
+M232T107_POS,HMDB0028697,,,,Ala-Thr,fuscc-local:M232T107_POS,cohort_local,258
+M198T247_POS,HMDB0032206,,,,(Z)-4-Decen-1-ol,fuscc-local:M198T247_POS,cohort_local,258
+M197T178_POS,HMDB0004194,16893.0,C05843,644260.0,N1-Methyl-4-pyridone-3-carboxamide,fuscc-local:M197T178_POS,ambiguous_or_conflicting_identifiers,258
+M200T248_POS,HMDB0014849,,C07968,,Diethylcarbamazine,fuscc-local:M200T248_POS,cohort_local,258
+M178T272_POS,HMDB0001855,,,9061.0,5-Hydroxytryptophol (5HTOL),fuscc-local:M178T272_POS,cohort_local,258
+M202T345_POS,HMDB0001866,27637.0,C05580,85782.0,"3,4-Dihydroxymandelic acid",fuscc-local:M202T345_POS,cohort_local,258
+M246T326_POS,HMDB0028683,,,,Ala-Asp,fuscc-local:M246T326_POS,cohort_local,258
+M230T42_NEG,HMDB0001031,16132.0,C00673,45934311.0,2-Deoxyribose 5-phosphate,fuscc-local:M230T42_NEG,cohort_local,258
+M210T249_POS,HMDB0001218,28794.0,C05851,323.0,Coumarin,fuscc-local:M210T249_POS,cohort_local,258
+M293T214_POS,HMDB0029060,,,,Thr-Glu,fuscc-local:M293T214_POS,cohort_local,258
+M321T426_POS,HMDB0028792,,,,Gln-Asn,fuscc-local:M321T426_POS,cohort_local,258
+M146T191_POS,HMDB0006050,28804.0,,439575.0,DL-O-tyrosine,fuscc-local:M146T191_POS,cohort_local,258
+M183T21_NEG,HMDB0000355,16831.0,C03761,1662.0,3-Hydorxy-3-methylglutaric acid,camp:M531,unique_identifier_bridge,258
+M294T255_POS,HMDB0029046,,,,Ser-Phe,fuscc-local:M294T255_POS,cohort_local,258
+M299T45_NEG,HMDB0001551,17600.0,C00517,984.0,Palmitaldehyde,fuscc-local:M299T45_NEG,cohort_local,258
+M161T442_NEG,HMDB0000143,28061.0,C00124,439357.0,D-(+)-Galactose,camp:M12055,unique_identifier_bridge,258
+M126T238_POS,HMDB0002894,27551.0,C02376,65040.0,5-Methylcytosine,fuscc-local:M126T238_POS,cohort_local,258
+M405T455_POS,HMDB0029077,,,,Trp-Arg,fuscc-local:M405T455_POS,cohort_local,258
+M221T43_POS,HMDB0041931,1391.0,C07577,1614.0,"3,4-Methylenedioxyamphetamine",fuscc-local:M221T43_POS,cohort_local,258
+M450T447_POS,HMDB0000061,17985.0,C00054,159296.0,"Adenosine 3',5'-diphosphate (PAP)",camp:M15691,unique_identifier_bridge,258
+M312T392_POS,HMDB0028985,,,,Met-Tyr,fuscc-local:M312T392_POS,cohort_local,258
+M260T410_POS,HMDB0001254,15873.0,C00352,439217.0,D-glucosamine 6-phosphate,camp:M580,unique_identifier_bridge,258
+M236T267_POS,HMDB0029137,,,,Val-Thr,fuscc-local:M236T267_POS,cohort_local,258
+M316T133_POS,HMDB0015517,,C07164,,(+)-Methamphetamine,fuscc-local:M316T133_POS,cohort_local,258
+M175T210_POS,HMDB0060245,,C02512,,.beta.-Cyano-L-alanine,fuscc-local:M175T210_POS,cohort_local,258
+M294T184_POS,HMDB0028958,,,,Lys-Phe,fuscc-local:M294T184_POS,cohort_local,258
+M342T417_POS,HMDB0029113,,,,Tyr-Pro,fuscc-local:M342T417_POS,cohort_local,258
+M255T250_POS,HMDB0029129,,,,Val-His,fuscc-local:M255T250_POS,cohort_local,258
+M85T390_1_POS,HMDB0001259,,C00232,,Succinic semialdehyde,fuscc-local:M85T390_1_POS,cohort_local,258
+M403T400_POS,HMDB0012983,,,53481569.0,Ile-Ala-Arg,fuscc-local:M403T400_POS,cohort_local,258
+M126T425_POS,HMDB0003364,16509.0,C00472,4650.0,Quinone,fuscc-local:M126T425_POS,cohort_local,258
+M342T257_POS,HMDB0028896,,,,His-Trp,fuscc-local:M342T257_POS,cohort_local,258
+M310T423_POS,HMDB0015334,127570.0,D00432,39147.0,Nadolol,fuscc-local:M310T423_POS,cohort_local,258
+M328T35_POS,HMDB0013645,277963.0,,5282309.0,"N,N-Dimethylsphingosine",fuscc-local:M328T35_POS,cohort_local,258
+M351T383_POS,HMDB0003157,17072.0,C03139,439918.0,Guanidinosuccinic acid,fuscc-local:M351T383_POS,cohort_local,258
+M131T390_1_POS,HMDB0000620,15670.0,C02214,5280498.0,Glutaconic acid,fuscc-local:M131T390_1_POS,cohort_local,258
+M233T377_POS,HMDB0029065,,,,Thr-Leu,fuscc-local:M233T377_POS,cohort_local,258
+M443T380_NEG,HMDB0003075,42491.0,C10043,10680.0,Flavone,fuscc-local:M443T380_NEG,cohort_local,258
+M546T182_POS,HMDB0010384,,,,1-Stearoyl-2-hydroxy-sn-glycero-3-phosphocholine,fuscc-local:M546T182_POS,multiple_peaks_same_identity,258
+M242T155_POS,HMDB0028839,,,,Gly-Gln,fuscc-local:M242T155_POS,cohort_local,258
+M489T379_NEG,HMDB0001562,209153.0,C03479,143.0,Folinic acid,fuscc-local:M489T379_NEG,cohort_local,258
+M231T368_NEG,HMDB0000663,1139229.0,C00818,607.0,D-Glucarate,camp:M1476,unique_identifier_bridge,258
+M347T429_POS,HMDB0028714,,,,Arg-Lys,fuscc-local:M347T429_POS,cohort_local,258
+M274T368_POS,HMDB0014327,2972.0,D00241,2284.0,Baclofen,fuscc-local:M274T368_POS,cohort_local,258
+M266T405_POS,HMDB0029068,,,,Thr-Phe,fuscc-local:M266T405_POS,cohort_local,258
+M344T161_POS,HMDB0011561,,,,Glycerol 1-myristate,fuscc-local:M344T161_POS,cohort_local,258
+M264T381_POS,HMDB0001347,16584.0,C00129,1195.0,Isopentenyl pyrophosphate,fuscc-local:M264T381_POS,cohort_local,258
+M119T292_POS,HMDB0003052,18041.0,C00424,439231.0,L-Lactaldehyde,fuscc-local:M119T292_POS,cohort_local,258
+M245T295_POS,HMDB0002994,17113.0,C00503,222285.0,Erythritol,camp:M20699,exact_unique_alias,258
+M180T37_POS,HMDB0004063,32800.0,,439616.0,Metanephrine,fuscc-local:M180T37_POS,cohort_local,258
+M308T256_POS,HMDB0000125,,C00051,,Glutathione,camp:M2127,unique_identifier_bridge,258
+M218T324_POS,HMDB0029074,,,,Thr-Val,fuscc-local:M218T324_POS,cohort_local,258
+M237T175_NEG,,,,,5'-O-methylthymidine,fuscc-local:M237T175_NEG,cohort_local,258
+M248T381_POS,HMDB0003518,52222.0,C01251,439459.0,Homocitrate,fuscc-local:M248T381_POS,cohort_local,258
+M126T163_NEG,HMDB0000056,16958.0,C00099,239.0,Beta-Alanine,camp:M55,unique_identifier_bridge,258
+M163T281_POS,HMDB0035359,,,,Deoxygalactonojirimycin,fuscc-local:M163T281_POS,cohort_local,258
+M305T228_1_POS,HMDB0029659,18414.0,C03663,6990.0,"2',4'-Dihydroxyacetophenone",fuscc-local:M305T228_1_POS,cohort_local,258
+M375T386_POS,HMDB0028711,,,,Arg-His,fuscc-local:M375T386_POS,cohort_local,258
+M174T308_NEG,HMDB0000528,17025.0,C00337,439216.0,L-dihydroorotate,camp:M601,unique_identifier_bridge,258
+M271T185_POS,HMDB0028829,,,,Glu-Thr,fuscc-local:M271T185_POS,cohort_local,258
+M200T357_POS,HMDB0000765,16899.0,C00392,6251.0,D-Mannitol,fuscc-local:M200T357_POS,multiple_peaks_same_identity,258
+M203T240_POS,HMDB0003320,24809.0,C19837,69867.0,Indole-3-carboxylic acid,fuscc-local:M203T240_POS,cohort_local,258
+M364T416_POS,HMDB0015024,3213.0,D00247,2471.0,Bumetanide,fuscc-local:M364T416_POS,cohort_local,258
+M244T233_POS,HMDB0004826,29081.0,C04548,7172.0,Synephrine,fuscc-local:M244T233_POS,cohort_local,258
+M399T375_NEG,HMDB0001321,48153.0,C00279,122357.0,D-Erythrose 4-phosphate,ccle-local:erythrose-4-phosphate,unique_identifier_bridge,258
+M203T28_NEG,HMDB0000423,48400.0,C10447,348154.0,"3,4-Dihydroxyhydrocinnamic acid",fuscc-local:M203T28_NEG,cohort_local,258
+M127T100_NEG,HMDB0000448,30832.0,C06104,196.0,Adipic acid,camp:M21134,unique_identifier_bridge,258
+M344T437_POS,HMDB0028971,,,,Met-Gln,fuscc-local:M344T437_POS,cohort_local,258
+M316T39_2_POS,HMDB0000795,51340.0,,123929.0,Pristanic acid,fuscc-local:M316T39_2_POS,cohort_local,258
+M343T155_POS,HMDB0002080,,,,(Z)-6-Octadecenoic acid,fuscc-local:M343T155_POS,cohort_local,258
+M711T364_POS,HMDB0000757,28087.0,C00182,439177.0,Glycogen,fuscc-local:M711T364_POS,cohort_local,258

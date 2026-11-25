@@ -1,0 +1,433 @@
+held,valid,family,candidate,median_spearman
+CPTAC,CPTAC_val,global,"(2.0, 'log', False, True)",0.0947416991179607
+CPTAC,CPTAC_val,global,"(2.0, 'log', False, False)",0.08827902050196136
+CPTAC,CPTAC_val,global,"(2.0, 'log', True, True)",0.19470932032288665
+CPTAC,CPTAC_val,global,"(2.0, 'log', True, False)",0.18989353546154025
+CPTAC,CPTAC_val,global,"(2.0, 'rank', False, True)",0.11980448566995894
+CPTAC,CPTAC_val,global,"(2.0, 'rank', False, False)",0.11119086787000754
+CPTAC,CPTAC_val,global,"(2.0, 'rank', True, True)",0.12320995256521088
+CPTAC,CPTAC_val,global,"(2.0, 'rank', True, False)",0.12276564483057904
+CPTAC,CPTAC_val,global,"(16.0, 'log', False, True)",0.1577661194547282
+CPTAC,CPTAC_val,global,"(16.0, 'log', False, False)",0.1549242857058194
+CPTAC,CPTAC_val,global,"(16.0, 'log', True, True)",0.2203691045796309
+CPTAC,CPTAC_val,global,"(16.0, 'log', True, False)",0.22475135868760795
+CPTAC,CPTAC_val,global,"(16.0, 'rank', False, True)",0.14016679231599677
+CPTAC,CPTAC_val,global,"(16.0, 'rank', False, False)",0.13329004256974422
+CPTAC,CPTAC_val,global,"(16.0, 'rank', True, True)",0.18257318138655734
+CPTAC,CPTAC_val,global,"(16.0, 'rank', True, False)",0.17932943720101566
+CPTAC,CPTAC_val,global,"(64.0, 'log', False, True)",0.24365152616848498
+CPTAC,CPTAC_val,global,"(64.0, 'log', False, False)",0.24442014005516977
+CPTAC,CPTAC_val,global,"(64.0, 'log', True, True)",0.2604668650483973
+CPTAC,CPTAC_val,global,"(64.0, 'log', True, False)",0.2597921941950479
+CPTAC,CPTAC_val,global,"(64.0, 'rank', False, True)",0.1748462064251538
+CPTAC,CPTAC_val,global,"(64.0, 'rank', False, False)",0.20052292522549617
+CPTAC,CPTAC_val,global,"(64.0, 'rank', True, True)",0.21767289259658998
+CPTAC,CPTAC_val,global,"(64.0, 'rank', True, False)",0.22629321423521565
+CPTAC,CPTAC_val,ridge,2.0,0.08827902050196136
+CPTAC,CPTAC_val,ridge,16.0,0.15755297334244703
+CPTAC,CPTAC_val,ridge,64.0,0.24435178034602276
+CPTAC,RC18,global,"(2.0, 'log', False, True)",0.17335790499776094
+CPTAC,RC18,global,"(2.0, 'log', False, False)",0.17330367074527253
+CPTAC,RC18,global,"(2.0, 'log', True, True)",0.1382726978868726
+CPTAC,RC18,global,"(2.0, 'log', True, False)",0.13793103448275862
+CPTAC,RC18,global,"(2.0, 'rank', False, True)",0.14239019407558734
+CPTAC,RC18,global,"(2.0, 'rank', False, False)",0.1404153898535921
+CPTAC,RC18,global,"(2.0, 'rank', True, True)",0.1804655280299288
+CPTAC,RC18,global,"(2.0, 'rank', True, False)",0.17997957099080694
+CPTAC,RC18,global,"(16.0, 'log', False, True)",0.17002042900919306
+CPTAC,RC18,global,"(16.0, 'log', False, False)",0.17087163772557032
+CPTAC,RC18,global,"(16.0, 'log', True, True)",0.17405582922824303
+CPTAC,RC18,global,"(16.0, 'log', True, False)",0.1752468505277494
+CPTAC,RC18,global,"(16.0, 'rank', False, True)",0.1890194075587334
+CPTAC,RC18,global,"(16.0, 'rank', False, False)",0.18357167177391898
+CPTAC,RC18,global,"(16.0, 'rank', True, True)",0.20900578821927138
+CPTAC,RC18,global,"(16.0, 'rank', True, False)",0.20756577788735867
+CPTAC,RC18,global,"(64.0, 'log', False, True)",0.1860759493670886
+CPTAC,RC18,global,"(64.0, 'log', False, False)",0.18753910256852938
+CPTAC,RC18,global,"(64.0, 'log', True, True)",0.19536679536679535
+CPTAC,RC18,global,"(64.0, 'log', True, False)",0.19704433497536947
+CPTAC,RC18,global,"(64.0, 'rank', False, True)",0.19422978785448713
+CPTAC,RC18,global,"(64.0, 'rank', False, False)",0.1944841675178754
+CPTAC,RC18,global,"(64.0, 'rank', True, True)",0.21343207354443308
+CPTAC,RC18,global,"(64.0, 'rank', True, False)",0.21937351038474634
+CPTAC,RC18,ridge,2.0,0.1766768811712632
+CPTAC,RC18,ridge,16.0,0.19188028549835642
+CPTAC,RC18,ridge,64.0,0.20127681307456588
+CPTAC,RC20,global,"(2.0, 'log', False, True)",0.18506787330316743
+CPTAC,RC20,global,"(2.0, 'log', False, False)",0.2039072039072039
+CPTAC,RC20,global,"(2.0, 'log', True, True)",0.17411764705882352
+CPTAC,RC20,global,"(2.0, 'log', True, False)",0.18434389140271493
+CPTAC,RC20,global,"(2.0, 'rank', False, True)",0.17945701357466062
+CPTAC,RC20,global,"(2.0, 'rank', False, False)",0.18171945701357467
+CPTAC,RC20,global,"(2.0, 'rank', True, True)",0.19547511312217195
+CPTAC,RC20,global,"(2.0, 'rank', True, False)",0.19239819004524886
+CPTAC,RC20,global,"(16.0, 'log', False, True)",0.24772036474164133
+CPTAC,RC20,global,"(16.0, 'log', False, False)",0.23683257918552036
+CPTAC,RC20,global,"(16.0, 'log', True, True)",0.261615284411637
+CPTAC,RC20,global,"(16.0, 'log', True, False)",0.2481447963800905
+CPTAC,RC20,global,"(16.0, 'rank', False, True)",0.22298642533936652
+CPTAC,RC20,global,"(16.0, 'rank', False, False)",0.20687782805429863
+CPTAC,RC20,global,"(16.0, 'rank', True, True)",0.2053393665158371
+CPTAC,RC20,global,"(16.0, 'rank', True, False)",0.20524886877828055
+CPTAC,RC20,global,"(64.0, 'log', False, True)",0.2683257918552036
+CPTAC,RC20,global,"(64.0, 'log', False, False)",0.25176470588235295
+CPTAC,RC20,global,"(64.0, 'log', True, True)",0.2632579185520362
+CPTAC,RC20,global,"(64.0, 'log', True, False)",0.2511871723712612
+CPTAC,RC20,global,"(64.0, 'rank', False, True)",0.21248868778280544
+CPTAC,RC20,global,"(64.0, 'rank', False, False)",0.21945701357466063
+CPTAC,RC20,global,"(64.0, 'rank', True, True)",0.19737556561085973
+CPTAC,RC20,global,"(64.0, 'rank', True, False)",0.19321266968325793
+CPTAC,RC20,ridge,2.0,0.19230769230769232
+CPTAC,RC20,ridge,16.0,0.2432579185520362
+CPTAC,RC20,ridge,64.0,0.26461538461538464
+CPTAC,CPTAC_val,real,0.1,0.21674641148325358
+CPTAC,CPTAC_val,real,0.35,0.20215656456411205
+CPTAC,CPTAC_val,real,1.0,0.1783352415715193
+CPTAC,CPTAC_val,randomized,0.1,0.2586731394123234
+CPTAC,CPTAC_val,randomized,0.35,0.2604668650483973
+CPTAC,CPTAC_val,randomized,1.0,0.251999453729784
+CPTAC,CPTAC_val,generic,0.1,0.27095584221284225
+CPTAC,CPTAC_val,generic,0.35,0.25813838244340465
+CPTAC,CPTAC_val,generic,1.0,0.25813838244340465
+CPTAC,RC18,real,0.1,0.19437433765215906
+CPTAC,RC18,real,0.35,0.16584564860426929
+CPTAC,RC18,real,1.0,0.17361252979230507
+CPTAC,RC18,randomized,0.1,0.19536679536679535
+CPTAC,RC18,randomized,0.35,0.20888661899897856
+CPTAC,RC18,randomized,1.0,0.1976089445410498
+CPTAC,RC18,generic,0.1,0.2052698555936858
+CPTAC,RC18,generic,0.35,0.21375536581914242
+CPTAC,RC18,generic,1.0,0.2182328907048008
+CPTAC,RC20,real,0.1,0.2629864253393665
+CPTAC,RC20,real,0.35,0.257879137603051
+CPTAC,RC20,real,1.0,0.24615384615384617
+CPTAC,RC20,randomized,0.1,0.2634389140271493
+CPTAC,RC20,randomized,0.35,0.25085972850678734
+CPTAC,RC20,randomized,1.0,0.257879137603051
+CPTAC,RC20,generic,0.1,0.2629864253393665
+CPTAC,RC20,generic,0.35,0.2379185520361991
+CPTAC,RC20,generic,1.0,0.22751131221719456
+CPTAC_val,CPTAC,global,"(2.0, 'log', False, True)",0.07764705882352942
+CPTAC_val,CPTAC,global,"(2.0, 'log', False, False)",0.07808110641161542
+CPTAC_val,CPTAC,global,"(2.0, 'log', True, True)",0.07102040816326531
+CPTAC_val,CPTAC,global,"(2.0, 'log', True, False)",0.07015606242497
+CPTAC_val,CPTAC,global,"(2.0, 'rank', False, True)",0.07178871548619448
+CPTAC_val,CPTAC,global,"(2.0, 'rank', False, False)",0.06535414165666266
+CPTAC_val,CPTAC,global,"(2.0, 'rank', True, True)",0.13747899159663865
+CPTAC_val,CPTAC,global,"(2.0, 'rank', True, False)",0.13334933973589436
+CPTAC_val,CPTAC,global,"(16.0, 'log', False, True)",0.07601440576230492
+CPTAC_val,CPTAC,global,"(16.0, 'log', False, False)",0.09186294991723266
+CPTAC_val,CPTAC,global,"(16.0, 'log', True, True)",0.0712124849939976
+CPTAC_val,CPTAC,global,"(16.0, 'log', True, False)",0.06948379351740697
+CPTAC_val,CPTAC,global,"(16.0, 'rank', False, True)",0.05411764705882353
+CPTAC_val,CPTAC,global,"(16.0, 'rank', False, False)",0.05671068427370948
+CPTAC_val,CPTAC,global,"(16.0, 'rank', True, True)",0.11644657863145258
+CPTAC_val,CPTAC,global,"(16.0, 'rank', True, False)",0.12864345738295319
+CPTAC_val,CPTAC,global,"(64.0, 'log', False, True)",0.1051140456182473
+CPTAC_val,CPTAC,global,"(64.0, 'log', False, False)",0.10280912364945978
+CPTAC_val,CPTAC,global,"(64.0, 'log', True, True)",0.09358943577430973
+CPTAC_val,CPTAC,global,"(64.0, 'log', True, False)",0.08302720355823066
+CPTAC_val,CPTAC,global,"(64.0, 'rank', False, True)",0.05392557022809124
+CPTAC_val,CPTAC,global,"(64.0, 'rank', False, False)",0.07159663865546219
+CPTAC_val,CPTAC,global,"(64.0, 'rank', True, True)",0.12941176470588237
+CPTAC_val,CPTAC,global,"(64.0, 'rank', True, False)",0.11865546218487395
+CPTAC_val,CPTAC,ridge,2.0,0.07361344537815126
+CPTAC_val,CPTAC,ridge,16.0,0.0860984393757503
+CPTAC_val,CPTAC,ridge,64.0,0.10943577430972388
+CPTAC_val,RC18,global,"(2.0, 'log', False, True)",0.083710407239819
+CPTAC_val,RC18,global,"(2.0, 'log', False, False)",0.08361990950226245
+CPTAC_val,RC18,global,"(2.0, 'log', True, True)",0.07852433828951903
+CPTAC_val,RC18,global,"(2.0, 'log', True, False)",0.07671138003936721
+CPTAC_val,RC18,global,"(2.0, 'rank', False, True)",0.13983656792645557
+CPTAC_val,RC18,global,"(2.0, 'rank', False, False)",0.14031324480762683
+CPTAC_val,RC18,global,"(2.0, 'rank', True, True)",0.15927817500851207
+CPTAC_val,RC18,global,"(2.0, 'rank', True, False)",0.1573544433094995
+CPTAC_val,RC18,global,"(16.0, 'log', False, True)",0.15320119680593644
+CPTAC_val,RC18,global,"(16.0, 'log', False, False)",0.1533537623425264
+CPTAC_val,RC18,global,"(16.0, 'log', True, True)",0.1561208995375849
+CPTAC_val,RC18,global,"(16.0, 'log', True, False)",0.15542930529706903
+CPTAC_val,RC18,global,"(16.0, 'rank', False, True)",0.15631596867551922
+CPTAC_val,RC18,global,"(16.0, 'rank', False, False)",0.15655430711610488
+CPTAC_val,RC18,global,"(16.0, 'rank', True, True)",0.15987402110997617
+CPTAC_val,RC18,global,"(16.0, 'rank', True, False)",0.1548872180451128
+CPTAC_val,RC18,global,"(64.0, 'log', False, True)",0.19242506139543278
+CPTAC_val,RC18,global,"(64.0, 'log', False, False)",0.18997356985858926
+CPTAC_val,RC18,global,"(64.0, 'log', True, True)",0.18663602315287708
+CPTAC_val,RC18,global,"(64.0, 'log', True, False)",0.1874021109976166
+CPTAC_val,RC18,global,"(64.0, 'rank', False, True)",0.16998638066053795
+CPTAC_val,RC18,global,"(64.0, 'rank', False, False)",0.1710929519918284
+CPTAC_val,RC18,global,"(64.0, 'rank', True, True)",0.16453864487572353
+CPTAC_val,RC18,global,"(64.0, 'rank', True, False)",0.17374860956618465
+CPTAC_val,RC18,ridge,2.0,0.09526727953694246
+CPTAC_val,RC18,ridge,16.0,0.15194660734149054
+CPTAC_val,RC18,ridge,64.0,0.16808883693746346
+CPTAC_val,RC20,global,"(2.0, 'log', False, True)",0.18167723749119097
+CPTAC_val,RC20,global,"(2.0, 'log', False, False)",0.18343891402714932
+CPTAC_val,RC20,global,"(2.0, 'log', True, True)",0.20895927601809955
+CPTAC_val,RC20,global,"(2.0, 'log', True, False)",0.19728506787330316
+CPTAC_val,RC20,global,"(2.0, 'rank', False, True)",0.18597285067873304
+CPTAC_val,RC20,global,"(2.0, 'rank', False, False)",0.1945031712473573
+CPTAC_val,RC20,global,"(2.0, 'rank', True, True)",0.1967420814479638
+CPTAC_val,RC20,global,"(2.0, 'rank', True, False)",0.20441776710684273
+CPTAC_val,RC20,global,"(16.0, 'log', False, True)",0.2121951219512195
+CPTAC_val,RC20,global,"(16.0, 'log', False, False)",0.22669683257918552
+CPTAC_val,RC20,global,"(16.0, 'log', True, True)",0.2060633484162896
+CPTAC_val,RC20,global,"(16.0, 'log', True, False)",0.20470588235294118
+CPTAC_val,RC20,global,"(16.0, 'rank', False, True)",0.2127601809954751
+CPTAC_val,RC20,global,"(16.0, 'rank', False, False)",0.21873303167420816
+CPTAC_val,RC20,global,"(16.0, 'rank', True, True)",0.2160180995475113
+CPTAC_val,RC20,global,"(16.0, 'rank', True, False)",0.21819366044290056
+CPTAC_val,RC20,global,"(64.0, 'log', False, True)",0.21836303231652068
+CPTAC_val,RC20,global,"(64.0, 'log', False, False)",0.22959276018099548
+CPTAC_val,RC20,global,"(64.0, 'log', True, True)",0.21111446692842042
+CPTAC_val,RC20,global,"(64.0, 'log', True, False)",0.20718816067653276
+CPTAC_val,RC20,global,"(64.0, 'rank', False, True)",0.20914027149321268
+CPTAC_val,RC20,global,"(64.0, 'rank', False, False)",0.20226244343891403
+CPTAC_val,RC20,global,"(64.0, 'rank', True, True)",0.1906787330316742
+CPTAC_val,RC20,global,"(64.0, 'rank', True, False)",0.18796380090497739
+CPTAC_val,RC20,ridge,2.0,0.1884162895927602
+CPTAC_val,RC20,ridge,16.0,0.226215644820296
+CPTAC_val,RC20,ridge,64.0,0.23784355179704017
+CPTAC_val,CPTAC,real,0.1,0.10540216086434574
+CPTAC_val,CPTAC,real,0.35,0.10348139255702281
+CPTAC_val,CPTAC,real,1.0,0.10040816326530612
+CPTAC_val,CPTAC,randomized,0.1,0.09301320528211285
+CPTAC_val,CPTAC,randomized,0.35,0.09176470588235294
+CPTAC_val,CPTAC,randomized,1.0,0.08638655462184874
+CPTAC_val,CPTAC,generic,0.1,0.10424969987995199
+CPTAC_val,CPTAC,generic,0.35,0.10348139255702281
+CPTAC_val,CPTAC,generic,1.0,0.10280912364945978
+CPTAC_val,RC18,real,0.1,0.17008924961530292
+CPTAC_val,RC18,real,0.35,0.15609465440926115
+CPTAC_val,RC18,real,1.0,0.15593358841470994
+CPTAC_val,RC18,randomized,0.1,0.19217820981707007
+CPTAC_val,RC18,randomized,0.35,0.18804902962206332
+CPTAC_val,RC18,randomized,1.0,0.18784473953013278
+CPTAC_val,RC18,generic,0.1,0.1854876808311013
+CPTAC_val,RC18,generic,0.35,0.1749063670411985
+CPTAC_val,RC18,generic,1.0,0.18889538281706605
+CPTAC_val,RC20,real,0.1,0.23645320197044334
+CPTAC_val,RC20,real,0.35,0.2261589629303472
+CPTAC_val,RC20,real,1.0,0.2261589629303472
+CPTAC_val,RC20,randomized,0.1,0.23294117647058823
+CPTAC_val,RC20,randomized,0.35,0.23927601809954752
+CPTAC_val,RC20,randomized,1.0,0.24955582232893156
+CPTAC_val,RC20,generic,0.1,0.24955582232893156
+CPTAC_val,RC20,generic,0.35,0.245158371040724
+CPTAC_val,RC20,generic,1.0,0.2261589629303472
+RC18,CPTAC,global,"(2.0, 'log', False, True)",0.19923169267707083
+RC18,CPTAC,global,"(2.0, 'log', False, False)",0.19490996398559424
+RC18,CPTAC,global,"(2.0, 'log', True, True)",0.21018007202881153
+RC18,CPTAC,global,"(2.0, 'log', True, False)",0.20979591836734693
+RC18,CPTAC,global,"(2.0, 'rank', False, True)",0.18213685474189675
+RC18,CPTAC,global,"(2.0, 'rank', False, False)",0.18713085234093638
+RC18,CPTAC,global,"(2.0, 'rank', True, True)",0.19010804321728692
+RC18,CPTAC,global,"(2.0, 'rank', True, False)",0.19001200480192076
+RC18,CPTAC,global,"(16.0, 'log', False, True)",0.1799279711884754
+RC18,CPTAC,global,"(16.0, 'log', False, False)",0.1896278511404562
+RC18,CPTAC,global,"(16.0, 'log', True, True)",0.20316926770708282
+RC18,CPTAC,global,"(16.0, 'log', True, False)",0.17426170468187274
+RC18,CPTAC,global,"(16.0, 'rank', False, True)",0.21104441776710683
+RC18,CPTAC,global,"(16.0, 'rank', False, False)",0.22531153215455077
+RC18,CPTAC,global,"(16.0, 'rank', True, True)",0.21114045618247299
+RC18,CPTAC,global,"(16.0, 'rank', True, False)",0.20758703481392557
+RC18,CPTAC,global,"(64.0, 'log', False, True)",0.17819927971188476
+RC18,CPTAC,global,"(64.0, 'log', False, False)",0.17243697478991596
+RC18,CPTAC,global,"(64.0, 'log', True, True)",0.18434573829531814
+RC18,CPTAC,global,"(64.0, 'log', True, False)",0.18165666266506603
+RC18,CPTAC,global,"(64.0, 'rank', False, True)",0.20076830732292916
+RC18,CPTAC,global,"(64.0, 'rank', False, False)",0.21248499399759904
+RC18,CPTAC,global,"(64.0, 'rank', True, True)",0.20259303721488595
+RC18,CPTAC,global,"(64.0, 'rank', True, False)",0.20585834333733494
+RC18,CPTAC,ridge,2.0,0.19913565426170468
+RC18,CPTAC,ridge,16.0,0.19567827130852342
+RC18,CPTAC,ridge,64.0,0.17243697478991596
+RC18,CPTAC_val,global,"(2.0, 'log', False, True)",0.18784605963636142
+RC18,CPTAC_val,global,"(2.0, 'log', False, False)",0.1845649057562503
+RC18,CPTAC_val,global,"(2.0, 'log', True, True)",0.18872825466438126
+RC18,CPTAC_val,global,"(2.0, 'log', True, False)",0.19400485455924257
+RC18,CPTAC_val,global,"(2.0, 'rank', False, True)",0.2104417678365319
+RC18,CPTAC_val,global,"(2.0, 'rank', False, False)",0.20991831585451462
+RC18,CPTAC_val,global,"(2.0, 'rank', True, True)",0.1815167983561262
+RC18,CPTAC_val,global,"(2.0, 'rank', True, False)",0.18079598081896076
+RC18,CPTAC_val,global,"(16.0, 'log', False, True)",0.1905738406390058
+RC18,CPTAC_val,global,"(16.0, 'log', False, False)",0.19634984118921955
+RC18,CPTAC_val,global,"(16.0, 'log', True, True)",0.23444551676705427
+RC18,CPTAC_val,global,"(16.0, 'log', True, False)",0.23444551676705427
+RC18,CPTAC_val,global,"(16.0, 'rank', False, True)",0.2096143003933813
+RC18,CPTAC_val,global,"(16.0, 'rank', False, False)",0.2087256697378737
+RC18,CPTAC_val,global,"(16.0, 'rank', True, True)",0.20239926188382215
+RC18,CPTAC_val,global,"(16.0, 'rank', True, False)",0.2115516062884484
+RC18,CPTAC_val,global,"(64.0, 'log', False, True)",0.23476135959271102
+RC18,CPTAC_val,global,"(64.0, 'log', False, False)",0.23435924633905356
+RC18,CPTAC_val,global,"(64.0, 'log', True, True)",0.2683664579632855
+RC18,CPTAC_val,global,"(64.0, 'log', True, False)",0.27089563752126855
+RC18,CPTAC_val,global,"(64.0, 'rank', False, True)",0.23196281499586302
+RC18,CPTAC_val,global,"(64.0, 'rank', False, False)",0.2377087003482744
+RC18,CPTAC_val,global,"(64.0, 'rank', True, True)",0.23353498082609872
+RC18,CPTAC_val,global,"(64.0, 'rank', True, False)",0.23250965528464065
+RC18,CPTAC_val,ridge,2.0,0.1911744617266991
+RC18,CPTAC_val,ridge,16.0,0.2041388267356621
+RC18,CPTAC_val,ridge,64.0,0.2436215120176132
+RC18,RC20,global,"(2.0, 'log', False, True)",0.16832579185520363
+RC18,RC20,global,"(2.0, 'log', False, False)",0.16832579185520363
+RC18,RC20,global,"(2.0, 'log', True, True)",0.17085972850678732
+RC18,RC20,global,"(2.0, 'log', True, False)",0.17085972850678732
+RC18,RC20,global,"(2.0, 'rank', False, True)",0.07402714932126697
+RC18,RC20,global,"(2.0, 'rank', False, False)",0.07402714932126697
+RC18,RC20,global,"(2.0, 'rank', True, True)",0.0865158371040724
+RC18,RC20,global,"(2.0, 'rank', True, False)",0.0865158371040724
+RC18,RC20,global,"(16.0, 'log', False, True)",0.17438914027149321
+RC18,RC20,global,"(16.0, 'log', False, False)",0.17104072398190046
+RC18,RC20,global,"(16.0, 'log', True, True)",0.17475113122171945
+RC18,RC20,global,"(16.0, 'log', True, False)",0.17118847539015605
+RC18,RC20,global,"(16.0, 'rank', False, True)",0.08579185520361991
+RC18,RC20,global,"(16.0, 'rank', False, False)",0.08669950738916256
+RC18,RC20,global,"(16.0, 'rank', True, True)",0.07522796352583587
+RC18,RC20,global,"(16.0, 'rank', True, False)",0.07653061224489796
+RC18,RC20,global,"(64.0, 'log', False, True)",0.1818099547511312
+RC18,RC20,global,"(64.0, 'log', False, False)",0.18968325791855203
+RC18,RC20,global,"(64.0, 'log', True, True)",0.17610859728506786
+RC18,RC20,global,"(64.0, 'log', True, False)",0.1721266968325792
+RC18,RC20,global,"(64.0, 'rank', False, True)",0.08428470754052149
+RC18,RC20,global,"(64.0, 'rank', False, False)",0.08916256157635467
+RC18,RC20,global,"(64.0, 'rank', True, True)",0.0695943347312673
+RC18,RC20,global,"(64.0, 'rank', True, False)",0.06986425339366516
+RC18,RC20,ridge,2.0,0.1801570522500755
+RC18,RC20,ridge,16.0,0.17221719457013573
+RC18,RC20,ridge,64.0,0.18452488687782806
+RC18,CPTAC,real,0.1,0.1899159663865546
+RC18,CPTAC,real,0.35,0.18482593037214887
+RC18,CPTAC,real,1.0,0.1836734693877551
+RC18,CPTAC,randomized,0.1,0.1896278511404562
+RC18,CPTAC,randomized,0.35,0.19010804321728692
+RC18,CPTAC,randomized,1.0,0.18924369747899158
+RC18,CPTAC,generic,0.1,0.1768547418967587
+RC18,CPTAC,generic,0.35,0.1571668667466987
+RC18,CPTAC,generic,1.0,0.15851140456182472
+RC18,CPTAC_val,real,0.1,0.26210738591473015
+RC18,CPTAC_val,real,0.35,0.24211767552367733
+RC18,CPTAC_val,real,1.0,0.1923444976076555
+RC18,CPTAC_val,randomized,0.1,0.2625948464676428
+RC18,CPTAC_val,randomized,0.35,0.2588991236719164
+RC18,CPTAC_val,randomized,1.0,0.239626769306865
+RC18,CPTAC_val,generic,0.1,0.23160269459010352
+RC18,CPTAC_val,generic,0.35,0.18486935444770902
+RC18,CPTAC_val,generic,1.0,0.15468480324888778
+RC18,RC20,real,0.1,0.1961643008154636
+RC18,RC20,real,0.35,0.16389140271493213
+RC18,RC20,real,1.0,0.16244343891402716
+RC18,RC20,randomized,0.1,0.1979031760715387
+RC18,RC20,randomized,0.35,0.167754650859834
+RC18,RC20,randomized,1.0,0.15649459783913566
+RC18,RC20,generic,0.1,0.19198606271777002
+RC18,RC20,generic,0.35,0.18885017421602787
+RC18,RC20,generic,1.0,0.18307692307692308
+RC20,CPTAC,global,"(2.0, 'log', False, True)",0.2199279711884754
+RC20,CPTAC,global,"(2.0, 'log', False, False)",0.21661464585834334
+RC20,CPTAC,global,"(2.0, 'log', True, True)",0.22424969987995197
+RC20,CPTAC,global,"(2.0, 'log', True, False)",0.2285234093637455
+RC20,CPTAC,global,"(2.0, 'rank', False, True)",0.12302521008403361
+RC20,CPTAC,global,"(2.0, 'rank', False, False)",0.12312124849939976
+RC20,CPTAC,global,"(2.0, 'rank', True, True)",0.10741896758703481
+RC20,CPTAC,global,"(2.0, 'rank', True, False)",0.1065546218487395
+RC20,CPTAC,global,"(16.0, 'log', False, True)",0.22424969987995197
+RC20,CPTAC,global,"(16.0, 'log', False, False)",0.22468187274909965
+RC20,CPTAC,global,"(16.0, 'log', True, True)",0.23476590636254502
+RC20,CPTAC,global,"(16.0, 'log', True, False)",0.228187274909964
+RC20,CPTAC,global,"(16.0, 'rank', False, True)",0.15073229291716686
+RC20,CPTAC,global,"(16.0, 'rank', False, False)",0.14708283313325332
+RC20,CPTAC,global,"(16.0, 'rank', True, True)",0.13920768307322928
+RC20,CPTAC,global,"(16.0, 'rank', True, False)",0.1417046818727491
+RC20,CPTAC,global,"(64.0, 'log', False, True)",0.20081632653061224
+RC20,CPTAC,global,"(64.0, 'log', False, False)",0.19452581032412963
+RC20,CPTAC,global,"(64.0, 'log', True, True)",0.19327731092436976
+RC20,CPTAC,global,"(64.0, 'log', True, False)",0.2089795918367347
+RC20,CPTAC,global,"(64.0, 'rank', False, True)",0.18693877551020407
+RC20,CPTAC,global,"(64.0, 'rank', False, False)",0.1742136854741897
+RC20,CPTAC,global,"(64.0, 'rank', True, True)",0.16945978391356542
+RC20,CPTAC,global,"(64.0, 'rank', True, False)",0.14938775510204083
+RC20,CPTAC,ridge,2.0,0.2217046818727491
+RC20,CPTAC,ridge,16.0,0.21877551020408162
+RC20,CPTAC,ridge,64.0,0.19433373349339736
+RC20,CPTAC_val,global,"(2.0, 'log', False, True)",0.2011380598916869
+RC20,CPTAC_val,global,"(2.0, 'log', False, False)",0.2030332938459868
+RC20,CPTAC_val,global,"(2.0, 'log', True, True)",0.19565699100490003
+RC20,CPTAC_val,global,"(2.0, 'log', True, False)",0.19594139343323577
+RC20,CPTAC_val,global,"(2.0, 'rank', False, True)",0.11152024148810047
+RC20,CPTAC_val,global,"(2.0, 'rank', False, False)",0.10378003355458054
+RC20,CPTAC_val,global,"(2.0, 'rank', True, True)",0.15781107443769077
+RC20,CPTAC_val,global,"(2.0, 'rank', True, False)",0.16149705262751554
+RC20,CPTAC_val,global,"(16.0, 'log', False, True)",0.2413998867373646
+RC20,CPTAC_val,global,"(16.0, 'log', False, False)",0.22705844259173186
+RC20,CPTAC_val,global,"(16.0, 'log', True, True)",0.23668323620592363
+RC20,CPTAC_val,global,"(16.0, 'log', True, False)",0.2511449624801285
+RC20,CPTAC_val,global,"(16.0, 'rank', False, True)",0.17834898437537244
+RC20,CPTAC_val,global,"(16.0, 'rank', False, False)",0.18436613556951276
+RC20,CPTAC_val,global,"(16.0, 'rank', True, True)",0.1993101448788412
+RC20,CPTAC_val,global,"(16.0, 'rank', True, False)",0.20634019094098877
+RC20,CPTAC_val,global,"(64.0, 'log', False, True)",0.23151132793392779
+RC20,CPTAC_val,global,"(64.0, 'log', False, False)",0.2605540562384774
+RC20,CPTAC_val,global,"(64.0, 'log', True, True)",0.24449302192493108
+RC20,CPTAC_val,global,"(64.0, 'log', True, False)",0.27836117881896194
+RC20,CPTAC_val,global,"(64.0, 'rank', False, True)",0.2221348342332672
+RC20,CPTAC_val,global,"(64.0, 'rank', False, False)",0.22145900724609435
+RC20,CPTAC_val,global,"(64.0, 'rank', True, True)",0.23448780697376137
+RC20,CPTAC_val,global,"(64.0, 'rank', True, False)",0.2469133595545674
+RC20,CPTAC_val,ridge,2.0,0.20030241090141257
+RC20,CPTAC_val,ridge,16.0,0.23495331901651045
+RC20,CPTAC_val,ridge,64.0,0.25927521525664143
+RC20,RC18,global,"(2.0, 'log', False, True)",0.14500371940298218
+RC20,RC18,global,"(2.0, 'log', False, False)",0.14487208406704272
+RC20,RC18,global,"(2.0, 'log', True, True)",0.1967718210133613
+RC20,RC18,global,"(2.0, 'log', True, False)",0.19698651392476604
+RC20,RC18,global,"(2.0, 'rank', False, True)",0.13643627735297026
+RC20,RC18,global,"(2.0, 'rank', False, False)",0.13636817895294195
+RC20,RC18,global,"(2.0, 'rank', True, True)",0.1414488895000749
+RC20,RC18,global,"(2.0, 'rank', True, False)",0.14184840147427952
+RC20,RC18,global,"(16.0, 'log', False, True)",0.1439819543752128
+RC20,RC18,global,"(16.0, 'log', False, False)",0.14668263416810493
+RC20,RC18,global,"(16.0, 'log', True, True)",0.19938108911866215
+RC20,RC18,global,"(16.0, 'log', True, False)",0.19748862212617388
+RC20,RC18,global,"(16.0, 'rank', False, True)",0.14160168015505092
+RC20,RC18,global,"(16.0, 'rank', False, False)",0.14254944493708538
+RC20,RC18,global,"(16.0, 'rank', True, True)",0.15138269519599976
+RC20,RC18,global,"(16.0, 'rank', True, False)",0.15379200457552142
+RC20,RC18,global,"(64.0, 'log', False, True)",0.1618147769833163
+RC20,RC18,global,"(64.0, 'log', False, False)",0.1600859676029266
+RC20,RC18,global,"(64.0, 'log', True, True)",0.19806891314874758
+RC20,RC18,global,"(64.0, 'log', True, False)",0.2004814424684324
+RC20,RC18,global,"(64.0, 'rank', False, True)",0.1399137774035281
+RC20,RC18,global,"(64.0, 'rank', False, False)",0.1451325400914527
+RC20,RC18,global,"(64.0, 'rank', True, True)",0.1598930827651522
+RC20,RC18,global,"(64.0, 'rank', True, False)",0.16027444243305533
+RC20,RC18,ridge,2.0,0.1496743727642934
+RC20,RC18,ridge,16.0,0.14658915255165006
+RC20,RC18,ridge,64.0,0.15648709097953578
+RC20,CPTAC,real,0.1,0.20297719087635052
+RC20,CPTAC,real,0.35,0.18612244897959185
+RC20,CPTAC,real,1.0,0.17426170468187274
+RC20,CPTAC,randomized,0.1,0.19087635054021607
+RC20,CPTAC,randomized,0.35,0.19774309723889555
+RC20,CPTAC,randomized,1.0,0.1890996398559424
+RC20,CPTAC,generic,0.1,0.19668667466986794
+RC20,CPTAC,generic,0.35,0.17733493397358943
+RC20,CPTAC,generic,1.0,0.17786314525810326
+RC20,CPTAC_val,real,0.1,0.26108874078427435
+RC20,CPTAC_val,real,0.35,0.24401638386042468
+RC20,CPTAC_val,real,1.0,0.22002352490824797
+RC20,CPTAC_val,randomized,0.1,0.281412619055031
+RC20,CPTAC_val,randomized,0.35,0.281412619055031
+RC20,CPTAC_val,randomized,1.0,0.27381549123501936
+RC20,CPTAC_val,generic,0.1,0.27955981603205654
+RC20,CPTAC_val,generic,0.35,0.25347539225402405
+RC20,CPTAC_val,generic,1.0,0.23742831751505897
+RC20,RC18,real,0.1,0.19313668089691344
+RC20,RC18,real,0.35,0.17854311203166873
+RC20,RC18,real,1.0,0.1737229427224547
+RC20,RC18,randomized,0.1,0.1820278163299275
+RC20,RC18,randomized,0.35,0.16902694639142712
+RC20,RC18,randomized,1.0,0.17193076991820613
+RC20,RC18,generic,0.1,0.20354197158030812
+RC20,RC18,generic,0.35,0.19325884554512668
+RC20,RC18,generic,1.0,0.17559096739862834

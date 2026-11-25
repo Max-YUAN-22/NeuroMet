@@ -1,0 +1,7 @@
+{
+  "device": "mps",
+  "cases": 161,
+  "max_abs_delta": 8.344650268554688e-06,
+  "rtol": 0.001,
+  "atol": 1e-05
+}

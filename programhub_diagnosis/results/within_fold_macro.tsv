@@ -1,0 +1,9 @@
+task	method	within_fold	pooled	targets	studies
+lipid	OmniPLE	0.180773	0.09721701	256	1
+lipid	ProgramHub Direct	0.1878463	0.1001751	256	1
+lipid	ProgramHub Multi-task	0.2263622	0.1306149	256	1
+lipid	Ridge	0.3091953	0.2534076	256	1
+metabolite	OmniPLE	0.03380835	-0.03510655	853	4
+metabolite	ProgramHub Direct	0.0506074	-0.03371347	853	4
+metabolite	ProgramHub Multi-task	0.06055271	-0.02900284	853	4
+metabolite	Ridge	0.1051511	0.02942111	853	4

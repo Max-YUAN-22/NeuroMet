@@ -1,0 +1,16 @@
+{
+  "bytes": 479178578,
+  "shards": 6,
+  "profiles_extracted": 2496,
+  "response_genes": 511,
+  "cells_per_well_set": 32,
+  "fitting_line_plate_contexts": 13,
+  "treated_well_sets": 52,
+  "control_well_pairs": 13,
+  "median_vehicle_vs_vehicle_energy": 0.14883559734063212,
+  "median_treated_vs_vehicle_energy": 0.12867814494076057,
+  "median_within_line_treated_minus_vehicle_energy": -0.01703760348080685,
+  "contexts_positive_median_excess_energy": 5,
+  "protocol": "Training lines only, separate DMSO wells, matched plate, log1p counts per 10,000; descriptive",
+  "scope": "Single-plate feasibility with shared wells across lines; no predictive model or independent validation"
+}

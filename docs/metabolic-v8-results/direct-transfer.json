@@ -1,0 +1,43 @@
+{
+  "development_domain": "PDC000180__transfer",
+  "support_donors": 131,
+  "query_donors": 37,
+  "target_count": 96,
+  "nested_prior_penalties": [
+    0.005,
+    0.05,
+    0.5,
+    5.0,
+    50.0
+  ],
+  "predictors": {
+    "raw_cis": {
+      "rho": 0.4052427766477946,
+      "targets": 96,
+      "observations": 3551
+    },
+    "gene_token": {
+      "rho": 0.45499821915523864,
+      "targets": 96,
+      "observations": 3551
+    },
+    "latent": {
+      "rho": 0.4294932553823973,
+      "targets": 96,
+      "observations": 3551
+    },
+    "gene_plus_latent": {
+      "rho": 0.5768736918338856,
+      "targets": 96,
+      "observations": 3551
+    },
+    "whole_RNA_Ridge": {
+      "rho": 0.6015800833702087,
+      "targets": 96,
+      "observations": 3551,
+      "view": "log",
+      "penalty": 0.5
+    }
+  },
+  "representation_sha256": "afef7691879aecea349358653d1caba7227e4598d7d820f453f6127651519e9c"
+}

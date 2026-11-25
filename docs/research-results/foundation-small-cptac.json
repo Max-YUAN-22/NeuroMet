@@ -1,0 +1,80 @@
+{
+  "source_qc": {
+    "counts": {
+      "PDC000113": 93,
+      "PDC000116": 96,
+      "PDC000118": 82,
+      "PDC000120": 121,
+      "PDC000125": 94,
+      "PDC000127": 110,
+      "PDC000153": 110,
+      "PDC000173": 105,
+      "PDC000180": 168,
+      "PDC000204": 99,
+      "PDC000221": 107,
+      "PDC000234": 108,
+      "PDC000248": 150,
+      "PDC000270": 137,
+      "PDC000434": 87,
+      "PDC000446": 95,
+      "PDC000464": 41
+    },
+    "tcga": null,
+    "cptac_duplicates_removed": 0,
+    "cptac_tcga_id_candidates_removed_from_xena": 198,
+    "rna_coverage_exclusions": 0,
+    "heldout_cptac_studies": [
+      "PDC000439"
+    ],
+    "cptac_rna_members": {
+      "PDC000113": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+      "PDC000116": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+      "PDC000118": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+      "PDC000120": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+      "PDC000125": "155c6e370a58fda90fac9e3ee88b2d94f6074a2d2ce39eec4038ac97f3a0f077",
+      "PDC000127": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+      "PDC000153": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+      "PDC000173": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+      "PDC000180": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+      "PDC000204": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+      "PDC000221": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+      "PDC000234": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+      "PDC000248": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+      "PDC000270": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+      "PDC000434": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+      "PDC000446": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+      "PDC000464": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445"
+    }
+  },
+  "n_train": 512,
+  "n_validation": 181,
+  "checkpoint_sha256": "cb82b8d11cf4086a5b586da6c3ea22c410ed2bf91492cf6e5c28df9b3488701a",
+  "split_sha256": "7746da21d99169aec4ea2332a1cdf743e5211b0adbc7214afcad923e2abed51e",
+  "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+  "parameters": 432745,
+  "config": {
+    "model": {
+      "width": 96,
+      "gene_width": 24,
+      "layers": 3,
+      "heads": 4,
+      "dropout": 0.1
+    },
+    "seed": 4138,
+    "epochs": 1,
+    "batch_size": 48,
+    "validation_fraction": 0.1,
+    "threads": 4,
+    "mask_fraction": 0.2,
+    "lr": 0.0003,
+    "withhold_cptac_studies": [
+      "PDC000439"
+    ],
+    "allow_cptac_only": true,
+    "training_limit": 512
+  },
+  "device": "cpu",
+  "git_revision": null,
+  "torch": "2.10.0",
+  "best_validation": 0.3373840479231671
+}

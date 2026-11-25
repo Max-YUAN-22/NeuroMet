@@ -1,0 +1,70 @@
+{
+  "observed": "2026-11-23T15:28:31+08:00",
+  "jobs": [
+    {
+      "JobID": "29402",
+      "JobName": "mc-residual-cv",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:07:43",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:08:21",
+      "End": "2026-11-23T15:16:04"
+    },
+    {
+      "JobID": "29404",
+      "JobName": "mc-round2-grid",
+      "Partition": "a100_batch",
+      "State": "FAILED",
+      "Elapsed": "00:16:26",
+      "ExitCode": "2:0",
+      "Start": "2026-11-23T15:11:38",
+      "End": "2026-11-23T15:28:04"
+    },
+    {
+      "JobID": "29405",
+      "JobName": "mc-round2-grid",
+      "Partition": "a100_batch",
+      "State": "RUNNING",
+      "Elapsed": "00:00:27",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:28:04",
+      "End": "Unknown"
+    },
+    {
+      "JobID": "29406",
+      "JobName": "mc-round2-grid",
+      "Partition": "v100_batch",
+      "State": "RUNNING",
+      "Elapsed": "00:16:52",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:11:39",
+      "End": "Unknown"
+    },
+    {
+      "JobID": "29407",
+      "JobName": "mc-round2-grid",
+      "Partition": "gpu_batch",
+      "State": "RUNNING",
+      "Elapsed": "00:13:45",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:14:46",
+      "End": "Unknown"
+    },
+    {
+      "JobID": "29408",
+      "JobName": "wrap",
+      "Partition": "v100_batch",
+      "State": "RUNNING",
+      "Elapsed": "00:07:18",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:21:13",
+      "End": "Unknown"
+    }
+  ],
+  "private_storage": "SICC ~/metacompass-v8/performance-first/round2/runs",
+  "capacity_snapshot": "c956629ce0405f59b1a1",
+  "supplemental_snapshot": "5df5324ad28731672917",
+  "formal_snapshot": "ec8cf31ee05389ffea00",
+  "pilot_snapshot": "0e97a83b9a0d1f212608"
+}

@@ -1,0 +1,375 @@
+{
+  "parent_profiles": 11125,
+  "parent_donors": 10783,
+  "profiles": 11130,
+  "donors": 10786,
+  "added_profiles": 5,
+  "added_donors": 3,
+  "fit_profiles": 6910,
+  "added_fit_profiles": 3,
+  "fit_donors": 6673,
+  "added_fit_donors": 2,
+  "all_panels": 48,
+  "inherited_panels_verified_equal": 45,
+  "additional_observations_by_endpoint": {
+    "metabolite_abundance": 75978,
+    "lipid_abundance": 2183
+  },
+  "additional_fitting_observations_by_endpoint": {
+    "metabolite_abundance": 48843,
+    "lipid_abundance": 1455
+  },
+  "new_panels": {
+    "Cherkaoui_Medium1_FIA": {
+      "endpoint": "metabolite_abundance",
+      "tier": "B",
+      "rows": 42,
+      "targets": 1809,
+      "total_values": 75978,
+      "by_split": {
+        "fitting": {
+          "profiles": 27,
+          "donors": 27,
+          "labels": 48843
+        },
+        "inner_validation": {
+          "profiles": 7,
+          "donors": 7,
+          "labels": 12663
+        },
+        "outer_development": {
+          "profiles": 8,
+          "donors": 8,
+          "labels": 14472
+        }
+      }
+    },
+    "PDC000562_negative_native_lipid": {
+      "endpoint": "lipid_abundance",
+      "tier": "A",
+      "rows": 3,
+      "targets": 302,
+      "total_values": 904,
+      "by_split": {
+        "fitting": {
+          "profiles": 2,
+          "donors": 2,
+          "labels": 603
+        },
+        "inner_validation": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        },
+        "outer_development": {
+          "profiles": 1,
+          "donors": 1,
+          "labels": 301
+        }
+      }
+    },
+    "PDC000562_positive_native_lipid": {
+      "endpoint": "lipid_abundance",
+      "tier": "A",
+      "rows": 3,
+      "targets": 428,
+      "total_values": 1279,
+      "by_split": {
+        "fitting": {
+          "profiles": 2,
+          "donors": 2,
+          "labels": 852
+        },
+        "inner_validation": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        },
+        "outer_development": {
+          "profiles": 1,
+          "donors": 1,
+          "labels": 427
+        }
+      }
+    }
+  },
+  "split_counts": {
+    "fitting": 6910,
+    "inner_validation": 1757,
+    "outer_development": 2221,
+    "reserved_external": 242
+  },
+  "protected_overlap_in_fit": 0,
+  "fingerprint": "4021de091742c73fbb764b2c977c0406b0ac239ece0dc1a981840ebae2376e4d",
+  "metabolic_parent": {
+    "labelled_metabolic_donors": 441,
+    "fitting_metabolic_donors": 290,
+    "labelled_metabolic_profiles": 445,
+    "fitting_metabolic_profiles": 294,
+    "RNA_protein_metabolite_shared_donors": 121,
+    "RNA_protein_metabolite_shared_fitting_donors": 81,
+    "panels_by_endpoint": {
+      "metabolite_abundance": 7,
+      "lipid_abundance": 2
+    },
+    "verified_deduplicated_canonical_metabolites": 315,
+    "distinct_high_confidence_author_names_lower_bound": 275,
+    "explicitly_unidentified_MS_features": 3616,
+    "unclassified_features": 2666,
+    "finite_observations": 814034,
+    "fitting_observations": 510226,
+    "panels": {
+      "DLBCL__abundance": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 62,
+        "paired_donors": 62,
+        "fitting_profiles": 38,
+        "observed_features": 627,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 627,
+        "finite_observations": 27169,
+        "fitting_observations": 16744
+      },
+      "FUSCC__abundance": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 258,
+        "paired_donors": 258,
+        "fitting_profiles": 171,
+        "observed_features": 594,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 594,
+        "finite_observations": 153252,
+        "fitting_observations": 101574
+      },
+      "PDC000739_RP_Negative": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 737,
+        "explicitly_unidentified_features": 548,
+        "unclassified_features": 118,
+        "finite_observations": 76648,
+        "fitting_observations": 47168
+      },
+      "PDC000739_RP_Positive": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 1381,
+        "explicitly_unidentified_features": 1088,
+        "unclassified_features": 203,
+        "finite_observations": 143624,
+        "fitting_observations": 88384
+      },
+      "PDC000740_HILIC_Negative": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 655,
+        "explicitly_unidentified_features": 392,
+        "unclassified_features": 91,
+        "finite_observations": 68120,
+        "fitting_observations": 41920
+      },
+      "PDC000740_HILIC_Positive": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 1818,
+        "explicitly_unidentified_features": 1588,
+        "unclassified_features": 97,
+        "finite_observations": 189072,
+        "fitting_observations": 116352
+      },
+      "PDC000741_Negative": {
+        "endpoint": "lipid_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 540,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 238,
+        "finite_observations": 55771,
+        "fitting_observations": 34284
+      },
+      "PDC000741_Positive": {
+        "endpoint": "lipid_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 920,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 439,
+        "finite_observations": 94939,
+        "fitting_observations": 58361
+      },
+      "PDC000544_measured_peak_area": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 21,
+        "paired_donors": 17,
+        "fitting_profiles": 21,
+        "observed_features": 259,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 259,
+        "finite_observations": 5439,
+        "fitting_observations": 5439
+      }
+    }
+  },
+  "metabolic_v12": {
+    "labelled_metabolic_donors": 486,
+    "fitting_metabolic_donors": 319,
+    "labelled_metabolic_profiles": 490,
+    "fitting_metabolic_profiles": 323,
+    "RNA_protein_metabolite_shared_donors": 160,
+    "RNA_protein_metabolite_shared_fitting_donors": 106,
+    "panels_by_endpoint": {
+      "metabolite_abundance": 8,
+      "lipid_abundance": 4
+    },
+    "verified_deduplicated_canonical_metabolites": 315,
+    "distinct_high_confidence_author_names_lower_bound": 275,
+    "explicitly_unidentified_MS_features": 3616,
+    "unclassified_features": 5205,
+    "finite_observations": 892195,
+    "fitting_observations": 560524,
+    "panels": {
+      "DLBCL__abundance": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 62,
+        "paired_donors": 62,
+        "fitting_profiles": 38,
+        "observed_features": 627,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 627,
+        "finite_observations": 27169,
+        "fitting_observations": 16744
+      },
+      "FUSCC__abundance": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 258,
+        "paired_donors": 258,
+        "fitting_profiles": 171,
+        "observed_features": 594,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 594,
+        "finite_observations": 153252,
+        "fitting_observations": 101574
+      },
+      "PDC000544_measured_peak_area": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 21,
+        "paired_donors": 17,
+        "fitting_profiles": 21,
+        "observed_features": 259,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 259,
+        "finite_observations": 5439,
+        "fitting_observations": 5439
+      },
+      "PDC000739_RP_Negative": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 737,
+        "explicitly_unidentified_features": 548,
+        "unclassified_features": 118,
+        "finite_observations": 76648,
+        "fitting_observations": 47168
+      },
+      "PDC000739_RP_Positive": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 1381,
+        "explicitly_unidentified_features": 1088,
+        "unclassified_features": 203,
+        "finite_observations": 143624,
+        "fitting_observations": 88384
+      },
+      "PDC000740_HILIC_Negative": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 655,
+        "explicitly_unidentified_features": 392,
+        "unclassified_features": 91,
+        "finite_observations": 68120,
+        "fitting_observations": 41920
+      },
+      "PDC000740_HILIC_Positive": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 1818,
+        "explicitly_unidentified_features": 1588,
+        "unclassified_features": 97,
+        "finite_observations": 189072,
+        "fitting_observations": 116352
+      },
+      "PDC000741_Negative": {
+        "endpoint": "lipid_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 540,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 238,
+        "finite_observations": 55771,
+        "fitting_observations": 34284
+      },
+      "PDC000741_Positive": {
+        "endpoint": "lipid_abundance",
+        "paired_profiles": 104,
+        "paired_donors": 104,
+        "fitting_profiles": 64,
+        "observed_features": 920,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 439,
+        "finite_observations": 94939,
+        "fitting_observations": 58361
+      },
+      "Cherkaoui_Medium1_FIA": {
+        "endpoint": "metabolite_abundance",
+        "paired_profiles": 42,
+        "paired_donors": 42,
+        "fitting_profiles": 27,
+        "observed_features": 1809,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 1809,
+        "finite_observations": 75978,
+        "fitting_observations": 48843
+      },
+      "PDC000562_negative_native_lipid": {
+        "endpoint": "lipid_abundance",
+        "paired_profiles": 3,
+        "paired_donors": 3,
+        "fitting_profiles": 2,
+        "observed_features": 302,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 302,
+        "finite_observations": 904,
+        "fitting_observations": 603
+      },
+      "PDC000562_positive_native_lipid": {
+        "endpoint": "lipid_abundance",
+        "paired_profiles": 3,
+        "paired_donors": 3,
+        "fitting_profiles": 2,
+        "observed_features": 428,
+        "explicitly_unidentified_features": 0,
+        "unclassified_features": 428,
+        "finite_observations": 1279,
+        "fitting_observations": 852
+      }
+    }
+  }
+}

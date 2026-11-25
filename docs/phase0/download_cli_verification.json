@@ -1,0 +1,18 @@
+[
+  {
+    "source_id": "mrna_request",
+    "source_url": "https://www.immuno-compass.com/download/dataset/data_request.md",
+    "http_status": 200,
+    "bytes": 1410,
+    "sha256": "069c5af566423e42f23dae85edffaedc85681ac0519b7348c6cbfcef1ea7ef44",
+    "state": "schema_verified"
+  },
+  {
+    "source_id": "cpgta_ucec_rna_member",
+    "source_url": "https://zenodo.org/records/17366523/files/Transcriptome.zip?download=1",
+    "http_status": 206,
+    "bytes": 13938450,
+    "sha256": "155c6e370a58fda90fac9e3ee88b2d94f6074a2d2ce39eec4038ac97f3a0f077",
+    "state": "schema_verified"
+  }
+]

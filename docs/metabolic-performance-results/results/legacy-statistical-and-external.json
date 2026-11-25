@@ -1,0 +1,4666 @@
+{
+  "baseline_summary": {
+    "role": "Track A formal comparator",
+    "split": "inner",
+    "eval_seed": 3019,
+    "probe_budget": 128,
+    "mlp_seeds": [
+      3019,
+      3027,
+      3041
+    ],
+    "scope_sha256": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+    "strata_sha256": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d",
+    "manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+    "split_sha256": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+    "bulk_sha256": "293e1c51c1a1092cd7efcefc678ca3c7ef336bf0b226092415c71dc0f6a8426a",
+    "baseline_features": "Frozen full 19,062-gene input passed to train-only screens; Elastic Net caps selected genes at 192 per target; MLP uses at most 32 train-only PCs.",
+    "hyperparameter_selection": "Panel-local threefold donor-grouped tuning inside the frozen fit partition. Nested transforms refit independently. Common probes and eight-observation support match the model score.",
+    "identity_evidence": "Identical to formal frozen target strata. Identity evidence is assay-specific.",
+    "holdouts": "Only nine requested assay panels opened. Outer and externally reserved rows are excluded before scaling, fitting, or scoring.",
+    "score": {
+      "Ridge": {
+        "metabolite": 0.1802688892930746,
+        "lipid": 0.23121066391468048,
+        "metabolism": 0.19555142167955636,
+        "overall": 0.20573977660387754,
+        "identity_sensitivity": {
+          "reliable_compound_or_lipid_identity": {
+            "panels": 6,
+            "panel_target_pairs": 143,
+            "panel_macro_rho": 0.20657583336956886
+          },
+          "explicitly_unknown_MS_features": {
+            "panels": 4,
+            "panel_target_pairs": 380,
+            "panel_macro_rho": 0.20545161365910256
+          },
+          "other_or_unresolved": {
+            "panels": 8,
+            "panel_target_pairs": 429,
+            "panel_macro_rho": 0.16739673369017527
+          }
+        }
+      },
+      "Elastic Net": {
+        "metabolite": 0.1580533025165399,
+        "lipid": 0.2174549698829651,
+        "metabolism": 0.17587380272646747,
+        "overall": 0.1877541361997525,
+        "identity_sensitivity": {
+          "reliable_compound_or_lipid_identity": {
+            "panels": 6,
+            "panel_target_pairs": 143,
+            "panel_macro_rho": 0.17260895650371266
+          },
+          "explicitly_unknown_MS_features": {
+            "panels": 4,
+            "panel_target_pairs": 380,
+            "panel_macro_rho": 0.1899597307162507
+          },
+          "other_or_unresolved": {
+            "panels": 8,
+            "panel_target_pairs": 429,
+            "panel_macro_rho": 0.15091349154699463
+          }
+        }
+      },
+      "MLP": {
+        "metabolite": 0.1392854184119238,
+        "lipid": 0.1603739783167839,
+        "metabolism": 0.14561198638338183,
+        "overall": 0.14982969836435384,
+        "identity_sensitivity": {
+          "reliable_compound_or_lipid_identity": {
+            "panels": 6,
+            "panel_target_pairs": 143,
+            "panel_macro_rho": 0.1628938648379423
+          },
+          "explicitly_unknown_MS_features": {
+            "panels": 4,
+            "panel_target_pairs": 380,
+            "panel_macro_rho": 0.17644507047086488
+          },
+          "other_or_unresolved": {
+            "panels": 8,
+            "panel_target_pairs": 429,
+            "panel_macro_rho": 0.11237734349869452
+          }
+        }
+      }
+    },
+    "panels": {
+      "Cherkaoui_Medium1_FIA": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "184ce441cef83d02f3643221838e5245eeffcf645aa52f44681c976c45022f9e",
+        "assay_sha256": "aeffc841aa3d8a99dabaaebaaf4b0483ab64c74ba583c5bfaa2485bfa41f5016",
+        "fit_profiles": 22,
+        "fit_donors": 22,
+        "development_profiles": 7,
+        "development_donors": 7,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": null,
+              "targets": 0,
+              "observations": 0,
+              "identity_strata": {}
+            },
+            "view": "rank",
+            "hyperparameters": 8.0,
+            "input_features": 16698,
+            "inner_fold_rho": [
+              0.1843377947807312,
+              0.0940290093421936,
+              -0.0482700914144516
+            ],
+            "repeat_rho": [
+              null
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": null,
+              "targets": 0,
+              "observations": 0,
+              "identity_strata": {}
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.05,
+              0.25
+            ],
+            "input_features": 16698,
+            "inner_fold_rho": [
+              0.1837797462940216,
+              0.0686383992433548,
+              -0.0666852742433548
+            ],
+            "repeat_rho": [
+              null
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": null,
+              "targets": 0,
+              "observations": 0,
+              "identity_strata": {}
+            },
+            "view": "rank",
+            "hyperparameters": [
+              32,
+              0.005
+            ],
+            "input_features": 16698,
+            "inner_fold_rho": [
+              0.1908482164144516,
+              0.1063058078289032,
+              -0.1174665167927742
+            ],
+            "repeat_rho": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "DLBCL__abundance": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "7874cb0e5b02b02118fba85bef9c78ef57dfe8e7435fe5889a757e00c740efbb",
+        "assay_sha256": "58a5a8afb782410cff61d088e5cb22c09e1fcf8797fcbe5eb2129cd2f458a67f",
+        "fit_profiles": 38,
+        "fit_donors": 38,
+        "development_profiles": 9,
+        "development_donors": 9,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.04736394062638283,
+              "targets": 56,
+              "observations": 490,
+              "rmse": 1.0006015987268515,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 30,
+                  "rho": 0.15166666666666667,
+                  "rmse": 0.9872934689124425
+                },
+                "other_or_unresolved": {
+                  "targets": 26,
+                  "rho": -0.07298534798534798,
+                  "rmse": 1.0159571331280928
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": 8.0,
+            "input_features": 17008,
+            "inner_fold_rho": [
+              0.031726110726594925,
+              0.01223998423665762,
+              0.08863293379545212
+            ],
+            "repeat_rho": [
+              0.04736394062638283
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.036479584872722626,
+              "targets": 56,
+              "observations": 490,
+              "rmse": 1.0496330660368716,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 30,
+                  "rho": 0.05650793650793651,
+                  "rmse": 1.039355680346489
+                },
+                "other_or_unresolved": {
+                  "targets": 26,
+                  "rho": 0.013369963369963371,
+                  "rmse": 1.0614915879873128
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 17119,
+            "inner_fold_rho": [
+              0.036446891725063324,
+              0.05251828208565712,
+              0.0756862685084343
+            ],
+            "repeat_rho": [
+              0.036479584872722626
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.036522108440597854,
+              "targets": 56,
+              "observations": 490,
+              "rmse": 1.0517909413292295,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 30,
+                  "rho": 0.10015873015873013,
+                  "rmse": 1.0268009808328415
+                },
+                "other_or_unresolved": {
+                  "targets": 26,
+                  "rho": -0.0369047619047619,
+                  "rmse": 1.0806255111327536
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 17119,
+            "inner_fold_rho": [
+              0.031715285032987595,
+              -0.004489797167479992,
+              0.02707478031516075
+            ],
+            "repeat_rho": [
+              0.023937072604894638,
+              0.06781462579965591,
+              0.017814626917243004
+            ]
+          }
+        }
+      },
+      "FUSCC__abundance": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "1a0140ad5bd8c0de2ef258be0eea4439f058836418b5add7698e1844871b218e",
+        "assay_sha256": "8485dba3ac8e5f3ade23bd123892231db61bf0a406c61d135f7e68ae1fbff309",
+        "fit_profiles": 171,
+        "fit_donors": 171,
+        "development_profiles": 35,
+        "development_donors": 35,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.1947273313999176,
+              "targets": 128,
+              "observations": 4480,
+              "rmse": 0.9950614550616592,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 38,
+                  "rho": 0.18440973330682106,
+                  "rmse": 0.961390915669893
+                },
+                "other_or_unresolved": {
+                  "targets": 90,
+                  "rho": 0.19908365537623568,
+                  "rmse": 1.0092779050270717
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": 8.0,
+            "input_features": 19062,
+            "inner_fold_rho": [
+              0.17238999903202057,
+              0.09758095443248749,
+              0.20812103152275085
+            ],
+            "repeat_rho": [
+              0.1947273313999176
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.14952406287193298,
+              "targets": 128,
+              "observations": 4480,
+              "rmse": 1.000080960104242,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 38,
+                  "rho": 0.13661936610245412,
+                  "rmse": 0.9660429107515436
+                },
+                "other_or_unresolved": {
+                  "targets": 90,
+                  "rho": 0.15497271268808768,
+                  "rmse": 1.014452580942048
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 19062,
+            "inner_fold_rho": [
+              0.13688670098781586,
+              0.10557444393634796,
+              0.15686410665512085
+            ],
+            "repeat_rho": [
+              0.14952406287193298
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.09559817612171173,
+              "targets": 128,
+              "observations": 4480,
+              "rmse": 1.0741912733453016,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 38,
+                  "rho": 0.10025813807585367,
+                  "rmse": 1.0385174448030037
+                },
+                "other_or_unresolved": {
+                  "targets": 90,
+                  "rho": 0.09363063628574748,
+                  "rmse": 1.089253556507605
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 19062,
+            "inner_fold_rho": [
+              0.13240905106067657,
+              0.07846981287002563,
+              0.11669455468654633
+            ],
+            "repeat_rho": [
+              0.06964386999607086,
+              0.11083252727985382,
+              0.10631813108921051
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Negative": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "0d967bdd10eb5c38f4ba37d36222195e7378534771db179d98a44d59a4a99d90",
+        "assay_sha256": "110ea03c1860f605bb57d5b38ed2ad6f61633f09118d6b83d4b339aaa1851ed5",
+        "fit_profiles": 64,
+        "fit_donors": 64,
+        "development_profiles": 16,
+        "development_donors": 16,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.15043658018112183,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.9249338125810027,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 14,
+                  "rho": 0.27647058823529413,
+                  "rmse": 0.855609519141061
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 95,
+                  "rho": 0.14356037151702788,
+                  "rmse": 0.9494854939611335
+                },
+                "other_or_unresolved": {
+                  "targets": 19,
+                  "rho": 0.09195046439628485,
+                  "rmse": 0.8532564640045166
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": 0.05,
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.19423171877861023,
+              0.23648539185523987,
+              0.22893667221069336
+            ],
+            "repeat_rho": [
+              0.15043658018112183
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.15459558367729187,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8623976865783334,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 14,
+                  "rho": 0.16050420168067228,
+                  "rmse": 0.8508004333291735
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 95,
+                  "rho": 0.19244582043343647,
+                  "rmse": 0.8829760124808863
+                },
+                "other_or_unresolved": {
+                  "targets": 19,
+                  "rho": -0.039009287925696606,
+                  "rmse": 0.7680514015649494
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.17497175931930542,
+              0.19784903526306152,
+              0.2025669515132904
+            ],
+            "repeat_rho": [
+              0.15459558367729187
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.11838235706090927,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.9538889800508817,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 14,
+                  "rho": 0.1725490196078431,
+                  "rmse": 0.9049487965447561
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 95,
+                  "rho": 0.11559339525283797,
+                  "rmse": 0.9811823150567841
+                },
+                "other_or_unresolved": {
+                  "targets": 19,
+                  "rho": 0.09241486068111456,
+                  "rmse": 0.8534834928679885
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.17702746391296387,
+              0.22253450751304626,
+              0.176714688539505
+            ],
+            "repeat_rho": [
+              0.13145680725574493,
+              0.1383272111415863,
+              0.08536305278539658
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Positive": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "7a7b140d28d8e91d902c5d05b4a120ea2f1638f7b27c0dce68c63ed2ad69f1ef",
+        "assay_sha256": "d0ff46b52c1038277399711f36ec917b9e074d1317c2a41e688f98233c9aad3e",
+        "fit_profiles": 64,
+        "fit_donors": 64,
+        "development_profiles": 16,
+        "development_donors": 16,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.20636488497257233,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.9272722953464836,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 12,
+                  "rho": 0.052696078431372556,
+                  "rmse": 1.0638370712598164
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 103,
+                  "rho": 0.23692175899486004,
+                  "rmse": 0.9042235586828399
+                },
+                "other_or_unresolved": {
+                  "targets": 13,
+                  "rho": 0.10610859728506787,
+                  "rmse": 0.9838294157615075
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": 0.05,
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.20356613397598267,
+              0.25594562292099,
+              0.2590401768684387
+            ],
+            "repeat_rho": [
+              0.20636488497257233
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.17548254132270813,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8678326052613556,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 12,
+                  "rho": 0.1264705882352941,
+                  "rmse": 0.9602927515904108
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 103,
+                  "rho": 0.1935465448315249,
+                  "rmse": 0.8542481041649013
+                },
+                "other_or_unresolved": {
+                  "targets": 13,
+                  "rho": 0.07760180995475113,
+                  "rmse": 0.8901158250295199
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.1705692559480667,
+              0.23951907455921173,
+              0.22323456406593323
+            ],
+            "repeat_rho": [
+              0.17548254132270813
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.1753829667965571,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.9242923869751394,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 12,
+                  "rho": 0.08733660130718955,
+                  "rmse": 1.0474285913838282
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 103,
+                  "rho": 0.2005806205977537,
+                  "rmse": 0.90699487056547
+                },
+                "other_or_unresolved": {
+                  "targets": 13,
+                  "rho": 0.05701357466063348,
+                  "rmse": 0.947677751382192
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": [
+              32,
+              0.005
+            ],
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.1823563575744629,
+              0.23817980289459229,
+              0.24660104513168335
+            ],
+            "repeat_rho": [
+              0.17653952538967133,
+              0.18717831373214722,
+              0.16243106126785278
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Negative": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "264593eae54bfe7ebb20ccb1ec81aab962095e3e2ec9574e9995ace105d64c11",
+        "assay_sha256": "4e6ec7de609e88007b614fa2999fb0941756bd0d3abf917befbbb1c177c5295a",
+        "fit_profiles": 64,
+        "fit_donors": 64,
+        "development_profiles": 16,
+        "development_donors": 16,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.3320542275905609,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8473912877961993,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 38,
+                  "rho": 0.3819659442724458,
+                  "rmse": 0.818463249426139
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 73,
+                  "rho": 0.2971796937953264,
+                  "rmse": 0.8683056235313416
+                },
+                "other_or_unresolved": {
+                  "targets": 17,
+                  "rho": 0.370242214532872,
+                  "rmse": 0.8222453436430763
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": 1.0,
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.22511115670204163,
+              0.3124289810657501,
+              0.23767249286174774
+            ],
+            "repeat_rho": [
+              0.3320542275905609
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.29393380880355835,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8596019940450788,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 38,
+                  "rho": 0.34218266253869967,
+                  "rmse": 0.832336342648456
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 73,
+                  "rho": 0.24556809024979853,
+                  "rmse": 0.881893467413236
+                },
+                "other_or_unresolved": {
+                  "targets": 17,
+                  "rho": 0.3937716262975779,
+                  "rmse": 0.8248265350566191
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.18794995546340942,
+              0.23803775012493134,
+              0.20969967544078827
+            ],
+            "repeat_rho": [
+              0.29393380880355835
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.2905484139919281,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8879901994174967,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 38,
+                  "rho": 0.3215170278637771,
+                  "rmse": 0.8498217954970242
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 73,
+                  "rho": 0.2756379264034381,
+                  "rmse": 0.909658244483547
+                },
+                "other_or_unresolved": {
+                  "targets": 17,
+                  "rho": 0.2853517877739331,
+                  "rmse": 0.8802626734855129
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.22373482584953308,
+              0.28260958194732666,
+              0.20311486721038818
+            ],
+            "repeat_rho": [
+              0.268474280834198,
+              0.3002757132053375,
+              0.3028952479362488
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Positive": {
+        "task": "abundance",
+        "probe_count": 128,
+        "probe_sha256": "7a6fef41455ebabf7298d748f1b08f236f5726fb6655d0e5e01c937fe7e80674",
+        "assay_sha256": "3f165ef729d398f37351c4ba764da90c82e4f4ba871eee1192767e9d0ff5688d",
+        "fit_profiles": 64,
+        "fit_donors": 64,
+        "development_profiles": 16,
+        "development_donors": 16,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.15066637098789215,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8671107888221741,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 11,
+                  "rho": 0.19224598930481285,
+                  "rmse": 0.7510914369062944
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 109,
+                  "rho": 0.14414463032919592,
+                  "rmse": 0.8644526125094213
+                },
+                "other_or_unresolved": {
+                  "targets": 8,
+                  "rho": 0.18235294117647058,
+                  "rmse": 1.0628550499677658
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": 0.05,
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.13114941120147705,
+              0.1663859635591507,
+              0.1414569765329361
+            ],
+            "repeat_rho": [
+              0.15066637098789215
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.1383042335510254,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8294279908295721,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 11,
+                  "rho": 0.21336898395721923,
+                  "rmse": 0.7219429476694628
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 109,
+                  "rho": 0.12827846735024287,
+                  "rmse": 0.8252240468602662
+                },
+                "other_or_unresolved": {
+                  "targets": 8,
+                  "rho": 0.17169117647058824,
+                  "rmse": 1.0344986617565155
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.1234913095831871,
+              0.15303368866443634,
+              0.11813108623027802
+            ],
+            "repeat_rho": [
+              0.1383042335510254
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.11927848805983861,
+              "targets": 128,
+              "observations": 2048,
+              "rmse": 0.8754242892221858,
+              "identity_strata": {
+                "reliable_compound_or_lipid_identity": {
+                  "targets": 11,
+                  "rho": 0.19554367201426026,
+                  "rmse": 0.7564625442028046
+                },
+                "explicitly_unknown_MS_features": {
+                  "targets": 109,
+                  "rho": 0.11396833962942976,
+                  "rmse": 0.8712971503946031
+                },
+                "other_or_unresolved": {
+                  "targets": 8,
+                  "rho": 0.08676470588235292,
+                  "rmse": 1.0952289551496506
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.15422961115837097,
+              0.18045860528945923,
+              0.11078530550003052
+            ],
+            "repeat_rho": [
+              0.1013786718249321,
+              0.14122241735458374,
+              0.115234375
+            ]
+          }
+        }
+      },
+      "PDC000741_Negative": {
+        "task": "lipid",
+        "probe_count": 128,
+        "probe_sha256": "36f2f7455ab0f52777c913671fe824e6f88dd078b06670fc85ca34f984130015",
+        "assay_sha256": "4208b853892b83d918689a62c1c635bdb0f088f98822fd87a1c047004679c5a5",
+        "fit_profiles": 64,
+        "fit_donors": 64,
+        "development_profiles": 16,
+        "development_donors": 16,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.20284977555274963,
+              "targets": 128,
+              "observations": 2043,
+              "rmse": 0.9423211545217782,
+              "identity_strata": {
+                "other_or_unresolved": {
+                  "targets": 128,
+                  "rho": 0.20284976971557853,
+                  "rmse": 0.9423211545217782
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": 0.05,
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.2657006084918976,
+              0.2969151735305786,
+              0.2985360324382782
+            ],
+            "repeat_rho": [
+              0.20284977555274963
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.19917240738868713,
+              "targets": 128,
+              "observations": 2043,
+              "rmse": 0.9427222767844796,
+              "identity_strata": {
+                "other_or_unresolved": {
+                  "targets": 128,
+                  "rho": 0.19917241536037494,
+                  "rmse": 0.9427222767844796
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.15,
+              0.5
+            ],
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.21483315527439117,
+              0.21130412817001343,
+              0.23201969265937805
+            ],
+            "repeat_rho": [
+              0.19917240738868713
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.11866924663384755,
+              "targets": 128,
+              "observations": 2043,
+              "rmse": 1.0026031668142725,
+              "identity_strata": {
+                "other_or_unresolved": {
+                  "targets": 128,
+                  "rho": 0.11866924053275157,
+                  "rmse": 1.0026031668142725
+                }
+              }
+            },
+            "view": "log",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 16819,
+            "inner_fold_rho": [
+              0.25380074977874756,
+              0.2382548302412033,
+              0.28252092003822327
+            ],
+            "repeat_rho": [
+              0.13640502095222473,
+              0.10355249047279358,
+              0.11605022847652435
+            ]
+          }
+        }
+      },
+      "PDC000741_Positive": {
+        "task": "lipid",
+        "probe_count": 128,
+        "probe_sha256": "acd123895688d072c93d0ff98d71729815b7bc081e5f304456a54955a2e0fa35",
+        "assay_sha256": "76f5594e261737b6eb37fd9ea4516685295b87a773eb8b46f9fe88772f972d2e",
+        "fit_profiles": 64,
+        "fit_donors": 64,
+        "development_profiles": 16,
+        "development_donors": 16,
+        "models": {
+          "Ridge": {
+            "development": {
+              "rho": 0.25957155227661133,
+              "targets": 128,
+              "observations": 2041,
+              "rmse": 0.9207845921628177,
+              "identity_strata": {
+                "other_or_unresolved": {
+                  "targets": 128,
+                  "rho": 0.25957157502424044,
+                  "rmse": 0.9207845921628177
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": 0.05,
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.3039551079273224,
+              0.32937878370285034,
+              0.3564324378967285
+            ],
+            "repeat_rho": [
+              0.25957155227661133
+            ]
+          },
+          "Elastic Net": {
+            "development": {
+              "rho": 0.23573753237724304,
+              "targets": 128,
+              "observations": 2041,
+              "rmse": 0.868236591340974,
+              "identity_strata": {
+                "other_or_unresolved": {
+                  "targets": 128,
+                  "rho": 0.23573751616031027,
+                  "rmse": 0.868236591340974
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              0.5,
+              0.5
+            ],
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.2980431318283081,
+              0.30600228905677795,
+              0.3262809216976166
+            ],
+            "repeat_rho": [
+              0.23573753237724304
+            ]
+          },
+          "MLP": {
+            "development": {
+              "rho": 0.20207870999972025,
+              "targets": 128,
+              "observations": 2041,
+              "rmse": 0.9635743330388019,
+              "identity_strata": {
+                "other_or_unresolved": {
+                  "targets": 128,
+                  "rho": 0.20207870407778494,
+                  "rmse": 0.9635743330388019
+                }
+              }
+            },
+            "view": "rank",
+            "hyperparameters": [
+              64,
+              0.05
+            ],
+            "input_features": 16881,
+            "inner_fold_rho": [
+              0.27249836921691895,
+              0.344144731760025,
+              0.34734439849853516
+            ],
+            "repeat_rho": [
+              0.1835995614528656,
+              0.20461289584636688,
+              0.21802367269992828
+            ]
+          }
+        }
+      }
+    },
+    "wall_seconds": 27.208419333212078
+  },
+  "baseline_verification": {
+    "formal_Study_panel_probes_exact": 9,
+    "formal_Study_fit_and_development_donor_order_exact": 9,
+    "common_scoreable_panel_target_pairs": 952,
+    "elastic_net_convergence_warnings": 0,
+    "split_sha256": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+    "target_strata_sha256": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d"
+  },
+  "comparability": {
+    "UnitedMet": {
+      "eligible_role": "retrospective within-protocol benchmark",
+      "historical_query_profiles": {
+        "CPTAC": 50,
+        "CPTAC_val": 56,
+        "RC18": 89,
+        "RC20": 51
+      },
+      "source_scope": "Use the same published project query memberships, renal cohort and chemical-target definitions, per-assay censor handling, and aggregation (median per target within each study, then four-study macro).",
+      "not_directly_comparable": "Track A uses an inner-donor panel macro of mean per-target correlations, with separate metastatic melanoma lipid and metabolite panels. UnitedMet author transductive evaluation includes query RNA during fitting and uses a separate all-specimen population; the historical v4 inductive benchmark is distinct.",
+      "independence_limit": "Benchmarks have already been examined. v1.2 audits confirm CAMP ccRCC2\u20134 duplicate the MSK cohorts and PDC000534/535 duplicate UnitedMet CPTAC cohorts. Transfer certainty is bounded by unresolved RC donor identities and unavailable BulkFormer sample-level detail.",
+      "access_in_this_run": "No UnitedMet matrices or protected data were opened for Track A baseline fitting or scoring."
+    },
+    "CAMP_BRCA1": {
+      "eligible_role": "historical native-platform development replay",
+      "fit_donors": 46,
+      "development_donors": 17,
+      "baseline_median_spearman": 0.40659340659340654,
+      "genuine_transfer_requirements": "Use native Affymetrix RMA or a prespecified platform-native representation. Freeze training-only gene alignment and chemical identities in advance, pair compounds via unambiguous identifiers, and use a donor-disjoint query with platform and chemistry controls.",
+      "limits": "No qualified platform bridge or independent BRCA1 target evaluation is supplied by the nine Track A panels. No pseudo-TPM conversion. Prior v5/v6 exposure prevents a blind-transfer claim."
+    }
+  },
+  "frozen_probes_development": {
+    "cache": {
+      "input_sha256": "a600360497bea67d444cf50d05a6817b7f6ba0a6aca98b28186017502af0d149",
+      "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+      "pooling": "mean-observed-v1",
+      "device": "cuda",
+      "numeric": "float32",
+      "batch": 4,
+      "upstream": {
+        "checkpoint": "latest-20261106-epoch20-update148300",
+        "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+        "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+        "mode": "frozen",
+        "gene_axis_count": 19973,
+        "adapted_modules": [],
+        "frozen_parameters": 154551299,
+        "trainable_parameters": 0
+      },
+      "profiles": 362,
+      "width": 768,
+      "feature_sha256": "3595883b4f2b867c931d00cf042cc1107f0194f0411c01d8735b5547c8f5752e",
+      "seconds": 192.87147905305028
+    },
+    "cv": "Three donor folds inside fit; development used for scoring only",
+    "scope_sha256": "3abd493021e75bd9844b1ca5b048520d875b1118baff6546cf13e2a7b15901f9",
+    "macro": {
+      "Frozen BulkFormer + Ridge": {
+        "metabolite": 0.18063331147034964,
+        "lipid": 0.15384798496961594,
+        "metabolism": 0.17259771352012954,
+        "overall": 0.1672406482199828
+      },
+      "Frozen BulkFormer + MLP": {
+        "metabolite": 0.09798379035459626,
+        "lipid": 0.07531220217545828,
+        "metabolism": 0.09118231390085486,
+        "overall": 0.08664799626502727
+      },
+      "Raw RNA + Frozen BulkFormer kernel Ridge": {
+        "metabolite": 0.18433712298671404,
+        "lipid": 0.22008884698152542,
+        "metabolism": 0.19506264018515745,
+        "overall": 0.20221298498411971
+      }
+    },
+    "panels": {
+      "Cherkaoui_Medium1_FIA": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": null,
+            "repeat_rho": [
+              null
+            ],
+            "hypers": 8.0,
+            "targets": 0,
+            "identity_strata": {}
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": null,
+            "repeat_rho": [
+              null,
+              null,
+              null
+            ],
+            "hypers": [
+              64,
+              0.05
+            ],
+            "targets": 0,
+            "identity_strata": {}
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": null,
+            "targets": 0,
+            "observations": 0,
+            "identity_strata": {},
+            "hypers": [
+              "rank",
+              "linear",
+              0.1,
+              8.0
+            ],
+            "fit_fold_rho": [
+              0.1651785671710968,
+              0.0987723246216774,
+              -0.0443638414144516
+            ]
+          }
+        }
+      },
+      "DLBCL__abundance": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.07916666567325592,
+            "repeat_rho": [
+              0.07916666567325592
+            ],
+            "hypers": 8.0,
+            "targets": 56,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.1396031746031746,
+              "other_or_unresolved": 0.009432234432234423
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.0482142890493075,
+            "repeat_rho": [
+              0.044302720576524734,
+              0.02687075361609459,
+              0.07346939295530319
+            ],
+            "hypers": [
+              64,
+              0.05
+            ],
+            "targets": 56,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.024179894179894173,
+              "other_or_unresolved": 0.07594627594627595
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.043494902551174164,
+            "targets": 56,
+            "observations": 490,
+            "rmse": 1.003032498061657,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 30,
+                "rho": 0.11222222222222221,
+                "rmse": 0.9920623232920964
+              },
+              "other_or_unresolved": {
+                "targets": 26,
+                "rho": -0.0358058608058608,
+                "rmse": 1.0156903920265345
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.1,
+              8.0
+            ],
+            "fit_fold_rho": [
+              0.04547152668237686,
+              -0.00892885122448206,
+              0.07814408093690872
+            ]
+          }
+        }
+      },
+      "FUSCC__abundance": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.1896975189447403,
+            "repeat_rho": [
+              0.1896975189447403
+            ],
+            "hypers": 8.0,
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.18981185020047767,
+              "other_or_unresolved": 0.1896492702134912
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.10185910513003667,
+            "repeat_rho": [
+              0.14622583985328674,
+              0.10496029257774353,
+              0.05439118295907974
+            ],
+            "hypers": [
+              32,
+              0.005
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.11674971119534712,
+              "other_or_unresolved": 0.09557195959252456
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.1999588906764984,
+            "targets": 128,
+            "observations": 4480,
+            "rmse": 0.9946230298373848,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.19084163224522824,
+                "rmse": 0.9604775529158743
+              },
+              "other_or_unresolved": {
+                "targets": 90,
+                "rho": 0.2038083992310476,
+                "rmse": 1.0090400089820226
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.1,
+              8.0
+            ],
+            "fit_fold_rho": [
+              0.16439983248710632,
+              0.09919607639312744,
+              0.20277872681617737
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Negative": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.17697609961032867,
+            "repeat_rho": [
+              0.17697609961032867
+            ],
+            "hypers": 1.0,
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.2758403361344538,
+              "explicitly_unknown_MS_features": 0.16151702786377706,
+              "other_or_unresolved": 0.1814241486068111
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.10021446148554485,
+            "repeat_rho": [
+              0.07442556321620941,
+              0.09485293924808502,
+              0.1313648819923401
+            ],
+            "hypers": [
+              64,
+              0.05
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.19544817927170868,
+              "explicitly_unknown_MS_features": 0.09338493292053664,
+              "other_or_unresolved": 0.06418988648090816
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.1660386025905609,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8900353224016726,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 14,
+                "rho": 0.2936974789915966,
+                "rmse": 0.8268095254898071
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 95,
+                "rho": 0.16077399380804955,
+                "rmse": 0.9157238219913684
+              },
+              "other_or_unresolved": {
+                "targets": 19,
+                "rho": 0.09829721362229102,
+                "rmse": 0.8081802537566737
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.1,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.18955568969249725,
+              0.24130478501319885,
+              0.24439936876296997
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Positive": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.1919577270746231,
+            "repeat_rho": [
+              0.1919577270746231
+            ],
+            "hypers": 1.0,
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.1590686274509804,
+              "explicitly_unknown_MS_features": 0.2032267275842376,
+              "other_or_unresolved": 0.1330316742081448
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.11396292597055435,
+            "repeat_rho": [
+              0.11624540388584137,
+              0.12125459313392639,
+              0.1043887808918953
+            ],
+            "hypers": [
+              32,
+              0.005
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.07883986928104575,
+              "explicitly_unknown_MS_features": 0.11834189986674282,
+              "other_or_unresolved": 0.1116892911010558
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.20068934559822083,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8651576375123113,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 12,
+                "rho": 0.10416666666666667,
+                "rmse": 0.9824303984642029
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 103,
+                "rho": 0.2255282695602513,
+                "rmse": 0.8481860765554372
+              },
+              "other_or_unresolved": {
+                "targets": 13,
+                "rho": 0.09298642533936653,
+                "rmse": 0.8913728411381061
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.3,
+              1.0
+            ],
+            "fit_fold_rho": [
+              0.1926259845495224,
+              0.2508624196052551,
+              0.2980113625526428
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Negative": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.2863970696926117,
+            "repeat_rho": [
+              0.2863970696926117
+            ],
+            "hypers": 8.0,
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.3104489164086687,
+              "explicitly_unknown_MS_features": 0.2589846897663175,
+              "other_or_unresolved": 0.35034602076124566
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.17878369987010956,
+            "repeat_rho": [
+              0.17431065440177917,
+              0.1825367659330368,
+              0.1795036792755127
+            ],
+            "hypers": [
+              32,
+              0.005
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.22610939112487097,
+              "explicitly_unknown_MS_features": 0.15209508460918614,
+              "other_or_unresolved": 0.18760092272202997
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.33956801891326904,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8615059168078005,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.3928018575851393,
+                "rmse": 0.8218385632100859
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 73,
+                "rho": 0.2971394037066882,
+                "rmse": 0.8883117490435299
+              },
+              "other_or_unresolved": {
+                "targets": 17,
+                "rho": 0.4027681660899654,
+                "rmse": 0.835066721719854
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.1,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.224828839302063,
+              0.3076602816581726,
+              0.24481533467769623
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Positive": {
+        "task": "abundance",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.15960478782653809,
+            "repeat_rho": [
+              0.15960478782653809
+            ],
+            "hypers": 1.0,
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.18903743315508026,
+              "explicitly_unknown_MS_features": 0.15601726929303827,
+              "other_or_unresolved": 0.16801470588235293
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.044868260622024536,
+            "repeat_rho": [
+              0.01617646962404251,
+              0.07125459611415863,
+              0.04717371612787247
+            ],
+            "hypers": [
+              32,
+              0.005
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": 0.05160427807486631,
+              "explicitly_unknown_MS_features": 0.039773340528872096,
+              "other_or_unresolved": 0.10502450980392157
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.1562729775905609,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8377189573366195,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 11,
+                "rho": 0.19358288770053475,
+                "rmse": 0.727168159051375
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 109,
+                "rho": 0.15000000000000002,
+                "rmse": 0.8339197014996765
+              },
+              "other_or_unresolved": {
+                "targets": 8,
+                "rho": 0.19044117647058822,
+                "rmse": 1.0414911657571793
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.1,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.13008186221122742,
+              0.16410307586193085,
+              0.13391843438148499
+            ]
+          }
+        }
+      },
+      "PDC000741_Negative": {
+        "task": "lipid",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.1320224106311798,
+            "repeat_rho": [
+              0.1320224106311798
+            ],
+            "hypers": 1.0,
+            "targets": 128,
+            "identity_strata": {
+              "other_or_unresolved": 0.13202241233031675
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.06285695979992549,
+            "repeat_rho": [
+              0.03591389209032059,
+              0.11113268882036209,
+              0.04152429848909378
+            ],
+            "hypers": [
+              64,
+              0.05
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "other_or_unresolved": 0.06285695768692091
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.19727610051631927,
+            "targets": 128,
+            "observations": 2043,
+            "rmse": 0.9220168921165168,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.19727610395119588,
+                "rmse": 0.9220168921165168
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.1,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.2824954390525818,
+              0.26678380370140076,
+              0.2996827960014343
+            ]
+          }
+        }
+      },
+      "PDC000741_Positive": {
+        "task": "lipid",
+        "models": {
+          "Frozen BulkFormer + Ridge": {
+            "rho": 0.17567355930805206,
+            "repeat_rho": [
+              0.17567355930805206
+            ],
+            "hypers": 1.0,
+            "targets": 128,
+            "identity_strata": {
+              "other_or_unresolved": 0.1756735566822883
+            }
+          },
+          "Frozen BulkFormer + MLP": {
+            "rho": 0.08776744455099106,
+            "repeat_rho": [
+              0.11424808949232101,
+              0.08305516093969345,
+              0.06599908322095871
+            ],
+            "hypers": [
+              64,
+              0.05
+            ],
+            "targets": 128,
+            "identity_strata": {
+              "other_or_unresolved": 0.08776744471827191
+            }
+          },
+          "Raw RNA + Frozen BulkFormer kernel Ridge": {
+            "rho": 0.24290159344673157,
+            "targets": 128,
+            "observations": 2041,
+            "rmse": 0.9103153061587363,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.2429015837104072,
+                "rmse": 0.9103153061587363
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.1,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.29508012533187866,
+              0.3392546474933624,
+              0.352798730134964
+            ]
+          }
+        }
+      }
+    }
+  },
+  "raw_kernel_development": {
+    "scope_sha256": "3abd493021e75bd9844b1ca5b048520d875b1118baff6546cf13e2a7b15901f9",
+    "macro": {
+      "Raw RNA kernel Ridge": {
+        "metabolite": 0.18057909421622753,
+        "lipid": 0.229912668466568,
+        "metabolism": 0.19537916649132964,
+        "overall": 0.20524588134139776
+      }
+    },
+    "panels": {
+      "Cherkaoui_Medium1_FIA": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": null,
+            "targets": 0,
+            "observations": 0,
+            "identity_strata": {},
+            "hypers": [
+              "rank",
+              "rbf",
+              0.0,
+              8.0
+            ],
+            "fit_fold_rho": [
+              0.1886160671710968,
+              0.1065848171710968,
+              -0.0390625
+            ]
+          }
+        }
+      },
+      "DLBCL__abundance": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.04736394062638283,
+            "targets": 56,
+            "observations": 490,
+            "rmse": 1.0006015987268515,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 30,
+                "rho": 0.15166666666666667,
+                "rmse": 0.9872934689124425
+              },
+              "other_or_unresolved": {
+                "targets": 26,
+                "rho": -0.07298534798534798,
+                "rmse": 1.0159571331280928
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.0,
+              8.0
+            ],
+            "fit_fold_rho": [
+              0.031726110726594925,
+              0.01223998423665762,
+              0.08863293379545212
+            ]
+          }
+        }
+      },
+      "FUSCC__abundance": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.1947273313999176,
+            "targets": 128,
+            "observations": 4480,
+            "rmse": 0.9950614550616592,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.18440973330682106,
+                "rmse": 0.961390915669893
+              },
+              "other_or_unresolved": {
+                "targets": 90,
+                "rho": 0.19908365537623568,
+                "rmse": 1.0092779050270717
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.0,
+              8.0
+            ],
+            "fit_fold_rho": [
+              0.17238999903202057,
+              0.09758095443248749,
+              0.20812103152275085
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Negative": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.15356159210205078,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8892913297750056,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 14,
+                "rho": 0.280672268907563,
+                "rmse": 0.8306883509669986
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 95,
+                "rho": 0.14866873065015482,
+                "rmse": 0.9151185176874462
+              },
+              "other_or_unresolved": {
+                "targets": 19,
+                "rho": 0.08436532507739936,
+                "rmse": 0.8033365324923867
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.0,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.19563452899456024,
+              0.23991477489471436,
+              0.22505073249340057
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Positive": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.2051011025905609,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8925411670934409,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 12,
+                "rho": 0.06470588235294117,
+                "rmse": 1.026049328347047
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 103,
+                "rho": 0.23375214163335234,
+                "rmse": 0.8703294251728984
+              },
+              "other_or_unresolved": {
+                "targets": 13,
+                "rho": 0.10769230769230768,
+                "rmse": 0.945288204229795
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.0,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.2026309370994568,
+              0.2546367645263672,
+              0.26624393463134766
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Negative": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.3320542275905609,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8473912877961993,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.3819659442724458,
+                "rmse": 0.818463249426139
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 73,
+                "rho": 0.2971796937953264,
+                "rmse": 0.8683056235313416
+              },
+              "other_or_unresolved": {
+                "targets": 17,
+                "rho": 0.370242214532872,
+                "rmse": 0.8222453436430763
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.0,
+              1.0
+            ],
+            "fit_fold_rho": [
+              0.22511115670204163,
+              0.3124289810657501,
+              0.23767249286174774
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Positive": {
+        "task": "abundance",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.15066637098789215,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8671107888221741,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 11,
+                "rho": 0.19224598930481285,
+                "rmse": 0.7510914369062944
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 109,
+                "rho": 0.14414463032919592,
+                "rmse": 0.8644526125094213
+              },
+              "other_or_unresolved": {
+                "targets": 8,
+                "rho": 0.18235294117647058,
+                "rmse": 1.0628550499677658
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.0,
+              0.05
+            ],
+            "fit_fold_rho": [
+              0.13114941120147705,
+              0.1663859635591507,
+              0.1414569765329361
+            ]
+          }
+        }
+      },
+      "PDC000741_Negative": {
+        "task": "lipid",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.20437830686569214,
+            "targets": 128,
+            "observations": 2043,
+            "rmse": 0.9551610904745758,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.20437830781351002,
+                "rmse": 0.9551610904745758
+              }
+            },
+            "hypers": [
+              "log",
+              "linear",
+              0.0,
+              0.01
+            ],
+            "fit_fold_rho": [
+              0.26535624265670776,
+              0.29958653450012207,
+              0.2962694764137268
+            ]
+          }
+        }
+      },
+      "PDC000741_Positive": {
+        "task": "lipid",
+        "models": {
+          "Raw RNA kernel Ridge": {
+            "rho": 0.25544703006744385,
+            "targets": 128,
+            "observations": 2041,
+            "rmse": 0.8951070623006672,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.25544703458306395,
+                "rmse": 0.8951070623006672
+              }
+            },
+            "hypers": [
+              "rank",
+              "linear",
+              0.0,
+              0.25
+            ],
+            "fit_fold_rho": [
+              0.3018159866333008,
+              0.33559244871139526,
+              0.35783082246780396
+            ]
+          }
+        }
+      }
+    }
+  },
+  "residual_development": {
+    "role": "Track A diagnostic on frozen inner development",
+    "method": {
+      "Ridge + Neural Residual": "Three-fold donor cross-fit of Ridge, with Ridge settings selected inside each contributing fold. Fit a PCA/MLP to masked residuals in common assay units and select the additive gain with a further grouped fitting-only validation.",
+      "RNA Skip + Direct": "Jointly fit a norm-penalized full-RNA linear route in the exact retained kernel span and a 32-hidden-unit direct RNA MLP on fit-only whitened PCs. Predict the sum and select penalty plus rank/log transform inside fitting only."
+    },
+    "formal_baseline_sha256": "230be43f39689a5fb72ba08847d2a47e5b8bbd3b7d78a3bd449f83be9fb81f48",
+    "manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+    "split_sha256": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+    "bulk_sha256": "293e1c51c1a1092cd7efcefc678ca3c7ef336bf0b226092415c71dc0f6a8426a",
+    "scope_sha256": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+    "strata_sha256": "5c3ed7b6acd4993aed058c286760c20720befc3323abc790c79e3440b301873d",
+    "eval_seed": 3019,
+    "mlp_seeds": [
+      3019,
+      3027,
+      3041
+    ],
+    "nested_tuning": "Three nested fold layers for the residual pipeline. Small insufficient-support inner Ridge folds use the fixed log/1 fallback. Zero gain is a valid control. Fit-only score uses four finite observations; formal development uses eight.",
+    "same_formal_baselines": true,
+    "score": {
+      "Ridge": {
+        "metabolite": 0.1802688892930746,
+        "lipid": 0.23121066391468048,
+        "metabolism": 0.19555142167955636,
+        "overall": 0.20573977660387754
+      },
+      "Raw MLP": {
+        "metabolite": 0.1392854184119238,
+        "lipid": 0.1603739783167839,
+        "metabolism": 0.14561198638338183,
+        "overall": 0.14982969836435384
+      },
+      "Ridge + Neural Residual": {
+        "metabolite": 0.18011442633966604,
+        "lipid": 0.21924540897210437,
+        "metabolism": 0.19185372112939753,
+        "overall": 0.19967991765588522
+      },
+      "RNA Skip + Direct": {
+        "metabolite": 0.16563314005422095,
+        "lipid": 0.18793632835149765,
+        "metabolism": 0.17232409654340394,
+        "overall": 0.17678473420285928
+      }
+    },
+    "panels": {
+      "Cherkaoui_Medium1_FIA": {
+        "task": "abundance",
+        "probe_sha256": "184ce441cef83d02f3643221838e5245eeffcf645aa52f44681c976c45022f9e",
+        "assay_sha256": "aeffc841aa3d8a99dabaaebaaf4b0483ab64c74ba583c5bfaa2485bfa41f5016",
+        "fit_donors": 22,
+        "development_donors": 7,
+        "anchor": [
+          "rank",
+          8.0
+        ],
+        "gain": 1.0,
+        "skip": [
+          "rank",
+          8.0
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.1843377947807312,
+            0.1196986585855484,
+            -0.0725446417927742
+          ],
+          "0.25": [
+            0.1945684552192688,
+            0.123046875,
+            -0.0719866156578064
+          ],
+          "0.5": [
+            0.2005208432674408,
+            0.123046875,
+            -0.0680803582072258
+          ],
+          "1.0": [
+            0.2014508992433548,
+            0.1252790093421936,
+            -0.0583147332072258
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.0811012014746666,
+            0.0862165242433548,
+            -0.134765625
+          ],
+          "('log', 1.0)": [
+            0.0918898805975914,
+            0.08203125,
+            -0.143415167927742
+          ],
+          "('log', 8.0)": [
+            0.0904017984867096,
+            0.0753348171710968,
+            -0.1470424085855484
+          ],
+          "('rank', 0.05)": [
+            0.1783854365348816,
+            0.1082589328289032,
+            -0.0750558078289032
+          ],
+          "('rank', 1.0)": [
+            0.1750372052192688,
+            0.11328125,
+            -0.0775669664144516
+          ],
+          "('rank', 8.0)": [
+            0.1757812649011612,
+            0.1121651753783226,
+            -0.0714285671710968
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 2816,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 14,
+              "predicted_donors": 8,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 15,
+              "predicted_donors": 7,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 15,
+              "predicted_donors": 7,
+              "ridge": [
+                "rank",
+                8.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": null,
+            "targets": 0,
+            "observations": 0,
+            "identity_strata": {},
+            "seed_rho": [
+              null
+            ]
+          },
+          "Raw MLP": {
+            "rho": null,
+            "targets": 0,
+            "observations": 0,
+            "identity_strata": {},
+            "seed_rho": [
+              null,
+              null,
+              null
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": null,
+            "targets": 0,
+            "observations": 0,
+            "identity_strata": {},
+            "seed_rho": [
+              null,
+              null,
+              null
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": null,
+            "targets": 0,
+            "observations": 0,
+            "identity_strata": {},
+            "seed_rho": [
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "DLBCL__abundance": {
+        "task": "abundance",
+        "probe_sha256": "7874cb0e5b02b02118fba85bef9c78ef57dfe8e7435fe5889a757e00c740efbb",
+        "assay_sha256": "58a5a8afb782410cff61d088e5cb22c09e1fcf8797fcbe5eb2129cd2f458a67f",
+        "fit_donors": 38,
+        "development_donors": 9,
+        "anchor": [
+          "log",
+          8.0
+        ],
+        "gain": 0.0,
+        "skip": [
+          "log",
+          8.0
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.055674824863672256,
+            0.01223998423665762,
+            0.04448312148451805
+          ],
+          "0.25": [
+            0.06597985327243805,
+            -0.01347382552921772,
+            0.02598715014755726
+          ],
+          "0.5": [
+            0.06174175813794136,
+            -0.01192997395992279,
+            0.009876485913991928
+          ],
+          "1.0": [
+            0.059024304151535034,
+            -0.010833609849214554,
+            0.0023611083161085844
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.010205627419054508,
+            0.012409808114171028,
+            0.03182457014918327
+          ],
+          "('log', 1.0)": [
+            0.01110756117850542,
+            0.03305758163332939,
+            0.025066012516617775
+          ],
+          "('log', 8.0)": [
+            0.01621745340526104,
+            0.051812946796417236,
+            0.022617282345891
+          ],
+          "('rank', 0.05)": [
+            0.045628711581230164,
+            0.0009882187005132437,
+            -0.012534772045910358
+          ],
+          "('rank', 1.0)": [
+            0.05643640086054802,
+            -0.008602190762758255,
+            -0.04069214314222336
+          ],
+          "('rank', 8.0)": [
+            0.0646323710680008,
+            -0.013039656914770603,
+            -0.04799208045005798
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 3181,
+          "targets_with_eight_oof_residuals": 103,
+          "folds": [
+            {
+              "fit_donors": 25,
+              "predicted_donors": 13,
+              "ridge": [
+                "rank",
+                8.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 25,
+              "predicted_donors": 13,
+              "ridge": [
+                "log",
+                8.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 26,
+              "predicted_donors": 12,
+              "ridge": [
+                "log",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.04736394062638283,
+            "targets": 56,
+            "observations": 490,
+            "rmse": 1.0006015987268515,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 30,
+                "rho": 0.15166666666666667,
+                "rmse": 0.9872934689124425
+              },
+              "other_or_unresolved": {
+                "targets": 26,
+                "rho": -0.07298534798534798,
+                "rmse": 1.0159571331280928
+              }
+            },
+            "seed_rho": [
+              0.04736394062638283
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.036522108440597854,
+            "targets": 56,
+            "observations": 490,
+            "rmse": 1.0517909413292295,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 30,
+                "rho": 0.10015873015873013,
+                "rmse": 1.0268009808328415
+              },
+              "other_or_unresolved": {
+                "targets": 26,
+                "rho": -0.0369047619047619,
+                "rmse": 1.0806255111327536
+              }
+            },
+            "seed_rho": [
+              0.023937072604894638,
+              0.06781462579965591,
+              0.017814626917243004
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.04736394062638283,
+            "targets": 56,
+            "observations": 490,
+            "rmse": 1.0006015987268515,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 30,
+                "rho": 0.15166666666666667,
+                "rmse": 0.9872934689124425
+              },
+              "other_or_unresolved": {
+                "targets": 26,
+                "rho": -0.07298534798534798,
+                "rmse": 1.0159571331280928
+              }
+            },
+            "seed_rho": [
+              0.04736394062638283,
+              0.04736394062638283,
+              0.04736394062638283
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.04905045606816808,
+            "targets": 56,
+            "observations": 490,
+            "rmse": 1.0581221459876924,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 30,
+                "rho": 0.11494708994708995,
+                "rmse": 1.0273216876718732
+              },
+              "other_or_unresolved": {
+                "targets": 26,
+                "rho": -0.026984126984126982,
+                "rmse": 1.0936611363520987
+              }
+            },
+            "seed_rho": [
+              0.030782312154769897,
+              0.10905613005161285,
+              0.0073129259981215
+            ]
+          }
+        }
+      },
+      "FUSCC__abundance": {
+        "task": "abundance",
+        "probe_sha256": "1a0140ad5bd8c0de2ef258be0eea4439f058836418b5add7698e1844871b218e",
+        "assay_sha256": "8485dba3ac8e5f3ade23bd123892231db61bf0a406c61d135f7e68ae1fbff309",
+        "fit_donors": 171,
+        "development_donors": 35,
+        "anchor": [
+          "rank",
+          8.0
+        ],
+        "gain": 0.0,
+        "skip": [
+          "rank",
+          1.0
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.17238999903202057,
+            0.09758095443248749,
+            0.20812103152275085
+          ],
+          "0.25": [
+            0.1714736670255661,
+            0.08119482547044754,
+            0.19177530705928802
+          ],
+          "0.5": [
+            0.1553950011730194,
+            0.06799507141113281,
+            0.17118987441062927
+          ],
+          "1.0": [
+            0.13596436381340027,
+            0.04765608161687851,
+            0.14241376519203186
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.11309352517127991,
+            0.03579842299222946,
+            0.1295001208782196
+          ],
+          "('log', 1.0)": [
+            0.1092551201581955,
+            0.030033299699425697,
+            0.12465312331914902
+          ],
+          "('log', 8.0)": [
+            0.09200607240200043,
+            0.022717777639627457,
+            0.11970788240432739
+          ],
+          "('rank', 0.05)": [
+            0.13921090960502625,
+            0.05524739995598793,
+            0.1477334201335907
+          ],
+          "('rank', 1.0)": [
+            0.14018243551254272,
+            0.05197431892156601,
+            0.15223990380764008
+          ],
+          "('rank', 8.0)": [
+            0.13063064217567444,
+            0.043576374650001526,
+            0.14325591921806335
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 21888,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 114,
+              "predicted_donors": 57,
+              "ridge": [
+                "rank",
+                8.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 114,
+              "predicted_donors": 57,
+              "ridge": [
+                "rank",
+                8.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 114,
+              "predicted_donors": 57,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.1947273313999176,
+            "targets": 128,
+            "observations": 4480,
+            "rmse": 0.9950614550616592,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.18440973330682106,
+                "rmse": 0.961390915669893
+              },
+              "other_or_unresolved": {
+                "targets": 90,
+                "rho": 0.19908365537623568,
+                "rmse": 1.0092779050270717
+              }
+            },
+            "seed_rho": [
+              0.1947273313999176
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.09559817612171173,
+            "targets": 128,
+            "observations": 4480,
+            "rmse": 1.0741912733453016,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.10025813807585367,
+                "rmse": 1.0385174448030037
+              },
+              "other_or_unresolved": {
+                "targets": 90,
+                "rho": 0.09363063628574748,
+                "rmse": 1.089253556507605
+              }
+            },
+            "seed_rho": [
+              0.06964386999607086,
+              0.11083252727985382,
+              0.10631813108921051
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.1947273313999176,
+            "targets": 128,
+            "observations": 4480,
+            "rmse": 0.9950614550616592,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.18440973330682106,
+                "rmse": 0.961390915669893
+              },
+              "other_or_unresolved": {
+                "targets": 90,
+                "rho": 0.1990836553762357,
+                "rmse": 1.0092779050270717
+              }
+            },
+            "seed_rho": [
+              0.1947273313999176,
+              0.1947273313999176,
+              0.1947273313999176
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.11378177752097447,
+            "targets": 128,
+            "observations": 4480,
+            "rmse": 1.0551876149450738,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.14106941489603028,
+                "rmse": 1.0162670899901476
+              },
+              "other_or_unresolved": {
+                "targets": 90,
+                "rho": 0.1022603345671742,
+                "rmse": 1.0716207254815986
+              }
+            },
+            "seed_rho": [
+              0.09773167967796326,
+              0.11602506786584854,
+              0.12758858501911163
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Negative": {
+        "task": "abundance",
+        "probe_sha256": "0d967bdd10eb5c38f4ba37d36222195e7378534771db179d98a44d59a4a99d90",
+        "assay_sha256": "110ea03c1860f605bb57d5b38ed2ad6f61633f09118d6b83d4b339aaa1851ed5",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "anchor": [
+          "log",
+          0.05
+        ],
+        "gain": 0.0,
+        "skip": [
+          "log",
+          0.05
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.18144762516021729,
+            0.23648539185523987,
+            0.20868507027626038
+          ],
+          "0.25": [
+            0.1776009351015091,
+            0.2358664870262146,
+            0.21120129525661469
+          ],
+          "0.5": [
+            0.17341896891593933,
+            0.23449674248695374,
+            0.20761972665786743
+          ],
+          "1.0": [
+            0.16409337520599365,
+            0.22019074857234955,
+            0.19460226595401764
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.18684712052345276,
+            0.2331676185131073,
+            0.18445616960525513
+          ],
+          "('log', 1.0)": [
+            0.18471203744411469,
+            0.23246753215789795,
+            0.17117491364479065
+          ],
+          "('log', 8.0)": [
+            0.17843027412891388,
+            0.22341720759868622,
+            0.1539163887500763
+          ],
+          "('rank', 0.05)": [
+            0.14063382148742676,
+            0.233441561460495,
+            0.18281249701976776
+          ],
+          "('rank', 1.0)": [
+            0.1279114931821823,
+            0.22245332598686218,
+            0.1747666448354721
+          ],
+          "('rank', 8.0)": [
+            0.12256493419408798,
+            0.21739041805267334,
+            0.1559659093618393
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 8192,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 42,
+              "predicted_donors": 22,
+              "ridge": [
+                "log",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.15043658018112183,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9249338125810027,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 14,
+                "rho": 0.27647058823529413,
+                "rmse": 0.855609519141061
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 95,
+                "rho": 0.14356037151702788,
+                "rmse": 0.9494854939611335
+              },
+              "other_or_unresolved": {
+                "targets": 19,
+                "rho": 0.09195046439628485,
+                "rmse": 0.8532564640045166
+              }
+            },
+            "seed_rho": [
+              0.15043658018112183
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.11838235706090927,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9538889800508817,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 14,
+                "rho": 0.1725490196078431,
+                "rmse": 0.9049487965447561
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 95,
+                "rho": 0.11559339525283797,
+                "rmse": 0.9811823150567841
+              },
+              "other_or_unresolved": {
+                "targets": 19,
+                "rho": 0.09241486068111456,
+                "rmse": 0.8534834928679885
+              }
+            },
+            "seed_rho": [
+              0.13145680725574493,
+              0.1383272111415863,
+              0.08536305278539658
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.15043658018112183,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9249338125810027,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 14,
+                "rho": 0.27647058823529413,
+                "rmse": 0.855609519141061
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 95,
+                "rho": 0.14356037151702788,
+                "rmse": 0.9494854939611335
+              },
+              "other_or_unresolved": {
+                "targets": 19,
+                "rho": 0.09195046439628485,
+                "rmse": 0.8532564640045166
+              }
+            },
+            "seed_rho": [
+              0.15043658018112183,
+              0.15043658018112183,
+              0.15043658018112183
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.14823069671789804,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9257670777539412,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 14,
+                "rho": 0.219187675070028,
+                "rmse": 0.8566502204963139
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 95,
+                "rho": 0.14714138286893705,
+                "rmse": 0.9502244654454683
+              },
+              "other_or_unresolved": {
+                "targets": 19,
+                "rho": 0.10139318885448917,
+                "rmse": 0.8544083499071892
+              }
+            },
+            "seed_rho": [
+              0.14680606126785278,
+              0.1603170931339264,
+              0.13756893575191498
+            ]
+          }
+        }
+      },
+      "PDC000739_RP_Positive": {
+        "task": "abundance",
+        "probe_sha256": "7a7b140d28d8e91d902c5d05b4a120ea2f1638f7b27c0dce68c63ed2ad69f1ef",
+        "assay_sha256": "d0ff46b52c1038277399711f36ec917b9e074d1317c2a41e688f98233c9aad3e",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "anchor": [
+          "log",
+          0.05
+        ],
+        "gain": 0.25,
+        "skip": [
+          "log",
+          0.05
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.18843521177768707,
+            0.25594562292099,
+            0.2542917728424072
+          ],
+          "0.25": [
+            0.18707650899887085,
+            0.25323665142059326,
+            0.2689732313156128
+          ],
+          "0.5": [
+            0.17768916487693787,
+            0.24856939911842346,
+            0.2644074559211731
+          ],
+          "1.0": [
+            0.17124858498573303,
+            0.23852476477622986,
+            0.2419135570526123
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.18040654063224792,
+            0.25693991780281067,
+            0.23849432170391083
+          ],
+          "('log', 1.0)": [
+            0.167243093252182,
+            0.2491477131843567,
+            0.22977882623672485
+          ],
+          "('log', 8.0)": [
+            0.166378453373909,
+            0.23412133753299713,
+            0.2115767002105713
+          ],
+          "('rank', 0.05)": [
+            0.1654079556465149,
+            0.2551846504211426,
+            0.21489448845386505
+          ],
+          "('rank', 1.0)": [
+            0.1465185582637787,
+            0.24336443841457367,
+            0.21468141674995422
+          ],
+          "('rank', 8.0)": [
+            0.13391974568367004,
+            0.23479101061820984,
+            0.20848214626312256
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 8192,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 42,
+              "predicted_donors": 22,
+              "ridge": [
+                "log",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.20636488497257233,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9272722953464836,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 12,
+                "rho": 0.052696078431372556,
+                "rmse": 1.0638370712598164
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 103,
+                "rho": 0.23692175899486004,
+                "rmse": 0.9042235586828399
+              },
+              "other_or_unresolved": {
+                "targets": 13,
+                "rho": 0.10610859728506787,
+                "rmse": 0.9838294157615075
+              }
+            },
+            "seed_rho": [
+              0.20636488497257233
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.1753829667965571,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9242923869751394,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 12,
+                "rho": 0.08733660130718955,
+                "rmse": 1.0474285913838282
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 103,
+                "rho": 0.2005806205977537,
+                "rmse": 0.90699487056547
+              },
+              "other_or_unresolved": {
+                "targets": 13,
+                "rho": 0.05701357466063348,
+                "rmse": 0.947677751382192
+              }
+            },
+            "seed_rho": [
+              0.17653952538967133,
+              0.18717831373214722,
+              0.16243106126785278
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.20543810725212097,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9533236795881143,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 12,
+                "rho": 0.042728758169934634,
+                "rmse": 1.0911210427681606
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 103,
+                "rho": 0.23811155530173234,
+                "rmse": 0.9297084369512824
+              },
+              "other_or_unresolved": {
+                "targets": 13,
+                "rho": 0.09675716440422322,
+                "rmse": 1.0132314975445087
+              }
+            },
+            "seed_rho": [
+              0.20728400349617004,
+              0.20321691036224365,
+              0.20581340789794922
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.19245556990305582,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.9226800906471908,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 12,
+                "rho": 0.07418300653594771,
+                "rmse": 1.0502923983666632
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 103,
+                "rho": 0.21823719779173803,
+                "rmse": 0.903128089546
+              },
+              "other_or_unresolved": {
+                "targets": 13,
+                "rho": 0.0973604826546003,
+                "rmse": 0.9597961230155748
+              }
+            },
+            "seed_rho": [
+              0.2105698436498642,
+              0.18435201048851013,
+              0.18244485557079315
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Negative": {
+        "task": "abundance",
+        "probe_sha256": "264593eae54bfe7ebb20ccb1ec81aab962095e3e2ec9574e9995ace105d64c11",
+        "assay_sha256": "4e6ec7de609e88007b614fa2999fb0941756bd0d3abf917befbbb1c177c5295a",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "anchor": [
+          "rank",
+          1.0
+        ],
+        "gain": 0.0,
+        "skip": [
+          "rank",
+          0.05
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.22631987929344177,
+            0.3104301989078522,
+            0.2251623272895813
+          ],
+          "0.25": [
+            0.22330251336097717,
+            0.3038555383682251,
+            0.21695414185523987
+          ],
+          "0.5": [
+            0.21937641501426697,
+            0.2970576286315918,
+            0.21486403048038483
+          ],
+          "1.0": [
+            0.20750105381011963,
+            0.28761160373687744,
+            0.20999391376972198
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.18214461207389832,
+            0.2615564167499542,
+            0.2133624255657196
+          ],
+          "('log', 1.0)": [
+            0.17637458443641663,
+            0.24820414185523987,
+            0.2093546986579895
+          ],
+          "('log', 8.0)": [
+            0.16733130812644958,
+            0.23770290613174438,
+            0.19340503215789795
+          ],
+          "('rank', 0.05)": [
+            0.21642962098121643,
+            0.29068586230278015,
+            0.22170251607894897
+          ],
+          "('rank', 1.0)": [
+            0.21068605780601501,
+            0.2834922969341278,
+            0.21230721473693848
+          ],
+          "('rank', 8.0)": [
+            0.20882445573806763,
+            0.2722199857234955,
+            0.1956879049539566
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 8192,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 42,
+              "predicted_donors": 22,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.3320542275905609,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8473912877961993,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.3819659442724458,
+                "rmse": 0.818463249426139
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 73,
+                "rho": 0.2971796937953264,
+                "rmse": 0.8683056235313416
+              },
+              "other_or_unresolved": {
+                "targets": 17,
+                "rho": 0.370242214532872,
+                "rmse": 0.8222453436430763
+              }
+            },
+            "seed_rho": [
+              0.3320542275905609
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.2905484139919281,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8879901994174967,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.3215170278637771,
+                "rmse": 0.8498217954970242
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 73,
+                "rho": 0.2756379264034381,
+                "rmse": 0.909658244483547
+              },
+              "other_or_unresolved": {
+                "targets": 17,
+                "rho": 0.2853517877739331,
+                "rmse": 0.8802626734855129
+              }
+            },
+            "seed_rho": [
+              0.268474280834198,
+              0.3002757132053375,
+              0.3028952479362488
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.3320542275905609,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8473912877961993,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.38196594427244585,
+                "rmse": 0.8184632494261391
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 73,
+                "rho": 0.2971796937953264,
+                "rmse": 0.8683056235313416
+              },
+              "other_or_unresolved": {
+                "targets": 17,
+                "rho": 0.3702422145328719,
+                "rmse": 0.8222453436430763
+              }
+            },
+            "seed_rho": [
+              0.3320542275905609,
+              0.3320542275905609,
+              0.3320542275905609
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.3121093809604645,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8745511376764625,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 38,
+                "rho": 0.3568627450980392,
+                "rmse": 0.8408218295427791
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 73,
+                "rho": 0.2821514907332796,
+                "rmse": 0.8957816517516358
+              },
+              "other_or_unresolved": {
+                "targets": 17,
+                "rho": 0.3407151095732411,
+                "rmse": 0.8587797365936578
+              }
+            },
+            "seed_rho": [
+              0.27922797203063965,
+              0.33299630880355835,
+              0.32410386204719543
+            ]
+          }
+        }
+      },
+      "PDC000740_HILIC_Positive": {
+        "task": "abundance",
+        "probe_sha256": "7a6fef41455ebabf7298d748f1b08f236f5726fb6655d0e5e01c937fe7e80674",
+        "assay_sha256": "3f165ef729d398f37351c4ba764da90c82e4f4ba871eee1192767e9d0ff5688d",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "anchor": [
+          "log",
+          0.05
+        ],
+        "gain": 0.0,
+        "skip": [
+          "rank",
+          0.05
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.12567934393882751,
+            0.15816760063171387,
+            0.13407061994075775
+          ],
+          "0.25": [
+            0.12676453590393066,
+            0.1573660671710968,
+            0.12173295766115189
+          ],
+          "0.5": [
+            0.11783596873283386,
+            0.15349026024341583,
+            0.10935470461845398
+          ],
+          "1.0": [
+            0.1079280823469162,
+            0.14671266078948975,
+            0.09605316817760468
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.13541960716247559,
+            0.18232548236846924,
+            0.12040381133556366
+          ],
+          "('log', 1.0)": [
+            0.13242872059345245,
+            0.1765219271183014,
+            0.11347402632236481
+          ],
+          "('log', 8.0)": [
+            0.13149350881576538,
+            0.16511769592761993,
+            0.09395292401313782
+          ],
+          "('rank', 0.05)": [
+            0.14786842465400696,
+            0.1828327775001526,
+            0.12912945449352264
+          ],
+          "('rank', 1.0)": [
+            0.14688029885292053,
+            0.17770901322364807,
+            0.13284292817115784
+          ],
+          "('rank', 8.0)": [
+            0.14626270532608032,
+            0.1594155877828598,
+            0.1172788143157959
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 8192,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 42,
+              "predicted_donors": 22,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                8.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.15066637098789215,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8671107888221741,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 11,
+                "rho": 0.19224598930481285,
+                "rmse": 0.7510914369062944
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 109,
+                "rho": 0.14414463032919592,
+                "rmse": 0.8644526125094213
+              },
+              "other_or_unresolved": {
+                "targets": 8,
+                "rho": 0.18235294117647058,
+                "rmse": 1.0628550499677658
+              }
+            },
+            "seed_rho": [
+              0.15066637098789215
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.11927848805983861,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8754242892221858,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 11,
+                "rho": 0.19554367201426026,
+                "rmse": 0.7564625442028046
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 109,
+                "rho": 0.11396833962942976,
+                "rmse": 0.8712971503946031
+              },
+              "other_or_unresolved": {
+                "targets": 8,
+                "rho": 0.08676470588235292,
+                "rmse": 1.0952289551496506
+              }
+            },
+            "seed_rho": [
+              0.1013786718249321,
+              0.14122241735458374,
+              0.115234375
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.15066637098789215,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8671107888221741,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 11,
+                "rho": 0.19224598930481285,
+                "rmse": 0.7510914369062944
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 109,
+                "rho": 0.14414463032919592,
+                "rmse": 0.8644526125094213
+              },
+              "other_or_unresolved": {
+                "targets": 8,
+                "rho": 0.18235294117647058,
+                "rmse": 1.0628550499677658
+              }
+            },
+            "seed_rho": [
+              0.15066637098789215,
+              0.15066637098789215,
+              0.15066637098789215
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.1781709591547648,
+            "targets": 128,
+            "observations": 2048,
+            "rmse": 0.8355142631723235,
+            "identity_strata": {
+              "reliable_compound_or_lipid_identity": {
+                "targets": 11,
+                "rho": 0.21577540106951873,
+                "rmse": 0.7097280323505402
+              },
+              "explicitly_unknown_MS_features": {
+                "targets": 109,
+                "rho": 0.17300773520417342,
+                "rmse": 0.8342823634089315
+              },
+              "other_or_unresolved": {
+                "targets": 8,
+                "rho": 0.19681372549019607,
+                "rmse": 1.0252549648284912
+              }
+            },
+            "seed_rho": [
+              0.16999080777168274,
+              0.14609375596046448,
+              0.21842831373214722
+            ]
+          }
+        }
+      },
+      "PDC000741_Negative": {
+        "task": "lipid",
+        "probe_sha256": "36f2f7455ab0f52777c913671fe824e6f88dd078b06670fc85ca34f984130015",
+        "assay_sha256": "4208b853892b83d918689a62c1c635bdb0f088f98822fd87a1c047004679c5a5",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "anchor": [
+          "log",
+          0.05
+        ],
+        "gain": 0.25,
+        "skip": [
+          "log",
+          0.05
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.2626121938228607,
+            0.27425268292427063,
+            0.3034442961215973
+          ],
+          "0.25": [
+            0.2572900056838989,
+            0.2806379199028015,
+            0.3174630403518677
+          ],
+          "0.5": [
+            0.254700630903244,
+            0.28028929233551025,
+            0.3203431963920593
+          ],
+          "1.0": [
+            0.24120962619781494,
+            0.2784615159034729,
+            0.31573933362960815
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.23654304444789886,
+            0.2640804946422577,
+            0.29986873269081116
+          ],
+          "('log', 1.0)": [
+            0.2272975593805313,
+            0.2450917512178421,
+            0.2866954207420349
+          ],
+          "('log', 8.0)": [
+            0.21707352995872498,
+            0.23280388116836548,
+            0.2863309681415558
+          ],
+          "('rank', 0.05)": [
+            0.20789626240730286,
+            0.25694283843040466,
+            0.2992766797542572
+          ],
+          "('rank', 1.0)": [
+            0.17570030689239502,
+            0.24625436961650848,
+            0.29538285732269287
+          ],
+          "('rank', 8.0)": [
+            0.15252846479415894,
+            0.24191740155220032,
+            0.2956867516040802
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 8135,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 42,
+              "predicted_donors": 22,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "log",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.20284977555274963,
+            "targets": 128,
+            "observations": 2043,
+            "rmse": 0.9423211545217782,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.20284976971557853,
+                "rmse": 0.9423211545217782
+              }
+            },
+            "seed_rho": [
+              0.20284977555274963
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.11866924663384755,
+            "targets": 128,
+            "observations": 2043,
+            "rmse": 1.0026031668142725,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.11866924053275157,
+                "rmse": 1.0026031668142725
+              }
+            },
+            "seed_rho": [
+              0.13640502095222473,
+              0.10355249047279358,
+              0.11605022847652435
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.18325837949911752,
+            "targets": 128,
+            "observations": 2043,
+            "rmse": 0.9932705049092571,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.18325838147759102,
+                "rmse": 0.9932705049092571
+              }
+            },
+            "seed_rho": [
+              0.18412034213542938,
+              0.17323625087738037,
+              0.19241854548454285
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.1416322390238444,
+            "targets": 128,
+            "observations": 2043,
+            "rmse": 0.967717225352923,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.14163224183904333,
+                "rmse": 0.967717225352923
+              }
+            },
+            "seed_rho": [
+              0.14289477467536926,
+              0.1270015984773636,
+              0.15500034391880035
+            ]
+          }
+        }
+      },
+      "PDC000741_Positive": {
+        "task": "lipid",
+        "probe_sha256": "acd123895688d072c93d0ff98d71729815b7bc081e5f304456a54955a2e0fa35",
+        "assay_sha256": "76f5594e261737b6eb37fd9ea4516685295b87a773eb8b46f9fe88772f972d2e",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "anchor": [
+          "rank",
+          0.05
+        ],
+        "gain": 0.25,
+        "skip": [
+          "rank",
+          0.05
+        ],
+        "nested_gain_rho": {
+          "0.0": [
+            0.2869303524494171,
+            0.32937878370285034,
+            0.3564324378967285
+          ],
+          "0.25": [
+            0.2907285988330841,
+            0.3366718292236328,
+            0.35516828298568726
+          ],
+          "0.5": [
+            0.28843337297439575,
+            0.3387458622455597,
+            0.34996241331100464
+          ],
+          "1.0": [
+            0.2882152795791626,
+            0.33356380462646484,
+            0.3440522253513336
+          ]
+        },
+        "nested_skip_rho": {
+          "('log', 0.05)": [
+            0.2548256814479828,
+            0.3094240427017212,
+            0.33052536845207214
+          ],
+          "('log', 1.0)": [
+            0.2435639351606369,
+            0.2954343557357788,
+            0.3328433036804199
+          ],
+          "('log', 8.0)": [
+            0.23197686672210693,
+            0.2798127830028534,
+            0.33211028575897217
+          ],
+          "('rank', 0.05)": [
+            0.26061731576919556,
+            0.33225852251052856,
+            0.34733444452285767
+          ],
+          "('rank', 1.0)": [
+            0.24200671911239624,
+            0.32639941573143005,
+            0.3470814824104309
+          ],
+          "('rank', 8.0)": [
+            0.22645099461078644,
+            0.31469449400901794,
+            0.3480086922645569
+          ]
+        },
+        "cross_fit": {
+          "observed_oof_residual_cells": 8109,
+          "targets_with_eight_oof_residuals": 128,
+          "folds": [
+            {
+              "fit_donors": 42,
+              "predicted_donors": 22,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                0.05
+              ],
+              "fixed_small_fold_fallback": false
+            },
+            {
+              "fit_donors": 43,
+              "predicted_donors": 21,
+              "ridge": [
+                "rank",
+                1.0
+              ],
+              "fixed_small_fold_fallback": false
+            }
+          ]
+        },
+        "methods": {
+          "Ridge": {
+            "rho": 0.25957155227661133,
+            "targets": 128,
+            "observations": 2041,
+            "rmse": 0.9207845921628177,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.25957157502424044,
+                "rmse": 0.9207845921628177
+              }
+            },
+            "seed_rho": [
+              0.25957155227661133
+            ]
+          },
+          "Raw MLP": {
+            "rho": 0.20207870999972025,
+            "targets": 128,
+            "observations": 2041,
+            "rmse": 0.9635743330388019,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.20207870407778494,
+                "rmse": 0.9635743330388019
+              }
+            },
+            "seed_rho": [
+              0.1835995614528656,
+              0.20461289584636688,
+              0.21802367269992828
+            ]
+          },
+          "Ridge + Neural Residual": {
+            "rho": 0.25523243844509125,
+            "targets": 128,
+            "observations": 2041,
+            "rmse": 0.9505386750679463,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.2552324475463262,
+                "rmse": 0.9505386750679463
+              }
+            },
+            "seed_rho": [
+              0.25469541549682617,
+              0.24999798834323883,
+              0.26100391149520874
+            ]
+          },
+          "RNA Skip + Direct": {
+            "rho": 0.2342404176791509,
+            "targets": 128,
+            "observations": 2041,
+            "rmse": 0.9320299894704173,
+            "identity_strata": {
+              "other_or_unresolved": {
+                "targets": 128,
+                "rho": 0.2342404149159664,
+                "rmse": 0.9320299894704173
+              }
+            },
+            "seed_rho": [
+              0.251432329416275,
+              0.22854113578796387,
+              0.2227477878332138
+            ]
+          }
+        }
+      }
+    },
+    "wall_seconds": 84.69405929092318
+  },
+  "unitedmet_development": {
+    "source_revision": "a9a5a5c3d8980eab90843d47d3e7d32948e319fc",
+    "method_comparison": "This replay observes the inner query RNA set during fitting. Inductive baselines in separate columns never see the query RNA distribution during fitting. It is a transductive reference on the same target panel and donor roles.",
+    "svi_stop_rule": "Original implementation stops when successive stochastic objectives differ by at most 0.01. A stop is not proof of convergence.",
+    "panel_count": 8,
+    "panel_target_count": 952,
+    "macro": {
+      "abundance": 0.17229222367465521,
+      "lipid": 0.2753545467087449,
+      "weighted": 0.2032109205848821
+    },
+    "panels": [
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "DLBCL__abundance",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 38,
+        "development_donors": 9,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.08460884353741498,
+          "targets": 56,
+          "observations": 490
+        },
+        "elapsed_seconds": 52.91511125024408,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "FUSCC__abundance",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 171,
+        "development_donors": 35,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.07785077614768869,
+          "targets": 128,
+          "observations": 4480
+        },
+        "elapsed_seconds": 78.81215079221874,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "PDC000739_RP_Negative",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.1767922794117647,
+          "targets": 128,
+          "observations": 2048
+        },
+        "elapsed_seconds": 69.94082862511277,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "PDC000739_RP_Positive",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.2179497468964442,
+          "targets": 128,
+          "observations": 2048
+        },
+        "elapsed_seconds": 70.43794891703874,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "PDC000740_HILIC_Negative",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.2972088651722658,
+          "targets": 128,
+          "observations": 2048
+        },
+        "elapsed_seconds": 70.05197391705588,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "PDC000740_HILIC_Positive",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.17934283088235295,
+          "targets": 128,
+          "observations": 2048
+        },
+        "elapsed_seconds": 70.15928804222494,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "PDC000741_Negative",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 1833,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.25293271755817714,
+          "targets": 128,
+          "observations": 2043
+        },
+        "elapsed_seconds": 16.83227154193446,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      },
+      {
+        "method": "UnitedMet rank likelihood, transductive development replay",
+        "panel": "PDC000741_Positive",
+        "source_code_sha256": "f158c38085059c623f0ebe5b91a8ddd57d50fd6247a7edc9ecae42d8ee6816e7",
+        "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+        "fit_donors": 64,
+        "development_donors": 16,
+        "development_labels_available_to_model": 0,
+        "fit_only_high_variance_genes": 1024,
+        "latent_dim": 30,
+        "requested_updates": 4000,
+        "actual_updates": 4000,
+        "posterior_draws": 1000,
+        "score": {
+          "rho": 0.2977763758593126,
+          "targets": 128,
+          "observations": 2041
+        },
+        "elapsed_seconds": 69.97487258398905,
+        "adaptation": "Frozen assay values use their released ranks, without applying raw-intensity TIC to processed labels. Exactly the frozen development endpoint mask is used for scoring."
+      }
+    ]
+  },
+  "h800_profile": {
+    "gpu": "NVIDIA H800",
+    "gpu_memory_mib": 81079.0,
+    "torch": "2.7.1+cu126",
+    "config": {
+      "width": 192,
+      "latents": 128,
+      "heads": 6,
+      "gene_reads": 2,
+      "latent_blocks": 4,
+      "teacher_blocks": 2,
+      "ffn_ratio": 4,
+      "dropout": 0.0
+    },
+    "net_parameters": 164965765,
+    "trainable_parameters": 10414466,
+    "upstream": {
+      "checkpoint": "latest-20261106-epoch20-update148300",
+      "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+      "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+      "mode": "lora",
+      "gene_axis_count": 19973,
+      "adapted_modules": [
+        "performer.net.layers.10.0.fn.to_q",
+        "performer.net.layers.10.0.fn.to_v",
+        "performer.net.layers.11.0.fn.to_q",
+        "performer.net.layers.11.0.fn.to_v"
+      ],
+      "frozen_parameters": 154551299,
+      "trainable_parameters": 49152,
+      "context_projection_width": 96
+    },
+    "dtype": "bf16 autocast",
+    "queries": 192,
+    "repeated_native_feature_max_absolute_difference": 0.48383063077926636,
+    "repeated_native_feature_rmse": 0.002631829120218754,
+    "batches": {
+      "4": {
+        "profile_seconds": [
+          0.29600996151566505,
+          0.2959694340825081,
+          0.29548714123666286,
+          0.29551308043301105,
+          0.29560575261712074,
+          0.29566451720893383
+        ],
+        "upstream_and_input_seconds": [
+          0.21216953918337822,
+          0.21304405480623245,
+          0.21275792084634304,
+          0.21273550018668175,
+          0.21271122433245182,
+          0.2127711270004511
+        ],
+        "profiles_per_second": 13.530191535511358,
+        "upstream_positions_per_second": 270238.5155387683,
+        "peak_allocated_mib": 10872.3408203125,
+        "peak_reserved_mib": 11612.0,
+        "nonzero_adapter_gradients": 4,
+        "adapter_gradient_norms": {
+          "base.performer.net.layers.10.0.fn.to_q.out_projection.weight": 1.1347878370315811e-07,
+          "base.performer.net.layers.10.0.fn.to_v.out_projection.weight": 0.0002311988646397367,
+          "base.performer.net.layers.11.0.fn.to_q.out_projection.weight": 3.883609224430984e-06,
+          "base.performer.net.layers.11.0.fn.to_v.out_projection.weight": 0.00020552397472783923
+        }
+      },
+      "8": {
+        "profile_seconds": [
+          0.5695664640516043,
+          0.5720487795770168,
+          0.5718916561454535,
+          0.5714968163520098,
+          0.5715609434992075,
+          0.5725084450095892
+        ],
+        "upstream_and_input_seconds": [
+          0.41722082160413265,
+          0.4196922555565834,
+          0.41966475173830986,
+          0.41919400729238987,
+          0.41908979788422585,
+          0.4198460280895233
+        ],
+        "profiles_per_second": 13.992709452907935,
+        "upstream_positions_per_second": 279476.38590293017,
+        "peak_allocated_mib": 20806.1806640625,
+        "peak_reserved_mib": 22624.0,
+        "nonzero_adapter_gradients": 4,
+        "adapter_gradient_norms": {
+          "base.performer.net.layers.10.0.fn.to_q.out_projection.weight": 1.7964674725590157e-07,
+          "base.performer.net.layers.10.0.fn.to_v.out_projection.weight": 0.0004459987685550004,
+          "base.performer.net.layers.11.0.fn.to_q.out_projection.weight": 1.7443251635995694e-05,
+          "base.performer.net.layers.11.0.fn.to_v.out_projection.weight": 0.0002971256908494979
+        }
+      }
+    }
+  },
+  "tahoe_development": {
+    "fitting_cell_lines": 12,
+    "held_cell_lines": 38,
+    "fitting_conditions": 15655,
+    "held_conditions": 48363,
+    "development_use": "Diagnostic replay at fixed 3,200-update schedule; the held cell-line results did not select the pretrained checkpoint. No downstream metabolite labels used.",
+    "seed_mean_final": {
+      "rmse": 0.05174695881751228,
+      "row_cosine": 0.36808778402648723,
+      "signed_nonzero_accuracy": 0.7601150671185783
+    },
+    "seeds": [
+      {
+        "history": [
+          {
+            "step": 400,
+            "training_objective": 0.46128803949803115,
+            "fitting_conditions_seen": 12800,
+            "elapsed_seconds": 20.559899805113673,
+            "held_cell_line_response": {
+              "rmse": 0.051582412785096704,
+              "row_cosine": 0.3765707085186665,
+              "signed_nonzero_accuracy": 0.772536126495681
+            },
+            "residual_direction": 0.018319529150233098
+          },
+          {
+            "step": 800,
+            "training_objective": 0.2993827291950584,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 46.32676667533815,
+            "held_cell_line_response": {
+              "rmse": 0.051203237730627696,
+              "row_cosine": 0.39607580146632654,
+              "signed_nonzero_accuracy": 0.7788185535960037
+            },
+            "residual_direction": 0.026093307895028995
+          },
+          {
+            "step": 1200,
+            "training_objective": 0.09324437693692744,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 71.51629030518234,
+            "held_cell_line_response": {
+              "rmse": 0.05119536693374516,
+              "row_cosine": 0.3961539333180538,
+              "signed_nonzero_accuracy": 0.7835239265989945
+            },
+            "residual_direction": 0.07078900739484699
+          },
+          {
+            "step": 1600,
+            "training_objective": -0.10457062637433409,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 96.70667572878301,
+            "held_cell_line_response": {
+              "rmse": 0.051702844315088196,
+              "row_cosine": 0.3730034765382565,
+              "signed_nonzero_accuracy": 0.7630355087249854
+            },
+            "residual_direction": 0.06684504493288412
+          },
+          {
+            "step": 2000,
+            "training_objective": -0.16660353273153305,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 121.10286196693778,
+            "held_cell_line_response": {
+              "rmse": 0.05185873318513005,
+              "row_cosine": 0.3663979394843755,
+              "signed_nonzero_accuracy": 0.755128356417352
+            },
+            "residual_direction": 0.07061649743810382
+          },
+          {
+            "step": 2400,
+            "training_objective": -0.2151196762919426,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 146.71158902347088,
+            "held_cell_line_response": {
+              "rmse": 0.05198899708919293,
+              "row_cosine": 0.36008722418721023,
+              "signed_nonzero_accuracy": 0.7502893480076993
+            },
+            "residual_direction": 0.06954482608091346
+          },
+          {
+            "step": 2800,
+            "training_objective": -0.25286213794723156,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 172.07369848154485,
+            "held_cell_line_response": {
+              "rmse": 0.05201479175198973,
+              "row_cosine": 0.3590852270499922,
+              "signed_nonzero_accuracy": 0.7511747802635352
+            },
+            "residual_direction": 0.07462213530122735
+          },
+          {
+            "step": 3200,
+            "training_objective": -0.2726079399511218,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 197.72149910591543,
+            "held_cell_line_response": {
+              "rmse": 0.05199321769607882,
+              "row_cosine": 0.3618667699039193,
+              "signed_nonzero_accuracy": 0.7546031927139788
+            },
+            "residual_direction": 0.0760851331776439
+          }
+        ],
+        "baseline": {
+          "treatment_dose_mean": {
+            "rmse": 0.05067747334256187,
+            "row_cosine": 0.42937076242200556,
+            "signed_nonzero_accuracy": 0.8099579478290498
+          },
+          "zero_delta": {
+            "rmse": 0.05535453335811711,
+            "row_cosine": 0.0,
+            "signed_nonzero_accuracy": 0.0
+          }
+        },
+        "seed": 3019,
+        "device": "cuda",
+        "config": {
+          "width": 192,
+          "latents": 128,
+          "heads": 6,
+          "gene_reads": 2,
+          "latent_blocks": 4,
+          "teacher_blocks": 2,
+          "ffn_ratio": 4,
+          "dropout": 0.0
+        },
+        "parameter_count": 6402496,
+        "peak_allocated_mib": 451.5185546875,
+        "gpu_worker_seconds": 211.0
+      },
+      {
+        "history": [
+          {
+            "step": 400,
+            "training_objective": 0.4591802117228508,
+            "fitting_conditions_seen": 12800,
+            "elapsed_seconds": 41.51245594024658,
+            "held_cell_line_response": {
+              "rmse": 0.05154956266968282,
+              "row_cosine": 0.3801071000229625,
+              "signed_nonzero_accuracy": 0.7755292470074656
+            },
+            "residual_direction": 0.01594221791678665
+          },
+          {
+            "step": 800,
+            "training_objective": 0.2973644122853875,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 87.25232825987041,
+            "held_cell_line_response": {
+              "rmse": 0.05108871536377266,
+              "row_cosine": 0.40203726546309465,
+              "signed_nonzero_accuracy": 0.7896312991315262
+            },
+            "residual_direction": 0.023735810627464778
+          },
+          {
+            "step": 1200,
+            "training_objective": 0.2680351871810853,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 132.76047077961266,
+            "held_cell_line_response": {
+              "rmse": 0.05104849458193989,
+              "row_cosine": 0.4069029048978757,
+              "signed_nonzero_accuracy": 0.7849821936681824
+            },
+            "residual_direction": 0.031340908667387424
+          },
+          {
+            "step": 1600,
+            "training_objective": 0.19160568080842494,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 177.83533822000027,
+            "held_cell_line_response": {
+              "rmse": 0.05102175999146801,
+              "row_cosine": 0.4059278175973665,
+              "signed_nonzero_accuracy": 0.7909574937812647
+            },
+            "residual_direction": 0.07275102384878195
+          },
+          {
+            "step": 2000,
+            "training_objective": -0.02031347463838756,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 223.21494854055345,
+            "held_cell_line_response": {
+              "rmse": 0.0513826423249015,
+              "row_cosine": 0.3871314121243861,
+              "signed_nonzero_accuracy": 0.7767647883988837
+            },
+            "residual_direction": 0.07726180800584057
+          },
+          {
+            "step": 2400,
+            "training_objective": -0.12669322514906525,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 268.7645943798125,
+            "held_cell_line_response": {
+              "rmse": 0.05134735565403848,
+              "row_cosine": 0.3859337914190502,
+              "signed_nonzero_accuracy": 0.7765678520101188
+            },
+            "residual_direction": 0.0790966664616504
+          },
+          {
+            "step": 2800,
+            "training_objective": -0.16178940258920194,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 314.54256485402584,
+            "held_cell_line_response": {
+              "rmse": 0.05142822159741587,
+              "row_cosine": 0.3805515535283475,
+              "signed_nonzero_accuracy": 0.7715756708536489
+            },
+            "residual_direction": 0.07925949823509842
+          },
+          {
+            "step": 3200,
+            "training_objective": -0.18910936158150435,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 359.7812029141933,
+            "held_cell_line_response": {
+              "rmse": 0.05149445241207124,
+              "row_cosine": 0.37686394891594066,
+              "signed_nonzero_accuracy": 0.769102243589994
+            },
+            "residual_direction": 0.07715289585470186
+          }
+        ],
+        "baseline": {
+          "treatment_dose_mean": {
+            "rmse": 0.05067747334256187,
+            "row_cosine": 0.42937076242200556,
+            "signed_nonzero_accuracy": 0.8099579478290498
+          },
+          "zero_delta": {
+            "rmse": 0.05535453335811711,
+            "row_cosine": 0.0,
+            "signed_nonzero_accuracy": 0.0
+          }
+        },
+        "seed": 3027,
+        "device": "cuda",
+        "config": {
+          "width": 192,
+          "latents": 128,
+          "heads": 6,
+          "gene_reads": 2,
+          "latent_blocks": 4,
+          "teacher_blocks": 2,
+          "ffn_ratio": 4,
+          "dropout": 0.0
+        },
+        "parameter_count": 6402496,
+        "peak_allocated_mib": 451.591796875,
+        "gpu_worker_seconds": 359.7812029141933
+      },
+      {
+        "history": [
+          {
+            "step": 400,
+            "training_objective": 0.45794141504913566,
+            "fitting_conditions_seen": 12800,
+            "elapsed_seconds": 40.66082436777651,
+            "held_cell_line_response": {
+              "rmse": 0.0515430868492352,
+              "row_cosine": 0.3811340689040397,
+              "signed_nonzero_accuracy": 0.7783715392532516
+            },
+            "residual_direction": 0.012544397546583977
+          },
+          {
+            "step": 800,
+            "training_objective": 0.29446465644985437,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 85.86760284379125,
+            "held_cell_line_response": {
+              "rmse": 0.05104278502200167,
+              "row_cosine": 0.4058541466416957,
+              "signed_nonzero_accuracy": 0.7917804065486038
+            },
+            "residual_direction": 0.03189328075462869
+          },
+          {
+            "step": 1200,
+            "training_objective": 0.2698999961093068,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 131.02748885378242,
+            "held_cell_line_response": {
+              "rmse": 0.050997725853076326,
+              "row_cosine": 0.4103739619513673,
+              "signed_nonzero_accuracy": 0.7895851910087598
+            },
+            "residual_direction": 0.03635529958872371
+          },
+          {
+            "step": 1600,
+            "training_objective": 0.04928462889976799,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 176.13132378272712,
+            "held_cell_line_response": {
+              "rmse": 0.05124085726170429,
+              "row_cosine": 0.39200720011386647,
+              "signed_nonzero_accuracy": 0.7776017680511347
+            },
+            "residual_direction": 0.06323450595272696
+          },
+          {
+            "step": 2000,
+            "training_objective": -0.12337989098392427,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 221.59350222721696,
+            "held_cell_line_response": {
+              "rmse": 0.05174107319448713,
+              "row_cosine": 0.36843427578934373,
+              "signed_nonzero_accuracy": 0.750868434769901
+            },
+            "residual_direction": 0.06002668977730154
+          },
+          {
+            "step": 2400,
+            "training_objective": -0.18649441242218018,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 266.6240558344871,
+            "held_cell_line_response": {
+              "rmse": 0.051731636026850485,
+              "row_cosine": 0.36740133408086334,
+              "signed_nonzero_accuracy": 0.7554808100337527
+            },
+            "residual_direction": 0.06583623611883245
+          },
+          {
+            "step": 2800,
+            "training_objective": -0.21331393875181676,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 311.5529136080295,
+            "held_cell_line_response": {
+              "rmse": 0.05171311343889716,
+              "row_cosine": 0.36829442487521163,
+              "signed_nonzero_accuracy": 0.7560450484174364
+            },
+            "residual_direction": 0.0671738817760805
+          },
+          {
+            "step": 3200,
+            "training_objective": -0.23916979312896727,
+            "fitting_conditions_seen": 15655,
+            "elapsed_seconds": 356.75193214416504,
+            "held_cell_line_response": {
+              "rmse": 0.051753206344386786,
+              "row_cosine": 0.36553263325960167,
+              "signed_nonzero_accuracy": 0.7566397650517622
+            },
+            "residual_direction": 0.06462442992185595
+          }
+        ],
+        "baseline": {
+          "treatment_dose_mean": {
+            "rmse": 0.05067747334256187,
+            "row_cosine": 0.42937076242200556,
+            "signed_nonzero_accuracy": 0.8099579478290498
+          },
+          "zero_delta": {
+            "rmse": 0.05535453335811711,
+            "row_cosine": 0.0,
+            "signed_nonzero_accuracy": 0.0
+          }
+        },
+        "seed": 3041,
+        "device": "cuda",
+        "config": {
+          "width": 192,
+          "latents": 128,
+          "heads": 6,
+          "gene_reads": 2,
+          "latent_blocks": 4,
+          "teacher_blocks": 2,
+          "ffn_ratio": 4,
+          "dropout": 0.0
+        },
+        "parameter_count": 6402496,
+        "peak_allocated_mib": 452.5185546875,
+        "gpu_worker_seconds": 356.75193214416504
+      }
+    ]
+  },
+  "ortmayr_frozen_bulkformer": {
+    "role": "orthogonal donor-disjoint development probe",
+    "packet_sha256": "6a4c70360a80e4823fff8d6030098d824055edd8d9ef99f47f539b1a5ed0deb0",
+    "seed": 3019,
+    "fitting_donors": 16,
+    "development_donors": 5,
+    "upstream": {
+      "checkpoint": "latest-20261106-epoch20-update148300",
+      "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+      "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+      "mode": "frozen",
+      "gene_axis_count": 19973,
+      "adapted_modules": [],
+      "frozen_parameters": 154551299,
+      "trainable_parameters": 0
+    },
+    "features": 768,
+    "assay_unit": "fmol/hour/cell, positive magnitude in the feature's named direction",
+    "gpu": null,
+    "extraction_seconds": 117.85236591706052,
+    "scores": {
+      "fit_mean": {
+        "alpha": null,
+        "outcomes": {
+          "L-lactate net secretion": {
+            "rmse": 320.48663330078125,
+            "spearman": null
+          },
+          "D-glucose net uptake magnitude": {
+            "rmse": 340.5906982421875,
+            "spearman": null
+          }
+        }
+      },
+      "rna_ridge": {
+        "alpha": 199730.0,
+        "outcomes": {
+          "L-lactate net secretion": {
+            "rmse": 324.0604553222656,
+            "spearman": -0.19999999999999998
+          },
+          "D-glucose net uptake magnitude": {
+            "rmse": 342.4693298339844,
+            "spearman": -0.09999999999999999
+          }
+        }
+      },
+      "frozen_bulkformer_ridge": {
+        "alpha": 76.80000000000001,
+        "outcomes": {
+          "L-lactate net secretion": {
+            "rmse": 389.0977478027344,
+            "spearman": 0.39999999999999997
+          },
+          "D-glucose net uptake magnitude": {
+            "rmse": 377.1666564941406,
+            "spearman": 0.3
+          }
+        }
+      }
+    }
+  },
+  "brca1_aux_development": {
+    "fitting_RNAseq_profiles": 171,
+    "development_RNAseq_profiles": 35,
+    "native_RMA_tumor_auxiliary_profiles": 45,
+    "gene_symbols": 15291,
+    "reliable_compounds_supported": 112,
+    "source_donor_overlap": 0,
+    "release_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+    "native_packet_sha256": "da9b2258a1749be833c1e66ce1289faf55da3bea3b4beefaaee7834152f3a1a5",
+    "models": {
+      "rnaseq_only": {
+        "mean_target_spearman": 0.21081060591110715,
+        "evaluated_targets": 112,
+        "inner_score": 0.21090053743982048,
+        "penalty": 0.1,
+        "aux_weight": 0.0
+      },
+      "rnaseq_plus_native_microarray": {
+        "mean_target_spearman": 0.20972149137275364,
+        "evaluated_targets": 112,
+        "inner_score": 0.21113642724598156,
+        "penalty": 0.1,
+        "aux_weight": 0.3
+      }
+    }
+  },
+  "native_admission_probe": {
+    "purpose": "Local native-platform loader and masked training verification; fixed ridge penalty 0.1; independent of v1.2 primary GPU evaluation",
+    "panels": {
+      "MTBLS12824_metabolite_native_logCPM.npz": {
+        "fit_rows": 75,
+        "fit_donors": 38,
+        "fit_measured_values": 10069,
+        "independent_development_donors": 9,
+        "fixed_ridge_dev": {
+          "rho": -0.007098764646798372,
+          "targets": 135,
+          "observations": 2295
+        },
+        "sha256": "88db1b7fc14317a040b64dd050de7e03ebf1e6ba524b0847450a64f10d44babb"
+      },
+      "MTBLS12824_lipid_native_logCPM.npz": {
+        "fit_rows": 75,
+        "fit_donors": 38,
+        "fit_measured_values": 101769,
+        "independent_development_donors": 9,
+        "fixed_ridge_dev": {
+          "rho": 0.0012206202372908592,
+          "targets": 1380,
+          "observations": 24325
+        },
+        "sha256": "bf634d2f8e93d8f48c003ac8346387e50ccbf026f6dbabcd3033e1d0f759d0f9"
+      },
+      "LUND_ST003599_native.private.npz": {
+        "fit_rows": 55,
+        "fit_donors": 55,
+        "fit_measured_values": 7574,
+        "independent_development_donors": 18,
+        "fixed_ridge_dev": {
+          "rho": 0.3286623954772949,
+          "targets": 139,
+          "observations": 2480
+        },
+        "sha256": "908205952f15ce937b3bf1702bccff912645f79d3c1252d13a0605ef371cd6bc"
+      }
+    }
+  }
+}

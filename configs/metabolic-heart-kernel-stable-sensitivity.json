@@ -1,0 +1,6 @@
+{
+  "primary_protocol_sha256": "59579c97a6e4a06942f2fae9c46a09dbdd9289c80c0e077ab6092657676c93b1",
+  "gene_length_matching": "unique_stable_id_fallback",
+  "target_and_score_protocol": "Use the identical tissue rosters, fold assignments, assays, scoring rules and model comparisons as the primary analysis.",
+  "reason": "Exact gene versions retain 49.3–71.1% of read counts among the registered specimens. Matching unambiguously at the stable ID increases coverage and tests the effect of that input discrepancy."
+}

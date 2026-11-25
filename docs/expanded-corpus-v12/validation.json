@@ -1,0 +1,793 @@
+{
+  "suite": {
+    "passed": 145,
+    "skipped": 10
+  },
+  "integrity": {
+    "core": {
+      "fingerprint": "3c92e786f1c3ba2e52157ab77f3b8e6a69fd03d40325f8e8b12fd32ebf805491",
+      "protected_overlap_in_fit": 0,
+      "parent_verified": true,
+      "all_assets_checked": 202,
+      "fit_tahoe": 15655
+    },
+    "academic": {
+      "fingerprint": "4021de091742c73fbb764b2c977c0406b0ac239ece0dc1a981840ebae2376e4d",
+      "protected_overlap_in_fit": 0,
+      "parent_verified": true,
+      "all_assets_checked": 224,
+      "fit_tahoe": 15655
+    }
+  },
+  "supervised_Ridge_subset": {
+    "FUSCC__abundance": {
+      "rho": 0.22588376700878143,
+      "targets": 24,
+      "observations": 840
+    },
+    "Cherkaoui_Medium1_FIA": {
+      "rho": null,
+      "targets": 0,
+      "observations": 0
+    },
+    "PDC000739_RP_Negative": {
+      "rho": 0.21629901230335236,
+      "targets": 24,
+      "observations": 384
+    },
+    "PDC000741_Positive": {
+      "rho": 0.25469186902046204,
+      "targets": 24,
+      "observations": 383
+    }
+  },
+  "ablation": {
+    "role": "engineering_pilot",
+    "data": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+    "leaderboards": {
+      "metabolite": [
+        [
+          "C",
+          0.08257470085906486
+        ],
+        [
+          "F",
+          -0.05681606009602547
+        ],
+        [
+          "E",
+          -0.06185807722310225
+        ],
+        [
+          "D",
+          -0.07971522103374203
+        ],
+        [
+          "A",
+          -0.0868464062611262
+        ],
+        [
+          "B",
+          -0.09408263427515824
+        ]
+      ],
+      "lipid": [
+        [
+          "C",
+          0.2095063105225563
+        ],
+        [
+          "B",
+          -0.05052520951721817
+        ],
+        [
+          "D",
+          -0.057107843458652496
+        ],
+        [
+          "A",
+          -0.10756302624940872
+        ],
+        [
+          "E",
+          -0.2334471270442009
+        ],
+        [
+          "F",
+          -0.2338147833943367
+        ]
+      ],
+      "metabolism": [
+        [
+          "C",
+          0.12065418375811228
+        ],
+        [
+          "D",
+          -0.07293300776121517
+        ],
+        [
+          "B",
+          -0.08101540684777622
+        ],
+        [
+          "A",
+          -0.09306139225761095
+        ],
+        [
+          "F",
+          -0.10991567708551883
+        ],
+        [
+          "E",
+          -0.11333479216943185
+        ]
+      ],
+      "overall": [
+        [
+          "F",
+          -0.029183831904822637
+        ],
+        [
+          "E",
+          -0.029438412241962926
+        ]
+      ]
+    },
+    "arms": {
+      "A": {
+        "updates": 28,
+        "selected_step": 28,
+        "selection": {
+          "metabolite": -0.0868464062611262,
+          "lipid": -0.10756302624940872,
+          "metabolism": -0.09306139225761095,
+          "overall": -0.09720471625526747
+        },
+        "overall_comparable": false,
+        "panel_scores": {
+          "DLBCL__abundance": -0.19166666269302368,
+          "FUSCC__abundance": -0.07377450913190842,
+          "Cherkaoui_Medium1_FIA": null,
+          "PDC000739_RP_Negative": -0.052205879241228104,
+          "PDC000739_RP_Positive": -0.052941177040338516,
+          "PDC000740_HILIC_Negative": -0.07450980693101883,
+          "PDC000740_HILIC_Positive": -0.07598040252923965,
+          "PDC000741_Negative": -0.07132352888584137,
+          "PDC000741_Positive": -0.14380252361297607
+        },
+        "task_by_panel": {
+          "DLBCL__abundance": "abundance",
+          "FUSCC__abundance": "abundance",
+          "Cherkaoui_Medium1_FIA": "abundance",
+          "PDC000739_RP_Negative": "abundance",
+          "PDC000739_RP_Positive": "abundance",
+          "PDC000740_HILIC_Negative": "abundance",
+          "PDC000740_HILIC_Positive": "abundance",
+          "PDC000741_Negative": "lipid",
+          "PDC000741_Positive": "lipid"
+        },
+        "profiles_processed_by_task": {
+          "abundance": 56,
+          "lipid": 56
+        },
+        "observed_labels_by_task": {
+          "abundance": 656,
+          "lipid": 669
+        },
+        "gpu_hours": null,
+        "seed": 3019,
+        "upstream": null
+      },
+      "B": {
+        "updates": 28,
+        "selected_step": 28,
+        "selection": {
+          "metabolite": -0.09408263427515824,
+          "lipid": -0.05052520951721817,
+          "metabolism": -0.08101540684777622,
+          "overall": -0.04790097582843844
+        },
+        "overall_comparable": false,
+        "panel_scores": {
+          "DLBCL__abundance": -0.190476194024086,
+          "FUSCC__abundance": -0.036274511367082596,
+          "PDC000125__protein": -0.01766003482043743,
+          "PDC000120__protein": -0.017421312630176544,
+          "PDC000116__protein": -0.06662721186876297,
+          "PDC000118__protein": 0.12454377859830856,
+          "PDC000127__protein": 0.10929272323846817,
+          "PDC000221__protein": 0.13701368868350983,
+          "PDC000234__protein": -0.13987748324871063,
+          "PDC000153__protein": -0.1601407378911972,
+          "PDC000113__protein": 0.039710044860839844,
+          "PDC000173__protein": 0.2643124461174011,
+          "PDC000434__protein": -0.1182628646492958,
+          "PDC000464__protein": -0.0892857238650322,
+          "PDC000204__protein": null,
+          "PDC000248__protein": 0.0033280050847679377,
+          "PDC000270__protein": -0.05900711938738823,
+          "PDC000446__protein": -0.10437577962875366,
+          "Cherkaoui_Medium1_FIA": null,
+          "PDC000614_CDAP": 0.13663101196289062,
+          "PDC000739_RP_Negative": -0.08088236302137375,
+          "PDC000739_RP_Positive": -0.0936274453997612,
+          "PDC000740_HILIC_Negative": -0.07696077972650528,
+          "PDC000740_HILIC_Positive": -0.08627451211214066,
+          "PDC000741_Negative": -0.0990196093916893,
+          "PDC000741_Positive": -0.0020308096427470446,
+          "PDC000742_DIA_protein": -0.028401747345924377,
+          "ProCan": 0.002516810316592455,
+          "ProCan_recovered": null
+        },
+        "task_by_panel": {
+          "DLBCL__abundance": "abundance",
+          "FUSCC__abundance": "abundance",
+          "PDC000125__protein": "protein",
+          "PDC000120__protein": "protein",
+          "PDC000116__protein": "protein",
+          "PDC000118__protein": "protein",
+          "PDC000127__protein": "protein",
+          "PDC000221__protein": "protein",
+          "PDC000234__protein": "protein",
+          "PDC000153__protein": "protein",
+          "PDC000113__protein": "protein",
+          "PDC000173__protein": "protein",
+          "PDC000434__protein": "protein",
+          "PDC000464__protein": "protein",
+          "PDC000204__protein": "protein",
+          "PDC000248__protein": "protein",
+          "PDC000270__protein": "protein",
+          "PDC000446__protein": "protein",
+          "Cherkaoui_Medium1_FIA": "abundance",
+          "PDC000614_CDAP": "protein",
+          "PDC000739_RP_Negative": "abundance",
+          "PDC000739_RP_Positive": "abundance",
+          "PDC000740_HILIC_Negative": "abundance",
+          "PDC000740_HILIC_Positive": "abundance",
+          "PDC000741_Negative": "lipid",
+          "PDC000741_Positive": "lipid",
+          "PDC000742_DIA_protein": "protein",
+          "ProCan": "protein",
+          "ProCan_recovered": "protein"
+        },
+        "profiles_processed_by_task": {
+          "abundance": 40,
+          "protein": 36,
+          "lipid": 36
+        },
+        "observed_labels_by_task": {
+          "abundance": 453,
+          "protein": 397,
+          "lipid": 427
+        },
+        "gpu_hours": null,
+        "seed": 3019,
+        "upstream": null
+      },
+      "C": {
+        "updates": 28,
+        "selected_step": 28,
+        "selection": {
+          "metabolite": 0.08257470085906486,
+          "lipid": 0.2095063105225563,
+          "metabolism": 0.12065418375811228,
+          "overall": 0.13864279688277747
+        },
+        "overall_comparable": false,
+        "panel_scores": {
+          "DLBCL__abundance": 0.15892857313156128,
+          "FUSCC__abundance": 0.06200980767607689,
+          "PDC000125__protein": 0.412808895111084,
+          "PDC000120__protein": 0.24157418310642242,
+          "PDC000116__protein": 0.240279883146286,
+          "PDC000118__protein": 0.24317729473114014,
+          "PDC000127__protein": 0.36338841915130615,
+          "PDC000221__protein": 0.35740479826927185,
+          "PDC000234__protein": 0.38531064987182617,
+          "PDC000153__protein": 0.4503057301044464,
+          "PDC000113__protein": 0.4758116900920868,
+          "PDC000173__protein": 0.2527503967285156,
+          "PDC000434__protein": 0.2253314107656479,
+          "PDC000464__protein": 0.3392857313156128,
+          "PDC000204__protein": null,
+          "PDC000248__protein": 0.28366702795028687,
+          "PDC000270__protein": 0.3278426229953766,
+          "PDC000446__protein": 0.32731863856315613,
+          "Cherkaoui_Medium1_FIA": null,
+          "PDC000614_CDAP": -0.12620320916175842,
+          "PDC000615_CDAP": -0.03221113234758377,
+          "PDC000733_TMT_phosphosite": 0.01245636772364378,
+          "PDC000739_RP_Negative": 0.006862746085971594,
+          "PDC000739_RP_Positive": 0.03014705888926983,
+          "PDC000740_HILIC_Negative": 0.14338235557079315,
+          "PDC000740_HILIC_Positive": 0.0941176638007164,
+          "PDC000741_Negative": 0.12916667759418488,
+          "PDC000741_Positive": 0.28984594345092773,
+          "PDC000742_DIA_protein": 0.0009292125469073653,
+          "ProCan": 0.10163267701864243,
+          "ProCan_recovered": null
+        },
+        "task_by_panel": {
+          "DLBCL__abundance": "abundance",
+          "FUSCC__abundance": "abundance",
+          "PDC000125__protein": "protein",
+          "PDC000120__protein": "protein",
+          "PDC000116__protein": "protein",
+          "PDC000118__protein": "protein",
+          "PDC000127__protein": "protein",
+          "PDC000221__protein": "protein",
+          "PDC000234__protein": "protein",
+          "PDC000153__protein": "protein",
+          "PDC000113__protein": "protein",
+          "PDC000173__protein": "protein",
+          "PDC000434__protein": "protein",
+          "PDC000464__protein": "protein",
+          "PDC000204__protein": "protein",
+          "PDC000248__protein": "protein",
+          "PDC000270__protein": "protein",
+          "PDC000446__protein": "protein",
+          "Cherkaoui_Medium1_FIA": "abundance",
+          "PDC000614_CDAP": "protein",
+          "PDC000615_CDAP": "phosphosite",
+          "PDC000733_TMT_phosphosite": "phosphosite",
+          "PDC000739_RP_Negative": "abundance",
+          "PDC000739_RP_Positive": "abundance",
+          "PDC000740_HILIC_Negative": "abundance",
+          "PDC000740_HILIC_Positive": "abundance",
+          "PDC000741_Negative": "lipid",
+          "PDC000741_Positive": "lipid",
+          "PDC000742_DIA_protein": "protein",
+          "ProCan": "protein",
+          "ProCan_recovered": "protein"
+        },
+        "profiles_processed_by_task": {
+          "abundance": 28,
+          "protein": 28,
+          "phosphosite": 28,
+          "lipid": 28
+        },
+        "observed_labels_by_task": {
+          "abundance": 318,
+          "protein": 314,
+          "phosphosite": 248,
+          "lipid": 335
+        },
+        "gpu_hours": null,
+        "seed": 3019,
+        "upstream": null
+      },
+      "D": {
+        "updates": 28,
+        "selected_step": 28,
+        "selection": {
+          "metabolite": -0.07971522103374203,
+          "lipid": -0.057107843458652496,
+          "metabolism": -0.07293300776121517,
+          "overall": -0.022008249794857365
+        },
+        "overall_comparable": false,
+        "panel_scores": {
+          "DLBCL__abundance": -0.15059524774551392,
+          "FUSCC__abundance": 0.01225490402430296,
+          "Cherkaoui_Medium1_FIA": null,
+          "PDC000739_RP_Negative": -0.0779411718249321,
+          "PDC000739_RP_Positive": -0.09999999403953552,
+          "PDC000740_HILIC_Negative": -0.05906863138079643,
+          "PDC000740_HILIC_Positive": -0.10294118523597717,
+          "PDC000741_Negative": -0.10367646813392639,
+          "PDC000741_Positive": -0.010539218783378601,
+          "TCGA_RPPA_Vial": 0.07079831510782242,
+          "TCGA_RPPA_WeakPair": null
+        },
+        "task_by_panel": {
+          "DLBCL__abundance": "abundance",
+          "FUSCC__abundance": "abundance",
+          "Cherkaoui_Medium1_FIA": "abundance",
+          "PDC000739_RP_Negative": "abundance",
+          "PDC000739_RP_Positive": "abundance",
+          "PDC000740_HILIC_Negative": "abundance",
+          "PDC000740_HILIC_Positive": "abundance",
+          "PDC000741_Negative": "lipid",
+          "PDC000741_Positive": "lipid",
+          "TCGA_RPPA_Vial": "rppa",
+          "TCGA_RPPA_WeakPair": "rppa"
+        },
+        "profiles_processed_by_task": {
+          "abundance": 40,
+          "lipid": 36,
+          "rppa": 36
+        },
+        "observed_labels_by_task": {
+          "abundance": 450,
+          "lipid": 424,
+          "rppa": 427
+        },
+        "gpu_hours": null,
+        "seed": 3019,
+        "upstream": null
+      },
+      "E": {
+        "updates": 28,
+        "selected_step": 28,
+        "selection": {
+          "metabolite": -0.06185807722310225,
+          "lipid": -0.2334471270442009,
+          "metabolism": -0.11333479216943185,
+          "overall": -0.029438412241962926
+        },
+        "overall_comparable": true,
+        "panel_scores": {
+          "DepMap__dependency": 0.05347593128681183,
+          "DLBCL__abundance": -0.09345237910747528,
+          "FUSCC__abundance": -0.057107847183942795,
+          "PDC000125__protein": 0.25285154581069946,
+          "PDC000120__protein": 0.09231064468622208,
+          "PDC000116__protein": 0.1090037003159523,
+          "PDC000118__protein": 0.3465709388256073,
+          "PDC000127__protein": 0.19625209271907806,
+          "PDC000221__protein": 0.2936325967311859,
+          "PDC000234__protein": 0.06421524286270142,
+          "PDC000153__protein": 0.17169807851314545,
+          "PDC000113__protein": 0.22409497201442719,
+          "PDC000173__protein": 0.21363948285579681,
+          "PDC000434__protein": 0.1790882647037506,
+          "PDC000464__protein": 0.1041666716337204,
+          "PDC000204__protein": null,
+          "PDC000248__protein": 0.16798555850982666,
+          "PDC000270__protein": 0.18099652230739594,
+          "PDC000446__protein": 0.1842254400253296,
+          "BeatAML2_ex_vivo_AUC": 0.09034769982099533,
+          "Cherkaoui_Medium1_FIA": null,
+          "PDC000614_CDAP": 0.1090909019112587,
+          "PDC000615_CDAP": 0.08162885904312134,
+          "PDC000733_TMT_phosphosite": 0.03505083918571472,
+          "PDC000739_RP_Negative": -0.022303923964500427,
+          "PDC000739_RP_Positive": -0.0625,
+          "PDC000740_HILIC_Negative": -0.0678921565413475,
+          "PDC000740_HILIC_Positive": -0.0678921565413475,
+          "PDC000741_Negative": -0.176715686917305,
+          "PDC000741_Positive": -0.2901785671710968,
+          "PDC000742_DIA_protein": -0.0022107302211225033,
+          "PRISM": -0.08225107938051224,
+          "PRISM_recovered": -0.2312925159931183,
+          "ProCan": 0.07769610732793808,
+          "ProCan_recovered": null,
+          "TCGA_RPPA_Vial": -0.11292016506195068,
+          "TCGA_RPPA_WeakPair": null
+        },
+        "task_by_panel": {
+          "DepMap__dependency": "dependency",
+          "DLBCL__abundance": "abundance",
+          "FUSCC__abundance": "abundance",
+          "PDC000125__protein": "protein",
+          "PDC000120__protein": "protein",
+          "PDC000116__protein": "protein",
+          "PDC000118__protein": "protein",
+          "PDC000127__protein": "protein",
+          "PDC000221__protein": "protein",
+          "PDC000234__protein": "protein",
+          "PDC000153__protein": "protein",
+          "PDC000113__protein": "protein",
+          "PDC000173__protein": "protein",
+          "PDC000434__protein": "protein",
+          "PDC000464__protein": "protein",
+          "PDC000204__protein": "protein",
+          "PDC000248__protein": "protein",
+          "PDC000270__protein": "protein",
+          "PDC000446__protein": "protein",
+          "BeatAML2_ex_vivo_AUC": "drug",
+          "Cherkaoui_Medium1_FIA": "abundance",
+          "PDC000614_CDAP": "protein",
+          "PDC000615_CDAP": "phosphosite",
+          "PDC000733_TMT_phosphosite": "phosphosite",
+          "PDC000739_RP_Negative": "abundance",
+          "PDC000739_RP_Positive": "abundance",
+          "PDC000740_HILIC_Negative": "abundance",
+          "PDC000740_HILIC_Positive": "abundance",
+          "PDC000741_Negative": "lipid",
+          "PDC000741_Positive": "lipid",
+          "PDC000742_DIA_protein": "protein",
+          "PRISM": "drug",
+          "PRISM_recovered": "drug",
+          "ProCan": "protein",
+          "ProCan_recovered": "protein",
+          "TCGA_RPPA_Vial": "rppa",
+          "TCGA_RPPA_WeakPair": "rppa"
+        },
+        "profiles_processed_by_task": {
+          "dependency": 16,
+          "abundance": 16,
+          "protein": 16,
+          "drug": 16,
+          "phosphosite": 14,
+          "lipid": 16,
+          "rppa": 16
+        },
+        "observed_labels_by_task": {
+          "dependency": 192,
+          "abundance": 184,
+          "protein": 182,
+          "drug": 138,
+          "phosphosite": 135,
+          "lipid": 192,
+          "rppa": 180
+        },
+        "gpu_hours": null,
+        "seed": 3019,
+        "upstream": null
+      },
+      "F": {
+        "updates": 28,
+        "selected_step": 28,
+        "selection": {
+          "metabolite": -0.05681606009602547,
+          "lipid": -0.2338147833943367,
+          "metabolism": -0.10991567708551883,
+          "overall": -0.029183831904822637
+        },
+        "overall_comparable": true,
+        "panel_scores": {
+          "DepMap__dependency": 0.05347593128681183,
+          "DLBCL__abundance": -0.06369047611951828,
+          "FUSCC__abundance": -0.057598039507865906,
+          "PDC000125__protein": 0.25285154581069946,
+          "PDC000120__protein": 0.09231064468622208,
+          "PDC000116__protein": 0.105471670627594,
+          "PDC000118__protein": 0.3465709388256073,
+          "PDC000127__protein": 0.19625209271907806,
+          "PDC000221__protein": 0.2936325967311859,
+          "PDC000234__protein": 0.06421524286270142,
+          "PDC000153__protein": 0.17169807851314545,
+          "PDC000113__protein": 0.22409497201442719,
+          "PDC000173__protein": 0.21363948285579681,
+          "PDC000434__protein": 0.1790882647037506,
+          "PDC000464__protein": 0.1041666716337204,
+          "PDC000204__protein": null,
+          "PDC000248__protein": 0.16798555850982666,
+          "PDC000270__protein": 0.18099652230739594,
+          "PDC000446__protein": 0.1842254400253296,
+          "BeatAML2_ex_vivo_AUC": 0.09034769982099533,
+          "Cherkaoui_Medium1_FIA": null,
+          "PDC000614_CDAP": 0.1090909019112587,
+          "PDC000615_CDAP": 0.08162885904312134,
+          "PDC000733_TMT_phosphosite": 0.03505083918571472,
+          "PDC000739_RP_Negative": -0.024264708161354065,
+          "PDC000739_RP_Positive": -0.06151960790157318,
+          "PDC000740_HILIC_Negative": -0.06593137234449387,
+          "PDC000740_HILIC_Positive": -0.0678921565413475,
+          "PDC000741_Negative": -0.1774509996175766,
+          "PDC000741_Positive": -0.2901785671710968,
+          "PDC000742_DIA_protein": -0.0022107302211225033,
+          "PRISM": -0.08225107938051224,
+          "PRISM_recovered": -0.2312925159931183,
+          "ProCan": 0.07769610732793808,
+          "ProCan_recovered": null,
+          "TCGA_RPPA_Vial": -0.11561623960733414,
+          "TCGA_RPPA_WeakPair": null
+        },
+        "task_by_panel": {
+          "DepMap__dependency": "dependency",
+          "DLBCL__abundance": "abundance",
+          "FUSCC__abundance": "abundance",
+          "PDC000125__protein": "protein",
+          "PDC000120__protein": "protein",
+          "PDC000116__protein": "protein",
+          "PDC000118__protein": "protein",
+          "PDC000127__protein": "protein",
+          "PDC000221__protein": "protein",
+          "PDC000234__protein": "protein",
+          "PDC000153__protein": "protein",
+          "PDC000113__protein": "protein",
+          "PDC000173__protein": "protein",
+          "PDC000434__protein": "protein",
+          "PDC000464__protein": "protein",
+          "PDC000204__protein": "protein",
+          "PDC000248__protein": "protein",
+          "PDC000270__protein": "protein",
+          "PDC000446__protein": "protein",
+          "BeatAML2_ex_vivo_AUC": "drug",
+          "Cherkaoui_Medium1_FIA": "abundance",
+          "PDC000614_CDAP": "protein",
+          "PDC000615_CDAP": "phosphosite",
+          "PDC000733_TMT_phosphosite": "phosphosite",
+          "PDC000739_RP_Negative": "abundance",
+          "PDC000739_RP_Positive": "abundance",
+          "PDC000740_HILIC_Negative": "abundance",
+          "PDC000740_HILIC_Positive": "abundance",
+          "PDC000741_Negative": "lipid",
+          "PDC000741_Positive": "lipid",
+          "PDC000742_DIA_protein": "protein",
+          "PRISM": "drug",
+          "PRISM_recovered": "drug",
+          "ProCan": "protein",
+          "ProCan_recovered": "protein",
+          "TCGA_RPPA_Vial": "rppa",
+          "TCGA_RPPA_WeakPair": "rppa"
+        },
+        "profiles_processed_by_task": {
+          "dependency": 16,
+          "abundance": 16,
+          "protein": 16,
+          "drug": 16,
+          "phosphosite": 14,
+          "lipid": 16,
+          "rppa": 16
+        },
+        "observed_labels_by_task": {
+          "dependency": 192,
+          "abundance": 184,
+          "protein": 182,
+          "drug": 138,
+          "phosphosite": 135,
+          "lipid": 192,
+          "rppa": 180
+        },
+        "gpu_hours": null,
+        "seed": 3019,
+        "upstream": null
+      }
+    },
+    "ranking_scope": "Retained development donors; indexed checkpoints at metabolism selection."
+  },
+  "ablation_contract": {
+    "prepared_manifest_sha256": "c72068dc61764275acabd144e4600f3c7d9319dd82a94b882accca60986005e2",
+    "donor_split_sha256": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+    "evaluation_seed": 3019,
+    "evaluation_targets": 12,
+    "gene_limit": 3500,
+    "metabolism_development_panels": [
+      "Cherkaoui_Medium1_FIA",
+      "DLBCL__abundance",
+      "FUSCC__abundance",
+      "PDC000739_RP_Negative",
+      "PDC000739_RP_Positive",
+      "PDC000740_HILIC_Negative",
+      "PDC000740_HILIC_Positive",
+      "PDC000741_Negative",
+      "PDC000741_Positive"
+    ],
+    "selection_weights": {
+      "abundance": 0.7,
+      "lipid": 0.3
+    },
+    "task_by_panel": {
+      "DepMap__dependency": "dependency",
+      "DLBCL__abundance": "abundance",
+      "FUSCC__abundance": "abundance",
+      "PDC000125__protein": "protein",
+      "PDC000120__protein": "protein",
+      "PDC000116__protein": "protein",
+      "PDC000118__protein": "protein",
+      "PDC000127__protein": "protein",
+      "PDC000221__protein": "protein",
+      "PDC000234__protein": "protein",
+      "PDC000153__protein": "protein",
+      "PDC000113__protein": "protein",
+      "PDC000173__protein": "protein",
+      "PDC000434__protein": "protein",
+      "PDC000464__protein": "protein",
+      "PDC000204__protein": "protein",
+      "PDC000248__protein": "protein",
+      "PDC000270__protein": "protein",
+      "PDC000446__protein": "protein",
+      "BeatAML2_ex_vivo_AUC": "drug",
+      "Cherkaoui_Medium1_FIA": "abundance",
+      "PDC000465_CDAP": "phosphosite",
+      "PDC000544_measured_peak_area": "abundance",
+      "PDC000614_CDAP": "protein",
+      "PDC000615_CDAP": "phosphosite",
+      "PDC000733_TMT_phosphosite": "phosphosite",
+      "PDC000739_RP_Negative": "abundance",
+      "PDC000739_RP_Positive": "abundance",
+      "PDC000740_HILIC_Negative": "abundance",
+      "PDC000740_HILIC_Positive": "abundance",
+      "PDC000741_Negative": "lipid",
+      "PDC000741_Positive": "lipid",
+      "PDC000742_DIA_protein": "protein",
+      "PRISM": "drug",
+      "PRISM_recovered": "drug",
+      "ProCan": "protein",
+      "ProCan_recovered": "protein",
+      "TCGA_RPPA_Vial": "rppa",
+      "TCGA_RPPA_WeakPair": "rppa"
+    },
+    "overall_development_panels": [
+      "BeatAML2_ex_vivo_AUC",
+      "Cherkaoui_Medium1_FIA",
+      "DLBCL__abundance",
+      "DepMap__dependency",
+      "FUSCC__abundance",
+      "PDC000113__protein",
+      "PDC000116__protein",
+      "PDC000118__protein",
+      "PDC000120__protein",
+      "PDC000125__protein",
+      "PDC000127__protein",
+      "PDC000153__protein",
+      "PDC000173__protein",
+      "PDC000204__protein",
+      "PDC000221__protein",
+      "PDC000234__protein",
+      "PDC000248__protein",
+      "PDC000270__protein",
+      "PDC000434__protein",
+      "PDC000446__protein",
+      "PDC000464__protein",
+      "PDC000614_CDAP",
+      "PDC000615_CDAP",
+      "PDC000733_TMT_phosphosite",
+      "PDC000739_RP_Negative",
+      "PDC000739_RP_Positive",
+      "PDC000740_HILIC_Negative",
+      "PDC000740_HILIC_Positive",
+      "PDC000741_Negative",
+      "PDC000741_Positive",
+      "PDC000742_DIA_protein",
+      "PRISM",
+      "PRISM_recovered",
+      "ProCan",
+      "ProCan_recovered",
+      "TCGA_RPPA_Vial",
+      "TCGA_RPPA_WeakPair"
+    ],
+    "profiles_no_assay_joins": {
+      "PDC000464_CDAP": "fewer than two targets with eight measured fitting values",
+      "PDC000562_negative_native_lipid": "fewer than two targets with eight measured fitting values",
+      "PDC000562_positive_native_lipid": "fewer than two targets with eight measured fitting values"
+    },
+    "arms": {
+      "A": {
+        "train_panels": 10,
+        "development_panels": 9,
+        "perturbation_initialization": false
+      },
+      "B": {
+        "train_panels": 30,
+        "development_panels": 29,
+        "perturbation_initialization": false
+      },
+      "C": {
+        "train_panels": 33,
+        "development_panels": 31,
+        "perturbation_initialization": false
+      },
+      "D": {
+        "train_panels": 12,
+        "development_panels": 11,
+        "perturbation_initialization": false
+      },
+      "E": {
+        "train_panels": 39,
+        "development_panels": 37,
+        "perturbation_initialization": false
+      },
+      "F": {
+        "train_panels": 39,
+        "development_panels": 37,
+        "perturbation_initialization": true
+      }
+    }
+  },
+  "native_exchange_Ridge": {
+    "role": "orthogonal donor-disjoint development",
+    "seed": 3019,
+    "fitting_donors": 16,
+    "development_donors": 5,
+    "fit_and_development_overlap": 0,
+    "alpha": 199730.0,
+    "scores": {
+      "L-lactate net secretion": {
+        "ridge_rmse": 324.0604553222656,
+        "fit_mean_rmse": 320.48663330078125,
+        "ridge_spearman": -0.19999999999999998
+      },
+      "D-glucose net uptake magnitude": {
+        "ridge_rmse": 342.4693298339844,
+        "fit_mean_rmse": 340.5906982421875,
+        "ridge_spearman": -0.09999999999999999
+      }
+    },
+    "packet_sha256": "6a4c70360a80e4823fff8d6030098d824055edd8d9ef99f47f539b1a5ed0deb0"
+  }
+}

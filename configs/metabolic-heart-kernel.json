@@ -1,0 +1,35 @@
+{
+  "study": "ST005210",
+  "rna_series": "GSE334029",
+  "checkpoint": "latest-20261106-epoch20-update148300",
+  "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+  "annotation": "Ensembl GRCh38 release 104 chr_patch_hapl_scaff",
+  "input_expression": "log2(1 + TPM proxy calculated from raw STAR counts and union-of-exons gene lengths)",
+  "identical_gene_axis_for_all_rna_models": true,
+  "assay_unit_by_analysis": {
+    "AN008898": "Peak area ratio to internal standard, scaled to pooled QC mean = 1",
+    "AN008899": "Peak area ratio to class internal standard, scaled to pooled QC mean = 1"
+  },
+  "primary_analysis": "AN008898",
+  "primary_tissue": "M",
+  "tissues": {"M": "left ventricular myocardium", "A": "epicardial adipose"},
+  "secondary_analyses": [["AN008898", "A"], ["AN008899", "M"], ["AN008899", "A"]],
+  "eligibility": "Exact GEO and Workbench donor and tissue metadata match with depositor targeted metabolomics QC pass",
+  "target_policy": "Retain uniquely named deposited features within analysis and score each alone. Blank and explicit missing values are unobserved. Numeric zeros remain observed.",
+  "assay_transform": "log2(1 + published relative peak area ratio), then fitting-only outcome standardization",
+  "outer_group_label": "heart-rna-metabolism/3019",
+  "outer_folds": 3,
+  "minimum_fitting_and_scoring_donors": 8,
+  "primary_contrasts": ["frozen_vs_raw", "frozen_vs_best_rna_control"],
+  "bootstrap_donor_draws": 2000,
+  "meaningful_gain": 0.01,
+  "maximum_ci_half_width": 0.02,
+  "limits": "New-cohort nested donor cross-validation of the method. The original v1.2 models are unavailable. Exact checkpoint training exposure is unresolved.",
+  "protected_analysis": "Use ST005210 and GSE334029 only. Leave the original protected tests and CMUH outcomes sealed.",
+  "metadata_sha256": {
+    "GSE334029-family-meta.txt": "4e77b1c1cdf469ed42180693c18a8dfec5ab7271a5fa02ac45e70be0e53bdaca",
+    "ST005210-factors.json": "b66411406c3fc4e3443b409ff017fe5e295ee460475dfc5aec61f1cf39f0e411",
+    "ST005210-analysis.json": "53c213e727ca23e62c8dbda4acccd28bdef82756841e6bf4cedb29df9f707796",
+    "ST005210-target-annotations.json": "d07d9b20f7dbf9305273d026584622dbc40b0d8893d1d53f5cf0d34a56a2d88b"
+  }
+}

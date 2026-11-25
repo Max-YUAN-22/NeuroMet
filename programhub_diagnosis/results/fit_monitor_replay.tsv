@@ -1,0 +1,28 @@
+model	panel	same_truth_and_axes	std_scale_replay_rmse	max_abs_replay_difference
+ProgramHub Direct	Cherkaoui_Medium1_FIA	True	9.607976e-07	4.529953e-06
+ProgramHub Direct	DLBCL__abundance	True	7.992166e-07	4.172325e-06
+ProgramHub Direct	FUSCC__abundance	True	8.523239e-07	4.477799e-06
+ProgramHub Direct	PDC000739_RP_Negative	True	7.163966e-07	3.129244e-06
+ProgramHub Direct	PDC000739_RP_Positive	True	6.628198e-07	2.533197e-06
+ProgramHub Direct	PDC000740_HILIC_Negative	True	7.948803e-07	3.412366e-06
+ProgramHub Direct	PDC000740_HILIC_Positive	True	7.992909e-07	3.054738e-06
+ProgramHub Direct	PDC000741_Negative	True	1.422418e-06	6.03497e-06
+ProgramHub Direct	PDC000741_Positive	True	1.382915e-06	6.511807e-06
+ProgramHub Multi-task	Cherkaoui_Medium1_FIA	True	1.000447e-06	4.410744e-06
+ProgramHub Multi-task	DLBCL__abundance	True	8.238445e-07	3.576279e-06
+ProgramHub Multi-task	FUSCC__abundance	True	8.446435e-07	5.736947e-06
+ProgramHub Multi-task	PDC000739_RP_Negative	True	6.443764e-07	3.293157e-06
+ProgramHub Multi-task	PDC000739_RP_Positive	True	5.898104e-07	2.577901e-06
+ProgramHub Multi-task	PDC000740_HILIC_Negative	True	6.911437e-07	2.98582e-06
+ProgramHub Multi-task	PDC000740_HILIC_Positive	True	5.733537e-07	2.533197e-06
+ProgramHub Multi-task	PDC000741_Negative	True	1.126459e-06	4.410744e-06
+ProgramHub Multi-task	PDC000741_Positive	True	1.102786e-06	3.784895e-06
+OmniPLE	Cherkaoui_Medium1_FIA	True	6.774718e-07	2.592802e-06
+OmniPLE	DLBCL__abundance	True	7.572074e-07	3.471971e-06
+OmniPLE	FUSCC__abundance	True	8.615366e-07	6.318092e-06
+OmniPLE	PDC000739_RP_Negative	True	8.073633e-07	4.798174e-06
+OmniPLE	PDC000739_RP_Positive	True	7.247765e-07	4.291534e-06
+OmniPLE	PDC000740_HILIC_Negative	True	8.360462e-07	4.321337e-06
+OmniPLE	PDC000740_HILIC_Positive	True	1.15265e-06	5.856156e-06
+OmniPLE	PDC000741_Negative	True	1.642017e-06	8.031726e-06
+OmniPLE	PDC000741_Positive	True	1.457879e-06	7.748604e-06

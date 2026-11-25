@@ -1,0 +1,106 @@
+{
+  "gpu": "NVIDIA H800",
+  "gpu_memory_mib": 81079.0,
+  "torch": "2.7.1+cu126",
+  "config": {
+    "width": 192,
+    "latents": 128,
+    "heads": 6,
+    "gene_reads": 2,
+    "latent_blocks": 4,
+    "teacher_blocks": 2
+  },
+  "net_parameters": 174802117,
+  "trainable_parameters": 20250818,
+  "upstream": {
+    "checkpoint": "latest-20261106-epoch20-update148300",
+    "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+    "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+    "mode": "lora",
+    "gene_axis_count": 19973,
+    "adapted_modules": [
+      "performer.net.layers.10.0.fn.to_q",
+      "performer.net.layers.10.0.fn.to_v",
+      "performer.net.layers.11.0.fn.to_q",
+      "performer.net.layers.11.0.fn.to_v"
+    ],
+    "frozen_parameters": 154551299,
+    "trainable_parameters": 49152,
+    "context_projection_width": 96
+  },
+  "dtype": "bf16 autocast",
+  "queries": 192,
+  "repeated_native_feature_max_absolute_difference": 0.3157106637954712,
+  "repeated_native_feature_rmse": 0.002136596944183111,
+  "batches": {
+    "2": {
+      "profile_seconds": [
+        0.1676489543169737,
+        0.1586205754429102,
+        0.15805108845233917
+      ],
+      "upstream_and_input_seconds": [
+        0.11010957136750221,
+        0.11040643975138664,
+        0.11007387936115265
+      ],
+      "profiles_per_second": 12.608704730867835,
+      "upstream_positions_per_second": 251833.65958962325,
+      "peak_allocated_mib": 6014.658203125,
+      "peak_reserved_mib": 6786.0,
+      "nonzero_adapter_gradients": 4,
+      "adapter_gradient_norms": {
+        "base.performer.net.layers.10.0.fn.to_q.out_projection.weight": 1.589173059812765e-08,
+        "base.performer.net.layers.10.0.fn.to_v.out_projection.weight": 0.00012070373486494645,
+        "base.performer.net.layers.11.0.fn.to_q.out_projection.weight": 5.350852916308213e-07,
+        "base.performer.net.layers.11.0.fn.to_v.out_projection.weight": 8.530929335393012e-05
+      }
+    },
+    "4": {
+      "profile_seconds": [
+        0.2941888403147459,
+        0.2959886025637388,
+        0.29502192698419094
+      ],
+      "upstream_and_input_seconds": [
+        0.2118247877806425,
+        0.21285676211118698,
+        0.21182777360081673
+      ],
+      "profiles_per_second": 13.558314261211995,
+      "upstream_positions_per_second": 270800.2107391872,
+      "peak_allocated_mib": 10982.71142578125,
+      "peak_reserved_mib": 11886.0,
+      "nonzero_adapter_gradients": 4,
+      "adapter_gradient_norms": {
+        "base.performer.net.layers.10.0.fn.to_q.out_projection.weight": 1.329447396614114e-08,
+        "base.performer.net.layers.10.0.fn.to_v.out_projection.weight": 9.411195787834004e-05,
+        "base.performer.net.layers.11.0.fn.to_q.out_projection.weight": 2.0887976006633835e-06,
+        "base.performer.net.layers.11.0.fn.to_v.out_projection.weight": 7.443771755788475e-05
+      }
+    },
+    "8": {
+      "profile_seconds": [
+        0.5736521705985069,
+        0.5718140937387943,
+        0.5724348556250334
+      ],
+      "upstream_and_input_seconds": [
+        0.42053682543337345,
+        0.4190949648618698,
+        0.4193673636764288
+      ],
+      "profiles_per_second": 13.975389376429419,
+      "upstream_positions_per_second": 279130.4520154248,
+      "peak_allocated_mib": 20919.66943359375,
+      "peak_reserved_mib": 23132.0,
+      "nonzero_adapter_gradients": 4,
+      "adapter_gradient_norms": {
+        "base.performer.net.layers.10.0.fn.to_q.out_projection.weight": 7.3258150656840826e-09,
+        "base.performer.net.layers.10.0.fn.to_v.out_projection.weight": 3.544850187608972e-05,
+        "base.performer.net.layers.11.0.fn.to_q.out_projection.weight": 9.691227660368895e-07,
+        "base.performer.net.layers.11.0.fn.to_v.out_projection.weight": 3.0265440727816895e-05
+      }
+    }
+  }
+}

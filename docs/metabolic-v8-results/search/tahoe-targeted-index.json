@@ -1,0 +1,137 @@
+{
+  "revision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "plate": "plate4",
+  "metadata_bytes": 429198,
+  "requested_shards": 12,
+  "rows": [
+    {
+      "file": "train-00006-of-03388.parquet",
+      "bytes": 36380,
+      "compressed_size": 86362096,
+      "metadata_row_groups": 2,
+      "fit_vehicle_cells": 622,
+      "fit_vehicle_lines": 22,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 258,
+        "smp_1878": 364
+      }
+    },
+    {
+      "file": "train-00008-of-03388.parquet",
+      "bytes": 37606,
+      "compressed_size": 88938092,
+      "metadata_row_groups": 3,
+      "fit_vehicle_cells": 605,
+      "fit_vehicle_lines": 23,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 264,
+        "smp_1878": 341
+      }
+    },
+    {
+      "file": "train-00012-of-03388.parquet",
+      "bytes": 36508,
+      "compressed_size": 82452125,
+      "metadata_row_groups": 2,
+      "fit_vehicle_cells": 599,
+      "fit_vehicle_lines": 23,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 254,
+        "smp_1878": 345
+      }
+    },
+    {
+      "file": "train-00010-of-03388.parquet",
+      "bytes": 36574,
+      "compressed_size": 84181042,
+      "metadata_row_groups": 2,
+      "fit_vehicle_cells": 582,
+      "fit_vehicle_lines": 23,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 263,
+        "smp_1878": 319
+      }
+    },
+    {
+      "file": "train-00004-of-03388.parquet",
+      "bytes": 36688,
+      "compressed_size": 78097814,
+      "metadata_row_groups": 2,
+      "fit_vehicle_cells": 535,
+      "fit_vehicle_lines": 22,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 233,
+        "smp_1878": 302
+      }
+    },
+    {
+      "file": "train-00014-of-03388.parquet",
+      "bytes": 36865,
+      "compressed_size": 76210282,
+      "metadata_row_groups": 2,
+      "fit_vehicle_cells": 501,
+      "fit_vehicle_lines": 23,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 224,
+        "smp_1878": 277
+      }
+    },
+    {
+      "file": "train-00003-of-03388.parquet",
+      "bytes": 36265,
+      "compressed_size": 78587021,
+      "metadata_row_groups": 2,
+      "fit_vehicle_cells": 492,
+      "fit_vehicle_lines": 22,
+      "fit_vehicle_cells_by_well": {
+        "smp_1877": 227,
+        "smp_1878": 265
+      }
+    },
+    {
+      "file": "train-00005-of-03388.parquet",
+      "bytes": 34345,
+      "compressed_size": 83670406,
+      "metadata_row_groups": 0,
+      "fit_vehicle_cells": 0,
+      "fit_vehicle_lines": 0,
+      "fit_vehicle_cells_by_well": {}
+    },
+    {
+      "file": "train-00007-of-03388.parquet",
+      "bytes": 34550,
+      "compressed_size": 85822562,
+      "metadata_row_groups": 0,
+      "fit_vehicle_cells": 0,
+      "fit_vehicle_lines": 0,
+      "fit_vehicle_cells_by_well": {}
+    },
+    {
+      "file": "train-00009-of-03388.parquet",
+      "bytes": 34404,
+      "compressed_size": 80342898,
+      "metadata_row_groups": 0,
+      "fit_vehicle_cells": 0,
+      "fit_vehicle_lines": 0,
+      "fit_vehicle_cells_by_well": {}
+    },
+    {
+      "file": "train-00011-of-03388.parquet",
+      "bytes": 34530,
+      "compressed_size": 78424121,
+      "metadata_row_groups": 0,
+      "fit_vehicle_cells": 0,
+      "fit_vehicle_lines": 0,
+      "fit_vehicle_cells_by_well": {}
+    },
+    {
+      "file": "train-00013-of-03388.parquet",
+      "bytes": 34483,
+      "compressed_size": 79407430,
+      "metadata_row_groups": 0,
+      "fit_vehicle_cells": 0,
+      "fit_vehicle_lines": 0,
+      "fit_vehicle_cells_by_well": {}
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "protocol": "unitedmet_ccrcc_tumor_loso_v1",
+  "cohorts": ["CPTAC", "CPTAC_val", "RC18", "RC20"],
+  "bootstrap_replicates": 160,
+  "reference_unit": "within_study_empirical_percentile",
+  "author_target": "RC18",
+  "author_dimensions": 30,
+  "author_steps": 4000,
+  "author_posterior_draws": 1000,
+  "strict_transductive_steps": 1000
+}

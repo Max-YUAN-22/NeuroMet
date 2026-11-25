@@ -1,0 +1,101 @@
+{
+  "source": "IPOP",
+  "revision": "ba55996cb51a8bc4fbe9374633e9cb3223c6ea8c",
+  "files_sha256": {
+    "Transcriptomics_VST_excl_3participants.csv": "d75a2b28703df89e411579869e4ca7f2f43e104b09f6af8e0828cecdc849a959",
+    "Metabolomics.csv": "02706aacb0a1ddd604d688e9b15258c46978c6e6708a7d66648ff45a7f6cc8d0",
+    "VisitSchedules.csv": "b730e60131c41003979908da1b4a1c0d830145ae9acca55d658d66891cd9d985",
+    "LICENSE": "324589aab06fa8c3409412a0619faf11f192f7dc0fae868bcaed14cb54a763de"
+  },
+  "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96",
+  "data_sha256": "8489a3507598ec41eb6d681a919eef2557c4847e366bbbc33b6befbcfffb290d",
+  "all_rna_visits": 159,
+  "all_metabolomics_visits": 176,
+  "paired_visits": 159,
+  "paired_donors": 33,
+  "baseline_pairs": 33,
+  "rna_source_features": 15855,
+  "axis_genes": 3793,
+  "genes_with_observations": 2802,
+  "assay_features": 728,
+  "shared_identifiers": 69,
+  "source_detection_mask_available": false,
+  "upstream_imputation": "source RNA uses kNN imputation; plasma LC-MS uses low-intensity random draws",
+  "baseline_assay_nan_fraction_as_released": 0.0,
+  "baseline_assay_zero_fraction_as_released": 0.0,
+  "overlap_checks": {
+    "legacy_pretraining": {
+      "distinct_reference_aliases": 8853,
+      "exact_alias_overlap": 0
+    },
+    "UnitedMet": {
+      "distinct_reference_aliases": 1010,
+      "exact_alias_overlap": 0
+    },
+    "CCLE": {
+      "distinct_reference_aliases": 3628,
+      "exact_alias_overlap": 0
+    },
+    "BRCA1": {
+      "distinct_reference_aliases": 433,
+      "exact_alias_overlap": 0
+    },
+    "BRCA2": {
+      "distinct_reference_aliases": 91,
+      "exact_alias_overlap": 0
+    },
+    "COAD": {
+      "distinct_reference_aliases": 305,
+      "exact_alias_overlap": 0
+    },
+    "DLBCL": {
+      "distinct_reference_aliases": 249,
+      "exact_alias_overlap": 0
+    },
+    "GBM": {
+      "distinct_reference_aliases": 241,
+      "exact_alias_overlap": 0
+    },
+    "HCC": {
+      "distinct_reference_aliases": 217,
+      "exact_alias_overlap": 0
+    },
+    "HurthleCC": {
+      "distinct_reference_aliases": 125,
+      "exact_alias_overlap": 0
+    },
+    "ICC": {
+      "distinct_reference_aliases": 345,
+      "exact_alias_overlap": 0
+    },
+    "OV": {
+      "distinct_reference_aliases": 181,
+      "exact_alias_overlap": 0
+    },
+    "PDAC": {
+      "distinct_reference_aliases": 157,
+      "exact_alias_overlap": 0
+    },
+    "PRAD": {
+      "distinct_reference_aliases": 551,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC1": {
+      "distinct_reference_aliases": 129,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC2": {
+      "distinct_reference_aliases": 121,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC3": {
+      "distinct_reference_aliases": 457,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC4": {
+      "distinct_reference_aliases": 305,
+      "exact_alias_overlap": 0
+    }
+  },
+  "gt_ex_accession_matches": 0
+}

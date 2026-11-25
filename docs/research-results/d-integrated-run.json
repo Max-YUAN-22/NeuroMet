@@ -1,0 +1,35 @@
+{
+  "config": {
+    "targets": [
+      "IDO1",
+      "SLC16A3",
+      "NT5E",
+      "CD36"
+    ],
+    "factors": [
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "controls_per_target": 4,
+    "nearest_control_candidates": 20,
+    "min_training_coverage": 0.85,
+    "lower_quantile": 0.01,
+    "upper_quantile": 0.99,
+    "min_in_domain_patients": 10,
+    "protocol": "primary",
+    "model": "full",
+    "seed": 592,
+    "threads": 3
+  },
+  "device": "cpu",
+  "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+  "git_revision": null,
+  "clinical_checkpoint_sha256": "63291a3b802ab1fd9f7d89bba3359f99df3823f180f092a229c5dfa3832d39a5",
+  "stage_a_sha256": "b23a431abbcbd1971dd8d8ad9edd2d41135e2f49b3b2754cc8645d3cfbdccead",
+  "stage_b_sha256": "4894094e8914b7486ed0d844b78d914fdac1899e215ae3322c07d9c2acf61e9e",
+  "exclusions": [],
+  "interpretation": "Fixed immune representation with virtual single-feature transcript dosage changes, hypothesis generation"
+}

@@ -1,0 +1,3 @@
+execution,target,reproduced_metabolites,reproduced_median,matched_by_exact_name,reproduced_positive_sig_fraction,reproduction_vs_paper_rho_across_metabolites,published_numeric_entries,published_median,well_predicted_percentage
+notebook_4000_step_budget,RC18,709,0.2295988100980865,708,0.6657263751763046,0.19052999927775646,708,0.243246119497038,66.57263751763047
+readme_100_steps,RC18,709,0.1498414314655126,708,0.47531734837799716,0.1853178075101728,708,0.243246119497038,66.57263751763047

@@ -1,0 +1,203 @@
+{
+  "bulk_aligned": {
+    "DepMap__dependency": {
+      "validation": 0.1576438993215561,
+      "selected_view": "rank",
+      "penalty": 8.0,
+      "features": 16699,
+      "overall": {
+        "rho": 0.17411677539348602,
+        "targets": 2420,
+        "observations": 484577
+      },
+      "fit_donors": 706,
+      "per_gene_mean": {
+        "rho": 0.0,
+        "targets": 2420,
+        "observations": 484577
+      }
+    },
+    "DLBCL__abundance": {
+      "validation": 0.03043500706553459,
+      "selected_view": "log",
+      "penalty": 8.0,
+      "features": 17044,
+      "overall": {
+        "rho": 0.05688346549868584,
+        "targets": 443,
+        "observations": 5771
+      },
+      "fit_donors": 47,
+      "mapped": {
+        "rho": 0.06277314573526382,
+        "targets": 203,
+        "observations": 2764
+      },
+      "unmapped": {
+        "rho": 0.057727452367544174,
+        "targets": 212,
+        "observations": 2633
+      },
+      "ambiguous": {
+        "rho": 0.007793101016432047,
+        "targets": 28,
+        "observations": 374
+      }
+    },
+    "CCLE__abundance": {
+      "validation": 0.3618181049823761,
+      "selected_view": "rank",
+      "penalty": 1.0,
+      "features": 16699,
+      "overall": {
+        "rho": 0.43159019947052,
+        "targets": 225,
+        "observations": 39150
+      },
+      "fit_donors": 553,
+      "mapped": {
+        "rho": 0.42110714316368103,
+        "targets": 79,
+        "observations": 13746
+      },
+      "unmapped": {
+        "rho": 0.4385850429534912,
+        "targets": 136,
+        "observations": 23664
+      },
+      "ambiguous": {
+        "rho": 0.4192771911621094,
+        "targets": 10,
+        "observations": 1740
+      }
+    },
+    "FUSCC__abundance": {
+      "validation": 0.14872002601623535,
+      "selected_view": "rank",
+      "penalty": 8.0,
+      "features": 19062,
+      "overall": {
+        "rho": 0.22745829820632935,
+        "targets": 594,
+        "observations": 30888
+      },
+      "fit_donors": 206,
+      "mapped": {
+        "rho": 0.2314966917037964,
+        "targets": 209,
+        "observations": 10868
+      },
+      "unmapped": {
+        "rho": 0.22602003812789917,
+        "targets": 381,
+        "observations": 19812
+      },
+      "ambiguous": {
+        "rho": 0.15344783663749695,
+        "targets": 4,
+        "observations": 208
+      }
+    }
+  },
+  "GEM_only": {
+    "DepMap__dependency": {
+      "validation": 0.15651021897792816,
+      "selected_view": "rank",
+      "penalty": 8.0,
+      "features": 2755,
+      "overall": {
+        "rho": 0.16929444670677185,
+        "targets": 2420,
+        "observations": 484577
+      },
+      "fit_donors": 706,
+      "per_gene_mean": {
+        "rho": 0.0,
+        "targets": 2420,
+        "observations": 484577
+      }
+    },
+    "DLBCL__abundance": {
+      "validation": 0.02319573424756527,
+      "selected_view": "log",
+      "penalty": 8.0,
+      "features": 2815,
+      "overall": {
+        "rho": 0.05827416107058525,
+        "targets": 443,
+        "observations": 5771
+      },
+      "fit_donors": 47,
+      "mapped": {
+        "rho": 0.06101538613438606,
+        "targets": 203,
+        "observations": 2764
+      },
+      "unmapped": {
+        "rho": 0.06242970749735832,
+        "targets": 212,
+        "observations": 2633
+      },
+      "ambiguous": {
+        "rho": 0.006936808582395315,
+        "targets": 28,
+        "observations": 374
+      }
+    },
+    "CCLE__abundance": {
+      "validation": 0.3518402874469757,
+      "selected_view": "rank",
+      "penalty": 1.0,
+      "features": 2755,
+      "overall": {
+        "rho": 0.4256823658943176,
+        "targets": 225,
+        "observations": 39150
+      },
+      "fit_donors": 553,
+      "mapped": {
+        "rho": 0.4112529456615448,
+        "targets": 79,
+        "observations": 13746
+      },
+      "unmapped": {
+        "rho": 0.4349566102027893,
+        "targets": 136,
+        "observations": 23664
+      },
+      "ambiguous": {
+        "rho": 0.41354602575302124,
+        "targets": 10,
+        "observations": 1740
+      }
+    },
+    "FUSCC__abundance": {
+      "validation": 0.14603538811206818,
+      "selected_view": "rank",
+      "penalty": 8.0,
+      "features": 2868,
+      "overall": {
+        "rho": 0.22499006986618042,
+        "targets": 594,
+        "observations": 30888
+      },
+      "fit_donors": 206,
+      "mapped": {
+        "rho": 0.22741980850696564,
+        "targets": 209,
+        "observations": 10868
+      },
+      "unmapped": {
+        "rho": 0.224387988448143,
+        "targets": 381,
+        "observations": 19812
+      },
+      "ambiguous": {
+        "rho": 0.1553891897201538,
+        "targets": 4,
+        "observations": 208
+      }
+    }
+  },
+  "prepared_sha256": "eac8adf4c2baa729ed76b86a9fcdf7e9e10452cd94d9e3970c5f8133037cdcbd"
+}

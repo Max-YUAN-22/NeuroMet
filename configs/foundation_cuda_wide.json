@@ -1,0 +1,28 @@
+{
+  "model": {
+    "width": 384,
+    "gene_width": 24,
+    "layers": 6,
+    "heads": 8,
+    "dropout": 0.1
+  },
+  "seed": 4138,
+  "epochs": 60,
+  "batch_size": 48,
+  "validation_fraction": 0.1,
+  "threads": 4,
+  "mask_fraction": 0.2,
+  "lr": 0.0003,
+  "withhold_cptac_studies": [
+    "PDC000439"
+  ],
+  "schedule": {
+    "factor": 0.5,
+    "patience": 2,
+    "min_lr": 1e-06
+  },
+  "patience": 9,
+  "min_epochs": 12,
+  "min_delta": 1e-05,
+  "diagnostics": true
+}

@@ -1,0 +1,12 @@
+{
+  "device": "cuda",
+  "torch": "2.7.1+cu126",
+  "batch": 4,
+  "contexts": 3231,
+  "new_contexts": 3215,
+  "seconds": 315.91728684306145,
+  "precision": "float16",
+  "process_maxrss_platform_units": 5964584,
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "peak_cuda_allocated_MiB": 441.3203125
+}

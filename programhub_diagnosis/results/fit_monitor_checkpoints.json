@@ -1,0 +1,98 @@
+[
+  {
+    "pretrain_step": 1000,
+    "posttrain_step": 1750,
+    "initializer_matches": true,
+    "posttrain_file_sha256": "1994b1744f16a2d867a33916c47cf9218cc7e1219ab9ea1f993aeafe98ba5fb2",
+    "model": "ProgramHub Direct",
+    "parameters": 2284105,
+    "source_code_hashes": {
+      "metacompass/metabolic_program_data.py": "ce63e71291d01891efbfc0fda5c3afbdcbd147145ca4a57ee36b9e20360b0ba5",
+      "metacompass/metabolic_program_train.py": "2048377bf3b5d5faee9edb639bc4971e084b71dfd6932b888c44fe9a5bc519e7",
+      "metacompass/metabolic_formal_baselines.py": "09b42ac39723884e3606e1cec251d32ff9a96376d9b647bc24a2debac15ca455",
+      "metacompass/metabolic_formal_residual.py": "ac6d31b32db719c51a9d52b1118de8d0d3e6c4d74bc9ccf2ee3c531ef168b740",
+      "metacompass/v8_train.py": "4af5b33da9cc09918ad0c8a99d07b33c063d99554c5eb9f700bd7455cdf205bd",
+      "metacompass/v6_baselines.py": "68a46105efa536fb9258ede6b4d810315fdb45c56a338bb4515f8e869969236d",
+      "models/metabolic_programhub.py": "9ce5e4c131e1e5ceb0947e730705f8639ae76718d506dbc590fa59fde8a5abb5",
+      "models/metabolic_omniple.py": "b41761b143410804dc2f51d03ba0c6b809ccfcc00546be5288e8b5a1df34889b"
+    },
+    "representation_drift": {
+      "program_and_register_tokens": {
+        "paired_cosine": -0.33421963815579936,
+        "relative_l2_change": 1.6266697193117954
+      },
+      "continuous_skip": {
+        "paired_cosine": 0.6584499962772572,
+        "relative_l2_change": 1.4149219907113455
+      },
+      "gene_tokens": {
+        "paired_cosine": 0.8891048357043061,
+        "relative_l2_change": 0.4773153014036497
+      }
+    }
+  },
+  {
+    "pretrain_step": 1000,
+    "posttrain_step": 4000,
+    "initializer_matches": true,
+    "posttrain_file_sha256": "44a83d04dba7755649b80e8424b522a627c7411e6cbd0244fb1ab993d0b37fbc",
+    "model": "ProgramHub Multi-task",
+    "parameters": 2284105,
+    "source_code_hashes": {
+      "metacompass/metabolic_program_data.py": "ce63e71291d01891efbfc0fda5c3afbdcbd147145ca4a57ee36b9e20360b0ba5",
+      "metacompass/metabolic_program_train.py": "2048377bf3b5d5faee9edb639bc4971e084b71dfd6932b888c44fe9a5bc519e7",
+      "metacompass/metabolic_formal_baselines.py": "09b42ac39723884e3606e1cec251d32ff9a96376d9b647bc24a2debac15ca455",
+      "metacompass/metabolic_formal_residual.py": "ac6d31b32db719c51a9d52b1118de8d0d3e6c4d74bc9ccf2ee3c531ef168b740",
+      "metacompass/v8_train.py": "4af5b33da9cc09918ad0c8a99d07b33c063d99554c5eb9f700bd7455cdf205bd",
+      "metacompass/v6_baselines.py": "68a46105efa536fb9258ede6b4d810315fdb45c56a338bb4515f8e869969236d",
+      "models/metabolic_programhub.py": "9ce5e4c131e1e5ceb0947e730705f8639ae76718d506dbc590fa59fde8a5abb5",
+      "models/metabolic_omniple.py": "b41761b143410804dc2f51d03ba0c6b809ccfcc00546be5288e8b5a1df34889b"
+    },
+    "representation_drift": {
+      "program_and_register_tokens": {
+        "paired_cosine": -0.8174638505370511,
+        "relative_l2_change": 1.8788157838171762
+      },
+      "continuous_skip": {
+        "paired_cosine": 0.4197332309955394,
+        "relative_l2_change": 1.8062183533967828
+      },
+      "gene_tokens": {
+        "paired_cosine": 0.7710320644627351,
+        "relative_l2_change": 0.6838689178866008
+      }
+    }
+  },
+  {
+    "pretrain_step": 1000,
+    "posttrain_step": 2000,
+    "initializer_matches": true,
+    "posttrain_file_sha256": "e19491f96f664a7d13b78dc7fdb1315b702a97941e053a006e74c7f378526169",
+    "model": "OmniPLE",
+    "parameters": 2957667,
+    "source_code_hashes": {
+      "metacompass/metabolic_program_data.py": "ce63e71291d01891efbfc0fda5c3afbdcbd147145ca4a57ee36b9e20360b0ba5",
+      "metacompass/metabolic_program_train.py": "2048377bf3b5d5faee9edb639bc4971e084b71dfd6932b888c44fe9a5bc519e7",
+      "metacompass/metabolic_formal_baselines.py": "09b42ac39723884e3606e1cec251d32ff9a96376d9b647bc24a2debac15ca455",
+      "metacompass/metabolic_formal_residual.py": "ac6d31b32db719c51a9d52b1118de8d0d3e6c4d74bc9ccf2ee3c531ef168b740",
+      "metacompass/v8_train.py": "4af5b33da9cc09918ad0c8a99d07b33c063d99554c5eb9f700bd7455cdf205bd",
+      "metacompass/v6_baselines.py": "68a46105efa536fb9258ede6b4d810315fdb45c56a338bb4515f8e869969236d",
+      "models/metabolic_programhub.py": "9ce5e4c131e1e5ceb0947e730705f8639ae76718d506dbc590fa59fde8a5abb5",
+      "models/metabolic_omniple.py": "b41761b143410804dc2f51d03ba0c6b809ccfcc00546be5288e8b5a1df34889b"
+    },
+    "representation_drift": {
+      "program_and_register_tokens": {
+        "paired_cosine": 0.1749915008854162,
+        "relative_l2_change": 2.4480768464379055
+      },
+      "continuous_skip": {
+        "paired_cosine": 0.7159773563268119,
+        "relative_l2_change": 1.363417408342729
+      },
+      "gene_tokens": {
+        "paired_cosine": 0.801352923738877,
+        "relative_l2_change": 0.6491453970321657
+      }
+    }
+  }
+]

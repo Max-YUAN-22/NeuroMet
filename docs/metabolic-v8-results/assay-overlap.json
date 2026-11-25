@@ -1,0 +1,179 @@
+{
+  "source_inventory": {
+    "ProCan": {
+      "source_rows": 949,
+      "resolved_rows": 946,
+      "ambiguous_repeats_omitted": 0,
+      "resolved_model_ids": 946,
+      "exact_RNA_models": 541,
+      "canonical_RNA_donors": 541,
+      "fit": 402,
+      "development": 139,
+      "training_supported_targets": 6263,
+      "exact_gene_anchors": 0
+    },
+    "CCLE_TMT": {
+      "source_rows": 378,
+      "resolved_rows": 378,
+      "ambiguous_repeats_omitted": 6,
+      "resolved_model_ids": 372,
+      "exact_RNA_models": 284,
+      "canonical_RNA_donors": 282,
+      "fit": 217,
+      "development": 65,
+      "training_supported_targets": 11588,
+      "exact_gene_anchors": 10615
+    },
+    "PRISM": {
+      "source_rows": 919,
+      "resolved_rows": 891,
+      "ambiguous_repeats_omitted": 0,
+      "compounds_absent_from_metadata": 1,
+      "models_absent_from_screen_metadata": 20,
+      "resolved_model_ids": 891,
+      "exact_RNA_models": 724,
+      "canonical_RNA_donors": 718,
+      "fit": 546,
+      "development": 172,
+      "training_supported_targets": 6789,
+      "exact_gene_anchors": 0
+    },
+    "Cherkaoui": {
+      "rrid_records": 179,
+      "injections": 1153,
+      "intensity_injections": 1153,
+      "active_injections": 1153,
+      "annotated_ion_rows": 1809,
+      "active_ion_rows": 1809,
+      "exact_model_ids": 175,
+      "RNA_overlap": 79,
+      "role": "alias inventory only; independent exposure and matrix QC pending"
+    }
+  },
+  "canonical_overlap_among_prepared_RNA_donors": {
+    "RNA": {
+      "RNA": 1099,
+      "CCLE_abundance": 727,
+      "Chronos": 907,
+      "ProCan": 541,
+      "CCLE_TMT": 282,
+      "PRISM": 718,
+      "Cherkaoui": 79
+    },
+    "CCLE_abundance": {
+      "RNA": 727,
+      "CCLE_abundance": 727,
+      "Chronos": 535,
+      "ProCan": 474,
+      "CCLE_TMT": 280,
+      "PRISM": 540,
+      "Cherkaoui": 76
+    },
+    "Chronos": {
+      "RNA": 907,
+      "CCLE_abundance": 535,
+      "Chronos": 907,
+      "ProCan": 432,
+      "CCLE_TMT": 239,
+      "PRISM": 618,
+      "Cherkaoui": 68
+    },
+    "ProCan": {
+      "RNA": 541,
+      "CCLE_abundance": 474,
+      "Chronos": 432,
+      "ProCan": 541,
+      "CCLE_TMT": 217,
+      "PRISM": 416,
+      "Cherkaoui": 73
+    },
+    "CCLE_TMT": {
+      "RNA": 282,
+      "CCLE_abundance": 280,
+      "Chronos": 239,
+      "ProCan": 217,
+      "CCLE_TMT": 282,
+      "PRISM": 243,
+      "Cherkaoui": 53
+    },
+    "PRISM": {
+      "RNA": 718,
+      "CCLE_abundance": 540,
+      "Chronos": 618,
+      "ProCan": 416,
+      "CCLE_TMT": 243,
+      "PRISM": 718,
+      "Cherkaoui": 67
+    },
+    "Cherkaoui": {
+      "RNA": 79,
+      "CCLE_abundance": 76,
+      "Chronos": 68,
+      "ProCan": 73,
+      "CCLE_TMT": 53,
+      "PRISM": 67,
+      "Cherkaoui": 79
+    }
+  },
+  "source_model_id_overlap_before_RNA_filter": {
+    "ProCan": {
+      "ProCan": 946,
+      "CCLE_TMT": 288,
+      "PRISM": 521,
+      "Cherkaoui": 156
+    },
+    "CCLE_TMT": {
+      "ProCan": 288,
+      "CCLE_TMT": 372,
+      "PRISM": 317,
+      "Cherkaoui": 104
+    },
+    "PRISM": {
+      "ProCan": 521,
+      "CCLE_TMT": 317,
+      "PRISM": 891,
+      "Cherkaoui": 127
+    },
+    "Cherkaoui": {
+      "ProCan": 156,
+      "CCLE_TMT": 104,
+      "PRISM": 127,
+      "Cherkaoui": 175
+    }
+  },
+  "prepared_rna_sha256": "eac8adf4c2baa729ed76b86a9fcdf7e9e10452cd94d9e3970c5f8133037cdcbd",
+  "prior_cell_line_report": {
+    "rna_profiles": 1108
+  },
+  "FUSCC_lipidomics": {
+    "rna_matched_donors": 258,
+    "fitting_fold_candidates": 206,
+    "development_fold_candidates": 52,
+    "lipid_peaks": 1944,
+    "annotation_rows": 1944,
+    "role": "held target inventory, excluded from teacher and student"
+  },
+  "checksums": {
+    "prism-release.json": "e7f974d8c00314aed335122257eed2524ea624bb892f10d0852489091e0d7d81",
+    "tahoe-top.json": "24a2b7314c9e2d605c4ff15c1a28729aae96702e79a506ffb5d455e18115e9cc",
+    "procan-matrix.tsv": "c52b3195020618488b5b8970fe34b202a4514e25a3a583a18f1ec52482e292a9",
+    "cherkaoui-revision": "fe5966ffacdec8fc1a26bad59448e861b46bebe94f0490e260b01f6bd16e4b44",
+    "prism-compounds.csv": "7e78f5901c1a97d2baab0789ab89832e716388da4eacaa9f094e7d2f2f5a3463",
+    "tahoe-drug_metadata.parquet": "7a04c7a6611e74c92253163b994ff0a47191928ee7511f1c2ca508cee0e79f28",
+    "prism-lines.csv": "13a85da9e45656c455d3911a4491f3636d7d0975a9d2333dc3d0a3e2cd3b0526",
+    "procan-release.json": "c636fb82c143212a8619c28258e3a407d74ccc0cef6ae85b84ef93c8fd7b57f0",
+    "replogle-release.json": "8fca06c135b0a5ec3f37f15b6e27f841ab865578f33aa96e14c124d21ecb1eda",
+    "tahoe-cell_line_metadata.parquet": "67641f5bdd3fb077978ff1fec4d0d617490674bcd42850515ae3997194c29d4d",
+    "cherkaoui-metabolomicsData.xlsx": "1032b65dae0cc024531cb6a89a4853ef5b82e630d75bedb8b49a2e12da87a915",
+    "tahoe-release.json": "21b4400a627fdfbe420babb75bb700cfcb17a5a322925c88088b100b1a4939e2",
+    "prism-matrix.csv": "3b6554cfc6c765af53088a676edc7bce00ee7d84fe808b93bbfa892de607bc3d",
+    "tahoe-metadata-files.json": "79738b3e7e125820818b2912ca804e428058ca8e184f73eeb33246a27b781122",
+    "tahoe-gene_metadata.parquet": "d6104d1ca570d94832be0d27ffe8b7e4e54cfd366c9080239219f9c406eb751c",
+    "ccle-tmt-samples.xlsx": "53946743f232f9f123b0d6092d14789ead7ab9d36bc2aeac76f75426be8398cb",
+    "ccle-tmt.csv.gz": "b72a9ff39b123c801249ea212844ac1f500c3f38fa0f399ec6ad08ee1be2a7ed",
+    "procan-mapping.tsv": "68ff17c98d3f163992418f66e4ea776d484eb11475b4a8e1d079767eaa703b7e",
+    "tahoe-preview.json": "b2f6c77e6fbe1c87794fdb8b0073a01d0cd6256d55f2a53b4bcf1ad556a3cc5f",
+    "cherkaoui-CellosaurusRRID.tsv": "c593bf515956031cb3d778103eae36b3f3862d5b4d9a8a905e7eaba62e3aeebe",
+    "cherkaoui-tree.json": "e3057697d99460776352d355bdb2e91f479097e44b331fbfe92ba289cdd42f64"
+  }
+}

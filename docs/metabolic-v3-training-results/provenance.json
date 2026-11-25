@@ -1,0 +1,2796 @@
+{
+  "rnaseq": {
+    "fit": 8234,
+    "validation": 619,
+    "gene_count": 3793,
+    "study_counts": {
+      "PDC000113": 93,
+      "PDC000116": 96,
+      "PDC000118": 82,
+      "PDC000120": 121,
+      "PDC000125": 94,
+      "PDC000153": 110,
+      "PDC000173": 105,
+      "PDC000180": 168,
+      "PDC000221": 107,
+      "PDC000234": 108,
+      "PDC000248": 150,
+      "PDC000270": 137,
+      "PDC000434": 87,
+      "TCGA-OV": 327,
+      "TCGA-LUAD": 513,
+      "TCGA-LUSC": 498,
+      "TCGA-PRAD": 495,
+      "TCGA-UCEC": 180,
+      "TCGA-BLCA": 407,
+      "TCGA-TGCT": 148,
+      "TCGA-ESCA": 181,
+      "TCGA-PAAD": 178,
+      "TCGA-LIHC": 369,
+      "TCGA-CESC": 304,
+      "TCGA-SARC": 258,
+      "TCGA-BRCA": 987,
+      "TCGA-THYM": 119,
+      "TCGA-MESO": 87,
+      "TCGA-COAD": 288,
+      "TCGA-STAD": 414,
+      "TCGA-CHOL": 36,
+      "TCGA-THCA": 504,
+      "TCGA-HNSC": 518,
+      "TCGA-READ": 92,
+      "TCGA-SKCM": 102,
+      "TCGA-UCS": 57,
+      "TCGA-ACC": 77,
+      "TCGA-PCPG": 177,
+      "TCGA-UVM": 79
+    },
+    "blocked_diseases": [
+      "GBM",
+      "KICH",
+      "KIRC",
+      "KIRP",
+      "LGG"
+    ],
+    "blocked_studies": {
+      "PDC000127": "CCRCC",
+      "PDC000204": "GBM",
+      "PDC000439": "UCEC",
+      "PDC000446": "GBM",
+      "PDC000464": "NON-CCRCC",
+      "PDC000514": "GBM"
+    },
+    "validation_domains": [
+      "PDC000120",
+      "TCGA-LUSC"
+    ],
+    "known_held_specimens": 421,
+    "held_expression_duplicates_excluded": 0,
+    "other_duplicates_or_low_coverage": 0,
+    "unitedmet_rna_fingerprint_genes": 3788,
+    "camp_gbm_rna_fingerprint_genes": 3774,
+    "split_sha256": "307e8b6c560389ae1c8bfc2f9dc55c9c0967c8c1c998619a0f892921b6d8eb9c",
+    "rna_sha256": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+    "graph_sha256": "a99e82e99fe59b9ff10e23a0315b0d70cc1b3e46a5aa79a0497bf64aae4e9047",
+    "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96",
+    "sources": {
+      "TCGA_Toil": {
+        "total_source_columns": 10535,
+        "selected_cases": 7442,
+        "same_case_primary_columns_removed": 0,
+        "features_mapped": 3791,
+        "shared_cptac_cases_excluded": 1744,
+        "sha256": "2ac7215f35fbe2cdc671c03c2b40b934ac1a0c908757f05f6b8267e5ba0a1b6d"
+      },
+      "TCGA_phenotype": "ac3923bb155ada3391b653a811f6c8c9c4734593b0c2b0a1555728928d83e5a2",
+      "CPTAC": {
+        "PDC000113": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+        "PDC000116": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+        "PDC000118": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+        "PDC000120": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+        "PDC000125": "155c6e370a58fda90fac9e3ee88b2d94f6074a2d2ce39eec4038ac97f3a0f077",
+        "PDC000153": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+        "PDC000173": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+        "PDC000180": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+        "PDC000221": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+        "PDC000234": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+        "PDC000248": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+        "PDC000270": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+        "PDC000434": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66"
+      }
+    },
+    "limitation": "Exact identity and matched-profile checks cannot resolve undocumented aliases or assay transformations."
+  },
+  "graphs": {
+    "real": {
+      "reactions": 1194,
+      "species": 1423,
+      "edges": 4697,
+      "mapped_assays": 162,
+      "graph_sha256": "52fc8e87ca64eca851c698d0458b78fbe45e8e53683e4d8d6059c501faa3b3d9",
+      "swaps": 0,
+      "changed_edges": 0,
+      "changed_gpr_genes": 0
+    },
+    "randomized": {
+      "reactions": 1194,
+      "species": 1423,
+      "edges": 4697,
+      "mapped_assays": 162,
+      "graph_sha256": "857ceb579d4128b063ad189c49c7f925de23156c16a9e9da7e27cbc2713a5f1c",
+      "swaps": 19695,
+      "changed_edges": 4481,
+      "changed_gpr_genes": 782
+    },
+    "generic": {
+      "reactions": 1194,
+      "species": 1423,
+      "edges": 4697,
+      "mapped_assays": 162,
+      "graph_sha256": "13fd87298f4884f7d802548875b1f08e049443a4372ad7ffad200003a28f8d9a",
+      "swaps": 0,
+      "changed_edges": 0,
+      "changed_gpr_genes": 0
+    }
+  },
+  "devices": [
+    {
+      "variant": "selected96",
+      "device": "cpu",
+      "batch": 16,
+      "seconds": 0.06330362474545836,
+      "loss": 1.0666515827178955,
+      "gradients": {
+        "gene": 0.14532329142093658,
+        "activity": 0.06196648254990578,
+        "exchange": 0.034160662442445755,
+        "species": 0.0005352153675630689,
+        "reaction": 0.007171449717134237,
+        "assay": 0.39728498458862305
+      },
+      "shape": [
+        16,
+        1147
+      ],
+      "parameters": 567516,
+      "process_peak_rss_bytes": 1119371264
+    },
+    {
+      "variant": "selected128",
+      "device": "cpu",
+      "batch": 16,
+      "seconds": 0.06371474964544177,
+      "loss": 1.1690980195999146,
+      "gradients": {
+        "gene": 0.16196373105049133,
+        "activity": 0.4054930806159973,
+        "exchange": 0.19516079127788544,
+        "species": 0.0012819867115467787,
+        "reaction": 0.020443927496671677,
+        "assay": 0.45610207319259644
+      },
+      "shape": [
+        16,
+        1147
+      ],
+      "parameters": 756772,
+      "process_peak_rss_bytes": 1231388672
+    },
+    {
+      "variant": "full128",
+      "device": "cpu",
+      "batch": 2,
+      "seconds": 0.1257180841639638,
+      "loss": 1.171600341796875,
+      "gradients": {
+        "gene": 0.26530954241752625,
+        "activity": 0.7263116836547852,
+        "exchange": 0.44215333461761475,
+        "species": 0.002599804662168026,
+        "reaction": 0.0347936786711216,
+        "assay": 0.5546110272407532
+      },
+      "shape": [
+        2,
+        1147
+      ],
+      "parameters": 978832,
+      "process_peak_rss_bytes": 1424048128
+    },
+    {
+      "variant": "selected96",
+      "device": "mps",
+      "batch": 16,
+      "seconds": 2.3816117499955,
+      "loss": 1.0685710906982422,
+      "gradients": {
+        "gene": 0.1393204927444458,
+        "activity": 0.07103363424539566,
+        "exchange": 0.03722067549824715,
+        "species": 0.0005442354013212025,
+        "reaction": 0.007244461216032505,
+        "assay": 0.40621867775917053
+      },
+      "shape": [
+        16,
+        1147
+      ],
+      "parameters": 567516,
+      "process_peak_rss_bytes": 1424048128,
+      "driver_bytes": 172179456,
+      "tensor_bytes": 19249664
+    },
+    {
+      "variant": "selected128",
+      "device": "mps",
+      "batch": 16,
+      "seconds": 0.1945934579707682,
+      "loss": 1.172863245010376,
+      "gradients": {
+        "gene": 0.15010184049606323,
+        "activity": 0.4104336202144623,
+        "exchange": 0.19849234819412231,
+        "species": 0.0012968851951882243,
+        "reaction": 0.02047189325094223,
+        "assay": 0.4682665467262268
+      },
+      "shape": [
+        16,
+        1147
+      ],
+      "parameters": 756772,
+      "process_peak_rss_bytes": 1424048128,
+      "driver_bytes": 298139648,
+      "tensor_bytes": 22187264
+    },
+    {
+      "variant": "full128",
+      "device": "mps",
+      "batch": 2,
+      "seconds": 1.8820251673460007,
+      "loss": 1.1127040386199951,
+      "gradients": {
+        "gene": 0.25749680399894714,
+        "activity": 0.7151954770088196,
+        "exchange": 0.4349377751350403,
+        "species": 0.0025672689080238342,
+        "reaction": 0.03449686989188194,
+        "assay": 0.46878647804260254
+      },
+      "shape": [
+        2,
+        1147
+      ],
+      "parameters": 978832,
+      "process_peak_rss_bytes": 1424048128,
+      "driver_bytes": 382435328,
+      "tensor_bytes": 33080320
+    }
+  ],
+  "outer_result": {
+    "config_sha256": "09a687266dffacbf49695c93f2f6bfcb8f589cd9826108986287f01716a36825",
+    "development_lock_sha256": "8b096911dacb94949d8020cdd4ae7afc4d77b208073efe0eb4ff6c9fa1e777a6",
+    "refinement_locks": {
+      "refinement": "884c0e358579dcfa14e133741a3c48473bb3a48fd5dada5c002bc670eab56d65",
+      "local-prior": "648f1433a67cb001ae4a18cdac89c030207b26cbf4f0b6337d115763680b237e",
+      "decoder-search": "938e532f328cdc23f1f370a76abb82c7e24c95fd2164789389662adf022f8f7a"
+    },
+    "evaluation_lock_sha256": "7a8c873733cb15d63835225cc896c85a1a0937986561182457788014f0f7f8ba",
+    "device": "mps",
+    "checkpoint_sha256": {
+      "real-128-3019": "5cb14e55b050a6173051116949d34997d283dbc256b4ef33571ab5efc78a7600",
+      "real-128-7133": "1043ac9fa5e3019e266f6025657431a9f03e2282278edeee6641a75bff8c96aa",
+      "real-128-9419": "e64bd791a861f622a7909f679bb9951ed3d99ee77a22aca8acd1f8df42e8bab8",
+      "randomized-128-3019": "deab7ba744e74b2db1c50076f87e642b01249b3e45c58f26920c21208e24d2e0",
+      "randomized-128-7133": "6874ff94e6f4b90c8d47212bd6204d6dac487f6e5c8ba7d7922438065cb4b123",
+      "randomized-128-9419": "db6a41012542c617cad6dd14a26ac80f29691caf5310a34b4472e01e84490760",
+      "generic-128-3019": "4031b0bb359058a9b6b5f526ae30992ba0bc0e1f7aa4e2b10264e95f03a6c475",
+      "generic-128-7133": "5f27ca38383e82ef29e864442539d3b81bc0ea6a84176196ae935907c6c84fbd",
+      "generic-128-9419": "2fe9d1dcbdce3705cb95d7a83d2daef0cf2b6b9b3d5f3b75822827a2c94c69a7"
+    },
+    "forecast_and_head_manifest_sha256": "e9448fed07bdaa5e56faeb386224db107aec3df356d4f99c1944e1c6424b5492"
+  },
+  "extension_split": {
+    "CAMP": {
+      "candidate_development": 541,
+      "exclude_unitedmet": 220,
+      "exclude_non_tumor": 147,
+      "untouched_held": 80
+    },
+    "CCLE": {
+      "candidate_development": 743,
+      "untouched_held": 168
+    },
+    "CCLE_held_donors": 168,
+    "CAMP_held_study": "GBM",
+    "CCLE_held_lineage": "Lung",
+    "CAMP_split_sha256": "046b61d2f44ad19523d5242b892ee7231db3a58f633daf38344b9ece498094be",
+    "CCLE_split_sha256": "884bfb551ff53e98fdba226008390f154446b60ff8f87d8ea19bfae287725bf1",
+    "unresolved": "CAMP donor aliases are incomplete. Registry identities and pretraining exclusions are verified; independent donor linkage remains to be audited."
+  },
+  "development": [
+    {
+      "held": "CPTAC",
+      "ridge_strength": 64.0,
+      "ridge_development": 0.23674799267865776,
+      "models": {
+        "real": {
+          "primary": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.25112773565024615,
+            "epochs": 26
+          },
+          "nonzero_transfer": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.25112773565024615,
+            "epochs": 26
+          },
+          "standalone": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.23600816005228306,
+            "epochs": 26
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "real",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.25112773565024615,
+              "epochs": 26
+            },
+            "frozen_high": {
+              "mode": "real",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.24322649945301422,
+              "epochs": 17
+            },
+            "frozen_low": {
+              "mode": "real",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.24997274145932682,
+              "epochs": 17
+            },
+            "full": {
+              "mode": "real",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.24749969266482472,
+              "epochs": 18
+            },
+            "kernel": {
+              "mode": "real",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.19809527390624085,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "real",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.24585451522053012,
+              "epochs": 16
+            }
+          }
+        },
+        "randomized": {
+          "primary": {
+            "mode": "randomized",
+            "variant": "partial",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24654298803683672,
+            "epochs": 16
+          },
+          "nonzero_transfer": {
+            "mode": "randomized",
+            "variant": "partial",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24654298803683672,
+            "epochs": 16
+          },
+          "standalone": {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.23483745008368773,
+            "epochs": 29
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "randomized",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.24614530036415094,
+              "epochs": 29
+            },
+            "frozen_high": {
+              "mode": "randomized",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.2426324473025229,
+              "epochs": 18
+            },
+            "frozen_low": {
+              "mode": "randomized",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.24499923860498796,
+              "epochs": 17
+            },
+            "full": {
+              "mode": "randomized",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.24324711969752685,
+              "epochs": 14
+            },
+            "kernel": {
+              "mode": "randomized",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.12,
+              "selection": 0.18705255111767094,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "randomized",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.24654298803683672,
+              "epochs": 16
+            }
+          }
+        },
+        "generic": {
+          "primary": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.24499785917406716,
+            "epochs": 42
+          },
+          "nonzero_transfer": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.24499785917406716,
+            "epochs": 42
+          },
+          "standalone": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.23075911583262018,
+            "epochs": 42
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "generic",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.24499785917406716,
+              "epochs": 42
+            },
+            "frozen_high": {
+              "mode": "generic",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.2436143198063224,
+              "epochs": 18
+            },
+            "frozen_low": {
+              "mode": "generic",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.24455636845771708,
+              "epochs": 20
+            },
+            "full": {
+              "mode": "generic",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.24071173973783822,
+              "epochs": 15
+            },
+            "kernel": {
+              "mode": "generic",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.12,
+              "selection": 0.19048534342216863,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "generic",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.24179838502500073,
+              "epochs": 20
+            }
+          }
+        }
+      }
+    },
+    {
+      "held": "CPTAC_val",
+      "ridge_strength": 64.0,
+      "ridge_development": 0.17178938768140917,
+      "models": {
+        "real": {
+          "primary": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.17391811006134464,
+            "epochs": 11
+          },
+          "nonzero_transfer": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.17391811006134464,
+            "epochs": 11
+          },
+          "standalone": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.1703001200480192,
+            "epochs": 11
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "real",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.17391811006134464,
+              "epochs": 11
+            },
+            "frozen_high": {
+              "mode": "real",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 4
+            },
+            "frozen_low": {
+              "mode": "real",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 3
+            },
+            "full": {
+              "mode": "real",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.171846474068326,
+              "epochs": 3
+            },
+            "kernel": {
+              "mode": "real",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.75,
+              "selection": 0.15252666776035104,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "real",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 3
+            }
+          }
+        },
+        "randomized": {
+          "primary": {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.17551600868897543,
+            "epochs": 20
+          },
+          "nonzero_transfer": {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.17551600868897543,
+            "epochs": 20
+          },
+          "standalone": {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.16958998774596926,
+            "epochs": 20
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "randomized",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.17551600868897543,
+              "epochs": 20
+            },
+            "frozen_high": {
+              "mode": "randomized",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 4
+            },
+            "frozen_low": {
+              "mode": "randomized",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 3
+            },
+            "full": {
+              "mode": "randomized",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.17195006600877757,
+              "epochs": 3
+            },
+            "kernel": {
+              "mode": "randomized",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.75,
+              "selection": 0.15173329748987627,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "randomized",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 3
+            }
+          }
+        },
+        "generic": {
+          "primary": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.1797756083961868,
+            "epochs": 10
+          },
+          "nonzero_transfer": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.1797756083961868,
+            "epochs": 10
+          },
+          "standalone": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.1699456816835593,
+            "epochs": 10
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "generic",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.1797756083961868,
+              "epochs": 10
+            },
+            "frozen_high": {
+              "mode": "generic",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.1737436917994889,
+              "epochs": 3
+            },
+            "frozen_low": {
+              "mode": "generic",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.17238113770977348,
+              "epochs": 3
+            },
+            "full": {
+              "mode": "generic",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 3
+            },
+            "kernel": {
+              "mode": "generic",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.75,
+              "selection": 0.1537890454366708,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "generic",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.0,
+              "selection": 0.17178938768140917,
+              "epochs": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "held": "RC18",
+      "ridge_strength": 64.0,
+      "ridge_development": 0.20019445789511905,
+      "models": {
+        "real": {
+          "primary": {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          "nonzero_transfer": {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          "standalone": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.1673034654075449,
+            "epochs": 7
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "real",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.2082913803726446,
+              "epochs": 7
+            },
+            "frozen_high": {
+              "mode": "real",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.2290350925412302,
+              "epochs": 11
+            },
+            "frozen_low": {
+              "mode": "real",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.22261982950266926,
+              "epochs": 13
+            },
+            "full": {
+              "mode": "real",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 1.0,
+              "selection": 0.22396618038811544,
+              "epochs": 10
+            },
+            "kernel": {
+              "mode": "real",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.12,
+              "selection": 0.19456135060476573,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "real",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.21829563390329673,
+              "epochs": 12
+            }
+          }
+        },
+        "randomized": {
+          "primary": {
+            "mode": "randomized",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.22827386457580537,
+            "epochs": 11
+          },
+          "nonzero_transfer": {
+            "mode": "randomized",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.22827386457580537,
+            "epochs": 11
+          },
+          "standalone": {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.16904655457609777,
+            "epochs": 8
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "randomized",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 1.0,
+              "selection": 0.21356327459542612,
+              "epochs": 8
+            },
+            "frozen_high": {
+              "mode": "randomized",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.22827386457580537,
+              "epochs": 11
+            },
+            "frozen_low": {
+              "mode": "randomized",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.22287490793515863,
+              "epochs": 12
+            },
+            "full": {
+              "mode": "randomized",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.2259210576569534,
+              "epochs": 10
+            },
+            "kernel": {
+              "mode": "randomized",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.12,
+              "selection": 0.19682001818291653,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "randomized",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.2231306282958737,
+              "epochs": 11
+            }
+          }
+        },
+        "generic": {
+          "primary": {
+            "mode": "generic",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 1.0,
+            "selection": 0.23228444384613875,
+            "epochs": 25
+          },
+          "nonzero_transfer": {
+            "mode": "generic",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 1.0,
+            "selection": 0.23228444384613875,
+            "epochs": 25
+          },
+          "standalone": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.18452732600849922,
+            "epochs": 9
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "generic",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 1.0,
+              "selection": 0.20991001515209703,
+              "epochs": 9
+            },
+            "frozen_high": {
+              "mode": "generic",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.22211998143403813,
+              "epochs": 25
+            },
+            "frozen_low": {
+              "mode": "generic",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.22341683103946344,
+              "epochs": 16
+            },
+            "full": {
+              "mode": "generic",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 1.0,
+              "selection": 0.23228444384613875,
+              "epochs": 25
+            },
+            "kernel": {
+              "mode": "generic",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.12,
+              "selection": 0.19433697216443377,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "generic",
+              "variant": "partial",
+              "anchor": 64.0,
+              "weight": 1.0,
+              "selection": 0.22210114929693325,
+              "epochs": 37
+            }
+          }
+        }
+      }
+    },
+    {
+      "held": "RC20",
+      "ridge_strength": 64.0,
+      "ridge_development": 0.20336534657652483,
+      "models": {
+        "real": {
+          "primary": {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          "nonzero_transfer": {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          "standalone": {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.154477473535272,
+            "epochs": 7
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "real",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.6,
+              "selection": 0.20854537510443652,
+              "epochs": 7
+            },
+            "frozen_high": {
+              "mode": "real",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.21819588944638627,
+              "epochs": 15
+            },
+            "frozen_low": {
+              "mode": "real",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.22083442471770254,
+              "epochs": 14
+            },
+            "full": {
+              "mode": "real",
+              "variant": "full",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.21941125321431076,
+              "epochs": 15
+            },
+            "kernel": {
+              "mode": "real",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.12,
+              "selection": 0.18447626437627473,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "real",
+              "variant": "partial",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.2201149082249176,
+              "epochs": 15
+            }
+          }
+        },
+        "randomized": {
+          "primary": {
+            "mode": "randomized",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.2215621286986332,
+            "epochs": 15
+          },
+          "nonzero_transfer": {
+            "mode": "randomized",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.2215621286986332,
+            "epochs": 15
+          },
+          "standalone": {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.15561130740712095,
+            "epochs": 6
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "randomized",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 1.0,
+              "selection": 0.21041137390962864,
+              "epochs": 6
+            },
+            "frozen_high": {
+              "mode": "randomized",
+              "variant": "frozen_high",
+              "anchor": 64.0,
+              "weight": 0.35,
+              "selection": 0.2197284996744653,
+              "epochs": 15
+            },
+            "frozen_low": {
+              "mode": "randomized",
+              "variant": "frozen_low",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.221148540003318,
+              "epochs": 15
+            },
+            "full": {
+              "mode": "randomized",
+              "variant": "full",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.2180768639085303,
+              "epochs": 15
+            },
+            "kernel": {
+              "mode": "randomized",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.17927273622653048,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "randomized",
+              "variant": "partial",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.2215621286986332,
+              "epochs": 15
+            }
+          }
+        },
+        "generic": {
+          "primary": {
+            "mode": "generic",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.22128622015529312,
+            "epochs": 15
+          },
+          "nonzero_transfer": {
+            "mode": "generic",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.22128622015529312,
+            "epochs": 15
+          },
+          "standalone": {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.16830741505643174,
+            "epochs": 60
+          },
+          "per_regime": {
+            "direct": {
+              "mode": "generic",
+              "variant": "direct",
+              "anchor": 64.0,
+              "weight": 0.15,
+              "selection": 0.2086888470438054,
+              "epochs": 60
+            },
+            "frozen_high": {
+              "mode": "generic",
+              "variant": "frozen_high",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.21797670223627028,
+              "epochs": 14
+            },
+            "frozen_low": {
+              "mode": "generic",
+              "variant": "frozen_low",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.22075149626598825,
+              "epochs": 16
+            },
+            "full": {
+              "mode": "generic",
+              "variant": "full",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.21709925482643855,
+              "epochs": 8
+            },
+            "kernel": {
+              "mode": "generic",
+              "variant": "kernel",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.1859434440646671,
+              "epochs": 0
+            },
+            "partial": {
+              "mode": "generic",
+              "variant": "partial",
+              "anchor": 16.0,
+              "weight": 0.35,
+              "selection": 0.22128622015529312,
+              "epochs": 15
+            }
+          }
+        }
+      }
+    }
+  ],
+  "development_execution": {
+    "graph_sha256": {
+      "real": "52fc8e87ca64eca851c698d0458b78fbe45e8e53683e4d8d6059c501faa3b3d9",
+      "randomized": "857ceb579d4128b063ad189c49c7f925de23156c16a9e9da7e27cbc2713a5f1c",
+      "generic": "13fd87298f4884f7d802548875b1f08e049443a4372ad7ffad200003a28f8d9a"
+    },
+    "training_rna_sha256": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+    "checkpoint_sha256": {
+      "real-128-3019": "5cb14e55b050a6173051116949d34997d283dbc256b4ef33571ab5efc78a7600",
+      "randomized-128-3019": "deab7ba744e74b2db1c50076f87e642b01249b3e45c58f26920c21208e24d2e0",
+      "generic-128-3019": "4031b0bb359058a9b6b5f526ae30992ba0bc0e1f7aa4e2b10264e95f03a6c475"
+    },
+    "width": 128,
+    "development_seed": 3019,
+    "source_inventory_sha256": "bf4f656ad62253aeb189f9f9fd564762a86631f2b587066e15e91b5631ed91b6",
+    "config_sha256": "09a687266dffacbf49695c93f2f6bfcb8f589cd9826108986287f01716a36825",
+    "device": "mps"
+  },
+  "refinement": [
+    {
+      "held": "CPTAC",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.0,
+          "selection": 0.23428220386065193,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.12,
+          "selection": 0.23937922335271503,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.12,
+          "selection": 0.2329617770413579,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.12,
+          "selection": 0.23515253577815468,
+          "epochs": 0
+        }
+      }
+    },
+    {
+      "held": "CPTAC_val",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.0,
+          "selection": 0.17035155569462068,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.12,
+          "selection": 0.16495503624542476,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.35,
+          "selection": 0.1660290954861817,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.35,
+          "selection": 0.16887878249532773,
+          "epochs": 0
+        }
+      }
+    },
+    {
+      "held": "RC18",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.0,
+          "selection": 0.19795520556005378,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "centered_kernel",
+          "anchor": 4.0,
+          "weight": 0.35,
+          "selection": 0.1907494056119848,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.75,
+          "selection": 0.19232111188683473,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.12,
+          "selection": 0.18994973053789144,
+          "epochs": 0
+        }
+      }
+    },
+    {
+      "held": "RC20",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "centered_kernel",
+          "anchor": 16.0,
+          "weight": 0.0,
+          "selection": 0.19925614114207502,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "centered_kernel",
+          "anchor": 16.0,
+          "weight": 0.12,
+          "selection": 0.1898483590270356,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "centered_kernel",
+          "anchor": 64.0,
+          "weight": 0.75,
+          "selection": 0.18411248108267322,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "centered_kernel",
+          "anchor": 16.0,
+          "weight": 0.75,
+          "selection": 0.19226113849790671,
+          "epochs": 0
+        }
+      }
+    }
+  ],
+  "local_prior": [
+    {
+      "held": "CPTAC",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.0,
+          "selection": 0.23428220386065193,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "selection": 0.22768423020976356,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "selection": 0.23045291570633344,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "selection": 0.23387573285479438,
+          "epochs": 0
+        }
+      }
+    },
+    {
+      "held": "CPTAC_val",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.0,
+          "selection": 0.17035155569462068,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.45,
+          "selection": 0.17754610730911366,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.45,
+          "selection": 0.17197263379304736,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.45,
+          "selection": 0.17383592938498046,
+          "epochs": 0
+        }
+      }
+    },
+    {
+      "held": "RC18",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.0,
+          "selection": 0.19795520556005378,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.45,
+          "selection": 0.19034090820669616,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "local_prior_kernel",
+          "anchor": 16.0,
+          "weight": 0.15,
+          "selection": 0.19641876379035708,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "local_prior_kernel",
+          "anchor": 16.0,
+          "weight": 0.45,
+          "selection": 0.18847625465250803,
+          "epochs": 0
+        }
+      }
+    },
+    {
+      "held": "RC20",
+      "models": {
+        "rna": {
+          "mode": "rna",
+          "variant": "local_prior_kernel",
+          "anchor": 16.0,
+          "weight": 0.0,
+          "selection": 0.19925614114207502,
+          "epochs": 0
+        },
+        "real": {
+          "mode": "real",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "selection": 0.18648336187573447,
+          "epochs": 0
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "local_prior_kernel",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "selection": 0.19381444164241848,
+          "epochs": 0
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "local_prior_kernel",
+          "anchor": 16.0,
+          "weight": 0.15,
+          "selection": 0.19055555448104586,
+          "epochs": 0
+        }
+      }
+    }
+  ],
+  "normalized_decoder": [
+    {
+      "held": "CPTAC",
+      "models": {
+        "real": {
+          "mode": "real",
+          "variant": "normalized_residual",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "epochs": 11,
+          "selection": 0.24752732768588928,
+          "standalone": {
+            "mode": "real",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 9,
+            "selection": 0.22591281172466202
+          }
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "normalized_direct",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "epochs": 16,
+          "selection": 0.24511567031995343,
+          "standalone": {
+            "mode": "randomized",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 16,
+            "selection": 0.19942277826004232
+          }
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "normalized_residual",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "epochs": 16,
+          "selection": 0.24378022089221055,
+          "standalone": {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 6,
+            "selection": 0.2195119614759362
+          }
+        }
+      }
+    },
+    {
+      "held": "CPTAC_val",
+      "models": {
+        "real": {
+          "mode": "real",
+          "variant": "normalized_direct",
+          "anchor": 64.0,
+          "weight": 1.0,
+          "epochs": 11,
+          "selection": 0.17517840263906925,
+          "standalone": {
+            "mode": "real",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 11,
+            "selection": 0.17251776469231608
+          }
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "normalized_residual",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "epochs": 3,
+          "selection": 0.1755501418417665,
+          "standalone": {
+            "mode": "randomized",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 9,
+            "selection": 0.13909891133975136
+          }
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "normalized_direct",
+          "anchor": 64.0,
+          "weight": 0.35,
+          "epochs": 17,
+          "selection": 0.18099363974918692,
+          "standalone": {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 17,
+            "selection": 0.17257440661524767
+          }
+        }
+      }
+    },
+    {
+      "held": "RC18",
+      "models": {
+        "real": {
+          "mode": "real",
+          "variant": "normalized_residual",
+          "anchor": 64.0,
+          "weight": 0.15,
+          "epochs": 24,
+          "selection": 0.22060575211362263,
+          "standalone": {
+            "mode": "real",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 11,
+            "selection": 0.16597483259462303
+          }
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "normalized_direct",
+          "anchor": 64.0,
+          "weight": 0.35,
+          "epochs": 18,
+          "selection": 0.21619917714017042,
+          "standalone": {
+            "mode": "randomized",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 18,
+            "selection": 0.14622088069677633
+          }
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "normalized_residual",
+          "anchor": 64.0,
+          "weight": 0.35,
+          "epochs": 13,
+          "selection": 0.23040888817555452,
+          "standalone": {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 8,
+            "selection": 0.1797047902565713
+          }
+        }
+      }
+    },
+    {
+      "held": "RC20",
+      "models": {
+        "real": {
+          "mode": "real",
+          "variant": "normalized_residual",
+          "anchor": 16.0,
+          "weight": 0.35,
+          "epochs": 12,
+          "selection": 0.21876352919257988,
+          "standalone": {
+            "mode": "real",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 5,
+            "selection": 0.15425810654824287
+          }
+        },
+        "randomized": {
+          "mode": "randomized",
+          "variant": "normalized_residual",
+          "anchor": 16.0,
+          "weight": 0.35,
+          "epochs": 8,
+          "selection": 0.2177980655456139,
+          "standalone": {
+            "mode": "randomized",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 45,
+            "selection": 0.16336868518414446
+          }
+        },
+        "generic": {
+          "mode": "generic",
+          "variant": "normalized_residual",
+          "anchor": 16.0,
+          "weight": 0.35,
+          "epochs": 17,
+          "selection": 0.21921454958181572,
+          "standalone": {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 54,
+            "selection": 0.17160758820675112
+          }
+        }
+      }
+    }
+  ],
+  "evaluation_lock": [
+    {
+      "held": "CPTAC",
+      "comparisons": {
+        "study_centered_ridge": [
+          {
+            "mode": "rna",
+            "variant": "centered_kernel",
+            "anchor": 64.0,
+            "weight": 0.0,
+            "selection": 0.23428220386065193,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "selected_real": [
+          {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.25112773565024615,
+            "epochs": 26
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_real": [
+          {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.25112773565024615,
+            "epochs": 26
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_real": [
+          {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.23600816005228306,
+            "epochs": 26
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "partial",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24654298803683672,
+            "epochs": 16
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.25112773565024615,
+            "epochs": 26
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.23483745008368773,
+            "epochs": 29
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_generic": [
+          {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.24499785917406716,
+            "epochs": 42
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_generic": [
+          {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.25112773565024615,
+            "epochs": 26
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_generic": [
+          {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.23075911583262018,
+            "epochs": 42
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "regime_frozen_high": [
+          {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24322649945301422,
+            "epochs": 17
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_frozen_low": [
+          {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24997274145932682,
+            "epochs": 17
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_full": [
+          {
+            "mode": "real",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24749969266482472,
+            "epochs": 18
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_kernel": [
+          {
+            "mode": "real",
+            "variant": "kernel",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.19809527390624085,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_partial": [
+          {
+            "mode": "real",
+            "variant": "partial",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.24585451522053012,
+            "epochs": 16
+          },
+          [
+            3019
+          ]
+        ]
+      },
+      "fixed_pr17_pathway": 64.0,
+      "strength_ridge": 64.0,
+      "n_reference": 196,
+      "n_held": 50,
+      "support_assays": 706
+    },
+    {
+      "held": "CPTAC_val",
+      "comparisons": {
+        "study_centered_ridge": [
+          {
+            "mode": "rna",
+            "variant": "centered_kernel",
+            "anchor": 64.0,
+            "weight": 0.0,
+            "selection": 0.17035155569462068,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "selected_real": [
+          {
+            "mode": "real",
+            "variant": "local_prior_kernel",
+            "anchor": 64.0,
+            "weight": 0.45,
+            "selection": 0.17754610730911366,
+            "epochs": 0
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_real": [
+          {
+            "mode": "real",
+            "variant": "local_prior_kernel",
+            "anchor": 64.0,
+            "weight": 0.45,
+            "selection": 0.17754610730911366,
+            "epochs": 0
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_real": [
+          {
+            "mode": "real",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 11,
+            "selection": 0.17251776469231608
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "normalized_residual",
+            "anchor": 64.0,
+            "weight": 0.15,
+            "epochs": 3,
+            "selection": 0.1755501418417665,
+            "standalone": {
+              "mode": "randomized",
+              "variant": "normalized_direct",
+              "anchor": 0.0,
+              "weight": 1.0,
+              "epochs": 9,
+              "selection": 0.13909891133975136
+            }
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "local_prior_kernel",
+            "anchor": 64.0,
+            "weight": 0.45,
+            "selection": 0.17754610730911366,
+            "epochs": 0
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.16958998774596926,
+            "epochs": 20
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_generic": [
+          {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "epochs": 17,
+            "selection": 0.18099363974918692,
+            "standalone": {
+              "mode": "generic",
+              "variant": "normalized_direct",
+              "anchor": 0.0,
+              "weight": 1.0,
+              "epochs": 17,
+              "selection": 0.17257440661524767
+            }
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_generic": [
+          {
+            "mode": "generic",
+            "variant": "local_prior_kernel",
+            "anchor": 64.0,
+            "weight": 0.45,
+            "selection": 0.17754610730911366,
+            "epochs": 0
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_generic": [
+          {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 17,
+            "selection": 0.17257440661524767
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "regime_frozen_high": [
+          {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.0,
+            "selection": 0.17178938768140917,
+            "epochs": 4
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_frozen_low": [
+          {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.0,
+            "selection": 0.17178938768140917,
+            "epochs": 3
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_full": [
+          {
+            "mode": "real",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 0.15,
+            "selection": 0.171846474068326,
+            "epochs": 3
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_kernel": [
+          {
+            "mode": "real",
+            "variant": "kernel",
+            "anchor": 16.0,
+            "weight": 0.75,
+            "selection": 0.15252666776035104,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_partial": [
+          {
+            "mode": "real",
+            "variant": "partial",
+            "anchor": 64.0,
+            "weight": 0.0,
+            "selection": 0.17178938768140917,
+            "epochs": 3
+          },
+          [
+            3019
+          ]
+        ]
+      },
+      "fixed_pr17_pathway": 64.0,
+      "strength_ridge": 64.0,
+      "n_reference": 190,
+      "n_held": 56,
+      "support_assays": 712
+    },
+    {
+      "held": "RC18",
+      "comparisons": {
+        "study_centered_ridge": [
+          {
+            "mode": "rna",
+            "variant": "centered_kernel",
+            "anchor": 64.0,
+            "weight": 0.0,
+            "selection": 0.19795520556005378,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "selected_real": [
+          {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_real": [
+          {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_real": [
+          {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.1673034654075449,
+            "epochs": 7
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.22827386457580537,
+            "epochs": 11
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.16904655457609777,
+            "epochs": 8
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_generic": [
+          {
+            "mode": "generic",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 1.0,
+            "selection": 0.23228444384613875,
+            "epochs": 25
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_generic": [
+          {
+            "mode": "generic",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_generic": [
+          {
+            "mode": "generic",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.18452732600849922,
+            "epochs": 9
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "regime_frozen_high": [
+          {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.2290350925412302,
+            "epochs": 11
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_frozen_low": [
+          {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22261982950266926,
+            "epochs": 13
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_full": [
+          {
+            "mode": "real",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 1.0,
+            "selection": 0.22396618038811544,
+            "epochs": 10
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_kernel": [
+          {
+            "mode": "real",
+            "variant": "kernel",
+            "anchor": 16.0,
+            "weight": 0.12,
+            "selection": 0.19456135060476573,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_partial": [
+          {
+            "mode": "real",
+            "variant": "partial",
+            "anchor": 64.0,
+            "weight": 0.6,
+            "selection": 0.21829563390329673,
+            "epochs": 12
+          },
+          [
+            3019
+          ]
+        ]
+      },
+      "fixed_pr17_pathway": 16.0,
+      "strength_ridge": 64.0,
+      "n_reference": 157,
+      "n_held": 89,
+      "support_assays": 157
+    },
+    {
+      "held": "RC20",
+      "comparisons": {
+        "study_centered_ridge": [
+          {
+            "mode": "rna",
+            "variant": "centered_kernel",
+            "anchor": 16.0,
+            "weight": 0.0,
+            "selection": 0.19925614114207502,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "selected_real": [
+          {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_real": [
+          {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_real": [
+          {
+            "mode": "real",
+            "variant": "direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "selection": 0.154477473535272,
+            "epochs": 7
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.2215621286986332,
+            "epochs": 15
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_randomized": [
+          {
+            "mode": "randomized",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 45,
+            "selection": 0.16336868518414446
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "selected_generic": [
+          {
+            "mode": "generic",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.22128622015529312,
+            "epochs": 15
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "matched_generic": [
+          {
+            "mode": "generic",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "direct_generic": [
+          {
+            "mode": "generic",
+            "variant": "normalized_direct",
+            "anchor": 0.0,
+            "weight": 1.0,
+            "epochs": 54,
+            "selection": 0.17160758820675112
+          },
+          [
+            3019,
+            7133,
+            9419
+          ]
+        ],
+        "regime_frozen_high": [
+          {
+            "mode": "real",
+            "variant": "frozen_high",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.21819588944638627,
+            "epochs": 15
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_frozen_low": [
+          {
+            "mode": "real",
+            "variant": "frozen_low",
+            "anchor": 64.0,
+            "weight": 0.35,
+            "selection": 0.22083442471770254,
+            "epochs": 14
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_full": [
+          {
+            "mode": "real",
+            "variant": "full",
+            "anchor": 64.0,
+            "weight": 0.15,
+            "selection": 0.21941125321431076,
+            "epochs": 15
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_kernel": [
+          {
+            "mode": "real",
+            "variant": "kernel",
+            "anchor": 16.0,
+            "weight": 0.12,
+            "selection": 0.18447626437627473,
+            "epochs": 0
+          },
+          [
+            3019
+          ]
+        ],
+        "regime_partial": [
+          {
+            "mode": "real",
+            "variant": "partial",
+            "anchor": 16.0,
+            "weight": 0.35,
+            "selection": 0.2201149082249176,
+            "epochs": 15
+          },
+          [
+            3019
+          ]
+        ]
+      },
+      "fixed_pr17_pathway": 16.0,
+      "strength_ridge": 64.0,
+      "n_reference": 195,
+      "n_held": 51,
+      "support_assays": 151
+    }
+  ],
+  "heads": {
+    "heads/CPTAC/real-3019-direct-26.pt": "668b14e74f4da3952dbe68bdf49dae07677f097a56b4c897292903d02957e896",
+    "heads/CPTAC/real-7133-direct-26.pt": "2a092b18b9ddf678ad99e92bc5921c0fdf772ad5f396d43e7bb02a95767804df",
+    "heads/CPTAC/real-9419-direct-26.pt": "66ab17ffab2b2de68d15ff8e2a5ab24a7851fc8d7413bb884952cca307027b0c",
+    "heads/CPTAC/randomized-3019-partial-16.pt": "c12a97dd9346cd674a4499d50a530fc615672b05fc3392435cc3bb65d359fb58",
+    "heads/CPTAC/randomized-7133-partial-16.pt": "da1726f1e5fcd89626630ffabdbc3ad670578ad8b67d057821b27acb04eee314",
+    "heads/CPTAC/randomized-9419-partial-16.pt": "68d20236cba6fa230d920ed891664204d0c6db719b1c8a022124b81e149d6d17",
+    "heads/CPTAC/randomized-3019-direct-26.pt": "6744320edf4c77f0ac4ad154addafc33f752171418d61d80bde9c8c82d606b19",
+    "heads/CPTAC/randomized-7133-direct-26.pt": "3d1416758dc7284a976419cfcc8dd1fd25348a923b4affd44481da46b006e837",
+    "heads/CPTAC/randomized-9419-direct-26.pt": "6fc4be82d476133beb6d66c293b2ae0d72876486e75f576a134e72cfd86deb90",
+    "heads/CPTAC/randomized-3019-direct-29.pt": "6277adedad1582589a34bf1eac653f628339f8ce866937eb86c8664659509f74",
+    "heads/CPTAC/randomized-7133-direct-29.pt": "28d0632590057ee7c952faa8555955378ce389c68f9003e49e00c92569371205",
+    "heads/CPTAC/randomized-9419-direct-29.pt": "75b905d51c57c26d76402ed3a670683e910650b19ce179b33cac8cee9a5ea302",
+    "heads/CPTAC/generic-3019-direct-42.pt": "d61dfe90e05831b0ac447f24e854cedd5aad0238cd10932237149c5907fb2b05",
+    "heads/CPTAC/generic-7133-direct-42.pt": "7886fe9e88edf662dda186bff93d17ea0bbe7dbce2e2c7d27c8cf318be6aa943",
+    "heads/CPTAC/generic-9419-direct-42.pt": "77f5b50a9dab413a7ee151e3232fdd2e2c0371fb0b1df4da446ba4b6e9b57560",
+    "heads/CPTAC/generic-3019-direct-26.pt": "e0ba1ee9256c525d87ab51f214d4ff7695a98340ba1c5b23c274b6a740f2ecbb",
+    "heads/CPTAC/generic-7133-direct-26.pt": "20b6e6375c2262faba40dacb08e95fedd5552318a18f3257f915d4d21b042289",
+    "heads/CPTAC/generic-9419-direct-26.pt": "544d6bf41fc62b87fca176be67942322968c732bc972b2b0ec52f422d1596eec",
+    "heads/CPTAC/real-3019-frozen_high-17.pt": "9a31acb7c74542fd7d4168d8a213ad7bc9b8e9e1d62b524c9558b0c378b6a1c8",
+    "heads/CPTAC/real-3019-frozen_low-17.pt": "172cf5078013207c7d8f4a5ce57b7106b55cb3e87f94a42c5d0756d15845702b",
+    "heads/CPTAC/real-3019-full-18.pt": "8da989c9febd125a20294ceca5033552666d93fe0d96e23a4396f6d10220cc43",
+    "heads/CPTAC/real-3019-partial-16.pt": "e35fdaf6bd66d3dc89a34d62a9c141fbd36fede7b4064dc308f42946d9a95cec",
+    "heads/CPTAC_val/real-3019-normalized_direct-11.pt": "3477ef1bf7a2ab9a749641c795b248428d6d034078f10de2a28fde39fc0202f2",
+    "heads/CPTAC_val/real-7133-normalized_direct-11.pt": "d1c7d32d2f602379c16ace7d6fbface9e902e20513de732f417059617e00f390",
+    "heads/CPTAC_val/real-9419-normalized_direct-11.pt": "f1d9a12ad4b64cd04b5e5c8946a84bf24e5254c46ca361c7541ee962b6abc0e5",
+    "heads/CPTAC_val/randomized-3019-normalized_residual-3.pt": "92178c21a0b8631751061581520d0d09c37ba3c84a672c226b3e168e62ee4086",
+    "heads/CPTAC_val/randomized-7133-normalized_residual-3.pt": "4376e4ab1f450b7f6abd527ed939d3b5dbbe8a146c2964cdb68c7c2c40b5f2dd",
+    "heads/CPTAC_val/randomized-9419-normalized_residual-3.pt": "48c60b4bd3e912ef3cb54c1afa9bb29f791a1657b24125fc4863d580ff97f003",
+    "heads/CPTAC_val/randomized-3019-direct-20.pt": "621217c46831002fb8c7accc5b7cbf9d99b6e73d307b44a187a13baf80eac4a0",
+    "heads/CPTAC_val/randomized-7133-direct-20.pt": "21042d2be4175a43987e6496c111b4ed532be61bc86584b5f5937168b3fc0c18",
+    "heads/CPTAC_val/randomized-9419-direct-20.pt": "c699543fb627069eb7f2385b937feda6c20b0003334e3db6abe7528a7c5ae5ac",
+    "heads/CPTAC_val/generic-3019-normalized_direct-17.pt": "47583b49527df315d2e90e0c9ebcc2672a570722d230f006d3df21f2365ad9e4",
+    "heads/CPTAC_val/generic-7133-normalized_direct-17.pt": "a3796a7c0b830fd12a985f0dca974cdbeb08ae33e52379af11dfdeeaf20aa371",
+    "heads/CPTAC_val/generic-9419-normalized_direct-17.pt": "559e323d6fdc8fc535c4220756a331cec7b14ba155c094c4af1e5342e774adf8",
+    "heads/CPTAC_val/real-3019-full-3.pt": "4745723dcca58cec81914749850ec92b5cb2345aeee8d08ec585612dc83973f0",
+    "heads/RC18/real-3019-frozen_high-11.pt": "914ccfd0e27263fa41da320d30575931a4a79c5a4dbd36eeb4829a04da19b4fe",
+    "heads/RC18/real-7133-frozen_high-11.pt": "03e70fe7fb8cc3655cf179753b37467adddd00915a0cef9af84d4af1b40dd947",
+    "heads/RC18/real-9419-frozen_high-11.pt": "f1a9096c53de5dcadcb6b09b812ff973cfcda3b0ed29a9377270e465cccda57e",
+    "heads/RC18/real-3019-direct-7.pt": "74cd0a2935cdf9c8eabd13cae7791b87b45a853c61771f4cab8a240fa0f6a646",
+    "heads/RC18/real-7133-direct-7.pt": "b6a604a7deed732027e130217eaf59edeffdcdab921aa231e3e94331cf845434",
+    "heads/RC18/real-9419-direct-7.pt": "6dcd5dbea3cc6cd23fceb63d519f3d90ab7881a46085f448fe8158a4f9cd19a9",
+    "heads/RC18/randomized-3019-frozen_high-11.pt": "298d364cf2feb89fb51d31c7ecbaa4710bd11d39ecc9781fd306d86a2c7af0bc",
+    "heads/RC18/randomized-7133-frozen_high-11.pt": "b3342321a80fdbffe9a68787deea5bf92de12c913212c748d005159af2c15a0a",
+    "heads/RC18/randomized-9419-frozen_high-11.pt": "309f272d3eb68b89c66e2ce3ab3daaf57827a958d706e5ae66f95c4768acdcf9",
+    "heads/RC18/randomized-3019-direct-8.pt": "d3e93f7485850aa0642a727e1cddbf4721e4ff7992d1c4d04b145a9c7a532bb3",
+    "heads/RC18/randomized-7133-direct-8.pt": "c61142b75623f1f832ade9b5742a4288d24c1fb56cdd0b000422ae9f0903acad",
+    "heads/RC18/randomized-9419-direct-8.pt": "e8b77c6e3752e2c8ed268adc7a6ff187f51383a3f1041f51ee872a835e1452b5",
+    "heads/RC18/generic-3019-full-25.pt": "3bc63b00729af2b060fbf55818c1d1ddaa00cca6c91d7e35d37802e28defc01a",
+    "heads/RC18/generic-7133-full-25.pt": "23517120b88269d6ecaef2931b3ece6fa42b3377995a966873a3298caf061596",
+    "heads/RC18/generic-9419-full-25.pt": "df62d65655c6cde05929014171f6a1930ee119b9ea6ebfe55c0701a445f55af2",
+    "heads/RC18/generic-3019-frozen_high-11.pt": "86d6b92d4cab44c1a493b6b914d67566751c6fed7e2e44a7bcbbb8bcbc7537b5",
+    "heads/RC18/generic-7133-frozen_high-11.pt": "6f646dd3d6d15c36ce19a797d081f374b1946838ccf50560b649bad74b2183c6",
+    "heads/RC18/generic-9419-frozen_high-11.pt": "f4b1e08c50f105161452fa77be330c744a28cc032e87aa04d93e12451b244934",
+    "heads/RC18/generic-3019-direct-9.pt": "d1d605563dda6c0b1e8dc4ad65085d6705e842ead9c689fc556e87793adeb1f4",
+    "heads/RC18/generic-7133-direct-9.pt": "2c008c002e01a0fad703c88c0fc31ee87e966e4f46e275721809e21938bfea44",
+    "heads/RC18/generic-9419-direct-9.pt": "147358c068c4d40152d8feb04472151cd67b842703d8d0a7ea3cc979006b6770",
+    "heads/RC18/real-3019-frozen_low-13.pt": "fb13f8dd3261f801e8801c452d1b6ebf11986d6b38cecc1be61f470866662e14",
+    "heads/RC18/real-3019-full-10.pt": "f1f57c5c06306659b8f74e3f688772f3ad4db7d5266dd5144cfd772e44148584",
+    "heads/RC18/real-3019-partial-12.pt": "af9a954b9a80f097e503c63ad0720d993dcdb7b8b31a45775e4f86c0db58d826",
+    "heads/RC20/real-3019-frozen_low-14.pt": "98f2860b5ed6457f852bc2d12d6320a6fe7a1c69ed23d706790edce5f6b18160",
+    "heads/RC20/real-7133-frozen_low-14.pt": "35a881a8507016b946e9591be8f6089915e6e6139c28bb04008ed0977994b7e0",
+    "heads/RC20/real-9419-frozen_low-14.pt": "6496c5e761b047e58cc13299f3e1c4ad4da69a4ce748e31eaf79c6675acc4ba1",
+    "heads/RC20/real-3019-direct-7.pt": "36677caaebdaad3575888ba0d85cf51ae1bc8a0ac80069bd70b5a34fa69a4ada",
+    "heads/RC20/real-7133-direct-7.pt": "8c626ce4562224b5171c35ab138eae3298d6d0ed6401f46eab59d94c740ddc28",
+    "heads/RC20/real-9419-direct-7.pt": "0886236a0ddaf5074ed89f22a1e899d358b613fec87061d41d0e08c2a681df76",
+    "heads/RC20/randomized-3019-partial-15.pt": "153ce9c013e15193348e7db80ebb304847deafda37d9111451336583197d7322",
+    "heads/RC20/randomized-7133-partial-15.pt": "a1b8b21a7373ad0fed170fbfc2ae0819b651d5095e322ec96dcdb6f83a3280c3",
+    "heads/RC20/randomized-9419-partial-15.pt": "f4dd09f2bce3adddba4725a4ed50d30ab2fd475c6b800c2ad2771f75147e1ccd",
+    "heads/RC20/randomized-3019-frozen_low-14.pt": "493ceb4942c4f7375efff0c6147b85effe5356b5469fc43eebe2503e4f92f6c7",
+    "heads/RC20/randomized-7133-frozen_low-14.pt": "ade0a5d09e6d2e2c339835daf4e2419350e6c0d268a435f0d34d71b3b2a97b1a",
+    "heads/RC20/randomized-9419-frozen_low-14.pt": "b367082770f9c0173d614b19a299a5a97d520fdf8d1b8614dc8a7a31b7ae99f1",
+    "heads/RC20/randomized-3019-normalized_direct-45.pt": "c32b39547821196f1dacfaa401b229fd78b94096c40cc907331f7048864e3b57",
+    "heads/RC20/randomized-7133-normalized_direct-45.pt": "492e8c6cedc76ab91208cb41e6bc5647bad74fea6075ba47d88d7bb90fdef847",
+    "heads/RC20/randomized-9419-normalized_direct-45.pt": "ae285866934411f66864c81283e325ab7af5772fb61ad558439556d6661947d1",
+    "heads/RC20/generic-3019-partial-15.pt": "f789a5da9a064346c142d8dc3b42f6431aecc95157cf7419d8a77eb0c3c57103",
+    "heads/RC20/generic-7133-partial-15.pt": "cf3e77eca9b806861be0ffd030cde84fd250b46ff8353a88707ec53d9c73ace5",
+    "heads/RC20/generic-9419-partial-15.pt": "7b5c0de68bfde4f3650b1925799c33e6b45714a933e75bbf40b846d3103c61dc",
+    "heads/RC20/generic-3019-frozen_low-14.pt": "52d47ffb55481fb20f8225940504ad5de0448aaabefeb18502e990ba8eaf2a30",
+    "heads/RC20/generic-7133-frozen_low-14.pt": "2e39da32d4ba2efbddd658d49ff996b9dbb563dfe0c93cb020c9064e02172f73",
+    "heads/RC20/generic-9419-frozen_low-14.pt": "ebd989e87581ccb5d7223bcdc1be6b52bdc09420bee5e56e84e43c4044aac50c",
+    "heads/RC20/generic-3019-normalized_direct-54.pt": "69ede90aa0551fbb91726b665c2459a390cff0bd7e3d62c53af4d2e2118a7edb",
+    "heads/RC20/generic-7133-normalized_direct-54.pt": "cefd1283c3adb215bcb2532b59efd6ff1e6ae98ae564e08843396e90804ffeac",
+    "heads/RC20/generic-9419-normalized_direct-54.pt": "8b00d278bef74baca53bd34089cdebbac4fe60cefd844d3fcb149db0187d7a24",
+    "heads/RC20/real-3019-frozen_high-15.pt": "4a8d10a2c71bdaffb052f694361948c10f69d0a5f94201aa7789f906aa033c0e",
+    "heads/RC20/real-3019-full-15.pt": "0e4adde2e70bc3620460470b9eeb72ca3782b99943eaae1464ff5fd71774a044",
+    "heads/RC20/real-3019-partial-15.pt": "9c77035ec07ebc63aaa0be1ab28b9220dbf798aa3b91970d919b681e713677a2"
+  },
+  "source_and_config_sha256": {
+    "data_pipeline/v3_foundation_data.py": "f6d15f9bb2a51fd55674dd272bdbcf4ae2ba862538943af4592823f36d6eb8b0",
+    "data_pipeline/v3_network.py": "d2da04817515aa28df3fc5dfeb81a675ec95fe4e181341fabc99884f4d5f2d38",
+    "models/foundation_v3.py": "02a1540d4204e206716ab4807b7f42fcf2efddafe1751f99e57e0d9ee55992d6",
+    "metacompass/v3_pretraining.py": "c7b3f2a3170dfda8111754e4376950a036c8a7a3bf2c8b28fdc8a6cecd88a9de",
+    "metacompass/v3_adaptation.py": "2c34bae400b6653b191bed7753e8c3b76dbd411a499bbfa203029f6736e03ef3",
+    "metacompass/v3_refinement.py": "26aa230757ac56ee52858129c4ebe583b8c86ceef0ca4f41978c88269c133cf0",
+    "metacompass/v3_evaluation.py": "57aa51279d9ddaa04fdf0bbd969d9e7d291944edaa77cb3c44ab80e390ba7ac7",
+    "configs/metabolic_v3_training.json": "09a687266dffacbf49695c93f2f6bfcb8f589cd9826108986287f01716a36825",
+    "configs/metabolic_v3_refinement.json": "e6e91f89fad5451040c20c71b57a49c6f901da12414fc841a5bfea4bd235292f",
+    "configs/metabolic_v3_local_prior.json": "288f403383ced7e3f594e38859ef97b8b219d348f606fd80ddabfbd2a7b0a870",
+    "configs/metabolic_v3_decoder_search.json": "e445fa3c5aad469dbcb38b577aabab52dbc001b7350738c4ec5e51c8e32f9687",
+    "metacompass/v3_decoder_search.py": "f2bd9e177f7690dcea93525153d7cfea9bb8120641a134fb2d09fa3c34e125b9"
+  }
+}

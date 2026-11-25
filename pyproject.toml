@@ -1,0 +1,9 @@
+[project]
+name = "meta-compass-research"
+version = "2.4.0"
+requires-python = ">=3.12,<3.13"
+description = "Proteome-supervised residual immunometabolic modeling for ICI response"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

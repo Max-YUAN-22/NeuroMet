@@ -1,0 +1,47 @@
+{
+  "config": {
+    "width": 256,
+    "hidden": 768,
+    "epochs": 32,
+    "batch_size": 256,
+    "lr": 0.0008,
+    "weight_decay": 0.02,
+    "mask_fraction": 0.3,
+    "seed": 3019,
+    "validation_seed": 7311
+  },
+  "corpus_sha256": "49423d471906e74f8ee1915531d2e1266daffb37063f3eb782e49eadf175c0af",
+  "config_sha256": "793fa58b38cff1237595ed351ac3e6bf17f46c6cc4c108297a800b8f3e7ed5c5",
+  "device": "mps",
+  "torch_version": "2.10.0",
+  "parameters": 6625442,
+  "encoder_parameters": 3511249,
+  "architecture": {
+    "genes": 3793,
+    "width": 256,
+    "hidden": 768
+  },
+  "epochs": 32,
+  "optimizer_updates": 2880,
+  "sample_instances": 736576,
+  "encoder_sha256": "035f0c3d84dce91d58dd23137a9000ab77451abcf1a90cc870a60f5edd8091a0",
+  "resume_sha256": "be8dbe66b56919cfa14862e071ff9eecf083d7644afa9994842c7dc738c3d71d",
+  "best_validation": 0.02083928488740596,
+  "process_peak_rss_bytes": 645070848,
+  "mps_driver_bytes_at_epoch_boundaries_max": 1128251392,
+  "transform": "log-expression/sample-median-MAD-1.4826-floor0.25-clip6/v1",
+  "training_gene_mean_validation_loss": {
+    "TCGA_CPTAC": 0.0998752818402258,
+    "GTEx": 0.1007570614417394
+  },
+  "coverage_by_source": {
+    "GTEx": {
+      "train": 14784,
+      "validation": 1920
+    },
+    "TCGA_CPTAC": {
+      "train": 8234,
+      "validation": 619
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "seeds": [3019, 7133],
+  "epochs": 25,
+  "teacher_epochs": 24,
+  "minimum_epochs": 12,
+  "patience": 6,
+  "split_seed": 202411,
+  "validation_fraction": 0.2,
+  "lr": 0.001,
+  "width": 128,
+  "layers": 2,
+  "batch_size": 32,
+  "threads": 3,
+  "min_protein_samples": 10,
+  "min_development_studies": 4,
+  "ridge_penalty": 10,
+  "mask_fraction": 0.25,
+  "clinical_reference_fold": "PDAC"
+}

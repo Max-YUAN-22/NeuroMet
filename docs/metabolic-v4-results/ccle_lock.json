@@ -1,0 +1,125 @@
+{
+  "lane": "CCLE donor-isolated lung",
+  "development_studies": [
+    "Lymphoid",
+    "Esophagus/Stomach",
+    "Bowel"
+  ],
+  "held": "Lung",
+  "alpha": 1024.0,
+  "epochs": 40,
+  "residual_weight": 0.15,
+  "loss": "huber_rank",
+  "audit": {
+    "all_rows": 911,
+    "chosen_rows": 895,
+    "removed_cross_lineage_donors": 0,
+    "removed_remaining_donor_or_profile_repeats": 16,
+    "counts": {
+      "Lung": 168,
+      "Lymphoid": 110,
+      "Esophagus/Stomach": 62,
+      "Bowel": 55,
+      "CNS/Brain": 50,
+      "Myeloid": 48,
+      "Skin": 47,
+      "Breast": 46,
+      "Ovary/Fallopian Tube": 45,
+      "Pancreas": 40,
+      "Head and Neck": 32,
+      "Uterus": 29,
+      "Kidney": 26,
+      "Liver": 24,
+      "Bladder/Urinary Tract": 24,
+      "Peripheral Nervous System": 16,
+      "Fibroblast": 15,
+      "Bone": 15,
+      "Soft Tissue": 11,
+      "Thyroid": 9,
+      "Pleura": 9,
+      "Biliary Tract": 6,
+      "Prostate": 6,
+      "Ampulla of Vater": 2
+    },
+    "held_donors": 168,
+    "unresolved_identity": "DepMap PatientID and exact aligned RNA profiles are observable; undocumented donor aliases are unknown."
+  },
+  "inputs": {
+    "sample_registry.local.csv": "5ed41d6cbcd760717763b504cdb7d81d9db1741df6a7f15ea53bcc859e16b23e",
+    "rna.local.npz": "4326adda91a71395311f5f34f7c9092d5784bae80a1264abdb85ac0e892c2227",
+    "gene_registry.csv": "22d09249b4626c1a6388b840141cbe6b2c2826d3a39a35fd09065efc0cae583e",
+    "metabolite_registry.json": "2c3acb8961d0627ae6e33771052021679638fa560930b55e05af01fd2f8ba870",
+    "CCLE_metabolomics_20190502.csv": "7c1d24aa575f4c58a29019026b5df8e6d1142a56925aba32ff3f1d1d5a7fd0ac"
+  },
+  "config_sha256": "f92ba54ef588ee461d0426057c0d48753b49ff167195eabe108a7c762f48e785",
+  "pretraining": {
+    "checkpoints": {
+      "3019": {
+        "sha256": "171496cdd292b185733ac830d78dd0b84ec06c0c311dfdc6d66f3f2584715715",
+        "best_loss": 0.14648929238319397,
+        "best_epoch": 24
+      },
+      "7133": {
+        "sha256": "bf776fb710de3bb4cdf3b036fab038d5fbb8ee39fafbe661e0005ddea66c099d",
+        "best_loss": 0.14726601541042328,
+        "best_epoch": 24
+      },
+      "9419": {
+        "sha256": "96032a0c98d8825d2cd2a6e4a8b610bc3ee5615eb2b1f2f3021cdb0b43b9d66f",
+        "best_loss": 0.14639334380626678,
+        "best_epoch": 24
+      }
+    },
+    "device": "mps",
+    "torch_version": "2.10.0",
+    "parameters": 552481,
+    "config_sha256": "f92ba54ef588ee461d0426057c0d48753b49ff167195eabe108a7c762f48e785",
+    "corpus_sha256": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+    "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96"
+  },
+  "camp": {
+    "registry_rows": 80,
+    "tumor_rows": 74,
+    "shared_exact_ids": {
+      "camp_CommonID": 0,
+      "camp_RNAID": 0,
+      "unitedmet_RNAID": 0,
+      "camp_MetabID": 0,
+      "unitedmet_MetabID": 0
+    },
+    "matching_corpus_aliases": 0,
+    "available_namespaces": [
+      "CommonID",
+      "RNAID",
+      "MetabID",
+      "ITHID"
+    ],
+    "status": "closed_without_donor_crosswalk"
+  },
+  "device": "cpu",
+  "forecasts_sha256": "58b68d02051db4008dde4070020c5c6fe0a9d7f91293131341fe3bb799b7ff11",
+  "heads": {
+    "direct_real_3019.pt": "5e4ff521019842df9d2f5cb35fc147ba7d67f4ccbb6aaf1973fea8d06abfe74b",
+    "direct_real_7133.pt": "6433ad67101cd3ff4b6e4b29fa579b67f82fb1168250d6bdb58b0f53c0504990",
+    "direct_real_9419.pt": "785b7f879763ff960cfc84a0b9cc5a9ad071737b05e067d53b6403fe01f3c3ba",
+    "generic_3019.pt": "c9c2128331b88e4dd4e3cb45ce0485dfb933a770362aedd7495d501597dc9d66",
+    "generic_7133.pt": "46aaebe8c9434fbf3d605cae7dc4ce4f3893c6ca4a9685741dc2e4ec67aee4c2",
+    "generic_9419.pt": "c6e5eb99b74416712d7355c11b66ed73c10fe31fb33609e2efcf1a6b5008fd66",
+    "randomized_3019.pt": "d06e4e52fdab1e3c38f2eaae8c26f6c31d334acfae762534d7f705065f9c1acf",
+    "randomized_7133.pt": "c850c02dbcb290781febf47797d43f037e4d913904712499b5f660ff7bc17bb3",
+    "randomized_9419.pt": "dfcbef8b36da1145dc83c6a281fcec9b7f3d7a12b808ad478a6d6e61087da433",
+    "real_3019.pt": "f2f4e2d9037848376e0417bc552e5d14dc77e964b5fd2a54be9e4fad15153590",
+    "real_7133.pt": "17ce5a440e9a6269a77a1dbcce4da568a836f0846703a25df8c32fbe9c95d4d4",
+    "real_9419.pt": "0a02173a3356e320c4f84ae714c014e8e87fe78427275b261e3a21e0283f70b7",
+    "rna_only_3019.pt": "6985bddae489d6ee494bd38a1aab3f26953ca0bc84af8a38033ad3df7fdf3976",
+    "rna_only_7133.pt": "9aeb41300f9a22285acf07fac872c7177e44e9e930693d4e831b8173045596cc",
+    "rna_only_9419.pt": "452aa75ec0e8bb25c46d5e688788a4eb835fc3ceba04c075d2205aa451940a11",
+    "shuffled_real_3019.pt": "b7bddea6c8e1f8a692469f4d3fd2d7845963fa026501f92b915f436bcc48296c",
+    "shuffled_real_7133.pt": "03dda2dd18193577d8045427e0fa4517e9558849274c0b44dcd57576351c7b8f",
+    "shuffled_real_9419.pt": "543022daa97ccb56ae7e8c0780146f45d77514fdb2a830d51db89886a9362825",
+    "untrained_3019.pt": "703b407a5fb35395be8add313d9ab2c7f3983fbb6c4727aad7b4f127517dd408",
+    "untrained_7133.pt": "b4fbbd1d400db18d3828289e15560be5b8b410af8151c3acbe93c4e14e0025e7",
+    "untrained_9419.pt": "d7254a3b394d82fc7b48dd97e39b79df48e09b4b51e5fac32930790ee0941477"
+  },
+  "development_sha256": "59c9b99697361f0aa5f694ad4483daa60c1f6520b62dc33b7eba798eb09caee5"
+}

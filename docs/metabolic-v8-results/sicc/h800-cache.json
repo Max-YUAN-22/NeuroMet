@@ -1,0 +1,34 @@
+{
+  "rna": {
+    "rna_sha256": "3faad5805e3c38875398290a8033d02f483344e2c6f07586f6e26a9f8c8e933d",
+    "axes_sha256": "2d9014b3e8a18971f67a78b155e7533b567f7e05cf49c9d01bc42cdb1f5aa107",
+    "upstream_revision": "4ee84d56647299e0b0143a6f1b91d9905209f6df",
+    "weights_sha256": "20769ab08873906efaec0509f065530243240b60db0090452b6aa5606863f340"
+  },
+  "upstream": "bulkformer",
+  "shape": [
+    3231,
+    16881,
+    96
+  ],
+  "model": {
+    "checkpoint": "latest-20261106-epoch20-update148300",
+    "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+    "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+    "mode": "frozen",
+    "gene_axis_count": 19973,
+    "adapted_modules": [],
+    "frozen_parameters": 154551299,
+    "trainable_parameters": 0
+  },
+  "projection_seed": 17081,
+  "target_axis": "a93accc9a436780ee3da5bc2475539748d504caaebbc1b7adf3b2f48157d433c",
+  "device": "cuda",
+  "samples_completed": 3231,
+  "new_samples": 3231,
+  "seconds": 234.1176658309996,
+  "profiles_per_second": 13.80075266226314,
+  "cache_bytes": 10472162240,
+  "peak_allocated_mib": 5005.1689453125,
+  "peak_reserved_mib": 5886.0
+}

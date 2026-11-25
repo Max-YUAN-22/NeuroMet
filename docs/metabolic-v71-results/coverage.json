@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "seed": 3019,
+  "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+  "bulk_revision": "4ee84d56647299e0b0143a6f1b91d9905209f6df",
+  "bulk_weight_sha256": "20769ab08873906efaec0509f065530243240b60db0090452b6aa5606863f340",
+  "sources": {
+    "DepMap__dependency": {
+      "task": "dependency",
+      "source": "DepMap",
+      "donors": 907,
+      "train_rows": 706,
+      "development_rows": 201,
+      "raw_GEM_median": 2755.0,
+      "bulk_coverage_min": 0.8760360927499737,
+      "fit_supported_targets": 2710,
+      "observed_transfer_targets": 0
+    },
+    "DLBCL__abundance": {
+      "task": "abundance",
+      "source": "DLBCL",
+      "donors": 62,
+      "train_rows": 47,
+      "development_rows": 15,
+      "raw_GEM_median": 2821.0,
+      "bulk_coverage_min": 0.8980694575595426,
+      "fit_supported_targets": 627,
+      "observed_transfer_targets": 0
+    },
+    "CCLE__abundance": {
+      "task": "abundance",
+      "source": "CCLE",
+      "donors": 727,
+      "train_rows": 553,
+      "development_rows": 174,
+      "raw_GEM_median": 2755.0,
+      "bulk_coverage_min": 0.8760360927499737,
+      "fit_supported_targets": 225,
+      "observed_transfer_targets": 0
+    },
+    "FUSCC__abundance": {
+      "task": "abundance",
+      "source": "FUSCC",
+      "donors": 258,
+      "train_rows": 206,
+      "development_rows": 52,
+      "raw_GEM_median": 2868.0,
+      "bulk_coverage_min": 1.0,
+      "fit_supported_targets": 594,
+      "observed_transfer_targets": 0
+    },
+    "PDC000180__transfer": {
+      "task": "transfer",
+      "source": "PDC000180",
+      "donors": 168,
+      "train_rows": 0,
+      "development_rows": 168,
+      "raw_GEM_median": 2662.0,
+      "bulk_coverage_min": 0.918371629419788,
+      "fit_supported_targets": 0,
+      "observed_transfer_targets": 1400
+    },
+    "PDC000125__protein": {
+      "task": "protein",
+      "source": "PDC000125",
+      "donors": 94,
+      "train_rows": 75,
+      "development_rows": 19,
+      "raw_GEM_median": 2668.0,
+      "bulk_coverage_min": 0.8423565208267758,
+      "fit_supported_targets": 1871,
+      "observed_transfer_targets": 0
+    },
+    "PDC000120__protein": {
+      "task": "protein",
+      "source": "PDC000120",
+      "donors": 121,
+      "train_rows": 91,
+      "development_rows": 30,
+      "raw_GEM_median": 2663.0,
+      "bulk_coverage_min": 0.8404154863078376,
+      "fit_supported_targets": 1840,
+      "observed_transfer_targets": 0
+    },
+    "PDC000116__protein": {
+      "task": "protein",
+      "source": "PDC000116",
+      "donors": 96,
+      "train_rows": 73,
+      "development_rows": 23,
+      "raw_GEM_median": 2660.0,
+      "bulk_coverage_min": 0.8368481796243836,
+      "fit_supported_targets": 1510,
+      "observed_transfer_targets": 0
+    },
+    "PDC000118__protein": {
+      "task": "protein",
+      "source": "PDC000118",
+      "donors": 82,
+      "train_rows": 65,
+      "development_rows": 17,
+      "raw_GEM_median": 2663.0,
+      "bulk_coverage_min": 0.8396285804217816,
+      "fit_supported_targets": 1674,
+      "observed_transfer_targets": 0
+    },
+    "PDC000127__protein": {
+      "task": "protein",
+      "source": "PDC000127",
+      "donors": 110,
+      "train_rows": 93,
+      "development_rows": 17,
+      "raw_GEM_median": 2664.0,
+      "bulk_coverage_min": 0.8418319169027384,
+      "fit_supported_targets": 1906,
+      "observed_transfer_targets": 0
+    },
+    "PDC000221__protein": {
+      "task": "protein",
+      "source": "PDC000221",
+      "donors": 107,
+      "train_rows": 86,
+      "development_rows": 21,
+      "raw_GEM_median": 2666.0,
+      "bulk_coverage_min": 0.8429860455356206,
+      "fit_supported_targets": 1857,
+      "observed_transfer_targets": 0
+    },
+    "PDC000234__protein": {
+      "task": "protein",
+      "source": "PDC000234",
+      "donors": 108,
+      "train_rows": 90,
+      "development_rows": 18,
+      "raw_GEM_median": 2664.0,
+      "bulk_coverage_min": 0.8422516000419683,
+      "fit_supported_targets": 1966,
+      "observed_transfer_targets": 0
+    },
+    "PDC000153__protein": {
+      "task": "protein",
+      "source": "PDC000153",
+      "donors": 110,
+      "train_rows": 87,
+      "development_rows": 23,
+      "raw_GEM_median": 2665.0,
+      "bulk_coverage_min": 0.8416745357255272,
+      "fit_supported_targets": 1946,
+      "observed_transfer_targets": 0
+    },
+    "PDC000113__protein": {
+      "task": "protein",
+      "source": "PDC000113",
+      "donors": 93,
+      "train_rows": 74,
+      "development_rows": 19,
+      "raw_GEM_median": 2663.0,
+      "bulk_coverage_min": 0.8411499318014899,
+      "fit_supported_targets": 1627,
+      "observed_transfer_targets": 0
+    },
+    "PDC000173__protein": {
+      "task": "protein",
+      "source": "PDC000173",
+      "donors": 105,
+      "train_rows": 88,
+      "development_rows": 17,
+      "raw_GEM_median": 2662.0,
+      "bulk_coverage_min": 0.84073024866226,
+      "fit_supported_targets": 1868,
+      "observed_transfer_targets": 0
+    },
+    "PDC000434__protein": {
+      "task": "protein",
+      "source": "PDC000434",
+      "donors": 87,
+      "train_rows": 70,
+      "development_rows": 17,
+      "raw_GEM_median": 2664.0,
+      "bulk_coverage_min": 0.8410974714090862,
+      "fit_supported_targets": 1678,
+      "observed_transfer_targets": 0
+    },
+    "PDC000464__protein": {
+      "task": "protein",
+      "source": "PDC000464",
+      "donors": 41,
+      "train_rows": 32,
+      "development_rows": 9,
+      "raw_GEM_median": 2662.0,
+      "bulk_coverage_min": 0.8394187388521667,
+      "fit_supported_targets": 1653,
+      "observed_transfer_targets": 0
+    },
+    "PDC000204__protein": {
+      "task": "protein",
+      "source": "PDC000204",
+      "donors": 99,
+      "train_rows": 71,
+      "development_rows": 28,
+      "raw_GEM_median": 2662.0,
+      "bulk_coverage_min": 0.8412548525862974,
+      "fit_supported_targets": 1918,
+      "observed_transfer_targets": 0
+    },
+    "PDC000248__protein": {
+      "task": "protein",
+      "source": "PDC000248",
+      "donors": 150,
+      "train_rows": 121,
+      "development_rows": 29,
+      "raw_GEM_median": 2653.0,
+      "bulk_coverage_min": 0.9030007344454937,
+      "fit_supported_targets": 1928,
+      "observed_transfer_targets": 0
+    },
+    "PDC000270__protein": {
+      "task": "protein",
+      "source": "PDC000270",
+      "donors": 137,
+      "train_rows": 103,
+      "development_rows": 34,
+      "raw_GEM_median": 2663.0,
+      "bulk_coverage_min": 0.8412023921938936,
+      "fit_supported_targets": 1860,
+      "observed_transfer_targets": 0
+    },
+    "PDC000446__protein": {
+      "task": "protein",
+      "source": "PDC000446",
+      "donors": 95,
+      "train_rows": 77,
+      "development_rows": 18,
+      "raw_GEM_median": 2663.0,
+      "bulk_coverage_min": 0.841517154548316,
+      "fit_supported_targets": 1942,
+      "observed_transfer_targets": 0
+    }
+  },
+  "unique_profiles": 3231,
+  "unique_donors": 3222,
+  "shared_abundance_targets": 188,
+  "shared_depmap_ccle_model_ids_historical": 526,
+  "held_protein_study": "PDC000180",
+  "coverage_floors": [
+    0.85,
+    0.8
+  ],
+  "ignored_units": {
+    "PRAD": "author_normalized_microarray_intensity",
+    "ICC": "author_normalized_microarray_intensity",
+    "BRCA1": "author_normalized_microarray_intensity",
+    "IPOP": "author_processed_VST"
+  },
+  "GEM_gene_count": 2870,
+  "BulkRNABert_gene_count": 19062,
+  "assay_mapping_count": {
+    "mapped": 323,
+    "ambiguous": 42,
+    "unmapped": 846
+  },
+  "CPTAC_calibration_cases": 1635,
+  "CPTAC_fit_cases": 1296,
+  "CPTAC_development_cases": 339
+}

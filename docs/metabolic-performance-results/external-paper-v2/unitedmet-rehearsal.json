@@ -1,0 +1,75 @@
+{
+  "protected_label_reads": 0,
+  "source": "non-protected SKCM fit donors; four artificial donor-stratified groups",
+  "scope": "operational rehearsal of author preprocessing, likelihood and posterior; not ccRCC reproduction",
+  "rotations": [
+    {
+      "reference_profiles": [
+        16,
+        16,
+        16
+      ],
+      "query_profiles": 16,
+      "prediction_shape": [
+        16,
+        16
+      ],
+      "source_sha256": "256c605f7a11dd830c684d6430a1b50e1b2cd8155f1d5c4eeeb6e7b4e2338d75",
+      "query_label_likelihood": 0,
+      "svi_steps": 150,
+      "initial_loss": 11437.398498535156,
+      "final_loss": 11228.466583251953
+    },
+    {
+      "reference_profiles": [
+        16,
+        16,
+        16
+      ],
+      "query_profiles": 16,
+      "prediction_shape": [
+        16,
+        16
+      ],
+      "source_sha256": "256c605f7a11dd830c684d6430a1b50e1b2cd8155f1d5c4eeeb6e7b4e2338d75",
+      "query_label_likelihood": 0,
+      "svi_steps": 150,
+      "initial_loss": 11437.232727050781,
+      "final_loss": 11213.855102539062
+    },
+    {
+      "reference_profiles": [
+        16,
+        16,
+        16
+      ],
+      "query_profiles": 16,
+      "prediction_shape": [
+        16,
+        16
+      ],
+      "source_sha256": "256c605f7a11dd830c684d6430a1b50e1b2cd8155f1d5c4eeeb6e7b4e2338d75",
+      "query_label_likelihood": 0,
+      "svi_steps": 150,
+      "initial_loss": 11437.221618652344,
+      "final_loss": 11217.862365722656
+    },
+    {
+      "reference_profiles": [
+        16,
+        16,
+        16
+      ],
+      "query_profiles": 16,
+      "prediction_shape": [
+        16,
+        16
+      ],
+      "source_sha256": "256c605f7a11dd830c684d6430a1b50e1b2cd8155f1d5c4eeeb6e7b4e2338d75",
+      "query_label_likelihood": 0,
+      "svi_steps": 150,
+      "initial_loss": 11438.000549316406,
+      "final_loss": 11215.759643554688
+    }
+  ]
+}

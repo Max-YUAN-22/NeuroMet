@@ -1,0 +1,24 @@
+{
+  "protected_label_reads": 0,
+  "author_training_only": {
+    "cohort": {
+      "rna_rows": 3,
+      "output_nodes": 1438,
+      "scope": "author training RNA only",
+      "max_absolute_prediction": 28.109941482543945
+    },
+    "cohort_plus_targets": {
+      "rna_rows": 3,
+      "output_nodes": 1438,
+      "scope": "author training RNA only",
+      "max_absolute_prediction": 29.172605514526367
+    }
+  },
+  "author_checkpoint_files": {
+    "external/runs/cohort/phase2/best_model.pt": "3d79df592314380ba3f7e1ef8327dfdc4d2d7e9bc156697cf6d38ac64af83811",
+    "external/runs/cohort/phase2/experiment_config.json": "f8a38cc09b43b6a167ff73b8fe454556963034819cd80c5cfe4272f662f31d45",
+    "external/runs/cohort_plus_targets/phase2/best_model.pt": "e59a02cdbc94423ac565cec452d16dc60ab464f7b1af1615fe4ae8574c00b994",
+    "external/runs/cohort_plus_targets/phase2/experiment_config.json": "0afbae52ea39f140af2de876ac63d7de47871bb14f227a22328feb741e3a7e78"
+  },
+  "scored_outcomes": 0
+}

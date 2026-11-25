@@ -1,0 +1,30 @@
+{
+  "cohorts": {
+    "CPTAC": {
+      "annotation_supported": 90,
+      "two_or_more_direct_genes": 84
+    },
+    "CPTAC_val": {
+      "annotation_supported": 74,
+      "two_or_more_direct_genes": 71
+    },
+    "RC18": {
+      "annotation_supported": 280,
+      "two_or_more_direct_genes": 242
+    },
+    "RC20": {
+      "annotation_supported": 280,
+      "two_or_more_direct_genes": 242
+    }
+  },
+  "prior_sha256": "b9ed0fe39356f747437d4194624e55cb8ea1fbd8174aca0d9bbd7bcffaceecab",
+  "source_sha256": "0c6aac1ae18c2653790dcc682e5c274b06041370cab197c17f4c6f26e1437dce",
+  "registry_sha256": "a99e82e99fe59b9ff10e23a0315b0d70cc1b3e46a5aa79a0497bf64aae4e9047",
+  "source_annotation_sha256": {
+    "ccRCC2": "f01b49979ae92b925d963c75a51ce43ef4c2e88e5a2125457fb3d1da82797144",
+    "ccRCC3": "5504cfe1726ee53fee302e5dc876dce9f0737442cba8d0a48f38e9a19ebcf585",
+    "ccRCC4": "4c64535593e49195677493636351b9b4bca648d9122a72ec9ac8681d875e28e8"
+  },
+  "cptac_identity": "source harmonized name with corroborating RC xrefs; CPTAC assay identity has not been independently confirmed",
+  "protected_outcome_reads": 0
+}

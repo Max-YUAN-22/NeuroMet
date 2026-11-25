@@ -1,0 +1,6 @@
+{
+  "seed": 3019,
+  "alphas": [16.0, 64.0],
+  "weights": [0.15, 0.45],
+  "local_prior": true
+}

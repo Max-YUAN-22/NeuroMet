@@ -1,0 +1,16 @@
+{
+  "primary_cohorts": ["Gide", "Rose"],
+  "sensitivity_cohorts": ["Gide", "Rose", "Hugo"],
+  "seed": 202411,
+  "threads": 3,
+  "epochs": 25,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "residual_l2": 0.02,
+  "width": 32,
+  "heads": 4,
+  "matched_c": 0.1,
+  "elastic_c": 0.1,
+  "elastic_l1_ratio": 0.5,
+  "bootstrap_replicates": 500
+}

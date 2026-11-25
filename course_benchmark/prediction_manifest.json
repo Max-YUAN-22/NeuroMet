@@ -1,0 +1,156 @@
+{
+  "source_revision": "f1f0bcb29e088f09f7632c865d7eefe78474cf80",
+  "roots": {
+    "artifacts": "artifacts/metabolic-performance-first",
+    "release": "artifacts/expanded-corpus-v12/MetaCOMPASS_Expanded_Corpus_v1.2",
+    "scope": "artifacts/metabolic-formal/scope",
+    "author_map": "UnitedMet checkout/data/MasterMapping_ccRCC.csv",
+    "gaze_release": "GAZE v2026.11.11 reproducibility root",
+    "assays": "UnitedMet Zenodo 11286535 harmonized assay CSVs",
+    "gem": "project Human-GEM v2.1.1 processed/network_registry.json"
+  },
+  "v12_oof": {
+    "panel_map": "published-benchmark/mapping/mapping.json",
+    "fold_definition": "metacompass.metabolic_published_protocol.protocol",
+    "models": {
+      "Ridge": {
+        "archive": "published-benchmark/gpr-controlled/{panel}.npz",
+        "field": "ridge"
+      },
+      "Elastic Net": {
+        "archive": "published-benchmark/classic-wide/{panel}.npz",
+        "field": "elastic_net"
+      },
+      "Random Forest": {
+        "archive": "published-benchmark/forests/{panel}.npz",
+        "field": "random_forest"
+      },
+      "MetaRidge": {
+        "archive": "round2-frozen-bulkformer-global/{panel}.npz",
+        "field": "episodic_mixture"
+      },
+      "GPR v1 Pathway": {
+        "archive": "published-benchmark/gpr-controlled/{panel}.npz",
+        "field": "pathway"
+      },
+      "GPR v2 Hierarchical": {
+        "archive": "external-paper-v2/internal-verified/{panel}.npz",
+        "field": "hierarchical"
+      },
+      "ProgramHub Direct": {
+        "archive": "round2-followup-sicc/runs/target-heads/{fold}:2:{seed}:{seed}:met:metabolic-program-full/{arm}/residual/{panel}.npz",
+        "field": "absolute",
+        "seeds": [
+          3019
+        ],
+        "arms": [
+          0,
+          1
+        ],
+        "arm_reduction": "mean"
+      },
+      "ProgramHub Multi-task": {
+        "archive": "round2-followup-sicc/runs/diagnostics/{fold}:2:{seed}:{seed}:multi:metabolic-program-full/{arm}/residual/{panel}.npz",
+        "field": "absolute",
+        "seeds": [
+          3019
+        ],
+        "arms": [
+          0,
+          1
+        ],
+        "arm_reduction": "mean"
+      },
+      "ProgramHub + Ridge residual": {
+        "archive": "round2-followup-sicc/runs/target-heads/{fold}:2:{seed}:{seed}:met:metabolic-program-full/{arm}/residual/{panel}.npz",
+        "field": "family_fixed",
+        "seeds": [
+          3019
+        ],
+        "arms": [
+          0,
+          1
+        ],
+        "arm_reduction": "mean"
+      },
+      "ProgramHub + selected residual": {
+        "archive": "round2-followup-sicc/runs/target-heads/{fold}:2:{seed}:{seed}:met:metabolic-program-full/{arm}/residual/{panel}.npz",
+        "field": "family_selected_family",
+        "seeds": [
+          3019
+        ],
+        "arms": [
+          0,
+          1
+        ],
+        "arm_reduction": "mean"
+      },
+      "OmniPLE": {
+        "archive": "published-benchmark/omniple/{fold}:2:{seed}:{seed}:met:metabolic-program-full/{arm}/residual/{panel}.npz",
+        "field": "absolute",
+        "seeds": [
+          3019
+        ],
+        "arms": [
+          0,
+          1
+        ],
+        "arm_reduction": "mean"
+      },
+      "ProgramHub Direct seed ensemble": {
+        "archive": "round2-followup-sicc/runs/target-heads/{fold}:2:{seed}:{seed}:met:metabolic-program-full/{arm}/residual/{panel}.npz",
+        "field": "absolute",
+        "seeds": [
+          3019,
+          3027,
+          3041
+        ],
+        "arms": [
+          0,
+          1
+        ],
+        "arm_reduction": "mean"
+      }
+    }
+  },
+  "renal": {
+    "scopes": [
+      "paper_specimen",
+      "strict_donor"
+    ],
+    "studies": [
+      "CPTAC",
+      "CPTAC_val",
+      "RC18",
+      "RC20"
+    ],
+    "rna": "paper-native-final/renal-rna-final/{study}.rna-only.npz",
+    "target_map": "paper-native-final/renal-prior.json",
+    "model_archive": "paper-native-final/actual-run/predictions/{scope}/{study}/predictions.npz",
+    "fields": {
+      "Ridge": "ridge",
+      "UnitedMet": "unitedmet",
+      "MetaRidge": "metaridge_rna",
+      "GPR v1 Pathway": "v1_pathway",
+      "GPR v2 Hierarchical": "hierarchical"
+    },
+    "mlp_archive": "paper-native-final/course-mlp/{scope}/{study}/{predictions.npz,fit.json}",
+    "mlp_field": "mlp"
+  },
+  "gaze": {
+    "modes": [
+      "cohort",
+      "cohort_plus_targets"
+    ],
+    "studies": [
+      "RC18",
+      "RC20"
+    ],
+    "forecast": "paper-native-final/gaze-blinded/{mode}.npz",
+    "field": "forecast",
+    "specimen_roles": "external/artifacts/phase2_manifest.csv",
+    "chemistry": "external/artifacts/camp_reanalysis.h5mu:mod/metabolomics/var",
+    "heldout_nodes": "external/artifacts/heldout_target_nodes.json",
+    "author_assay": "experiments/multihop_main/inputs/assessment.npz"
+  }
+}

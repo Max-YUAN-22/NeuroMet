@@ -1,0 +1,58 @@
+{
+  "held_CRISPR_targets": {
+    "source": "DepMap__dependency",
+    "fit_donors": 706,
+    "query_donors": 201,
+    "candidate_targets": 262,
+    "probes": {
+      "raw_cis": {
+        "rho": 0.0367174959830721,
+        "targets": 262,
+        "observations": 52514
+      },
+      "gene_contextual": {
+        "rho": 0.08838418278325588,
+        "targets": 262,
+        "observations": 52514
+      },
+      "reaction_only": {
+        "rho": 0.06794101465316159,
+        "targets": 262,
+        "observations": 52514
+      },
+      "combined": {
+        "rho": 0.07246378474427918,
+        "targets": 262,
+        "observations": 52514
+      }
+    }
+  },
+  "new_protein_domain": {
+    "source": "PDC000180__transfer",
+    "fit_donors": 131,
+    "query_donors": 37,
+    "candidate_targets": 192,
+    "probes": {
+      "raw_cis": {
+        "rho": 0.3880293330561953,
+        "targets": 192,
+        "observations": 7102
+      },
+      "gene_contextual": {
+        "rho": 0.5198688276041931,
+        "targets": 192,
+        "observations": 7102
+      },
+      "reaction_only": {
+        "rho": 0.40330648678267184,
+        "targets": 192,
+        "observations": 7102
+      },
+      "combined": {
+        "rho": 0.43975965873199163,
+        "targets": 192,
+        "observations": 7102
+      }
+    }
+  }
+}

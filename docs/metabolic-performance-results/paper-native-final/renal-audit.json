@@ -1,0 +1,180 @@
+{
+  "protected_assay_values_read": 0,
+  "cohorts": {
+    "CPTAC": {
+      "author_specimens": 50,
+      "resolved_specimens": 50,
+      "resolved_donors": 50,
+      "unresolved": {},
+      "historical_v3_benchmark_specimens": 50,
+      "historical_v4_query_specimens": 50,
+      "v6_locked_query_specimens": 0,
+      "recorded_v1p2_fit_and_upstream_hits": {
+        "v3_upstream": 0,
+        "v6_upstream": 0,
+        "existing_rna_cohorts": 0,
+        "existing_donor_folds": 0
+      },
+      "rna_sha256": "bdc889989e1b475a298293d45a3764d9f699bc3aa40332344d7766031f112bf8",
+      "duplicate_raw_rna_header_names": 2096,
+      "assay_header_columns": 182,
+      "reference_common_header_columns": 156,
+      "query_only_header_columns": 26,
+      "post_filter_study_rna_columns": 52732
+    },
+    "CPTAC_val": {
+      "author_specimens": 71,
+      "resolved_specimens": 71,
+      "resolved_donors": 56,
+      "unresolved": {},
+      "historical_v3_benchmark_specimens": 56,
+      "historical_v4_query_specimens": 56,
+      "v6_locked_query_specimens": 0,
+      "recorded_v1p2_fit_and_upstream_hits": {
+        "v3_upstream": 0,
+        "v6_upstream": 0,
+        "existing_rna_cohorts": 0,
+        "existing_donor_folds": 0
+      },
+      "rna_sha256": "d1d1766ef29df5b973c1cec7e5168cf8df8799714bdd7d8b11363c380c9d6036",
+      "duplicate_raw_rna_header_names": 2096,
+      "assay_header_columns": 130,
+      "reference_common_header_columns": 129,
+      "query_only_header_columns": 1,
+      "post_filter_study_rna_columns": 53759
+    },
+    "RC18": {
+      "author_specimens": 144,
+      "resolved_specimens": 114,
+      "resolved_donors": 17,
+      "unresolved": {
+        "Specimen IDs only": 30
+      },
+      "historical_v3_benchmark_specimens": 89,
+      "historical_v4_query_specimens": 89,
+      "v6_locked_query_specimens": 0,
+      "recorded_v1p2_fit_and_upstream_hits": {
+        "v3_upstream": 0,
+        "v6_upstream": 0,
+        "existing_rna_cohorts": 0,
+        "existing_donor_folds": 0
+      },
+      "rna_sha256": "4345471c0349a24bd54b4a4e1f107f18f4ee1c1567cdd156e71101388e283650",
+      "duplicate_raw_rna_header_names": 0,
+      "assay_header_columns": 783,
+      "reference_common_header_columns": 709,
+      "query_only_header_columns": 74,
+      "post_filter_study_rna_columns": 22937
+    },
+    "RC20": {
+      "author_specimens": 76,
+      "resolved_specimens": 70,
+      "resolved_donors": 12,
+      "unresolved": {
+        "Author crosswalk conflict; paired row quarantined": 1,
+        "Specimen IDs only": 5
+      },
+      "historical_v3_benchmark_specimens": 51,
+      "historical_v4_query_specimens": 51,
+      "v6_locked_query_specimens": 0,
+      "recorded_v1p2_fit_and_upstream_hits": {
+        "v3_upstream": 0,
+        "v6_upstream": 0,
+        "existing_rna_cohorts": 0,
+        "existing_donor_folds": 0
+      },
+      "rna_sha256": "8da2d1901973d28424ff8a3c20baefe4e294366aca7547cb4cb1864a008e2f12",
+      "duplicate_raw_rna_header_names": 0,
+      "assay_header_columns": 1012,
+      "reference_common_header_columns": 718,
+      "query_only_header_columns": 294,
+      "post_filter_study_rna_columns": 22987
+    }
+  },
+  "gene_intersection_post_author_filter": 20171,
+  "union_assay_headers": 1147,
+  "resolved_cross_cohort_donor_intersections": {
+    "CPTAC:CPTAC_val": 0,
+    "CPTAC:RC18": 0,
+    "CPTAC:RC20": 0,
+    "CPTAC_val:RC18": 0,
+    "CPTAC_val:RC20": 0,
+    "RC18:RC20": 0
+  },
+  "dimension_source": "Extended Data Fig. 1a, author aggregate MAE sheet, Kneedle 0.8.5",
+  "dimension_workbook_sha256": "f6157b958f7be6819a8ed7c3c5fae88739825c6478f236f218b1960f2d2d73e7",
+  "latent_dimensions": {
+    "CPTAC": {
+      "dimension": 51,
+      "minimum_mae_dimension": 331,
+      "mean_mae_at_knee": 72.10291582236319,
+      "fold_grid_rows": 360
+    },
+    "CPTAC_val": {
+      "dimension": 81,
+      "minimum_mae_dimension": 341,
+      "mean_mae_at_knee": 65.60017989244507,
+      "fold_grid_rows": 360
+    },
+    "RC18": {
+      "dimension": 31,
+      "minimum_mae_dimension": 351,
+      "mean_mae_at_knee": 53.23008154188284,
+      "fold_grid_rows": 360
+    },
+    "RC20": {
+      "dimension": 51,
+      "minimum_mae_dimension": 241,
+      "mean_mae_at_knee": 70.64447382519667,
+      "fold_grid_rows": 360
+    }
+  },
+  "archive_declared_license": {
+    "id": "cc-by-4.0"
+  },
+  "archive_declared_checksums": {
+    "matched_Harmonized_RawData_RC18.csv": "md5:9f3e4e93f28df97ba0c06f43c4fe1c2e",
+    "matched_Harmonized_Met_CPTAC_val.csv": "md5:bb21dcdb2d7ab0d4f4432f85ad416b38",
+    "matched_Harmonized_RawData_RC20.csv": "md5:e74a125d82a4c50b7b4ae789e82a1149",
+    "matched_Harmonized_Met_CPTAC.csv": "md5:975051161652da898a06fcdb53a32c1f",
+    "matched_tpm_RC18.csv": "md5:3f820bce36822b54e0ef4c4c5d65004e",
+    "matched_tpm_CPTAC.csv": "md5:4061ca949c2355bd298dd5577de8842b",
+    "matched_tpm_RC20.csv": "md5:27ae571dcd23b21f49d5fc360e1753c9",
+    "matched_tpm_CPTAC_val.csv": "md5:29cbc7ad1915278e2fb89ce607178ea5"
+  },
+  "author_map_sha256": "89d332e20d85b266b1d7a9c0170de1b2015ceb349a911d961b1a603425662b4c",
+  "private_crosswalk_sha256": "b6d3610c17d999ee038b5683e6837debaecd09aa487143d538136390e839f15d",
+  "additional_identity_source_sheets": {
+    "WTS Sample Batch Info": {
+      "unresolved_rna_key_matches": 16,
+      "new_donor_confirmations": 0
+    },
+    "WES Sample Batch Info": {
+      "unresolved_rna_key_matches": 0,
+      "new_donor_confirmations": 0
+    },
+    "Multiregion Patients Sampling": {
+      "unresolved_rna_key_matches": 0,
+      "new_donor_confirmations": 0
+    },
+    "Golkaram public Table S3": {
+      "unresolved_rna_key_matches": 13,
+      "anchored_donor_aliases": 29,
+      "new_donor_confirmations_by_study": {
+        "RC18": 2,
+        "RC20": 10
+      },
+      "matching_rna_with_unresolved_assay_conflict": {
+        "RC20": 1
+      },
+      "sha256": "a9d2aade88cf4964e5f0b00b4840c9f95f71659d1dead8ebe2b4db5d924ca6c2"
+    }
+  },
+  "sealed_rna_only_packet_sha256": {
+    "CPTAC": "ee5039d3215804b1cf1b6587bbaebd3a8123f83fc09ea6a66cedd391d0bea662",
+    "CPTAC_val": "84f5463afa86d5dc5038b4b0f3f01cdae78ab4b42d4653064e13081ca3850a66",
+    "RC18": "ba06a9c689c867664424e2cb51be59bc3572a083983dcf195e4f0ee4a7ef8ef2",
+    "RC20": "4884b5fae2f33d7621afb6b594d5cc309ab5387af3011fa7623284050f410fb0"
+  },
+  "source_sha256": "fbcb84dbc36feaea83351d9087a50aca2abf0e5e645890ac2d67f04ae1e52aee"
+}

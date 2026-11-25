@@ -1,0 +1,10 @@
+{
+  "start_huber": 0.4181820750236511,
+  "last_huber": 0.02059898152947426,
+  "steps": 100,
+  "panel": "FUSCC__abundance",
+  "donors": 8,
+  "targets": 16,
+  "finite_labels": 128,
+  "pass": true
+}

@@ -1,0 +1,1 @@
+"""MetaCOMPASS research implementation."""

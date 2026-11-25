@@ -1,0 +1,14 @@
+{
+  "parameters": 1823232,
+  "hidden": 64,
+  "seed": 3019,
+  "selected_update": 1500,
+  "updates_trained": 2000,
+  "train_label_exposures_at_final": 3786259,
+  "train_label_exposures_at_checkpoint": 2839727,
+  "distinct_supervised_groups": 236,
+  "inverse_within_panel_donor_repeat_weight": true,
+  "trained_seconds": 4.975571666844189,
+  "shared_monitor_only_selection": true,
+  "fixed_projection_rank": null
+}

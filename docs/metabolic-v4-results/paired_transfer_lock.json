@@ -1,0 +1,166 @@
+{
+  "benchmark": "UnitedMet retrospective",
+  "source": "CCLE non-Lung development donors",
+  "source_inputs": {
+    "sample_registry.local.csv": "5ed41d6cbcd760717763b504cdb7d81d9db1741df6a7f15ea53bcc859e16b23e",
+    "rna.local.npz": "4326adda91a71395311f5f34f7c9092d5784bae80a1264abdb85ac0e892c2227",
+    "gene_registry.csv": "22d09249b4626c1a6388b840141cbe6b2c2826d3a39a35fd09065efc0cae583e",
+    "metabolite_registry.json": "2c3acb8961d0627ae6e33771052021679638fa560930b55e05af01fd2f8ba870",
+    "CCLE_metabolomics_20190502.csv": "7c1d24aa575f4c58a29019026b5df8e6d1142a56925aba32ff3f1d1d5a7fd0ac"
+  },
+  "source_audit": {
+    "all_rows": 911,
+    "chosen_rows": 895,
+    "removed_cross_lineage_donors": 0,
+    "removed_remaining_donor_or_profile_repeats": 16,
+    "counts": {
+      "Lung": 168,
+      "Lymphoid": 110,
+      "Esophagus/Stomach": 62,
+      "Bowel": 55,
+      "CNS/Brain": 50,
+      "Myeloid": 48,
+      "Skin": 47,
+      "Breast": 46,
+      "Ovary/Fallopian Tube": 45,
+      "Pancreas": 40,
+      "Head and Neck": 32,
+      "Uterus": 29,
+      "Kidney": 26,
+      "Liver": 24,
+      "Bladder/Urinary Tract": 24,
+      "Peripheral Nervous System": 16,
+      "Fibroblast": 15,
+      "Bone": 15,
+      "Soft Tissue": 11,
+      "Thyroid": 9,
+      "Pleura": 9,
+      "Biliary Tract": 6,
+      "Prostate": 6,
+      "Ampulla of Vater": 2
+    },
+    "held_donors": 168,
+    "unresolved_identity": "DepMap PatientID and exact aligned RNA profiles are observable; undocumented donor aliases are unknown."
+  },
+  "source_assays": 225,
+  "source_epochs": 30,
+  "config_sha256": "f92ba54ef588ee461d0426057c0d48753b49ff167195eabe108a7c762f48e785",
+  "inputs": {
+    "gene_registry.csv": "a127b1ac68a4a70d8f44027998634e5c6a19d63cdbceb79cea5b0ba5dd709311",
+    "inventory.json": "bf4f656ad62253aeb189f9f9fd564762a86631f2b587066e15e91b5631ed91b6",
+    "met_CPTAC.npz": "c86018502a9ad92565486477099c8575c1c206743b8d357d98d13f58c977d585",
+    "met_CPTAC_val.npz": "4de702172ab883f78ef93152810a78b7f9c08b93829fd8590163c1800c268ad1",
+    "met_RC18.npz": "e12d2537c258f5a9964f9408a6dd2b22340908a5616087e1dc77f793166e4aee",
+    "met_RC20.npz": "e80377009ba27ee3bfff4e396cbd2babcbe3e0d6c700bd49cad07f28bd98704d",
+    "metabolite_registry.json": "cdff919d1162ceaf000a9f63c6a562a4e4f973a0ec891ded0ded67592d2302b6",
+    "network_axes.json": "021494cfefb8f1f86cc05804e0fec99b795bdd55a0476de2ec6c91982fa94d42",
+    "network_registry.json": "a99e82e99fe59b9ff10e23a0315b0d70cc1b3e46a5aa79a0497bf64aae4e9047",
+    "registry_manifest.json": "3c489ab2a7b6c553d2db9eba06ceed2b83fa82965f128b8503c7ea309d0ef565",
+    "rna_tpm.npy": "36a6a75828aea0e094982ee897ea72b821d76c4e53e3a0d13bf3ca2b6957f85d",
+    "sample_registry.local.csv": "5054ed3b15a1b5c7779a88b538fea808bc31ea0cb31e99ee62dd23b903404f5b",
+    "stoichiometry.npz": "b4d26a1a27861993e6be9ee76524c5a02fb81d5bad5f484af7347c805d1bcf31"
+  },
+  "prior_readout_lock_sha256": "6d881fc37cff817853e1e3af5e9dd9d8e60b2f40667c9c3c2cb1d12b8d70dd6f",
+  "readout_settings": {
+    "CPTAC": {
+      "ridge_strength": 64.0,
+      "loss": "huber_rank",
+      "epochs": 20,
+      "weight": 0.35
+    },
+    "CPTAC_val": {
+      "ridge_strength": 64.0,
+      "loss": "huber_rank",
+      "epochs": 20,
+      "weight": 0.15
+    },
+    "RC18": {
+      "ridge_strength": 64.0,
+      "loss": "huber_rank",
+      "epochs": 20,
+      "weight": 0.35
+    },
+    "RC20": {
+      "ridge_strength": 64.0,
+      "loss": "huber_rank",
+      "epochs": 20,
+      "weight": 0.15
+    }
+  },
+  "pretraining": {
+    "checkpoints": {
+      "3019": {
+        "sha256": "171496cdd292b185733ac830d78dd0b84ec06c0c311dfdc6d66f3f2584715715",
+        "best_loss": 0.14648929238319397,
+        "best_epoch": 24
+      },
+      "7133": {
+        "sha256": "bf776fb710de3bb4cdf3b036fab038d5fbb8ee39fafbe661e0005ddea66c099d",
+        "best_loss": 0.14726601541042328,
+        "best_epoch": 24
+      },
+      "9419": {
+        "sha256": "96032a0c98d8825d2cd2a6e4a8b610bc3ee5615eb2b1f2f3021cdb0b43b9d66f",
+        "best_loss": 0.14639334380626678,
+        "best_epoch": 24
+      }
+    },
+    "device": "mps",
+    "torch_version": "2.10.0",
+    "parameters": 552481,
+    "config_sha256": "f92ba54ef588ee461d0426057c0d48753b49ff167195eabe108a7c762f48e785",
+    "corpus_sha256": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+    "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96"
+  },
+  "forecasts": {
+    "CPTAC": "d4cefb73ee4ea5dfacc2b256a0012aa69cd9547d669cd81366c0a479819b2a20",
+    "CPTAC_val": "941b79c30cb52d1cfdf682533795d3a1ca76591c65c3a1cb5e8bd93a93e396a9",
+    "RC18": "d87338966a6f958302cb57a0dcb9e9188cdd55a6e0e88925dbf2e43c7ed206dc",
+    "RC20": "7d8aa987782b84d6a401a930a5be79cd023a00fd78b7c4a17b715db486c5b187"
+  },
+  "heads": {
+    "CPTAC-paired_encoder_3019.pt": "749c286c7c8445072e3f1ac005a985eefef29d3a6042e34ca885201b3a9e0d3c",
+    "CPTAC-paired_encoder_7133.pt": "4c7509901898b001a22170b698903ea24401076c766e374f6217c30ca19bce6a",
+    "CPTAC-paired_encoder_9419.pt": "e88ec3f8f101cf1d08b0521257f977ddecdfe523d891628f424cc5ee7959aaa6",
+    "CPTAC-rna_only_3019.pt": "59d2eddfcea04b850cbd34bce390c6698f0b3b964c8baa2eb70426d95838d0ae",
+    "CPTAC-rna_only_7133.pt": "2172982d4e05b5dffce73be147bfd6dd01c9730f185c9eeeceb1727c02cb13f5",
+    "CPTAC-rna_only_9419.pt": "0d09bb36369c829f9f9e5841f02fdfa7480865c9cab02a327c860cd667ec7486",
+    "CPTAC-shuffled_encoder_3019.pt": "2d137d9d761b0baeea4a3ea871685995a95bc21035402a5fd2ab62cfb1c033f8",
+    "CPTAC-shuffled_encoder_7133.pt": "b1602abbda44f8cdcf16c390df227951b0467d8e1007698e2192ebe4e14236c9",
+    "CPTAC-shuffled_encoder_9419.pt": "0db72272584205175aa87dcef6c3b25693220886b655ab3930da9230b384e930",
+    "CPTAC_val-paired_encoder_3019.pt": "d1d41844cf1932d81e7b168e1bdbf87ea9b36741724414020608e78cc5c450fe",
+    "CPTAC_val-paired_encoder_7133.pt": "c47a9bd59321bfb185a1dff28a033b9ee4cfd0676c963ad5749e6f8e226c916f",
+    "CPTAC_val-paired_encoder_9419.pt": "ae52227dfe355a0af2e28781309a0c0ff445a4bade77b69e6b0b92b716f7b882",
+    "CPTAC_val-rna_only_3019.pt": "3c3bbe4914ed9599499889d4e19afe947fb75f294896dd63bb07e7d477481964",
+    "CPTAC_val-rna_only_7133.pt": "1d3fe67c3f04f471ef7f0da0a74a4cfa5f151c22c4cefd1a03627dc3b6d2b4e9",
+    "CPTAC_val-rna_only_9419.pt": "a009f3221a481b942a462a9ce60fe4050994afc639fe26cb75775027cdcd1fc7",
+    "CPTAC_val-shuffled_encoder_3019.pt": "1eafaf1915300488092c7874968457882d4cded18784b4a712c26e85311c9c98",
+    "CPTAC_val-shuffled_encoder_7133.pt": "f2a9b52cc9e6c4da429d8b3202b59f9cba59a7f70958a33548d90bafc5cba678",
+    "CPTAC_val-shuffled_encoder_9419.pt": "41406844fb4e13000e497ede6007f3796566cf7b6be095e6236002e347e7e7e7",
+    "RC18-paired_encoder_3019.pt": "799fa89ae192e182d614ba7f2cde98cc7f9aa55c491598becdc2aa6a400dc6d2",
+    "RC18-paired_encoder_7133.pt": "469caddb2a60a01ab3a16aa390571bffe55961121ab448a1820e036c1c387bd9",
+    "RC18-paired_encoder_9419.pt": "dd1d94be230c35aad86c56e93f145a7f2b7b8f636e77f53ce507c539b236829e",
+    "RC18-rna_only_3019.pt": "3e1506e61911d7fb7983a5cbbbe47865fdc2a85f9bbc6a4fd930c3bad947fb29",
+    "RC18-rna_only_7133.pt": "cff49dca68b8453a96f854ad02fbc44b3523b106833f568f1a74f823b4503ba1",
+    "RC18-rna_only_9419.pt": "7b1a1457d805f29bffed0c0673e4f3da3dc23216e02f607a0c9eeafe2d363dd3",
+    "RC18-shuffled_encoder_3019.pt": "02f76369b5ce542ab02c795edf5de051938a83bd450f2e41556e3eb4c7e166d9",
+    "RC18-shuffled_encoder_7133.pt": "c6356feb98ead1b0d233c60d65aeb1d915f9be2c1dd6c769c6861119ad1fe730",
+    "RC18-shuffled_encoder_9419.pt": "9a3d292aa5bdc2942e15a97c96a05ca61714738fb10fa37d7f6586a3b4f26c8b",
+    "RC20-paired_encoder_3019.pt": "e73667ce306ddd8a21d4e8e8f525504a788c444205026aa4f94bc325f853feb6",
+    "RC20-paired_encoder_7133.pt": "4f265b8775e9297375ef89365a897c79e538230b8b06270fca4b5893c61cef1c",
+    "RC20-paired_encoder_9419.pt": "103f0acbf703c034a3de878e19b221112c4d43498779bfd83b1ac235c4ad442b",
+    "RC20-rna_only_3019.pt": "adc31fb53dd13b94c6f43bb889af9f00163a5198999b0826a7c06e5278784b2d",
+    "RC20-rna_only_7133.pt": "d930f865338801de7e817551ab856be76901fb6563653282c4d3c6e0108f49a6",
+    "RC20-rna_only_9419.pt": "cb7b878e0210d3b3a74f78c2e1124c2e63c029e16cf748fcbf2be43d5944d89d",
+    "RC20-shuffled_encoder_3019.pt": "f093f5c85637c0649ec016b77f0d7abb0ffbb68048c7caa1bc838b9b2dd25baf",
+    "RC20-shuffled_encoder_7133.pt": "05f7bacfaec0ae61324d25d33871b907b8998deff53153b78fe3ca76aba15248",
+    "RC20-shuffled_encoder_9419.pt": "6b680d407a281ca7ad59b616a3efcfa13c1d2e1dd407b756a2b8efcae9d6d403",
+    "paired_encoder-3019.pt": "eed8d8f8d1791ab5d17fd01c14dae8b8099b818694a8e23394b5e65f1484dea1",
+    "paired_encoder-7133.pt": "2f72b582a6a10f6a47234eb001efd4cbabafce2414b1b94acc3449e0205c8964",
+    "paired_encoder-9419.pt": "8a5964197c4cdbec1780a0bfabc42b801a364ad47617c2f2b0624dd660015c7e",
+    "shuffled_encoder-3019.pt": "e1e1619ecf08d66ae7f8e13ae3f18f7467e14bd7eb75bccd5c4d8beeccd8a36f",
+    "shuffled_encoder-7133.pt": "62a6c2c100a3ae99f1267be13a725f864c0731fbb857dc84ca1f3fe4831b3f5d",
+    "shuffled_encoder-9419.pt": "b7cb35e1ca96b1400675c66007bf442cc6b8e3e54b042606782a00f96460fbb3"
+  },
+  "device": "cpu"
+}

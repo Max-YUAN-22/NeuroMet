@@ -1,0 +1,1163 @@
+{
+  "M5": {
+    "device": "mps",
+    "gpu": null,
+    "torch": "2.10.0",
+    "backend": "index",
+    "synthetic_context": true,
+    "measurements": {
+      "core": {
+        "parameters": {
+          "gene_and_protein": 406124,
+          "gpr": 32768,
+          "interaction_blocks": 419088,
+          "bus": 180353,
+          "hierarchy": 196865,
+          "observation_heads": 3455770,
+          "total": 4741070,
+          "other_backbone": 50102
+        },
+        "batches": {
+          "2": {
+            "data_fetch": {
+              "median_seconds": 0.0007884793449193239,
+              "seconds": [
+                0.0007247920148074627,
+                0.0008521666750311852
+              ]
+            },
+            "step": {
+              "median_seconds": 0.744328353786841,
+              "seconds": [
+                0.7905989577993751,
+                0.698057749774307
+              ]
+            },
+            "samples_per_second": 2.6869861799900683,
+            "one_sparse_role": {
+              "median_seconds": 0.0018865626771003008,
+              "seconds": [
+                0.0020113750360906124,
+                0.0017617503181099892
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.37155087501741946,
+              "seconds": [
+                0.3102620420977473,
+                0.4328397079370916
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.5356504586525261,
+              "seconds": [
+                0.5668800421990454,
+                0.5044208751060069
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 1.0271764372009784,
+              "seconds": [
+                0.8745563328266144,
+                1.1797965415753424
+              ]
+            },
+            "MPS_driver_allocated_MiB": 3320.203125,
+            "MPS_recommended_MiB": 18186.25
+          },
+          "4": {
+            "data_fetch": {
+              "median_seconds": 0.014561707619577646,
+              "seconds": [
+                0.021399374585598707,
+                0.007724040653556585
+              ]
+            },
+            "step": {
+              "median_seconds": 1.5144222704693675,
+              "seconds": [
+                1.3788276249542832,
+                1.6500169159844518
+              ]
+            },
+            "samples_per_second": 2.641271247787629,
+            "one_sparse_role": {
+              "median_seconds": 0.008668499765917659,
+              "seconds": [
+                0.012002833187580109,
+                0.005334166344255209
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.49124493706040084,
+              "seconds": [
+                0.46866670809686184,
+                0.5138231660239398
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.6530704165343195,
+              "seconds": [
+                0.6704049999825656,
+                0.6357358330860734
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 1.333199875196442,
+              "seconds": [
+                1.2750367503613234,
+                1.3913630000315607
+              ]
+            },
+            "MPS_driver_allocated_MiB": 6444.71875,
+            "MPS_recommended_MiB": 18186.25
+          }
+        }
+      },
+      "lite": {
+        "parameters": {
+          "gene_and_protein": 306028,
+          "gpr": 18432,
+          "interaction_blocks": 141920,
+          "bus": 0,
+          "hierarchy": 0,
+          "observation_heads": 2595418,
+          "total": 3104733,
+          "other_backbone": 42935
+        },
+        "batches": {
+          "2": {
+            "data_fetch": {
+              "median_seconds": 0.0009096669964492321,
+              "seconds": [
+                0.0009720418602228165,
+                0.0008472921326756477
+              ]
+            },
+            "step": {
+              "median_seconds": 0.24252672912552953,
+              "seconds": [
+                0.2044292502105236,
+                0.28062420804053545
+              ]
+            },
+            "samples_per_second": 8.246513723296944,
+            "one_sparse_role": {
+              "median_seconds": 0.01103952107951045,
+              "seconds": [
+                0.011339916847646236,
+                0.010739125311374664
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.10604697931557894,
+              "seconds": [
+                0.09826495870947838,
+                0.1138289999216795
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.14582064538262784,
+              "seconds": [
+                0.15394704090431333,
+                0.13769424986094236
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 0.32201416650786996,
+              "seconds": [
+                0.33242070814594626,
+                0.31160762486979365
+              ]
+            },
+            "MPS_driver_allocated_MiB": 6408.890625,
+            "MPS_recommended_MiB": 18186.25
+          },
+          "4": {
+            "data_fetch": {
+              "median_seconds": 0.030383208533748984,
+              "seconds": [
+                0.03456920897588134,
+                0.02619720809161663
+              ]
+            },
+            "step": {
+              "median_seconds": 0.6512531873304397,
+              "seconds": [
+                0.601044625043869,
+                0.7014617496170104
+              ]
+            },
+            "samples_per_second": 6.142004488909223,
+            "one_sparse_role": {
+              "median_seconds": 0.015801416477188468,
+              "seconds": [
+                0.023518458008766174,
+                0.008084374945610762
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.26400947966612875,
+              "seconds": [
+                0.27494229190051556,
+                0.25307666743174195
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.19686860428191721,
+              "seconds": [
+                0.1927514998242259,
+                0.20098570873960853
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 0.5342611453961581,
+              "seconds": [
+                0.5680942498147488,
+                0.5004280409775674
+              ]
+            },
+            "MPS_driver_allocated_MiB": 6423.046875,
+            "MPS_recommended_MiB": 18186.25
+          }
+        }
+      },
+      "strong": {
+        "parameters": {
+          "gene_and_protein": 606316,
+          "gpr": 73728,
+          "interaction_blocks": 1120544,
+          "bus": 393409,
+          "hierarchy": 430465,
+          "observation_heads": 5182618,
+          "total": 7894521,
+          "other_backbone": 87441
+        },
+        "batches": {
+          "2": {
+            "data_fetch": {
+              "median_seconds": 0.00047616660594940186,
+              "seconds": [
+                0.0004888330586254597,
+                0.00046350015327334404
+              ]
+            },
+            "step": {
+              "median_seconds": 1.4205907084979117,
+              "seconds": [
+                1.2367197503335774,
+                1.604461666662246
+              ]
+            },
+            "samples_per_second": 1.407865043770938,
+            "one_sparse_role": {
+              "median_seconds": 0.0042618748266249895,
+              "seconds": [
+                0.006050874944776297,
+                0.0024728747084736824
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.519425708334893,
+              "seconds": [
+                0.47290033381432295,
+                0.565951082855463
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.6219764375127852,
+              "seconds": [
+                0.5923505420796573,
+                0.6516023329459131
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 1.3283882709220052,
+              "seconds": [
+                1.4281210419721901,
+                1.2286554998718202
+              ]
+            },
+            "MPS_driver_allocated_MiB": 6441.484375,
+            "MPS_recommended_MiB": 18186.25
+          },
+          "4": {
+            "data_fetch": {
+              "median_seconds": 0.003826478961855173,
+              "seconds": [
+                0.003966500051319599,
+                0.003686457872390747
+              ]
+            },
+            "step": {
+              "median_seconds": 2.834130353992805,
+              "seconds": [
+                2.783519749995321,
+                2.8847409579902887
+              ]
+            },
+            "samples_per_second": 1.4113676861633002,
+            "one_sparse_role": {
+              "median_seconds": 0.012577354442328215,
+              "seconds": [
+                0.009387833997607231,
+                0.015766874887049198
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 1.129266062285751,
+              "seconds": [
+                1.0754503747448325,
+                1.1830817498266697
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 1.1112378537654877,
+              "seconds": [
+                1.104193332605064,
+                1.1182823749259114
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 2.33845247910358,
+              "seconds": [
+                2.3313135001808405,
+                2.3455914580263197
+              ]
+            },
+            "MPS_driver_allocated_MiB": 11605.9375,
+            "MPS_recommended_MiB": 18186.25
+          }
+        }
+      }
+    }
+  },
+  "H800_with_cached_context": {
+    "device": "cuda",
+    "gpu": "NVIDIA H800",
+    "torch": "2.7.1+cu126",
+    "backend": "sparse",
+    "synthetic_context": false,
+    "measurements": {
+      "lite": {
+        "parameters": {
+          "gene_and_protein": 306028,
+          "gpr": 18432,
+          "interaction_blocks": 141920,
+          "bus": 0,
+          "hierarchy": 0,
+          "observation_heads": 2595418,
+          "total": 3104733,
+          "other_backbone": 42935
+        },
+        "batches": {
+          "8": {
+            "data_fetch": {
+              "median_seconds": 0.027983738109469414,
+              "seconds": [
+                0.02912171185016632,
+                0.026845764368772507
+              ]
+            },
+            "step": {
+              "median_seconds": 0.11831909511238337,
+              "seconds": [
+                0.11881224438548088,
+                0.11782594583928585
+              ]
+            },
+            "samples_per_second": 67.61376929397015,
+            "one_sparse_role": {
+              "median_seconds": 0.00020515825599431992,
+              "seconds": [
+                0.0002087615430355072,
+                0.00020155496895313263
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.01136660948395729,
+              "seconds": [
+                0.011360879987478256,
+                0.011372338980436325
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.011721610091626644,
+              "seconds": [
+                0.011717906221747398,
+                0.01172531396150589
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 0.023375102318823338,
+              "seconds": [
+                0.023358093574643135,
+                0.02339211106300354
+              ]
+            },
+            "peak_allocated_MiB": 1985.0810546875,
+            "peak_reserved_MiB": 2260.0
+          }
+        }
+      },
+      "core": {
+        "parameters": {
+          "gene_and_protein": 406124,
+          "gpr": 32768,
+          "interaction_blocks": 419088,
+          "bus": 180353,
+          "hierarchy": 196865,
+          "observation_heads": 3455770,
+          "total": 4741070,
+          "other_backbone": 50102
+        },
+        "batches": {
+          "8": {
+            "data_fetch": {
+              "median_seconds": 0.027960218489170074,
+              "seconds": [
+                0.029138654470443726,
+                0.026781782507896423
+              ]
+            },
+            "step": {
+              "median_seconds": 0.1809331187978387,
+              "seconds": [
+                0.18251964449882507,
+                0.1793465930968523
+              ]
+            },
+            "samples_per_second": 44.215232972016636,
+            "one_sparse_role": {
+              "median_seconds": 0.0002538459375500679,
+              "seconds": [
+                0.00025992654263973236,
+                0.00024776533246040344
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.032462156377732754,
+              "seconds": [
+                0.032451389357447624,
+                0.03247292339801788
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.032893531024456024,
+              "seconds": [
+                0.03286559320986271,
+                0.03292146883904934
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 0.0656616585329175,
+              "seconds": [
+                0.06564961932599545,
+                0.06567369773983955
+              ]
+            },
+            "peak_allocated_MiB": 5094.85986328125,
+            "peak_reserved_MiB": 5764.0
+          }
+        }
+      },
+      "strong": {
+        "parameters": {
+          "gene_and_protein": 606316,
+          "gpr": 73728,
+          "interaction_blocks": 1120544,
+          "bus": 393409,
+          "hierarchy": 430465,
+          "observation_heads": 5182618,
+          "total": 7894521,
+          "other_backbone": 87441
+        },
+        "batches": {
+          "8": {
+            "data_fetch": {
+              "median_seconds": 0.028951041400432587,
+              "seconds": [
+                0.030387382954359055,
+                0.02751469984650612
+              ]
+            },
+            "step": {
+              "median_seconds": 0.2553550861775875,
+              "seconds": [
+                0.25583144277334213,
+                0.2548787295818329
+              ]
+            },
+            "samples_per_second": 31.32892365588667,
+            "one_sparse_role": {
+              "median_seconds": 0.00043387897312641144,
+              "seconds": [
+                0.0005226265639066696,
+                0.00034513138234615326
+              ]
+            },
+            "backbone_inference": {
+              "median_seconds": 0.06288281362503767,
+              "seconds": [
+                0.06288826651871204,
+                0.0628773607313633
+              ]
+            },
+            "exact_ko_1": {
+              "median_seconds": 0.06345630530267954,
+              "seconds": [
+                0.06347673200070858,
+                0.0634358786046505
+              ]
+            },
+            "exact_ko_2": {
+              "median_seconds": 0.1268561678007245,
+              "seconds": [
+                0.12689443305134773,
+                0.12681790255010128
+              ]
+            },
+            "peak_allocated_MiB": 9817.7861328125,
+            "peak_reserved_MiB": 10874.0
+          }
+        }
+      }
+    },
+    "graph": {
+      "physical_shape": [
+        8374,
+        12748
+      ],
+      "physical_nonzero": 54325,
+      "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+      "cofactor_species": 104,
+      "cofactor_physical_nonzero": 16552,
+      "ordinary_physical_nonzero": 37773,
+      "role_names": [
+        "forward_consumed",
+        "forward_produced",
+        "reverse_consumed",
+        "reverse_produced"
+      ],
+      "ordinary_role_edges": [
+        18923,
+        18690,
+        5901,
+        7005
+      ],
+      "cofactor_role_edges": [
+        8070,
+        8460,
+        1334,
+        1447
+      ],
+      "bus_only_reactions": 119,
+      "ordinary_ports_rewired": 0,
+      "cofactor_members": [
+        {
+          "id": "MAM01285c",
+          "name": "ADP",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01285e",
+          "name": "ADP",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM01285g",
+          "name": "ADP",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM01285l",
+          "name": "ADP",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM01285m",
+          "name": "ADP",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM01285n",
+          "name": "ADP",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM01285r",
+          "name": "ADP",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM01285x",
+          "name": "ADP",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM01334c",
+          "name": "AMP",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01334e",
+          "name": "AMP",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM01334g",
+          "name": "AMP",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM01334l",
+          "name": "AMP",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM01334m",
+          "name": "AMP",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM01334n",
+          "name": "AMP",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM01334r",
+          "name": "AMP",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM01334x",
+          "name": "AMP",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM01371c",
+          "name": "ATP",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01371e",
+          "name": "ATP",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM01371g",
+          "name": "ATP",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM01371l",
+          "name": "ATP",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM01371m",
+          "name": "ATP",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM01371n",
+          "name": "ATP",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM01371r",
+          "name": "ATP",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM01371x",
+          "name": "ATP",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM01597c",
+          "name": "CoA",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01597e",
+          "name": "CoA",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM01597g",
+          "name": "CoA",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM01597l",
+          "name": "CoA",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM01597m",
+          "name": "CoA",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM01597n",
+          "name": "CoA",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM01597r",
+          "name": "CoA",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM01597x",
+          "name": "CoA",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM01802c",
+          "name": "FAD",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01802e",
+          "name": "FAD",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM01802m",
+          "name": "FAD",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM01802r",
+          "name": "FAD",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM01802x",
+          "name": "FAD",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM01803c",
+          "name": "FADH2",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01803m",
+          "name": "FADH2",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM01803r",
+          "name": "FADH2",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM01803x",
+          "name": "FADH2",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM01828c",
+          "name": "FMN",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM01828e",
+          "name": "FMN",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM01828x",
+          "name": "FMN",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02039c",
+          "name": "H+",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02039e",
+          "name": "H+",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM02039g",
+          "name": "H+",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM02039i",
+          "name": "H+",
+          "compartment": "i"
+        },
+        {
+          "id": "MAM02039l",
+          "name": "H+",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM02039m",
+          "name": "H+",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02039n",
+          "name": "H+",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02039r",
+          "name": "H+",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02039x",
+          "name": "H+",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02040c",
+          "name": "H2O",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02040e",
+          "name": "H2O",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM02040g",
+          "name": "H2O",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM02040l",
+          "name": "H2O",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM02040m",
+          "name": "H2O",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02040n",
+          "name": "H2O",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02040r",
+          "name": "H2O",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02040x",
+          "name": "H2O",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02552c",
+          "name": "NAD+",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02552e",
+          "name": "NAD+",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM02552m",
+          "name": "NAD+",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02552n",
+          "name": "NAD+",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02552r",
+          "name": "NAD+",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02552x",
+          "name": "NAD+",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02553c",
+          "name": "NADH",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02553e",
+          "name": "NADH",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM02553m",
+          "name": "NADH",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02553n",
+          "name": "NADH",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02553r",
+          "name": "NADH",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02553x",
+          "name": "NADH",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02554c",
+          "name": "NADP+",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02554e",
+          "name": "NADP+",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM02554g",
+          "name": "NADP+",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM02554l",
+          "name": "NADP+",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM02554m",
+          "name": "NADP+",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02554n",
+          "name": "NADP+",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02554r",
+          "name": "NADP+",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02554x",
+          "name": "NADP+",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02555c",
+          "name": "NADPH",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02555g",
+          "name": "NADPH",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM02555l",
+          "name": "NADPH",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM02555m",
+          "name": "NADPH",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02555n",
+          "name": "NADPH",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02555r",
+          "name": "NADPH",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02555x",
+          "name": "NADPH",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM02751c",
+          "name": "Pi",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM02751e",
+          "name": "Pi",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM02751g",
+          "name": "Pi",
+          "compartment": "g"
+        },
+        {
+          "id": "MAM02751i",
+          "name": "Pi",
+          "compartment": "i"
+        },
+        {
+          "id": "MAM02751l",
+          "name": "Pi",
+          "compartment": "l"
+        },
+        {
+          "id": "MAM02751m",
+          "name": "Pi",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM02751n",
+          "name": "Pi",
+          "compartment": "n"
+        },
+        {
+          "id": "MAM02751r",
+          "name": "Pi",
+          "compartment": "r"
+        },
+        {
+          "id": "MAM02751x",
+          "name": "Pi",
+          "compartment": "x"
+        },
+        {
+          "id": "MAM03102c",
+          "name": "ubiquinol",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM03102e",
+          "name": "ubiquinol",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM03102m",
+          "name": "ubiquinol",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM03103c",
+          "name": "ubiquinone",
+          "compartment": "c"
+        },
+        {
+          "id": "MAM03103e",
+          "name": "ubiquinone",
+          "compartment": "e"
+        },
+        {
+          "id": "MAM03103m",
+          "name": "ubiquinone",
+          "compartment": "m"
+        },
+        {
+          "id": "MAM20019c",
+          "name": "FMNH2",
+          "compartment": "c"
+        }
+      ],
+      "partner_coverage": {
+        "ATP/ADP/AMP": {
+          "species_by_name": {
+            "ATP": 8,
+            "ADP": 8,
+            "AMP": 8
+          },
+          "complete_compartments": [
+            "c",
+            "e",
+            "g",
+            "l",
+            "m",
+            "n",
+            "r",
+            "x"
+          ]
+        },
+        "NAD+/NADH": {
+          "species_by_name": {
+            "NAD+": 6,
+            "NADH": 6
+          },
+          "complete_compartments": [
+            "c",
+            "e",
+            "m",
+            "n",
+            "r",
+            "x"
+          ]
+        },
+        "NADP+/NADPH": {
+          "species_by_name": {
+            "NADP+": 8,
+            "NADPH": 7
+          },
+          "complete_compartments": [
+            "c",
+            "g",
+            "l",
+            "m",
+            "n",
+            "r",
+            "x"
+          ]
+        },
+        "FAD/FADH2": {
+          "species_by_name": {
+            "FAD": 5,
+            "FADH2": 4
+          },
+          "complete_compartments": [
+            "c",
+            "m",
+            "r",
+            "x"
+          ]
+        },
+        "FMN/FMNH2": {
+          "species_by_name": {
+            "FMN": 3,
+            "FMNH2": 1
+          },
+          "complete_compartments": [
+            "c"
+          ]
+        },
+        "ubiquinone/ubiquinol": {
+          "species_by_name": {
+            "ubiquinone": 3,
+            "ubiquinol": 3
+          },
+          "complete_compartments": [
+            "c",
+            "e",
+            "m"
+          ]
+        }
+      },
+      "bus_attention_links": 336,
+      "modules": 146,
+      "concepts": 8
+    }
+  }
+}

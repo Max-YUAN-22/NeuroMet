@@ -1,0 +1,23 @@
+{
+  "input": "replogle-author-raw-bulk.h5ad",
+  "sha256": "80de95e54fcbca0e0537d569b43ec92fde6bd0482801505504baebe3118dcadf",
+  "source_rows": 2285,
+  "source_cells": 310385,
+  "source_unfiltered_cells": 340386,
+  "condition_cell_counts_available": true,
+  "measured_noncontrol_records": 1972,
+  "unique_targets": 1972,
+  "fit_conditions": 1558,
+  "held_conditions": 414,
+  "fit_targets": 1558,
+  "held_targets": 414,
+  "matched_control_groups": 1,
+  "transcriptomic_features": 7861,
+  "response_genes_fitted": 512,
+  "response_units": "difference of ln(1 + pseudobulk CPM)",
+  "intervention": "single-target measured human cell-line CRISPRi",
+  "design_batch_field": null,
+  "target_symbol_field": "gene_transcript",
+  "direct_cis_excluded": true,
+  "author_averages_reconstructed_as_cell_weighted_counts": true
+}

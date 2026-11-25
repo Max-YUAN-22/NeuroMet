@@ -1,0 +1,729 @@
+feature,target_key,source_reported_nonmissing
+Hydroxybutyric acid,ipop-local:Hydroxybutyric acid,33
+L-Serine,ipop-local:L-Serine,33
+Thiosulfic acid,ipop-local:Thiosulfic acid,33
+Alpha-ketoisovaleric acid,ipop-local:Alpha-ketoisovaleric acid,33
+Acetylglycine,ccle-local:acetylglycine,33
+L-Valine,ipop-local:L-Valine,33
+L-Threonine,ipop-local:L-Threonine,33
+L-Cysteine,ipop-local:L-Cysteine,33
+Taurine,camp:M2125,33
+2-Hydroxyethanesulfonate(1),ipop-local:2-Hydroxyethanesulfonate(1),33
+2-Hydroxyethanesulfonate(2),ipop-local:2-Hydroxyethanesulfonate(2),33
+L-Isoleucine|L-Leucine,ipop-local:L-Isoleucine|L-Leucine,33
+Ethylmalonic acid,ipop-local:Ethylmalonic acid,33
+L-Asparagine,ipop-local:L-Asparagine,33
+L-Aspartic acid,ipop-local:L-Aspartic acid,33
+2-Keto-glutaramic acid,ipop-local:2-Keto-glutaramic acid,33
+L-Glutamine,ipop-local:L-Glutamine,33
+L-Glutamic acid,ipop-local:L-Glutamic acid,33
+N-Acetylserine,camp:M37076,33
+S-Methylcysteine sulfoxide,camp:M43378,33
+L-Histidine,ipop-local:L-Histidine,33
+Aminoadipic acid,ipop-local:Aminoadipic acid,33
+Phenylpyruvic acid,ipop-local:Phenylpyruvic acid,33
+Homocysteinesulfinic acid,ipop-local:Homocysteinesulfinic acid,33
+3-Methylhistidine,camp:M15677,33
+Indoleacetic acid,ipop-local:Indoleacetic acid,33
+Citrulline,camp:M2132,33
+N-formylmethionine,camp:M2829,33
+Cysteinylglycine,camp:M35637,33
+Hydroxyphenyllactic acid,ipop-local:Hydroxyphenyllactic acid,33
+N-Acetylglutamine,camp:M33943,33
+3-Indolepropionic acid (IPA),ipop-local:3-Indolepropionic acid (IPA),33
+N-Acetyl-L-methionine,ipop-local:N-Acetyl-L-methionine,33
+Indolelactic acid,ipop-local:Indolelactic acid,33
+3-indoxyl sulfate,camp:M27672,33
+N-a-Acetylcitrulline,ipop-local:N-a-Acetylcitrulline,33
+Dopamine 3-O-sulfate,ipop-local:Dopamine 3-O-sulfate,33
+L-Formylkynurenine,ipop-local:L-Formylkynurenine,33
+L-Cystine,ipop-local:L-Cystine,33
+Dihydroxyphenylglycol sulfate,ipop-local:Dihydroxyphenylglycol sulfate,33
+L-Cysteinylglycine disulfide,ipop-local:L-Cysteinylglycine disulfide,33
+Beta-Citryl-L-glutamic acid,ipop-local:Beta-Citryl-L-glutamic acid,33
+N-(1-Deoxy-1-fructosyl)tyrosine,ipop-local:N-(1-Deoxy-1-fructosyl)tyrosine,33
+Dityrosine,ipop-local:Dityrosine,33
+Cysteineglutathione disulfide,ipop-local:Cysteineglutathione disulfide,33
+Glycine,camp:M11777,33
+L-Alanine,ipop-local:L-Alanine,33
+L-a-Hydroxyisovaleric acid,ipop-local:L-a-Hydroxyisovaleric acid,33
+4-methyl-2-oxopentanoate|3-Methyl-2-oxovaleric acid,ipop-local:4-methyl-2-oxopentanoate|3-Methyl-2-oxovaleric acid,33
+(S)-(-)-2-Hydroxyisocaproic acid ,ipop-local:(S)-(-)-2-Hydroxyisocaproic acid ,33
+Phenyllactate (PLA),camp:M22130,33
+N-Acetylleucine|N-Acetylisoleucine,ipop-local:N-Acetylleucine|N-Acetylisoleucine,33
+Phenol sulphate,ipop-local:Phenol sulphate,33
+p-Cresol sulfate,camp:M36103,33
+Kynurenic acid,ccle-local:kynurenic acid,33
+N-Acetyl-L-phenylalanine,ipop-local:N-Acetyl-L-phenylalanine,33
+p-Cresol glucuronide,ipop-local:p-Cresol glucuronide,33
+Creatinine,camp:M513,33
+L-Proline,ipop-local:L-Proline,33
+Betaine,camp:M3141,33
+N-methylproline,camp:M37431,33
+Pipecolic acid,ccle-local:pipecolic acid,33
+4-HydroxyProline,ipop-local:4-HydroxyProline,33
+Creatine,camp:M27718,33
+Ornithine,camp:M1493,33
+Methylimidazoleacetic acid,ipop-local:Methylimidazoleacetic acid,33
+Butyrylglycine|Isobutyrylglycine,ipop-local:Butyrylglycine|Isobutyrylglycine,33
+L-Lysine,ipop-local:L-Lysine,33
+L-Methionine,ipop-local:L-Methionine,33
+Imidazolelactic acid,ipop-local:Imidazolelactic acid,33
+Ne-Methyl-Lysine,ipop-local:Ne-Methyl-Lysine,33
+Methionine sulfoxide,camp:M18374,33
+L-Phenylalanine,ipop-local:L-Phenylalanine,33
+1-Methylhistidine,camp:M30460,33
+2-Oxoarginine,camp:M55072,33
+L-Arginine,ipop-local:L-Arginine,33
+Methionine sulfone,camp:M44878,33
+L-Tyrosine,ipop-local:L-Tyrosine,33
+N6-Acetyl-L-lysine,ipop-local:N6-Acetyl-L-lysine,33
+Homoarginine,camp:M22137,33
+"N6,N6,N6-Trimethyl-L-lysine","ipop-local:N6,N6,N6-Trimethyl-L-lysine",33
+N-Acetylhistidine,camp:M33946,33
+Symmetric dimethylarginine,ipop-local:Symmetric dimethylarginine,33
+L-Tryptophan,ipop-local:L-Tryptophan,33
+L-Kynurenine,ipop-local:L-Kynurenine,33
+Phosphocreatine,ccle-local:phosphocreatine,33
+N-acetyl-methylhistidine,ipop-local:N-acetyl-methylhistidine,33
+pro-hydroxy-pro,camp:M35127,33
+N2-(Carboxyethyl)-L-Arginine,ipop-local:N2-(Carboxyethyl)-L-Arginine,33
+Tryptophan betaine(1),ipop-local:Tryptophan betaine(1),33
+Tryptophan betaine(2),ipop-local:Tryptophan betaine(2),33
+Prolylphenylalanine,ipop-local:Prolylphenylalanine,33
+Acetylcarnosine,ipop-local:Acetylcarnosine,33
+N-(1-Deoxy-1-fructosyl)valine,ipop-local:N-(1-Deoxy-1-fructosyl)valine,33
+N-(1-Deoxy-1-fructosyl)leucine|N-(1-Deoxy-1-fructosyl)isoleucine,ipop-local:N-(1-Deoxy-1-fructosyl)leucine|N-(1-Deoxy-1-fructosyl)isoleucine,33
+Fructoselysine,ipop-local:Fructoselysine,33
+N-(1-Deoxy-1-fructosyl)methionine,ipop-local:N-(1-Deoxy-1-fructosyl)methionine,33
+Galactosylhydroxylysine,ipop-local:Galactosylhydroxylysine,33
+N-(1-Deoxy-1-fructosyl)phenylalanine,ipop-local:N-(1-Deoxy-1-fructosyl)phenylalanine,33
+N2-Fructopyranosylarginine,ipop-local:N2-Fructopyranosylarginine,33
+C-glycosyltryptophan,camp:M48782,33
+Glucosylgalactosyl hydroxylysine,ipop-local:Glucosylgalactosyl hydroxylysine,33
+Thyroxine,camp:M2761,33
+Glyceric acid,ipop-local:Glyceric acid,33
+Glutaconic acid,ipop-local:Glutaconic acid,33
+Erythronic acid|Threonic acid(1),ipop-local:Erythronic acid|Threonic acid(1),33
+Erythronic acid|Threonic acid(2),ipop-local:Erythronic acid|Threonic acid(2),33
+Arabitol | Xylitol,ipop-local:Arabitol | Xylitol,33
+Arabonate | Xylonate(3),ipop-local:Arabonate | Xylonate(3),33
+Arabonate | Xylonate(2),ipop-local:Arabonate | Xylonate(2),33
+Arabonate | Xylonate(1),ipop-local:Arabonate | Xylonate(1),33
+Hexose(1),ipop-local:Hexose(1),33
+Hexose(2),ipop-local:Hexose(2),33
+Glucose|Galactose,ipop-local:Glucose|Galactose,33
+Glycerate 2-phosphate,ipop-local:Glycerate 2-phosphate,33
+D-Glucuronic acid,ipop-local:D-Glucuronic acid,33
+Gluconic acid,ipop-local:Gluconic acid,33
+Glucaric acid,ipop-local:Glucaric acid,33
+"1,5-anhydroglucitol (1,5-AG)",camp:M20675,33
+Glucosyl-glycerol,ipop-local:Glucosyl-glycerol,33
+N-Acetylglucosamine 6-sulfate,ipop-local:N-Acetylglucosamine 6-sulfate,33
+Pyruvic acid,ipop-local:Pyruvic acid,33
+L-Lactic acid,ipop-local:L-Lactic acid,33
+Glucosamine|Galactosamine,ipop-local:Glucosamine|Galactosamine,33
+Pantothenic acid(2),ipop-local:Pantothenic acid(2),33
+Pantothenic acid(1),ipop-local:Pantothenic acid(1),33
+gamma-CEHC glucuronide,ipop-local:gamma-CEHC glucuronide,33
+Oxalate (ethanedioate),camp:M20694,33
+Pyridoxic acid,ipop-local:Pyridoxic acid,33
+gamma-CEHC,ipop-local:gamma-CEHC,33
+Trigonelline ( N'-methylnicotinate),ipop-local:Trigonelline ( N'-methylnicotinate),33
+"1-(beta-D-Ribofuranosyl)-1,4-dihydronicotinamide ","ipop-local:1-(beta-D-Ribofuranosyl)-1,4-dihydronicotinamide ",33
+Bilirubin,ipop-local:Bilirubin,33
+Nicotinamide,camp:M594,33
+N1-Methyl-2-pyridone-5-carboxamide,camp:M40469,33
+Retinol (Vitamin A),camp:M1806,33
+Biliverdin,camp:M2137,33
+L-Malic acid,ipop-local:L-Malic acid,33
+alpha-Ketoglutaric acid,ipop-local:alpha-Ketoglutaric acid,33
+Citric acid,ipop-local:Citric acid,33
+Butyric acid|Isobutyric acid,ipop-local:Butyric acid|Isobutyric acid,33
+4-hydroxy-2-oxo-glutaric acid,ipop-local:4-hydroxy-2-oxo-glutaric acid,33
+3-hydroxy-3-methylglutarate,camp:M531,33
+sn-glycero-3-Phosphoethanolamine,ipop-local:sn-glycero-3-Phosphoethanolamine,33
+"Androstenediol (3beta,17beta) disulfate","ipop-local:Androstenediol (3beta,17beta) disulfate",33
+C18:2 FA (Linoleic acid),ipop-local:C18:2 FA (Linoleic acid),33
+C18:1 FA (Oleic acid),ipop-local:C18:1 FA (Oleic acid),33
+Sulfolithocholylglycine,ipop-local:Sulfolithocholylglycine,33
+Glycochenodeoxycholate-3-sulfate,ipop-local:Glycochenodeoxycholate-3-sulfate,33
+Glycochenodeoxycholic acid 3-glucuronide,ipop-local:Glycochenodeoxycholic acid 3-glucuronide,33
+"C8:2,OH FA (Hydroxy-octadienoic acid)","ipop-local:C8:2,OH FA (Hydroxy-octadienoic acid)",33
+"C8:1,OH FA (Hydroxy-octenoic acid)","ipop-local:C8:1,OH FA (Hydroxy-octenoic acid)",33
+"C8:0,OH FA(1) (Hydroxyoctanoic acid)","ipop-local:C8:0,OH FA(1) (Hydroxyoctanoic acid)",33
+"C8:0,OH FA(2) (Hydroxyoctanoic acid)","ipop-local:C8:0,OH FA(2) (Hydroxyoctanoic acid)",33
+C10:3 FA (Decatrienoic acid),ipop-local:C10:3 FA (Decatrienoic acid),33
+C10:2 FA (Decadienoic acid),ipop-local:C10:2 FA (Decadienoic acid),33
+C10:1 FA (Decenoic acid),ipop-local:C10:1 FA (Decenoic acid),33
+"C9:1,OH FA (Hydroxy-nonenoic acid)","ipop-local:C9:1,OH FA (Hydroxy-nonenoic acid)",33
+"C10:2,OH FA (Hydroxy-decadienoic acid)","ipop-local:C10:2,OH FA (Hydroxy-decadienoic acid)",33
+C11:1 FA (Undecenoic acid),ipop-local:C11:1 FA (Undecenoic acid),33
+"C10:1,OH FA (Hydroxy-decenoic acid)","ipop-local:C10:1,OH FA (Hydroxy-decenoic acid)",33
+"C9:0,DC FA (Azelaic acid)","ipop-local:C9:0,DC FA (Azelaic acid)",33
+"C10:0,OH FA(1) (Hydroxycapric acid)","ipop-local:C10:0,OH FA(1) (Hydroxycapric acid)",33
+"C10:0,OH FA(2) (Hydroxycapric acid)","ipop-local:C10:0,OH FA(2) (Hydroxycapric acid)",33
+C12:2 FA (Dodecadienoic acid),ipop-local:C12:2 FA (Dodecadienoic acid),33
+C12:1 FA(1) (Dodecenoic acid),ipop-local:C12:1 FA(1) (Dodecenoic acid),33
+C12:1 FA(2) (Dodecenoic acid),ipop-local:C12:1 FA(2) (Dodecenoic acid),33
+"C10:1,DC FA (Decenedicarboxylic acid)","ipop-local:C10:1,DC FA (Decenedicarboxylic acid)",33
+C12:0 FA (Dodecanoic acid),ipop-local:C12:0 FA (Dodecanoic acid),33
+"C10:0,DC FA (Sebacic acid)","ipop-local:C10:0,DC FA (Sebacic acid)",33
+"C12:3,OH FA(1) (Hydroxy-dodecatrienoic acid)","ipop-local:C12:3,OH FA(1) (Hydroxy-dodecatrienoic acid)",33
+"C12:3,OH FA(2) (Hydroxy-dodecatrienoic acid)","ipop-local:C12:3,OH FA(2) (Hydroxy-dodecatrienoic acid)",33
+"C12:2,OH FA (Hydro-dodecadienoic acid)","ipop-local:C12:2,OH FA (Hydro-dodecadienoic acid)",33
+C13:1 FA (Tridecenoic acid),ipop-local:C13:1 FA (Tridecenoic acid),33
+"C12:1, OH FA (Hydroxy-dodecenoic acid)","ipop-local:C12:1, OH FA (Hydroxy-dodecenoic acid)",33
+C13:0 FA (Tridecanoic acid),ipop-local:C13:0 FA (Tridecanoic acid),33
+"C11:0,DC FA (Undecanedioic acid)","ipop-local:C11:0,DC FA (Undecanedioic acid)",33
+"C12:0,OH FA (Hydroxydodecanoic acid)","ipop-local:C12:0,OH FA (Hydroxydodecanoic acid)",33
+C14:1 FA (Tetradecenoic acid),ipop-local:C14:1 FA (Tetradecenoic acid),33
+"C12:1,DC FA(2) (Traumatic acid)","ipop-local:C12:1,DC FA(2) (Traumatic acid)",33
+"C12:1,DC FA(1) (Traumatic acid)","ipop-local:C12:1,DC FA(1) (Traumatic acid)",33
+C14:0 FA (Myristic acid),ipop-local:C14:0 FA (Myristic acid),33
+"C12:0,DC FA(1) (Dodecanedicarboxylic acid)","ipop-local:C12:0,DC FA(1) (Dodecanedicarboxylic acid)",33
+"C12:0,DC FA(2) (Dodecanedicarboxylic acid)","ipop-local:C12:0,DC FA(2) (Dodecanedicarboxylic acid)",33
+C15:3 FA (Pentadecatrienoic acid),ipop-local:C15:3 FA (Pentadecatrienoic acid),33
+"C14:3,OH FA (Hydroxy-tetradecatrienoic acid)","ipop-local:C14:3,OH FA (Hydroxy-tetradecatrienoic acid)",33
+3-carboxy-4-methyl-5-propyl-2-furanpropanoate (CMPF),camp:M31787,33
+"C14:2,OH FA (Hydroxy-tetradecadienoic acid)","ipop-local:C14:2,OH FA (Hydroxy-tetradecadienoic acid)",33
+C15:1 FA (Pentadecenoic acid),ipop-local:C15:1 FA (Pentadecenoic acid),33
+"C14:1,OH FA (Hydroxy-tetradecenoic acid)","ipop-local:C14:1,OH FA (Hydroxy-tetradecenoic acid)",33
+C15:0 FA (Pentadecanoic acid),ipop-local:C15:0 FA (Pentadecanoic acid),33
+"C13:0,DC FA(1) (Tridecanedicarboxylic acid)","ipop-local:C13:0,DC FA(1) (Tridecanedicarboxylic acid)",33
+"C13:0,DC FA(2) (Tridecanedicarboxylic acid)","ipop-local:C13:0,DC FA(2) (Tridecanedicarboxylic acid)",33
+"C13:0,DC FA(3) (Tridecanedicarboxylic acid)","ipop-local:C13:0,DC FA(3) (Tridecanedicarboxylic acid)",33
+"C14:0,OH FA (Hydroxy-myristic acid)","ipop-local:C14:0,OH FA (Hydroxy-myristic acid)",33
+C16:4 FA (Hexadecatetraenoic acid),ipop-local:C16:4 FA (Hexadecatetraenoic acid),33
+C16:3 FA (Hexadecatrienoic acid),ipop-local:C16:3 FA (Hexadecatrienoic acid),33
+C16:2 FA (Hexadecadienoic acid),ipop-local:C16:2 FA (Hexadecadienoic acid),33
+C16:1 FA (Palmitoleic acid),ipop-local:C16:1 FA (Palmitoleic acid),33
+"C14:2,2OH FA (Dihydro-tetradecadienoic acid)","ipop-local:C14:2,2OH FA (Dihydro-tetradecadienoic acid)",33
+C16:0 FA (Palmitic acid),ipop-local:C16:0 FA (Palmitic acid),33
+"C14:0,DC FA(1) (Tetradecanedicarboxylic acid)","ipop-local:C14:0,DC FA(1) (Tetradecanedicarboxylic acid)",33
+"C14:0,DC FA(2) (Tetradecanedicarboxylic acid)","ipop-local:C14:0,DC FA(2) (Tetradecanedicarboxylic acid)",33
+"C15:0,OH FA (Hydroxy-pentadecanoic acid)","ipop-local:C15:0,OH FA (Hydroxy-pentadecanoic acid)",33
+Lauryl sulfate,ipop-local:Lauryl sulfate,33
+"C16:2,OH FA (Hydroxy-hexadecadienoic acid)","ipop-local:C16:2,OH FA (Hydroxy-hexadecadienoic acid)",33
+C17:1 FA (Heptadecenoic acid),ipop-local:C17:1 FA (Heptadecenoic acid),33
+"C16:1,OH FA (Hydroxy-palmitoleic acid)","ipop-local:C16:1,OH FA (Hydroxy-palmitoleic acid)",33
+C17:0 FA (Heptadecanoic acid),ipop-local:C17:0 FA (Heptadecanoic acid),33
+"C16:0,OH FA(1) (Hydroxy-hexadecanoic acid)","ipop-local:C16:0,OH FA(1) (Hydroxy-hexadecanoic acid)",33
+"C16:0,OH FA(2) (Hydroxy-hexadecanoic acid)","ipop-local:C16:0,OH FA(2) (Hydroxy-hexadecanoic acid)",33
+C18:4 FA (Octadecatetraenoic acid),ipop-local:C18:4 FA (Octadecatetraenoic acid),33
+"C17:4,OH FA (Hydroxy-heptadecatetraenoic acid)","ipop-local:C17:4,OH FA (Hydroxy-heptadecatetraenoic acid)",33
+C18:3 FA (Linolenic acid),ipop-local:C18:3 FA (Linolenic acid),33
+"C17:3,OH FA (Hydroxy-septadecatrienoic acid)","ipop-local:C17:3,OH FA (Hydroxy-septadecatrienoic acid)",33
+"C16:0,DC FA (Hexadecanedicarboxylic acid)","ipop-local:C16:0,DC FA (Hexadecanedicarboxylic acid)",33
+"C18:4,OH FA (Hydroxy-octadecatetraenoic acid)","ipop-local:C18:4,OH FA (Hydroxy-octadecatetraenoic acid)",33
+"C18:3,OH FA (Hydroxylinolenic acid)","ipop-local:C18:3,OH FA (Hydroxylinolenic acid)",33
+9-HODE(1),ipop-local:9-HODE(1),33
+9-HODE(2),ipop-local:9-HODE(2),33
+C19:1 FA (Nonadecaenoic acid),ipop-local:C19:1 FA (Nonadecaenoic acid),33
+"C18:1,OH FA(2) (Hydroxy-oleic acid)","ipop-local:C18:1,OH FA(2) (Hydroxy-oleic acid)",33
+"C18:1,OH FA(1) (Hydroxy-oleic acid)","ipop-local:C18:1,OH FA(1) (Hydroxy-oleic acid)",33
+C19:0 FA(1) (Nonadecanoic acid),ipop-local:C19:0 FA(1) (Nonadecanoic acid),33
+C19:0 FA(2) (Nonadecanoic acid),ipop-local:C19:0 FA(2) (Nonadecanoic acid),33
+C20:6 FA (Retinoic acid),ipop-local:C20:6 FA (Retinoic acid),33
+"C18:0,OH FA (Hydroxy-octadecanoic acid)","ipop-local:C18:0,OH FA (Hydroxy-octadecanoic acid)",33
+C20:5 FA (Eicosapentaenoic acid),ipop-local:C20:5 FA (Eicosapentaenoic acid),33
+C20:4 FA (Arachidonic acid),ipop-local:C20:4 FA (Arachidonic acid),33
+C20:3 FA (Eicosatrienoic acid),ipop-local:C20:3 FA (Eicosatrienoic acid),33
+C20:2 FA (Eicosadienoic acid),ipop-local:C20:2 FA (Eicosadienoic acid),33
+"C18:2,DC FA (Octadecadienedicarboxylic acid)","ipop-local:C18:2,DC FA (Octadecadienedicarboxylic acid)",33
+C20:1 FA (Eicosenoic acid),ipop-local:C20:1 FA (Eicosenoic acid),33
+"C18:1,DC FA (Octadecenedicarboxylic acid)","ipop-local:C18:1,DC FA (Octadecenedicarboxylic acid)",33
+C20:0 FA (Arachidic acid),ipop-local:C20:0 FA (Arachidic acid),33
+"C18:0,DC FA (Octadecanedicarboxylic acid)","ipop-local:C18:0,DC FA (Octadecanedicarboxylic acid)",33
+"C20:4,OH FA(2) (HETE)","ipop-local:C20:4,OH FA(2) (HETE)",33
+"C20:4,OH FA(1) (HETE)","ipop-local:C20:4,OH FA(1) (HETE)",33
+"C20:3,OH FA (Hydroxy-eicosatrienoic acid)","ipop-local:C20:3,OH FA (Hydroxy-eicosatrienoic acid)",33
+"C20:2,OH FA (Hydroxy-eicosadienoic acid)","ipop-local:C20:2,OH FA (Hydroxy-eicosadienoic acid)",33
+C22:6 FA (Docosahexaenoic acid),ipop-local:C22:6 FA (Docosahexaenoic acid),33
+"C18:1,3OH FA (Trihydroxy-octadecenoic acid)","ipop-local:C18:1,3OH FA (Trihydroxy-octadecenoic acid)",33
+C22:5 FA (Docosapentaenoic acid),ipop-local:C22:5 FA (Docosapentaenoic acid),33
+Hydroxyprogesterone,ipop-local:Hydroxyprogesterone,33
+C22:4 FA (Adrenic acid),ipop-local:C22:4 FA (Adrenic acid),33
+"C20:4,DC FA","ipop-local:C20:4,DC FA",33
+C22:3 FA (Docosatrienoic acid),ipop-local:C22:3 FA (Docosatrienoic acid),33
+C22:2 FA (Docosadienoic acid),ipop-local:C22:2 FA (Docosadienoic acid),33
+C22:1 FA (Catelaidic acid),ipop-local:C22:1 FA (Catelaidic acid),33
+"C22:6,OH FA (Hydroxy-docosahexaenoic acid)","ipop-local:C22:6,OH FA (Hydroxy-docosahexaenoic acid)",33
+"C20:0,2OH FA (Dihydroxy-eicosanoic acid)","ipop-local:C20:0,2OH FA (Dihydroxy-eicosanoic acid)",33
+Corticosterone,ipop-local:Corticosterone,33
+"C22:5,OH FA (Hydroxy-docosapentaenoic acid)","ipop-local:C22:5,OH FA (Hydroxy-docosapentaenoic acid)",33
+C24:6 FA (Tetracosahexaenoic acid),ipop-local:C24:6 FA (Tetracosahexaenoic acid),33
+C24:5 FA (Tetracosapentaenoic acid),ipop-local:C24:5 FA (Tetracosapentaenoic acid),33
+C24:4 FA (Tetracosatetraenoic acid),ipop-local:C24:4 FA (Tetracosatetraenoic acid),33
+"C22:4,2OH FA  (Dihydro-docosatetraenoic acid)","ipop-local:C22:4,2OH FA  (Dihydro-docosatetraenoic acid)",33
+C24:1 FA (Nervonic acid),ipop-local:C24:1 FA (Nervonic acid),33
+Dehydroisoandrosterone sulfate (DHEA-S)(2),ipop-local:Dehydroisoandrosterone sulfate (DHEA-S)(2),33
+Androsterone sulfate,camp:M31591,33
+"5alpha-Androstan-3alpha,17alpha-diol monosulfate","ipop-local:5alpha-Androstan-3alpha,17alpha-diol monosulfate",33
+16a-hydroxy DHEA 3-sulfate,ipop-local:16a-hydroxy DHEA 3-sulfate,33
+Chenodeoxycholic Acid(2),ipop-local:Chenodeoxycholic Acid(2),33
+Chenodeoxycholic Acid(1),ipop-local:Chenodeoxycholic Acid(1),33
+"C24:3,2OH (Dihydroxy-Tetracosatrienoic acid)","ipop-local:C24:3,2OH (Dihydroxy-Tetracosatrienoic acid)",33
+Pregnenolone sulfate,ipop-local:Pregnenolone sulfate,33
+Pregnanolone sulfate,ipop-local:Pregnanolone sulfate,33
+"C25:0,OH FA (Hydroxy-pentacosanoic acid)","ipop-local:C25:0,OH FA (Hydroxy-pentacosanoic acid)",33
+"5alpha-pregnan-3beta,20beta-diol monosulfate (1)","ipop-local:5alpha-pregnan-3beta,20beta-diol monosulfate (1)",33
+Cholic Acid,ipop-local:Cholic Acid,33
+7-alpha-hydroxy-3-oxo-4-cholestenoate (7-Hoca),camp:M36776,33
+LysoPE(15:0),ipop-local:LysoPE(15:0),33
+Chenodeoxycholic acid glycine conjugate,ipop-local:Chenodeoxycholic acid glycine conjugate,33
+Sulfolithocholic acid,ipop-local:Sulfolithocholic acid,33
+Glycocholic acid,ipop-local:Glycocholic acid,33
+Androsterone glucuronide(1),ipop-local:Androsterone glucuronide(1),33
+Androsterone glucuronide(2),ipop-local:Androsterone glucuronide(2),33
+"5alpha-Androstan-3alpha,17beta-diol 17-glucuronide(1)","ipop-local:5alpha-Androstan-3alpha,17beta-diol 17-glucuronide(1)",33
+"5alpha-Androstan-3alpha,17beta-diol 17-glucuronide(2)","ipop-local:5alpha-Androstan-3alpha,17beta-diol 17-glucuronide(2)",33
+Chenodeoxycholic acid 3-sulfate(2),ipop-local:Chenodeoxycholic acid 3-sulfate(2),33
+Chenodeoxycholic acid 3-sulfate(1),ipop-local:Chenodeoxycholic acid 3-sulfate(1),33
+11-beta-Hydroxyandrosterone-3-glucuronide,ipop-local:11-beta-Hydroxyandrosterone-3-glucuronide,33
+Pregnanediol-3-glucuronide,camp:M40708,33
+Tauroursodeoxycholic acid,ipop-local:Tauroursodeoxycholic acid,33
+LysoPE(20:2),ipop-local:LysoPE(20:2),33
+LysoPE(20:1),ipop-local:LysoPE(20:1),33
+LysoPE(20:0),ipop-local:LysoPE(20:0),33
+LysoPG(18:0),ipop-local:LysoPG(18:0),33
+Taurocholic acid,ipop-local:Taurocholic acid,33
+LysoPE(22:5),ipop-local:LysoPE(22:5),33
+LysoPE(22:4),ipop-local:LysoPE(22:4),33
+Tetrahydroaldosterone-3-glucuronide,ipop-local:Tetrahydroaldosterone-3-glucuronide,33
+Tetrahydrocortisol glucuronide(1),ipop-local:Tetrahydrocortisol glucuronide(1),33
+Tetrahydrocortisol glucuronide(2),ipop-local:Tetrahydrocortisol glucuronide(2),33
+Cholesterol glucuronide,ipop-local:Cholesterol glucuronide,33
+Deoxycholic acid 3-glucuronide(3),ipop-local:Deoxycholic acid 3-glucuronide(3),33
+Deoxycholic acid 3-glucuronide(1),ipop-local:Deoxycholic acid 3-glucuronide(1),33
+Deoxycholic acid 3-glucuronide(2),ipop-local:Deoxycholic acid 3-glucuronide(2),33
+LysoPI(18:1),ipop-local:LysoPI(18:1),33
+LysoPI(18:0),ipop-local:LysoPI(18:0),33
+LysoPI(20:4),ipop-local:LysoPI(20:4),33
+Choline,camp:M15506,33
+Acetylcholine,camp:M18790,33
+Trimethylamine N-oxide (TMAO),ipop-local:Trimethylamine N-oxide (TMAO),33
+L-Carnitine,ipop-local:L-Carnitine,33
+L-Acetylcarnitine,ipop-local:L-Acetylcarnitine,33
+C3:1 AC (Propenoylcarnitine),ipop-local:C3:1 AC (Propenoylcarnitine),33
+C3:0 AC (Propionylcarnitine),ipop-local:C3:0 AC (Propionylcarnitine),33
+C4:0 AC (Butyrylcarnitine|Isobutyryl-L-carnitine),ipop-local:C4:0 AC (Butyrylcarnitine|Isobutyryl-L-carnitine),33
+C5:1 AC (Tiglylcarnitine),ipop-local:C5:1 AC (Tiglylcarnitine),33
+"C3:0,DC AC (Malonylcarnitine)","ipop-local:C3:0,DC AC (Malonylcarnitine)",33
+"C4:0,OH AC (Hydroxybutyrylcarnitine)","ipop-local:C4:0,OH AC (Hydroxybutyrylcarnitine)",33
+Glycerophosphocholine,ipop-local:Glycerophosphocholine,33
+C6:1 AC (Hexenoylcarnitine),ipop-local:C6:1 AC (Hexenoylcarnitine),33
+"C4:0,DC AC (Succinylcarnitine)","ipop-local:C4:0,DC AC (Succinylcarnitine)",33
+C7:4 AC (Benzoylcarnitine),ipop-local:C7:4 AC (Benzoylcarnitine),33
+"C5:0, DC AC (Glutarylcarnitine)","ipop-local:C5:0, DC AC (Glutarylcarnitine)",33
+"C6:0,OH AC (Hydroxyhexanoycarnitine)","ipop-local:C6:0,OH AC (Hydroxyhexanoycarnitine)",33
+C8:4 AC (Phenylacetylcarnitine),ipop-local:C8:4 AC (Phenylacetylcarnitine),33
+"C6:0,DC AC (O-Adipoylcarnitine)","ipop-local:C6:0,DC AC (O-Adipoylcarnitine)",33
+"C8:0,OH AC (Hydroxyoctanoyl carnitine)","ipop-local:C8:0,OH AC (Hydroxyoctanoyl carnitine)",33
+"C18:0,OH AC (Hydroxylauroylcarnitine)","ipop-local:C18:0,OH AC (Hydroxylauroylcarnitine)",33
+6-(alpha-D-Glucosaminyl)-1D-myo-inositol,ipop-local:6-(alpha-D-Glucosaminyl)-1D-myo-inositol,33
+C14:0 AC (Tetradecanoylcarnitine),ipop-local:C14:0 AC (Tetradecanoylcarnitine),33
+"C14:2,OH AC (Hydroxy-tetradecadiencarnitine)","ipop-local:C14:2,OH AC (Hydroxy-tetradecadiencarnitine)",33
+C16:0 AC(1) (L-Palmitoylcarnitine),ipop-local:C16:0 AC(1) (L-Palmitoylcarnitine),33
+C16:0 AC(2) (L-Palmitoylcarnitine),ipop-local:C16:0 AC(2) (L-Palmitoylcarnitine),33
+"C16:2,OH AC","ipop-local:C16:2,OH AC",33
+LysoPC(22:4),ipop-local:LysoPC(22:4),33
+C5:0 AC (2-methylbutyrylcarnitine|isovalerylcarnitine),ipop-local:C5:0 AC (2-methylbutyrylcarnitine|isovalerylcarnitine),33
+C6:0 AC (Hexanoylcarnitine),ipop-local:C6:0 AC (Hexanoylcarnitine),33
+C8:1 AC (Octenoylcarnitine),ipop-local:C8:1 AC (Octenoylcarnitine),33
+C8:0 AC (L-Octanoylcarnitine),ipop-local:C8:0 AC (L-Octanoylcarnitine),33
+C9:0 AC (Nonanoylcarnitine),ipop-local:C9:0 AC (Nonanoylcarnitine),33
+Sphinganine,camp:M17769,33
+C10:3 AC (Decatrenoylcarnitine),ipop-local:C10:3 AC (Decatrenoylcarnitine),33
+Oleoyl Ethyl Amide,ipop-local:Oleoyl Ethyl Amide,33
+C10:2 AC (Decadienoylcarnitine),ipop-local:C10:2 AC (Decadienoylcarnitine),33
+C10:1 AC (Decenoylcarnitine),ipop-local:C10:1 AC (Decenoylcarnitine),33
+C10:0 AC (Decanoylcarnitine),ipop-local:C10:0 AC (Decanoylcarnitine),33
+Allopregnanolone,ipop-local:Allopregnanolone,33
+C11:0 AC (Undecanoylcarnitine),ipop-local:C11:0 AC (Undecanoylcarnitine),33
+"C10:0,OH AC (Hydroxydecanoyl carnitine)","ipop-local:C10:0,OH AC (Hydroxydecanoyl carnitine)",33
+C12:1 AC (Dodecenoylcarnitine),ipop-local:C12:1 AC (Dodecenoylcarnitine),33
+C12:0 AC (Dodecanoylcarnitine),ipop-local:C12:0 AC (Dodecanoylcarnitine),33
+Deoxycortisol,ipop-local:Deoxycortisol,33
+C16 Sphingosine 1-phosphate,ipop-local:C16 Sphingosine 1-phosphate,33
+Hydroxy-cholenoic acid,ipop-local:Hydroxy-cholenoic acid,33
+Cortisol,camp:M1712,33
+Tetrahydrocortisone,ipop-local:Tetrahydrocortisone,33
+C14:2 AC (Tetradecadiencarnitine),ipop-local:C14:2 AC (Tetradecadiencarnitine),33
+C14:1 AC (Tetradecenoylcarnitine),ipop-local:C14:1 AC (Tetradecenoylcarnitine),33
+C18 Sphingosine 1-phosphate,ipop-local:C18 Sphingosine 1-phosphate,33
+Sphinganine 1-phosphate,ipop-local:Sphinganine 1-phosphate,33
+"C14:1,OH AC (Hydroxy-tetradecenoylcarnitine)","ipop-local:C14:1,OH AC (Hydroxy-tetradecenoylcarnitine)",33
+"C14:0,OH AC (Hydroxymyristoylcarnitine)","ipop-local:C14:0,OH AC (Hydroxymyristoylcarnitine)",33
+C16:2 AC (Hexadecadienoylcarnitine),ipop-local:C16:2 AC (Hexadecadienoylcarnitine),33
+C16:1 AC (Hexadecenoyl carnitine),ipop-local:C16:1 AC (Hexadecenoyl carnitine),33
+C16:0 AC (L-Palmitoylcarnitine),ipop-local:C16:0 AC (L-Palmitoylcarnitine),33
+C18:2 AC (Linoleyl carnitine),ipop-local:C18:2 AC (Linoleyl carnitine),33
+C18:1 AC (Oleoylcarnitine),ipop-local:C18:1 AC (Oleoylcarnitine),33
+C18:0 AC (Stearoylcarnitine),ipop-local:C18:0 AC (Stearoylcarnitine),33
+LysoPE(P-16:0),ipop-local:LysoPE(P-16:0),33
+LysoPE(16:1),ipop-local:LysoPE(16:1),33
+LysoPE(16:0),ipop-local:LysoPE(16:0),33
+6-Dehydrotestosterone glucuronide,ipop-local:6-Dehydrotestosterone glucuronide,33
+LysoPC(14:0),ipop-local:LysoPC(14:0),33
+LysoPE(18:3),ipop-local:LysoPE(18:3),33
+LysoPE(18:2),ipop-local:LysoPE(18:2),33
+LysoPE(18:1),ipop-local:LysoPE(18:1),33
+LysoPC(P-16:0),ipop-local:LysoPC(P-16:0),33
+LysoPE(18:0),ipop-local:LysoPE(18:0),33
+LysoPC(15:0),ipop-local:LysoPC(15:0),33
+LysoPC(16:1),ipop-local:LysoPC(16:1),33
+LysoPC(16:0),ipop-local:LysoPC(16:0),33
+LysoPE(20:5),ipop-local:LysoPE(20:5),33
+LysoPE(20:4),ipop-local:LysoPE(20:4),33
+LysoPE(20:3),ipop-local:LysoPE(20:3),33
+LysoPC(P-18:0),ipop-local:LysoPC(P-18:0),33
+LysoPC(17:0),ipop-local:LysoPC(17:0),33
+LysoPC(O-18:0),ipop-local:LysoPC(O-18:0),33
+LysoPC(18:3),ipop-local:LysoPC(18:3),33
+LysoPC(18:2),ipop-local:LysoPC(18:2),33
+LysoPC(18:1),ipop-local:LysoPC(18:1),33
+LysoPC(18:0),ipop-local:LysoPC(18:0),33
+LysoPE(22:6),ipop-local:LysoPE(22:6),33
+LysoPE(22:0),ipop-local:LysoPE(22:0),33
+LysoPC(20:5),ipop-local:LysoPC(20:5),33
+LysoPC(20:4),ipop-local:LysoPC(20:4),33
+LysoPC(20:3),ipop-local:LysoPC(20:3),33
+LysoPC(20:2),ipop-local:LysoPC(20:2),33
+LysoPC(20:1),ipop-local:LysoPC(20:1),33
+LysoPC(20:0),ipop-local:LysoPC(20:0),33
+LysoPC(22:6),ipop-local:LysoPC(22:6),33
+LysoPC(22:5),ipop-local:LysoPC(22:5),33
+C14:2 FA (Tetradecadienoic acid),ipop-local:C14:2 FA (Tetradecadienoic acid),33
+Ketodeoxycholic acid(1),ipop-local:Ketodeoxycholic acid(1),33
+Ketodeoxycholic acid(2),ipop-local:Ketodeoxycholic acid(2),33
+Ketodeoxycholic acid(3),ipop-local:Ketodeoxycholic acid(3),33
+C5H7NO5,ipop-local:C5H7NO5,33
+C6H14O5,ipop-local:C6H14O5,33
+C9H15NO3,ipop-local:C9H15NO3,33
+C9H17NO3,ipop-local:C9H17NO3,33
+C17H18N2O4(1),ipop-local:C17H18N2O4(1),33
+C17H18N2O4(2),ipop-local:C17H18N2O4(2),33
+C16H18N2O5(1),ipop-local:C16H18N2O5(1),33
+C16H18N2O5(2),ipop-local:C16H18N2O5(2),33
+C16H18N2O5(3),ipop-local:C16H18N2O5(3),33
+Xanthine,camp:M3147,33
+Allantoin,camp:M1107,33
+Uridine,camp:M606,33
+Pseudouridine,camp:M33442,33
+5-methyluridine (ribothymidine),camp:M35136,33
+Orotidine,camp:M35172,33
+N6-Carbamoyl-L-threonyladenosine,ipop-local:N6-Carbamoyl-L-threonyladenosine,33
+Hypoxanthine,camp:M3127,33
+Uric acid,ipop-local:Uric acid,33
+N1-Methyladenosine,camp:M15650,33
+7-Methylguanine,camp:M35114,33
+Cys-Pro or Pro-Cys,ipop-local:Cys-Pro or Pro-Cys,33
+L-a-glutamyl-L-Lysine,ipop-local:L-a-glutamyl-L-Lysine,33
+gamma-glutamyl-epsilon-lysine,camp:M33934,33
+Gamma Glutamylglutamic acid,ipop-local:Gamma Glutamylglutamic acid,33
+gamma-glutamylhistidine,camp:M18245,33
+gamma-glutamylthreonine(1),ipop-local:gamma-glutamylthreonine(1),33
+gamma-glutamylthreonine(2),ipop-local:gamma-glutamylthreonine(2),33
+gamma-glutamyl-L-isoleucine |gamma-glutamyl-L-leucine,ipop-local:gamma-glutamyl-L-isoleucine |gamma-glutamyl-L-leucine,33
+Gamma glutamyl ornithine,ipop-local:Gamma glutamyl ornithine,33
+Gamma-Glutamyl Glutamine,ipop-local:Gamma-Glutamyl Glutamine,33
+gamma-glutamylphenylalanine,camp:M33422,33
+Erythritol|D-Threitol,ipop-local:Erythritol|D-Threitol,33
+Iminodiacetate (IDA),ipop-local:Iminodiacetate (IDA),33
+Salicylic acid,ipop-local:Salicylic acid,33
+5-Methoxysalicylic acid,ipop-local:5-Methoxysalicylic acid,33
+Hippuric acid,ipop-local:Hippuric acid,33
+1-Methyluric acid,ipop-local:1-Methyluric acid,33
+2-Aminophenol sulfate,ipop-local:2-Aminophenol sulfate,33
+Quinic acid,ipop-local:Quinic acid,33
+5-Acetylamino-6-amino-3-methyluracil(2),ipop-local:5-Acetylamino-6-amino-3-methyluracil(2),33
+5-Acetylamino-6-amino-3-methyluracil(1),ipop-local:5-Acetylamino-6-amino-3-methyluracil(1),33
+"1,2,3-benzenetriol sulfate","ipop-local:1,2,3-benzenetriol sulfate",33
+Ethyl glucuronide,ipop-local:Ethyl glucuronide,33
+Paracetamol sulfate,ipop-local:Paracetamol sulfate,33
+Caffeic acid 3-sulfate,ipop-local:Caffeic acid 3-sulfate,33
+2-methoxyacetaminophen glucuronide,ipop-local:2-methoxyacetaminophen glucuronide,33
+3-Phenylpropionate (hydrocinnamate),camp:M15749,33
+Dihydroxybenzoic acid,ipop-local:Dihydroxybenzoic acid,33
+Phenylbutyric acid,ipop-local:Phenylbutyric acid,33
+1-Methylxanthine,ipop-local:1-Methylxanthine,33
+Dihydro-3-coumaric acid,ipop-local:Dihydro-3-coumaric acid,33
+Catechol sulfate,camp:M35320,33
+Hydroxyhippurate,ipop-local:Hydroxyhippurate,33
+4-methylcatechol sulfate,camp:M46146,33
+Cinnamoylglycine,camp:M38637,33
+Naproxen,camp:M12122,33
+Methyl-4-hydroxybenzoate sulfate,camp:M48429,33
+Eugenol sulfate,ipop-local:Eugenol sulfate,33
+Oxindole,ipop-local:Oxindole,33
+Ectoine,ipop-local:Ectoine,33
+Proline betaine,ipop-local:Proline betaine,33
+Homostachydrine,camp:M33009,33
+Betonicine,camp:M38100,33
+Alliin,ipop-local:Alliin,33
+2-Piperidinone,camp:M43400,33
+Amino-Hydroxy-benzoic acid,ipop-local:Amino-Hydroxy-benzoic acid,33
+S-Allylcysteine,ipop-local:S-Allylcysteine,33
+Theobromine,camp:M18392,33
+Theophylline,camp:M18394,33
+Caffeine,camp:M569,33
+Dihydroferulic acid 4-sulfate,ipop-local:Dihydroferulic acid 4-sulfate,33
+Piperine(1),ipop-local:Piperine(1),33
+Piperine(2),ipop-local:Piperine(2),33
+C4H9NO2(3),ipop-local:C4H9NO2(3),33
+C5H8O6,ipop-local:C5H8O6,33
+C4H8O4,ipop-local:C4H8O4,33
+C4H7NO4,ipop-local:C4H7NO4,33
+C5H6O5,ipop-local:C5H6O5,33
+C8H5NO2,ipop-local:C8H5NO2,33
+C5H8O5,ipop-local:C5H8O5,33
+C5H10O5(1),ipop-local:C5H10O5(1),33
+C5H10O5(3),ipop-local:C5H10O5(3),33
+C5H10O5(2),ipop-local:C5H10O5(2),33
+C3H7O5P,ipop-local:C3H7O5P,33
+C6H11NO4(2),ipop-local:C6H11NO4(2),33
+C6H12O5,ipop-local:C6H12O5,33
+C7H12N2O3(4),ipop-local:C7H12N2O3(4),33
+C7H12N2O3(1),ipop-local:C7H12N2O3(1),33
+C7H12N2O3(2),ipop-local:C7H12N2O3(2),33
+C7H12N2O3(3),ipop-local:C7H12N2O3(3),33
+C6H10N2O4(3),ipop-local:C6H10N2O4(3),33
+C6H10N2O4(1),ipop-local:C6H10N2O4(1),33
+C6H10N2O4(2),ipop-local:C6H10N2O4(2),33
+C6H10O4S,ipop-local:C6H10O4S,33
+C6H10O6,ipop-local:C6H10O6,33
+C6H14O6,ipop-local:C6H14O6,33
+C8H12N2O3,ipop-local:C8H12N2O3,33
+C7H12N2O4(2),ipop-local:C7H12N2O4(2),33
+C7H12N2O4(4),ipop-local:C7H12N2O4(4),33
+C7H10O6,ipop-local:C7H10O6,33
+C7H14N2O4,ipop-local:C7H14N2O4,33
+C7H8N4O3(2),ipop-local:C7H8N4O3(2),33
+C7H8N4O3(1),ipop-local:C7H8N4O3(1),33
+C8H17N3O3,ipop-local:C8H17N3O3,33
+C8H12O6,ipop-local:C8H12O6,33
+C8H16N2O4(2),ipop-local:C8H16N2O4(2),33
+C8H16N2O4(1),ipop-local:C8H16N2O4(1),33
+C7H12O7,ipop-local:C7H12O7,33
+C11H16N2O2,ipop-local:C11H16N2O2,33
+C9H16N2O4,ipop-local:C9H16N2O4,33
+C8H12N2O5,ipop-local:C8H12N2O5,33
+C7H12N2O4S,ipop-local:C7H12N2O4S,33
+C9H14N2O5,ipop-local:C9H14N2O5,33
+C11H12N2O4,ipop-local:C11H12N2O4,33
+C12H15NO4,ipop-local:C12H15NO4,33
+C8H17NO7,ipop-local:C8H17NO7,33
+C6H8O8S,ipop-local:C6H8O8S,33
+C8H16O8,ipop-local:C8H16O8,33
+C10H12O7,ipop-local:C10H12O7,33
+C6H15O8P,ipop-local:C6H15O8P,33
+C9H14N2O6(1),ipop-local:C9H14N2O6(1),33
+C8H12N2O7,ipop-local:C8H12N2O7,33
+C7H12N2O8,ipop-local:C7H12N2O8,33
+C6H8O9S(2),ipop-local:C6H8O9S(2),33
+C6H8O9S(1),ipop-local:C6H8O9S(1),33
+C9H14N2O7,ipop-local:C9H14N2O7,33
+C9H18O9,ipop-local:C9H18O9,33
+C11H14N4O5,ipop-local:C11H14N4O5,33
+C16H11N3O3,ipop-local:C16H11N3O3,33
+C9H16NO11,ipop-local:C9H16NO11,33
+C11H15N3O8,ipop-local:C11H15N3O8,33
+C12H19N3O7,ipop-local:C12H19N3O7,33
+C13H18N2O9,ipop-local:C13H18N2O9,33
+C12H16O12,ipop-local:C12H16O12,33
+C15H22O10,ipop-local:C15H22O10,33
+C14H22N2O9,ipop-local:C14H22N2O9,33
+C18H12N4O6,ipop-local:C18H12N4O6,33
+C13H22O12S,ipop-local:C13H22O12S,33
+C17H30O13,ipop-local:C17H30O13,33
+C26H40O6,ipop-local:C26H40O6,33
+C22H24N2O9,ipop-local:C22H24N2O9,33
+C29H48O4,ipop-local:C29H48O4,33
+C14H29NO14S,ipop-local:C14H29NO14S,33
+C18H29O15,ipop-local:C18H29O15,33
+C26H36O10(1),ipop-local:C26H36O10(1),33
+C4H6O2,ipop-local:C4H6O2,33
+Phosphoric acid,ipop-local:Phosphoric acid,33
+C9H16O3,ipop-local:C9H16O3,33
+C9H16O4,ipop-local:C9H16O4,33
+C9H9NO4,ipop-local:C9H9NO4,33
+C10H19NO3,ipop-local:C10H19NO3,33
+C11H14O4(1),ipop-local:C11H14O4(1),33
+C11H14O4(2),ipop-local:C11H14O4(2),33
+C12H16O6,ipop-local:C12H16O6,33
+C13H22O4,ipop-local:C13H22O4,33
+C15H16N2O2,ipop-local:C15H16N2O2,33
+C15H22O4,ipop-local:C15H22O4,33
+C14H20O5,ipop-local:C14H20O5,33
+C15H22O5,ipop-local:C15H22O5,33
+C12H22N6O2,ipop-local:C12H22N6O2,33
+C16H31NO3,ipop-local:C16H31NO3,33
+C15H22O6,ipop-local:C15H22O6,33
+C10H15N2O7P,ipop-local:C10H15N2O7P,33
+C20H26O4,ipop-local:C20H26O4,33
+C16H28O7,ipop-local:C16H28O7,33
+C21H32O4,ipop-local:C21H32O4,33
+C23H44O2,ipop-local:C23H44O2,33
+C15H20N2O9,ipop-local:C15H20N2O9,33
+C27H44O2,ipop-local:C27H44O2,33
+C23H36O6,ipop-local:C23H36O6,33
+C21H34O6S,ipop-local:C21H34O6S,33
+C20H32O9,ipop-local:C20H32O9,33
+C27H44O3(3),ipop-local:C27H44O3(3),33
+C26H42O4,ipop-local:C26H42O4,33
+C20H12N4O7,ipop-local:C20H12N4O7,33
+C23H32O7,ipop-local:C23H32O7,33
+C27H44O4(2),ipop-local:C27H44O4(2),33
+C27H44O4(1),ipop-local:C27H44O4(1),33
+C25H27N3O4,ipop-local:C25H27N3O4,33
+C25H38O6,ipop-local:C25H38O6,33
+C23H46O7,ipop-local:C23H46O7,33
+C27H46O4,ipop-local:C27H46O4,33
+C26H44O5,ipop-local:C26H44O5,33
+C27H48O4,ipop-local:C27H48O4,33
+C26H46O5,ipop-local:C26H46O5,33
+C26H48O5,ipop-local:C26H48O5,33
+C28H44O4,ipop-local:C28H44O4,33
+C28H46O4(1),ipop-local:C28H46O4(1),33
+C28H46O4(2),ipop-local:C28H46O4(2),33
+C21H20O11,ipop-local:C21H20O11,33
+C28H48O4,ipop-local:C28H48O4,33
+C28H50O4,ipop-local:C28H50O4,33
+C19H28N6O5S,ipop-local:C19H28N6O5S,33
+C27H48O5,ipop-local:C27H48O5,33
+C26H46O6,ipop-local:C26H46O6,33
+C28H46O5(2),ipop-local:C28H46O5(2),33
+C28H46O5(1),ipop-local:C28H46O5(1),33
+C27H44O6,ipop-local:C27H44O6,33
+C28H48O5,ipop-local:C28H48O5,33
+C27H34O7,ipop-local:C27H34O7,33
+C30H48O4,ipop-local:C30H48O4,33
+C30H50O4,ipop-local:C30H50O4,33
+C30H48O5,ipop-local:C30H48O5,33
+C30H50O5,ipop-local:C30H50O5,33
+C25H36O10,ipop-local:C25H36O10,33
+C30H30O5S,ipop-local:C30H30O5S,33
+C26H34O10,ipop-local:C26H34O10,33
+C26H36O10(2),ipop-local:C26H36O10(2),33
+C30H52O6,ipop-local:C30H52O6,33
+C26H42O10,ipop-local:C26H42O10,33
+C28H38O9,ipop-local:C28H38O9,33
+C25H36O12,ipop-local:C25H36O12,33
+C34H58O6,ipop-local:C34H58O6,33
+C30H46O10,ipop-local:C30H46O10,33
+C33H54O8,ipop-local:C33H54O8,33
+C34H56O8,ipop-local:C34H56O8,33
+C32H51N3O11,ipop-local:C32H51N3O11,33
+C4H9NO2(1),ipop-local:C4H9NO2(1),33
+C4H9NO2(2),ipop-local:C4H9NO2(2),33
+C5H8N2O2(2),ipop-local:C5H8N2O2(2),33
+C5H8N2O2(1),ipop-local:C5H8N2O2(1),33
+C6H14N2O2,ipop-local:C6H14N2O2,33
+C6H13NO3,ipop-local:C6H13NO3,33
+C8H9NO2,ipop-local:C8H9NO2,33
+C6H9N3O2,ipop-local:C6H9N3O2,33
+C8H17NO2,ipop-local:C8H17NO2,33
+C7H16N2O2(1),ipop-local:C7H16N2O2(1),33
+C7H16N2O2(2),ipop-local:C7H16N2O2(2),33
+C6H11NO4(1),ipop-local:C6H11NO4(1),33
+C7H15NO3,ipop-local:C7H15NO3,33
+C5H10N2O2S,ipop-local:C5H10N2O2S,33
+C7H10N2O3,ipop-local:C7H10N2O3,33
+C7H15N3O2,ipop-local:C7H15N3O2,33
+C7H14N2O3,ipop-local:C7H14N2O3,33
+C6H12N2O4,ipop-local:C6H12N2O4,33
+C7H12N2O4(1),ipop-local:C7H12N2O4(1),33
+C7H12N2O4(3),ipop-local:C7H12N2O4(3),33
+C11H11NO2,ipop-local:C11H11NO2,33
+C7H15N3O3,ipop-local:C7H15N3O3,33
+C7H13NO3S,ipop-local:C7H13NO3S,33
+C6H13NO4S,ipop-local:C6H13NO4S,33
+C10H17NO3,ipop-local:C10H17NO3,33
+C8H14N2O4,ipop-local:C8H14N2O4,33
+C9H18N2O3(1),ipop-local:C9H18N2O3(1),33
+C9H18N2O3(2),ipop-local:C9H18N2O3(2),33
+C9H18N2O3(3),ipop-local:C9H18N2O3(3),33
+C12H19NO2,ipop-local:C12H19NO2,33
+C10H20N2O3(1),ipop-local:C10H20N2O3(1),33
+C10H20N2O3(2),ipop-local:C10H20N2O3(2),33
+C11H12N2O3(2),ipop-local:C11H12N2O3(2),33
+C11H12N2O3(1),ipop-local:C11H12N2O3(1),33
+C11H12N2O3(3),ipop-local:C11H12N2O3(3),33
+C11H14N2O3,ipop-local:C11H14N2O3,33
+C12H18N2O2(1),ipop-local:C12H18N2O2(1),33
+C12H18N2O2(2),ipop-local:C12H18N2O2(2),33
+C12H17NO3,ipop-local:C12H17NO3,33
+C11H18N2O3,ipop-local:C11H18N2O3,33
+C11H20N2O3,ipop-local:C11H20N2O3,33
+C11H22N2O3,ipop-local:C11H22N2O3,33
+C7H18NO4S,ipop-local:C7H18NO4S,33
+C8H14N2O6,ipop-local:C8H14N2O6,33
+C11H20N2O4,ipop-local:C11H20N2O4,33
+C12H24N2O3,ipop-local:C12H24N2O3,33
+C11H23N3O3,ipop-local:C11H23N3O3,33
+C10H19NO7,ipop-local:C10H19NO7,33
+C12H25N3O3,ipop-local:C12H25N3O3,33
+C10H20N2O6(2),ipop-local:C10H20N2O6(2),33
+C10H20N2O6(1),ipop-local:C10H20N2O6(1),33
+C13H16N2O5,ipop-local:C13H16N2O5,33
+C11H15N3O6,ipop-local:C11H15N3O6,33
+C15H12O5_pos,ipop-local:C15H12O5_pos,33
+C17H18N2O3(1),ipop-local:C17H18N2O3(1),33
+C17H18N2O3(2),ipop-local:C17H18N2O3(2),33
+C15H23N3O4,ipop-local:C15H23N3O4,33
+C10H17N7O5,ipop-local:C10H17N7O5,33
+C12H20N2O9,ipop-local:C12H20N2O9,33
+C12H19N3O9,ipop-local:C12H19N3O9,33
+C16H10O8,ipop-local:C16H10O8,33
+C14H21NO10,ipop-local:C14H21NO10,33
+C14H23N3O10,ipop-local:C14H23N3O10,33
+C16H26N4O11,ipop-local:C16H26N4O11,33
+C10H14N2O2,ipop-local:C10H14N2O2,33
+C10H16N2O2,ipop-local:C10H16N2O2,33
+C12H22O2_pos,ipop-local:C12H22O2_pos,33
+C11H18N2O2,ipop-local:C11H18N2O2,33
+C12H14O5_pos,ipop-local:C12H14O5_pos,33
+C16H30O,ipop-local:C16H30O,33
+C13H18O5_pos,ipop-local:C13H18O5_pos,33
+C14H18O5_pos(1),ipop-local:C14H18O5_pos(1),33
+C14H18O5_pos(2),ipop-local:C14H18O5_pos(2),33
+C14H20O5_pos,ipop-local:C14H20O5_pos,33
+C17H32O2_pos,ipop-local:C17H32O2_pos,33
+C10H12N6O2S,ipop-local:C10H12N6O2S,33
+C16H14N2O3,ipop-local:C16H14N2O3,33
+C15H22O5_pos,ipop-local:C15H22O5_pos,33
+C16H16N2O3,ipop-local:C16H16N2O3,33
+C16H24O5_pos,ipop-local:C16H24O5_pos,33
+C16H16N2O4(1),ipop-local:C16H16N2O4(1),33
+C16H16N2O4(2),ipop-local:C16H16N2O4(2),33
+C16H15NO5,ipop-local:C16H15NO5,33
+C7H12O9S2,ipop-local:C7H12O9S2,33
+C13H16N6O3,ipop-local:C13H16N6O3,33
+C19H21NO3(1),ipop-local:C19H21NO3(1),33
+C19H21NO3(2),ipop-local:C19H21NO3(2),33
+C17H18N2O4(3),ipop-local:C17H18N2O4(3),33
+C17H20N2O5(1),ipop-local:C17H20N2O5(1),33
+C17H20N2O5(2),ipop-local:C17H20N2O5(2),33
+C14H15N2O6P,ipop-local:C14H15N2O6P,33
+C13H16O12,ipop-local:C13H16O12,33
+C20H21N3O3,ipop-local:C20H21N3O3,33
+C20H39NO2S,ipop-local:C20H39NO2S,33
+C21H28O5,ipop-local:C21H28O5,33
+C20H28N6O,ipop-local:C20H28N6O,33
+C24H36O3,ipop-local:C24H36O3,33
+C20H24N2O6,ipop-local:C20H24N2O6,33
+C27H40O2,ipop-local:C27H40O2,33
+C27H44O3(1),ipop-local:C27H44O3(1),33
+C27H44O3(2),ipop-local:C27H44O3(2),33
+C27H40O5,ipop-local:C27H40O5,33
+C29H48O3,ipop-local:C29H48O3,33
+C24H40O8,ipop-local:C24H40O8,33
+C23H29NO9,ipop-local:C23H29NO9,33
+C26H29N3O6,ipop-local:C26H29N3O6,33
+C19H34O15,ipop-local:C19H34O15,33
+C29H41N7O5(2),ipop-local:C29H41N7O5(2),33
+C29H41N7O5(1),ipop-local:C29H41N7O5(1),33
+C32H38N2O8,ipop-local:C32H38N2O8,33
+C33H42N2O11,ipop-local:C33H42N2O11,33
+C33H48O15,ipop-local:C33H48O15,33

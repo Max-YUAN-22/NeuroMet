@@ -1,0 +1,19 @@
+{
+  "width": 384,
+  "gene_width": 64,
+  "heads": 8,
+  "layers": 8,
+  "expert_layers": 2,
+  "expert_ratio": 2,
+  "registers": 4,
+  "rank": 48,
+  "dropout": 0.1,
+  "batch": 16,
+  "targets": 128,
+  "nmf_components": 32,
+  "learning_rate": 0.0003,
+  "head_rate": 0.001,
+  "warmup": 0.05,
+  "weight_decay": 0.01,
+  "ranking_weight": 0.15
+}

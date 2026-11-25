@@ -1,0 +1,22 @@
+{
+  "cases": 161,
+  "proteins": 5738,
+  "scored_proteins": 5622,
+  "protein_spearman_mean": 0.4086714489630196,
+  "protein_spearman_median": 0.4232128479411089,
+  "rmse_released_units": 0.4854610826484111,
+  "parameters": {
+    "rna": 18146523,
+    "protein": 5667501,
+    "vae": 6070355
+  },
+  "source_sha256": {
+    "data/test_gbm_rna_df.csv": "30cf124319e148b4a82c2adc248cf7ffea2f198d857a06bb2bc1286c6d6df824",
+    "data/test_gbm_pro_df.csv": "80338ebdd3e4692c06d14fcea10ca34f6c3ec33b13b49de3b523466b83bb380f",
+    "saved_model/embedding/glioma/rna_encoder_best.pth": "f04476c4c5c346117cefa7b6b3293db76eef18980425460855f98881cdcead42",
+    "saved_model/embedding/glioma/pro_encoder_best.pth": "49ec976341078cd5afe5e0d3265a7d824155b08ad77dce10ea780564f2395549",
+    "saved_model/T2Pdecoder/glioma/BN_VAE_best.pth": "cadf92d78cd8c3df46c135029d71fc2741bada5a4f6ef24c5dc2309e99332462",
+    "data/pro_list.csv": "84e6a3403307fbd0767007da489f0133d29b655773e2275776df16a9f9073d07"
+  },
+  "scope": "Author example and released glioma weights, training exposure not assumed independent"
+}

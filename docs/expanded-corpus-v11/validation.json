@@ -1,0 +1,496 @@
+{
+  "integrity": {
+    "core": {
+      "parent_fingerprint": "84211c3c7f7d0a81f64d43d2a8ec5c819d77ad960bfc97b3f95261bf1c863bae",
+      "release_fingerprint": "a61624437aa3a9164b5cd287220e5807cf369cd812166b5b37577abc777a240f",
+      "primary_asset_files_verified": 164,
+      "known_downstream_holdout_overlap": 0,
+      "known_excluded_gpsadb_fit_target_overlap": 0,
+      "retained_parent_tahoe_and_reserved": true,
+      "tahoe_bound_to_current_prepared": true
+    },
+    "academic": {
+      "parent_fingerprint": "786748aaefc3bc50ad9dd8e3bb0d7be4e2e4c48d371ed5807f5f79b8c5f12b7f",
+      "release_fingerprint": "46214779c7c5746dc32526158a6f920f584ecdab9e9c9364a5112397e7726080",
+      "primary_asset_files_verified": 186,
+      "known_downstream_holdout_overlap": 0,
+      "known_excluded_gpsadb_fit_target_overlap": 0,
+      "retained_parent_tahoe_and_reserved": true,
+      "tahoe_bound_to_current_prepared": true
+    }
+  },
+  "suite": {
+    "passed": 144,
+    "skipped": 10
+  },
+  "sampling": {
+    "core": {
+      "seed": 3019,
+      "sampled_batches": 1400,
+      "fitting_profiles_with_active_labels": 6754,
+      "duplicate_donors_in_batch": 0,
+      "task_batches": {
+        "dependency": 200,
+        "abundance": 200,
+        "protein": 200,
+        "drug": 200,
+        "phosphosite": 200,
+        "lipid": 200,
+        "rppa": 200
+      },
+      "panel_batches": {
+        "DepMap__dependency": 200,
+        "PDC000739_RP_Negative": 35,
+        "PDC000464__protein": 14,
+        "PRISM_recovered": 65,
+        "PDC000465_CDAP": 64,
+        "PDC000741_Negative": 109,
+        "TCGA_RPPA_Vial": 198,
+        "PDC000740_HILIC_Negative": 34,
+        "PDC000446__protein": 10,
+        "PDC000615_CDAP": 78,
+        "PDC000740_HILIC_Positive": 32,
+        "BeatAML2_ex_vivo_AUC": 66,
+        "PDC000741_Positive": 91,
+        "FUSCC__abundance": 27,
+        "PDC000742_DIA_protein": 9,
+        "PRISM": 69,
+        "PDC000614_CDAP": 17,
+        "PDC000544_measured_peak_area": 33,
+        "PDC000113__protein": 6,
+        "PDC000248__protein": 11,
+        "PDC000118__protein": 20,
+        "PDC000739_RP_Positive": 22,
+        "ProCan_recovered": 12,
+        "PDC000127__protein": 7,
+        "PDC000120__protein": 9,
+        "PDC000733_TMT_phosphosite": 58,
+        "PDC000270__protein": 7,
+        "PDC000221__protein": 12,
+        "DLBCL__abundance": 17,
+        "PDC000234__protein": 13,
+        "PDC000434__protein": 11,
+        "PDC000125__protein": 10,
+        "ProCan": 9,
+        "PDC000173__protein": 8,
+        "PDC000116__protein": 5,
+        "PDC000153__protein": 4,
+        "PDC000204__protein": 6,
+        "TCGA_RPPA_WeakPair": 2
+      },
+      "finite_label_draws": {
+        "DepMap__dependency": 405182,
+        "PDC000739_RP_Negative": 71680,
+        "PDC000464__protein": 20974,
+        "PRISM_recovered": 52361,
+        "PDC000465_CDAP": 90387,
+        "PDC000741_Negative": 221534,
+        "TCGA_RPPA_Vial": 394764,
+        "PDC000740_HILIC_Negative": 69632,
+        "PDC000446__protein": 18731,
+        "PDC000615_CDAP": 83178,
+        "PDC000740_HILIC_Positive": 65536,
+        "BeatAML2_ex_vivo_AUC": 90237,
+        "PDC000741_Positive": 184673,
+        "FUSCC__abundance": 54016,
+        "PDC000742_DIA_protein": 15826,
+        "PRISM": 92749,
+        "PDC000614_CDAP": 30747,
+        "PDC000544_measured_peak_area": 36864,
+        "PDC000113__protein": 10671,
+        "PDC000248__protein": 19749,
+        "PDC000118__protein": 30473,
+        "PDC000739_RP_Positive": 45056,
+        "ProCan_recovered": 12288,
+        "PDC000127__protein": 13042,
+        "PDC000120__protein": 16763,
+        "PDC000733_TMT_phosphosite": 75870,
+        "PDC000270__protein": 12349,
+        "PDC000221__protein": 21385,
+        "DLBCL__abundance": 20343,
+        "PDC000234__protein": 23919,
+        "PDC000434__protein": 20246,
+        "PDC000125__protein": 18479,
+        "ProCan": 11122,
+        "PDC000173__protein": 13854,
+        "PDC000116__protein": 8331,
+        "PDC000153__protein": 7446,
+        "PDC000204__protein": 10497,
+        "TCGA_RPPA_WeakPair": 3324
+      },
+      "same_donor_fitting_panel_count_distribution": {
+        "3": 220,
+        "2": 472,
+        "4": 6,
+        "1": 5768,
+        "8": 64
+      },
+      "unsupported_panels": {
+        "PDC000464_CDAP": "fewer than two targets with eight measured fitting values"
+      }
+    },
+    "academic": {
+      "seed": 3019,
+      "sampled_batches": 1400,
+      "fitting_profiles_with_active_labels": 6876,
+      "duplicate_donors_in_batch": 0,
+      "task_batches": {
+        "dependency": 200,
+        "abundance": 200,
+        "protein": 200,
+        "drug": 200,
+        "phosphosite": 200,
+        "lipid": 200,
+        "rppa": 200
+      },
+      "panel_batches": {
+        "DepMap__dependency": 200,
+        "PDC000739_RP_Negative": 28,
+        "PDC000464__protein": 7,
+        "PRISM": 27,
+        "PDC000733_TMT_phosphosite": 62,
+        "PDC000741_Positive": 107,
+        "TCGA_RPPA_Vial": 198,
+        "PDC000740_HILIC_Positive": 31,
+        "PDC000113__protein": 10,
+        "GDSC1_AUC": 32,
+        "PDC000465_CDAP": 73,
+        "PDC000741_Negative": 93,
+        "DLBCL__abundance": 28,
+        "PDC000204__protein": 10,
+        "GDSC1_LN_IC50": 24,
+        "PDC000544_measured_peak_area": 37,
+        "PDC000234__protein": 7,
+        "GDSC2_LN_IC50": 30,
+        "ProCan": 12,
+        "PDC000434__protein": 13,
+        "PDC000739_RP_Positive": 26,
+        "PDC000248__protein": 12,
+        "GDSC2_AUC": 27,
+        "PDC000615_CDAP": 65,
+        "FUSCC__abundance": 22,
+        "PDC000173__protein": 9,
+        "PRISM_recovered": 27,
+        "PDC000120__protein": 11,
+        "BeatAML2_ex_vivo_AUC": 33,
+        "PDC000116__protein": 11,
+        "PDC000742_DIA_protein": 19,
+        "PDC000270__protein": 10,
+        "PDC000740_HILIC_Negative": 28,
+        "PDC000614_CDAP": 11,
+        "PDC000127__protein": 10,
+        "ProCan_recovered": 8,
+        "PDC000446__protein": 8,
+        "PDC000118__protein": 8,
+        "ProCan_CMP_RNA": 8,
+        "TCGA_RPPA_WeakPair": 2,
+        "PDC000153__protein": 3,
+        "PDC000125__protein": 7,
+        "PDC000221__protein": 6
+      },
+      "finite_label_draws": {
+        "DepMap__dependency": 405271,
+        "PDC000739_RP_Negative": 57344,
+        "PDC000464__protein": 10962,
+        "PRISM": 36992,
+        "PDC000733_TMT_phosphosite": 81042,
+        "PDC000741_Positive": 217172,
+        "TCGA_RPPA_Vial": 394615,
+        "PDC000740_HILIC_Positive": 63488,
+        "PDC000113__protein": 17974,
+        "GDSC1_AUC": 55439,
+        "PDC000465_CDAP": 103401,
+        "PDC000741_Negative": 188936,
+        "DLBCL__abundance": 33161,
+        "PDC000204__protein": 17531,
+        "GDSC1_LN_IC50": 41513,
+        "PDC000544_measured_peak_area": 41216,
+        "PDC000234__protein": 13016,
+        "GDSC2_LN_IC50": 52107,
+        "ProCan": 14912,
+        "PDC000434__protein": 23376,
+        "PDC000739_RP_Positive": 53248,
+        "PDC000248__protein": 21687,
+        "GDSC2_AUC": 46735,
+        "PDC000615_CDAP": 70861,
+        "FUSCC__abundance": 43776,
+        "PDC000173__protein": 15825,
+        "PRISM_recovered": 21081,
+        "PDC000120__protein": 20238,
+        "BeatAML2_ex_vivo_AUC": 45688,
+        "PDC000116__protein": 18365,
+        "PDC000742_DIA_protein": 34095,
+        "PDC000270__protein": 17982,
+        "PDC000740_HILIC_Negative": 57344,
+        "PDC000614_CDAP": 20437,
+        "PDC000127__protein": 18289,
+        "ProCan_recovered": 8192,
+        "PDC000446__protein": 15059,
+        "PDC000118__protein": 12175,
+        "ProCan_CMP_RNA": 9555,
+        "TCGA_RPPA_WeakPair": 3325,
+        "PDC000153__protein": 5661,
+        "PDC000125__protein": 12930,
+        "PDC000221__protein": 10740
+      },
+      "same_donor_fitting_panel_count_distribution": {
+        "7": 200,
+        "6": 74,
+        "3": 28,
+        "4": 8,
+        "2": 397,
+        "1": 5837,
+        "8": 68,
+        "5": 29
+      },
+      "unsupported_panels": {
+        "PDC000464_CDAP": "fewer than two targets with eight measured fitting values",
+        "PRISM_CMP_RNA": "fewer than two targets with eight measured fitting values"
+      }
+    }
+  },
+  "matched_Ridge": {
+    "eligible_common_panels": 29,
+    "exact_equality_per_panel": true,
+    "split": "donor-disjoint inner validation",
+    "targets_per_panel": 12,
+    "input_gene_limit": 3500,
+    "all_scored_development": {
+      "DepMap__dependency": {
+        "rho": 0.16930197179317474,
+        "targets": 11,
+        "observations": 1628
+      },
+      "DLBCL__abundance": {
+        "rho": 0.17678570747375488,
+        "targets": 4,
+        "observations": 34
+      },
+      "FUSCC__abundance": {
+        "rho": 0.21575234830379486,
+        "targets": 12,
+        "observations": 420
+      },
+      "PDC000125__protein": {
+        "rho": 0.37294235825538635,
+        "targets": 12,
+        "observations": 158
+      },
+      "PDC000120__protein": {
+        "rho": 0.4150620698928833,
+        "targets": 11,
+        "observations": 161
+      },
+      "PDC000116__protein": {
+        "rho": 0.2921527624130249,
+        "targets": 11,
+        "observations": 173
+      },
+      "PDC000118__protein": {
+        "rho": 0.41170164942741394,
+        "targets": 12,
+        "observations": 170
+      },
+      "PDC000127__protein": {
+        "rho": 0.5082038044929504,
+        "targets": 12,
+        "observations": 192
+      },
+      "PDC000221__protein": {
+        "rho": 0.2932320535182953,
+        "targets": 11,
+        "observations": 129
+      },
+      "PDC000234__protein": {
+        "rho": 0.45143187046051025,
+        "targets": 12,
+        "observations": 165
+      },
+      "PDC000153__protein": {
+        "rho": 0.4744342863559723,
+        "targets": 12,
+        "observations": 219
+      },
+      "PDC000113__protein": {
+        "rho": 0.2420671433210373,
+        "targets": 11,
+        "observations": 120
+      },
+      "PDC000173__protein": {
+        "rho": 0.23467685282230377,
+        "targets": 11,
+        "observations": 161
+      },
+      "PDC000434__protein": {
+        "rho": 0.332843542098999,
+        "targets": 11,
+        "observations": 131
+      },
+      "PDC000464__protein": {
+        "rho": 0.488095223903656,
+        "targets": 8,
+        "observations": 64
+      },
+      "PDC000248__protein": {
+        "rho": 0.44867512583732605,
+        "targets": 11,
+        "observations": 240
+      },
+      "PDC000270__protein": {
+        "rho": 0.4276520013809204,
+        "targets": 12,
+        "observations": 175
+      },
+      "PDC000446__protein": {
+        "rho": 0.5437833666801453,
+        "targets": 12,
+        "observations": 177
+      },
+      "PDC000733_TMT_phosphosite": {
+        "rho": 0.39657872915267944,
+        "targets": 5,
+        "observations": 65
+      },
+      "PDC000739_RP_Negative": {
+        "rho": 0.2696078419685364,
+        "targets": 12,
+        "observations": 192
+      },
+      "PDC000739_RP_Positive": {
+        "rho": 0.1615196019411087,
+        "targets": 12,
+        "observations": 192
+      },
+      "PDC000740_HILIC_Negative": {
+        "rho": 0.3629901707172394,
+        "targets": 12,
+        "observations": 192
+      },
+      "PDC000740_HILIC_Positive": {
+        "rho": 0.22524510324001312,
+        "targets": 12,
+        "observations": 192
+      },
+      "PDC000741_Negative": {
+        "rho": 0.25661763548851013,
+        "targets": 12,
+        "observations": 192
+      },
+      "PDC000741_Positive": {
+        "rho": 0.24970239400863647,
+        "targets": 12,
+        "observations": 191
+      },
+      "PDC000742_DIA_protein": {
+        "rho": 0.5383187532424927,
+        "targets": 10,
+        "observations": 149
+      },
+      "PRISM": {
+        "rho": 0.07794684916734695,
+        "targets": 12,
+        "observations": 845
+      },
+      "PRISM_recovered": {
+        "rho": 0.07823128998279572,
+        "targets": 7,
+        "observations": 56
+      },
+      "ProCan": {
+        "rho": 0.47217172384262085,
+        "targets": 10,
+        "observations": 520
+      }
+    }
+  },
+  "new_task_Ridge": {
+    "BeatAML2_ex_vivo_AUC": {
+      "rho": 0.21108035743236542,
+      "targets": 12,
+      "observations": 815
+    },
+    "PDC000614_CDAP": {
+      "rho": 0.49775055050849915,
+      "targets": 12,
+      "observations": 287
+    },
+    "PDC000615_CDAP": {
+      "rho": 0.5018491148948669,
+      "targets": 10,
+      "observations": 206
+    },
+    "TCGA_RPPA_Vial": {
+      "rho": 0.6463257670402527,
+      "targets": 12,
+      "observations": 13480
+    },
+    "TCGA_RPPA_WeakPair": {
+      "rho": null,
+      "targets": 0,
+      "observations": 0
+    }
+  },
+  "Parse_Ridge_smoke": {
+    "status": "engineering_smoke",
+    "fit_only_features": 512,
+    "fit_conditions": 672,
+    "scores": {
+      "donor_hold": {
+        "conditions": 200,
+        "ridge_rmse": 0.826974696017624,
+        "fit_mean_rmse": 0.8654637336730957
+      },
+      "stimulus_hold": {
+        "conditions": 404,
+        "ridge_rmse": 0.8236277109831076,
+        "fit_mean_rmse": 0.8455841541290283
+      }
+    }
+  },
+  "interface_smoke": {
+    "direct": {
+      "step": 14,
+      "rna_profiles": 56,
+      "observed_target_labels": 1216,
+      "unique_donors": 56,
+      "device": "cpu",
+      "prepared_fingerprint": "5071accf0705ee21989ac0b1225f1be574e3d6e8327c0718405d4e0c2600af8c",
+      "upstream": null,
+      "evaluated_panels": 31
+    },
+    "jepa": {
+      "step": 14,
+      "rna_profiles": 56,
+      "observed_target_labels": 1216,
+      "unique_donors": 56,
+      "device": "cpu",
+      "prepared_fingerprint": "5071accf0705ee21989ac0b1225f1be574e3d6e8327c0718405d4e0c2600af8c",
+      "upstream": null,
+      "evaluated_panels": 31
+    },
+    "tahoe": {
+      "step": 14,
+      "rna_profiles": 56,
+      "observed_target_labels": 1216,
+      "unique_donors": 56,
+      "device": "cpu",
+      "prepared_fingerprint": "5071accf0705ee21989ac0b1225f1be574e3d6e8327c0718405d4e0c2600af8c",
+      "upstream": null,
+      "evaluated_panels": 31
+    }
+  },
+  "perturbation_interface_smoke": {
+    "CD4_Arrayed": {
+      "optimizer_updates": 2,
+      "conditions_sampled": 32
+    },
+    "GPSAdb": {
+      "optimizer_updates": 2,
+      "conditions_sampled": 16
+    },
+    "Tahoe_14_v11": {
+      "optimizer_updates": 2,
+      "checkpoint_validated_in_student": true
+    }
+  }
+}

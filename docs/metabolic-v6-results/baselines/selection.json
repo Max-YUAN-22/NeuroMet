@@ -1,0 +1,56 @@
+{
+  "selection": {
+    "transcriptome_source_ridge": {
+      "view": "rank",
+      "strength": 0.05,
+      "development_full": 0.06359459389932454
+    },
+    "source_ridge": {
+      "view": "rank",
+      "strength": 1.0,
+      "development_full": 0.05966362822800875
+    },
+    "ridge": {
+      "view": "rank",
+      "strength": 1.0,
+      "development_full": 0.04846972576342523
+    },
+    "kernel_rbf": {
+      "view": "native",
+      "strength": 1.0,
+      "development_full": 0.046876628883183
+    },
+    "lasso": {
+      "view": "rank",
+      "strength": 0.005,
+      "development_full": 0.03194868529681116
+    },
+    "elastic_net": {
+      "view": "rank",
+      "strength": 0.01,
+      "development_full": 0.02794726483989507
+    }
+  },
+  "fixed_training_hashes": {
+    "PRAD": "3fb9ac7b3669114b3890f7f4f32d9a428785e70a3c1c023bef2ceb07fc85459c",
+    "ICC": "fdb3df9dba6a11eb1d4b2f382f7f6b1c1e591c72c1205626eb8f553149736070",
+    "DLBCL": "123366fd7ae8e607164f99ea84e1f8775b65dfa4341b56a94980c11347cd7ed8",
+    "BRCA1": "02fa82552340adf26b22714aa5008ec1fc35863f9202f1a66b058d78c395ea25",
+    "CCLE": "b6adaf6270cff89c359ebf1597ccf8968c713c1cf5ec4182eafe5d3a2743a242",
+    "IPOP": "9f37a3638abf7048c848b8af8243e597040e432ad1825828da00235ec8a61665",
+    "FUSCC": "faaafc7f685b956177f3b23bb30420f3e0a55153aa8ea712d5da47bb5ab35031"
+  },
+  "wide_training_hashes": {
+    "PRAD": "29007cf9470931d727f913676a668f6017e3f362cd70597d330aea8a2beacb9e",
+    "ICC": "fc9df7537a3f093d2ea5ab5c47f95652b014b8c9db8ae4322bc0d0dde4ad9f3d",
+    "DLBCL": "b8ee018322fa64a3fc094ca681a3d469a8baffd4fb39438c11d3e45540cb12af",
+    "BRCA1": "2482939c29c073bc61906f4ca5c773125e51c14be2e2d08b8786ec05060b757e",
+    "CCLE": "5d84114b6c1e52848e74793ee1d2c3cb0170c228e06e30d8f6988f9ba8765eda",
+    "IPOP": "9b4aaf9dee633d7fd070a7607eed9e461fe9ef2892aa474d7002e96cf0806561",
+    "FUSCC": "06957a72845f0e108f707ae1443952845efd821c1ede7ef6d1b86fd6f11dbeb3"
+  },
+  "key_sha256": "64e0dc898d08ec901472bf810566b211438822347b1391f2ace12bacd2af3b09",
+  "criterion": "mean of four full-panel LOSO medians",
+  "code_sha256": "68a46105efa536fb9258ede6b4d810315fdb45c56a338bb4515f8e869969236d",
+  "existing_only": false
+}

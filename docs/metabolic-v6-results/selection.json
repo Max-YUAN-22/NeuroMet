@@ -1,0 +1,60 @@
+{
+  "baseline_selection_sha256": "eb2653c81e9648ff1a58cc7e2dd3dc181c34187a0e40c8a41dc53f8cfb4a59f3",
+  "blend": {
+    "development": {
+      "0.25": 0.06873707426711917,
+      "0.5": 0.06630189251154661,
+      "0.75": 0.06578157935291529
+    },
+    "oof_sha256": "860f6f5ad8034f80edd4e8087cbc3732552bd30087651801a57c200cf4a6f9c8",
+    "scale": 0.42008043825626373,
+    "weight": 0.25
+  },
+  "candidates": [
+    "joint-gem",
+    "pre-joint-gem"
+  ],
+  "confirmation_sha256": "6d96538bbd093db087dfdce711c40db0ac9ad096db1623726bead81ef4e47c7e",
+  "encoder_sha256": "1ed34ec93450c645211ed5dac906df6b868716a3b238129391024d3ddc626b44",
+  "full_development_ensemble": 0.05789105175063014,
+  "models": {
+    "pre-joint-gem": {
+      "balance": true,
+      "epoch": 20,
+      "view": "rank"
+    },
+    "pre-joint-mlp": {
+      "balance": true,
+      "epoch": 20,
+      "view": "rank"
+    },
+    "pre-joint-shuffled": {
+      "balance": true,
+      "epoch": 20,
+      "view": "rank"
+    }
+  },
+  "pretrained": "artifacts/metabolic-v6/pretraining-wide/encoder.pt",
+  "primary_baseline": "transcriptome_source_ridge",
+  "primary_baseline_development": 0.06359459389932454,
+  "primary_model": "pre-joint-gem",
+  "seed_files": {
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-BRCA1-7133.npz": "13560fd5025c29c38eb89d7e7c1d1b91697fd6acffb321b631b723428a9e467e",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-BRCA1-9419.npz": "f205723f5ec903c35c8e44ae7e48f96bb89bb0da4052dfdf7c567db8440cc142",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-DLBCL-7133.npz": "6b683121b7ef4bb7817b7e3cfd087215025852bace55fc0b34a2bb488264762d",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-DLBCL-9419.npz": "e5beb285001589ba24a868ee03f69726be88ce7bef508dd592f9da299ac3c52a",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-ICC-7133.npz": "2743adb9a059d25df62dd47433a022788fcd87c36b6c0973555289d4a3bd05ac",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-ICC-9419.npz": "c74e886b29ba415c1bf6e2c7bfbd64f3de1d21a6fe137797b1d247234ed992fb",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-PRAD-7133.npz": "9db6b790fb52cf249c4a813ff1fff5470e764d296f1b0dc8d0d18963d843b625",
+    "artifacts/metabolic-v6/full-prewide-confirm/pre-joint-gem-rank-PRAD-9419.npz": "46e2acf029ab0938f37acd02686e78c8cd9343d8d2783f4f55354daea226e47c",
+    "artifacts/metabolic-v6/full-prewide/pre-joint-gem-rank-BRCA1-3019.npz": "871023e6f795fad845429cac698abb1ac4aad6cebd6f0b4601b2c6fda7ed7f0f",
+    "artifacts/metabolic-v6/full-prewide/pre-joint-gem-rank-DLBCL-3019.npz": "7ccc2b7d726a42d3b7982d4b2f2ac2069d1ab1ff5eaf0d1cb0bf5d00b48ef2f3",
+    "artifacts/metabolic-v6/full-prewide/pre-joint-gem-rank-ICC-3019.npz": "248088e7d4ecb1601b30ec326108f677ef208b1c89d16703e56da1f4d9bb19b7",
+    "artifacts/metabolic-v6/full-prewide/pre-joint-gem-rank-PRAD-3019.npz": "eb4c6c342b8cc29e4212ce615472e24a4fc8bde8a56cdd4db79b1b360a74f985"
+  },
+  "seeds": [
+    3019,
+    7133,
+    9419
+  ]
+}

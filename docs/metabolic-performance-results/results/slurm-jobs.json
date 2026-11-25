@@ -1,0 +1,131 @@
+{
+  "observed": "2026-11-23T14:47:42+08:00",
+  "jobs": [
+    {
+      "JobID": "29070",
+      "Partition": "h800_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:10:22",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T13:05:17",
+      "End": "2026-11-23T13:15:39"
+    },
+    {
+      "JobID": "29072",
+      "Partition": "h800_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:10:54",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T13:05:17",
+      "End": "2026-11-23T13:16:11"
+    },
+    {
+      "JobID": "29326",
+      "Partition": "a100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:10:05",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T13:08:47",
+      "End": "2026-11-23T13:18:52"
+    },
+    {
+      "JobID": "29327",
+      "Partition": "a100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:24:32",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T13:11:17",
+      "End": "2026-11-23T13:35:49"
+    },
+    {
+      "JobID": "29328",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:04:41",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:03:56",
+      "End": "2026-11-23T12:08:37"
+    },
+    {
+      "JobID": "29329",
+      "Partition": "v100_batch",
+      "State": "FAILED",
+      "Elapsed": "00:01:44",
+      "ExitCode": "1:0",
+      "Start": "2026-11-23T12:04:58",
+      "End": "2026-11-23T12:06:42"
+    },
+    {
+      "JobID": "29330",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:04:25",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:07:36",
+      "End": "2026-11-23T12:12:01"
+    },
+    {
+      "JobID": "29331",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:08:50",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:09:14",
+      "End": "2026-11-23T12:18:04"
+    },
+    {
+      "JobID": "29332",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:08:58",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:12:14",
+      "End": "2026-11-23T12:21:12"
+    },
+    {
+      "JobID": "29335",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:47:51",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:18:57",
+      "End": "2026-11-23T13:06:48"
+    },
+    {
+      "JobID": "29336",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:39:34",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:21:19",
+      "End": "2026-11-23T13:00:53"
+    },
+    {
+      "JobID": "29352",
+      "Partition": "gpu_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:10:58",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T12:36:47",
+      "End": "2026-11-23T12:47:45"
+    },
+    {
+      "JobID": "29367",
+      "Partition": "h800_batch",
+      "State": "PENDING",
+      "Elapsed": "00:00:00",
+      "ExitCode": "0:0",
+      "Start": "Unknown",
+      "End": "Unknown"
+    },
+    {
+      "JobID": "29369",
+      "Partition": "h800_batch",
+      "State": "PENDING",
+      "Elapsed": "00:00:00",
+      "ExitCode": "0:0",
+      "Start": "Unknown",
+      "End": "Unknown"
+    }
+  ]
+}

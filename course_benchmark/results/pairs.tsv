@@ -1,0 +1,328 @@
+reference	lane	endpoint	study	task	method	targets	observations	paired_delta	ci95_low	ci95_high
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	Elastic Net	128	2816	0.06272057	-0.0263358	0.1572575
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	Random Forest	128	2816	0.08630364	0.01123655	0.1615388
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	MetaRidge	128	2816	0.001720426	-0.02294264	0.02355154
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	GPR v1 Pathway	128	2816	0	0	0
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	GPR v2 Hierarchical	128	2816	0	0	0
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub Direct	128	2816	-0.01526327	-0.1188929	0.09668114
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub Multi-task	128	2816	0.02088333	-0.07729717	0.1224387
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub + Ridge residual	128	2816	-0.01973638	-0.05672629	0.008306942
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub + selected residual	128	2816	0.0002823264	-0.00456903	0.004356828
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	OmniPLE	128	2816	0.006652315	-0.08527259	0.1010178
+Ridge	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub Direct seed ensemble	128	2816	-0.05093344	-0.1397737	0.05444603
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	Elastic Net	100	3067	0.02260952	-0.04521621	0.08205646
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	Random Forest	100	3067	0.004291681	-0.04874162	0.05316867
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	MetaRidge	100	3067	0.01667053	-0.01790497	0.04816957
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	GPR v1 Pathway	100	3067	0	0	0
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	GPR v2 Hierarchical	100	3067	0	0	0
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub Direct	100	3067	-0.02908891	-0.08782134	0.03220759
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub Multi-task	100	3067	-0.04197912	-0.08870168	0.00657565
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub + Ridge residual	100	3067	0.003747727	-0.008801467	0.0155493
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub + selected residual	100	3067	0.0005669084	-0.003845404	0.005317663
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	OmniPLE	100	3067	-0.04204644	-0.09730761	0.01472856
+Ridge	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub Direct seed ensemble	100	3067	-0.03945288	-0.08487619	0.004887519
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	Elastic Net	128	21888	-0.02397212	-0.04094112	-0.007279904
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	Random Forest	128	21888	-0.03250543	-0.05861158	-0.006518819
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	MetaRidge	128	21888	-0.002896198	-0.01433707	0.008225808
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	GPR v1 Pathway	128	21888	0	0	0
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	GPR v2 Hierarchical	128	21888	-2.256418e-06	-1.095938e-05	3.124865e-06
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub Direct	128	21888	-0.08978798	-0.1195292	-0.06016581
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub Multi-task	128	21888	-0.08965422	-0.1141913	-0.06177639
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub + Ridge residual	128	21888	-0.0002770969	-0.006397185	0.006162407
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub + selected residual	128	21888	4.605456e-05	-0.001173278	0.001290084
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	OmniPLE	128	21888	-0.09665154	-0.1217831	-0.07009912
+Ridge	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub Direct seed ensemble	128	21888	-0.08059481	-0.1059007	-0.05450124
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	Elastic Net	512	32768	-0.01889904	-0.04272119	0.004928078
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	Random Forest	512	32768	-0.06535775	-0.08923338	-0.04023964
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	MetaRidge	512	32768	0.005848989	-0.002820366	0.01361322
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	GPR v1 Pathway	512	32768	0.0004353394	0.0001228754	0.0007460692
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	GPR v2 Hierarchical	512	32768	-2.660231e-05	-0.0005266505	0.0005007928
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub Direct	512	32768	-0.1282917	-0.1685021	-0.08886727
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub Multi-task	512	32768	-0.1163826	-0.1463262	-0.08444571
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub + Ridge residual	512	32768	0.0003938327	-0.003774796	0.005090165
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub + selected residual	512	32768	-0.0002496518	-0.00104701	0.0005873733
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	OmniPLE	512	32768	-0.1204641	-0.1573557	-0.08151202
+Ridge	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub Direct seed ensemble	512	32768	-0.109219	-0.137915	-0.0777779
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	Elastic Net	256	16244	-0.02335836	-0.04913671	0.002936461
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	Random Forest	256	16244	-0.0749753	-0.1123121	-0.03428885
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	MetaRidge	256	16244	-0.009439827	-0.02055755	0.0008830049
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	GPR v1 Pathway	256	16244	0	0	0
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	GPR v2 Hierarchical	256	16244	0	0	0
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub Direct	256	16244	-0.1532325	-0.1961277	-0.1043545
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub Multi-task	256	16244	-0.1227927	-0.1690773	-0.07335243
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub + Ridge residual	256	16244	0.005725349	-0.00577119	0.01653544
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub + selected residual	256	16244	0.001644488	-0.007141481	0.01039542
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	OmniPLE	256	16244	-0.1561906	-0.1982413	-0.1073687
+Ridge	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub Direct seed ensemble	256	16244	-0.1239259	-0.1643607	-0.07926996
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	Elastic Net	75	4800	-0.0389884	-0.08435539	0.006855296
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	Random Forest	75	4800	-0.09763004	-0.1389442	-0.05637012
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	MetaRidge	75	4800	0.0006562882	-0.01718132	0.01732586
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	GPR v1 Pathway	75	4800	0.002971917	0.0008388295	0.005093166
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	GPR v2 Hierarchical	75	4800	-0.0001816051	-0.003595267	0.003418745
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub Direct	75	4800	-0.1787082	-0.2283262	-0.1262506
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub Multi-task	75	4800	-0.1651388	-0.2061317	-0.1185584
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub + Ridge residual	75	4800	0.004025641	-0.006053988	0.01281968
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub + selected residual	75	4800	5.311355e-05	-0.002140979	0.002303936
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	OmniPLE	75	4800	-0.1913913	-0.2451617	-0.1374198
+Ridge	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub Direct seed ensemble	75	4800	-0.1639341	-0.2029481	-0.1194626
+Ridge	renal_paper_specimen	all	CPTAC	metabolite	UnitedMet	156	7800	-0.03919023	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC	metabolite	MetaRidge	156	7800	-0.005227937	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC	metabolite	GPR v1 Pathway	156	7800	0	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC	metabolite	GPR v2 Hierarchical	156	7800	-0.000361991	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC	metabolite	Reference-only RNA MLP	156	7800	-0.04362976	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC_val	metabolite	UnitedMet	129	9113	-0.03375019	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC_val	metabolite	MetaRidge	129	9113	-0.007045786	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC_val	metabolite	GPR v1 Pathway	129	9113	0.002164432	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC_val	metabolite	GPR v2 Hierarchical	129	9113	0.003528026	NA	NA
+Ridge	renal_paper_specimen	all	CPTAC_val	metabolite	Reference-only RNA MLP	129	9113	-0.03784598	NA	NA
+Ridge	renal_paper_specimen	all	RC18	metabolite	UnitedMet	698	85361	-0.04426526	NA	NA
+Ridge	renal_paper_specimen	all	RC18	metabolite	MetaRidge	698	85361	0.01105397	NA	NA
+Ridge	renal_paper_specimen	all	RC18	metabolite	GPR v1 Pathway	698	85361	-0.0009277219	NA	NA
+Ridge	renal_paper_specimen	all	RC18	metabolite	GPR v2 Hierarchical	698	85361	-0.001807588	NA	NA
+Ridge	renal_paper_specimen	all	RC18	metabolite	Reference-only RNA MLP	698	85361	-0.02146515	NA	NA
+Ridge	renal_paper_specimen	all	RC20	metabolite	UnitedMet	707	48206	-0.01889753	NA	NA
+Ridge	renal_paper_specimen	all	RC20	metabolite	MetaRidge	707	48206	0.03157877	NA	NA
+Ridge	renal_paper_specimen	all	RC20	metabolite	GPR v1 Pathway	707	48206	-0.0005386995	NA	NA
+Ridge	renal_paper_specimen	all	RC20	metabolite	GPR v2 Hierarchical	707	48206	-0.0006656078	NA	NA
+Ridge	renal_paper_specimen	all	RC20	metabolite	Reference-only RNA MLP	707	48206	-0.03257821	NA	NA
+Ridge	renal_paper_specimen	verified	RC18	metabolite	UnitedMet	280	34622	-0.06880855	NA	NA
+Ridge	renal_paper_specimen	verified	RC18	metabolite	MetaRidge	280	34622	0.01214807	NA	NA
+Ridge	renal_paper_specimen	verified	RC18	metabolite	GPR v1 Pathway	280	34622	-0.002312678	NA	NA
+Ridge	renal_paper_specimen	verified	RC18	metabolite	GPR v2 Hierarchical	280	34622	-0.00450606	NA	NA
+Ridge	renal_paper_specimen	verified	RC18	metabolite	Reference-only RNA MLP	280	34622	-0.0261825	NA	NA
+Ridge	renal_paper_specimen	verified	RC20	metabolite	UnitedMet	280	19484	-0.02509868	NA	NA
+Ridge	renal_paper_specimen	verified	RC20	metabolite	MetaRidge	280	19484	0.03883036	NA	NA
+Ridge	renal_paper_specimen	verified	RC20	metabolite	GPR v1 Pathway	280	19484	-0.001360216	NA	NA
+Ridge	renal_paper_specimen	verified	RC20	metabolite	GPR v2 Hierarchical	280	19484	-0.00168066	NA	NA
+Ridge	renal_paper_specimen	verified	RC20	metabolite	Reference-only RNA MLP	280	19484	-0.0322657	NA	NA
+Ridge	renal_resolved_specimen	all	CPTAC	metabolite	UnitedMet	156	7800	-0.03919023	-0.06313774	-0.01338868
+Ridge	renal_resolved_specimen	all	CPTAC	metabolite	MetaRidge	156	7800	-0.005227937	-0.02031649	0.009217603
+Ridge	renal_resolved_specimen	all	CPTAC	metabolite	GPR v1 Pathway	156	7800	0	0	0
+Ridge	renal_resolved_specimen	all	CPTAC	metabolite	GPR v2 Hierarchical	156	7800	-0.000361991	-0.006227251	0.005272578
+Ridge	renal_resolved_specimen	all	CPTAC	metabolite	Reference-only RNA MLP	156	7800	-0.04362976	-0.07355405	-0.01332382
+Ridge	renal_resolved_specimen	all	CPTAC_val	metabolite	UnitedMet	129	9113	-0.03375019	-0.05790839	-0.0105061
+Ridge	renal_resolved_specimen	all	CPTAC_val	metabolite	MetaRidge	129	9113	-0.007045786	-0.01425444	0.0004969827
+Ridge	renal_resolved_specimen	all	CPTAC_val	metabolite	GPR v1 Pathway	129	9113	0.002164432	-0.001075948	0.005072347
+Ridge	renal_resolved_specimen	all	CPTAC_val	metabolite	GPR v2 Hierarchical	129	9113	0.003528026	-0.00191234	0.008860596
+Ridge	renal_resolved_specimen	all	CPTAC_val	metabolite	Reference-only RNA MLP	129	9113	-0.03784598	-0.05758709	-0.01773664
+Ridge	renal_resolved_specimen	all	RC18	metabolite	UnitedMet	683	67754	-0.04709095	-0.06555502	-0.02278516
+Ridge	renal_resolved_specimen	all	RC18	metabolite	MetaRidge	683	67754	0.0007346301	-0.007723736	0.00929235
+Ridge	renal_resolved_specimen	all	RC18	metabolite	GPR v1 Pathway	683	67754	-0.001033503	-0.002779284	0.0008056171
+Ridge	renal_resolved_specimen	all	RC18	metabolite	GPR v2 Hierarchical	683	67754	-0.001657288	-0.004234721	0.001022431
+Ridge	renal_resolved_specimen	all	RC18	metabolite	Reference-only RNA MLP	683	67754	-0.03141352	-0.04620823	-0.01729677
+Ridge	renal_resolved_specimen	all	RC20	metabolite	UnitedMet	690	44021	-0.02306295	-0.04007831	-0.001651158
+Ridge	renal_resolved_specimen	all	RC20	metabolite	MetaRidge	690	44021	0.03637751	0.01206483	0.06803357
+Ridge	renal_resolved_specimen	all	RC20	metabolite	GPR v1 Pathway	690	44021	-0.000836816	-0.003058089	0.000724576
+Ridge	renal_resolved_specimen	all	RC20	metabolite	GPR v2 Hierarchical	690	44021	-0.0007342995	-0.003993837	0.001476157
+Ridge	renal_resolved_specimen	all	RC20	metabolite	Reference-only RNA MLP	690	44021	-0.02406931	-0.05161004	0.003106095
+Ridge	renal_resolved_specimen	verified	RC18	metabolite	UnitedMet	273	27371	-0.06765019	-0.09037677	-0.03567865
+Ridge	renal_resolved_specimen	verified	RC18	metabolite	MetaRidge	273	27371	-0.0007476673	-0.008616599	0.008313451
+Ridge	renal_resolved_specimen	verified	RC18	metabolite	GPR v1 Pathway	273	27371	-0.002585651	-0.006953299	0.002015518
+Ridge	renal_resolved_specimen	verified	RC18	metabolite	GPR v2 Hierarchical	273	27371	-0.004146254	-0.01059456	0.002557949
+Ridge	renal_resolved_specimen	verified	RC18	metabolite	Reference-only RNA MLP	273	27371	-0.0356609	-0.05416922	-0.01945858
+Ridge	renal_resolved_specimen	verified	RC20	metabolite	UnitedMet	276	17831	-0.02546072	-0.05080753	-0.0005623133
+Ridge	renal_resolved_specimen	verified	RC20	metabolite	MetaRidge	276	17831	0.04339042	0.01599978	0.07904823
+Ridge	renal_resolved_specimen	verified	RC20	metabolite	GPR v1 Pathway	276	17831	-0.00209204	-0.007645222	0.00181144
+Ridge	renal_resolved_specimen	verified	RC20	metabolite	GPR v2 Hierarchical	276	17831	-0.001835749	-0.009984592	0.003690393
+Ridge	renal_resolved_specimen	verified	RC20	metabolite	Reference-only RNA MLP	276	17831	-0.01976094	-0.05186673	0.00852704
+Ridge	renal_strict_donor	all	CPTAC	metabolite	UnitedMet	156	7800	-0.04780409	-0.07336771	-0.0207384
+Ridge	renal_strict_donor	all	CPTAC	metabolite	MetaRidge	156	7800	-0.01099948	-0.02524841	0.003663033
+Ridge	renal_strict_donor	all	CPTAC	metabolite	GPR v1 Pathway	156	7800	0.002120848	-0.003525248	0.007091716
+Ridge	renal_strict_donor	all	CPTAC	metabolite	GPR v2 Hierarchical	156	7800	0.00316619	-0.002034081	0.008188372
+Ridge	renal_strict_donor	all	CPTAC	metabolite	Reference-only RNA MLP	156	7800	-0.05716625	-0.08360601	-0.02806974
+Ridge	renal_strict_donor	all	CPTAC_val	metabolite	UnitedMet	129	7196	-0.08478001	-0.111694	-0.05789563
+Ridge	renal_strict_donor	all	CPTAC_val	metabolite	MetaRidge	129	7196	0.006255393	-0.006691688	0.02000847
+Ridge	renal_strict_donor	all	CPTAC_val	metabolite	GPR v1 Pathway	129	7196	-0.00140442	-0.006827425	0.004370716
+Ridge	renal_strict_donor	all	CPTAC_val	metabolite	GPR v2 Hierarchical	129	7196	0.0005226683	-0.004961357	0.006431805
+Ridge	renal_strict_donor	all	CPTAC_val	metabolite	Reference-only RNA MLP	129	7196	-0.03525641	-0.05918607	-0.007928907
+Ridge	renal_strict_donor	all	RC18	metabolite	UnitedMet	683	11277	-0.02916678	-0.05649298	0.0005941674
+Ridge	renal_strict_donor	all	RC18	metabolite	MetaRidge	683	11277	0.0001036447	-0.01243286	0.01278688
+Ridge	renal_strict_donor	all	RC18	metabolite	GPR v1 Pathway	683	11277	-0.001278666	-0.004945302	0.00241791
+Ridge	renal_strict_donor	all	RC18	metabolite	GPR v2 Hierarchical	683	11277	-0.001980284	-0.008652977	0.005253111
+Ridge	renal_strict_donor	all	RC18	metabolite	Reference-only RNA MLP	683	11277	-0.03471525	-0.07051261	0.001314814
+Ridge	renal_strict_donor	all	RC20	metabolite	UnitedMet	687	8161	-0.04507011	-0.08422594	0.0004885087
+Ridge	renal_strict_donor	all	RC20	metabolite	MetaRidge	687	8161	-0.02455402	-0.05513723	0.007735488
+Ridge	renal_strict_donor	all	RC20	metabolite	GPR v1 Pathway	687	8161	0.001815271	-0.00340024	0.007323031
+Ridge	renal_strict_donor	all	RC20	metabolite	GPR v2 Hierarchical	687	8161	0.004299005	-0.002330553	0.009813395
+Ridge	renal_strict_donor	all	RC20	metabolite	Reference-only RNA MLP	687	8161	-0.1166774	-0.1637825	-0.04443536
+Ridge	renal_strict_donor	verified	RC18	metabolite	UnitedMet	273	4504	-0.04384079	-0.07935672	-0.002346199
+Ridge	renal_strict_donor	verified	RC18	metabolite	MetaRidge	273	4504	-0.003190907	-0.01958648	0.01527097
+Ridge	renal_strict_donor	verified	RC18	metabolite	GPR v1 Pathway	273	4504	-0.003199006	-0.01237231	0.006049202
+Ridge	renal_strict_donor	verified	RC18	metabolite	GPR v2 Hierarchical	273	4504	-0.004954336	-0.02164829	0.0131424
+Ridge	renal_strict_donor	verified	RC18	metabolite	Reference-only RNA MLP	273	4504	-0.03785341	-0.08416419	0.008830176
+Ridge	renal_strict_donor	verified	RC20	metabolite	UnitedMet	275	3270	-0.06753207	-0.1230924	0.0110344
+Ridge	renal_strict_donor	verified	RC20	metabolite	MetaRidge	275	3270	-0.05397556	-0.104776	-0.002613258
+Ridge	renal_strict_donor	verified	RC20	metabolite	GPR v1 Pathway	275	3270	0.004534877	-0.008494417	0.01829426
+Ridge	renal_strict_donor	verified	RC20	metabolite	GPR v2 Hierarchical	275	3270	0.0107397	-0.005822146	0.02451565
+Ridge	renal_strict_donor	verified	RC20	metabolite	Reference-only RNA MLP	275	3270	-0.1364229	-0.2086065	-0.04438675
+Ridge	gaze_cohort	all	RC18	metabolite	MetaRidge	179	22209	0.005346373	NA	NA
+Ridge	gaze_cohort	all	RC18	metabolite	UnitedMet	179	22209	-0.07079613	NA	NA
+Ridge	gaze_cohort	all	RC18	metabolite	GAZE frozen	179	22209	-0.2790817	NA	NA
+Ridge	gaze_cohort	all	RC20	metabolite	MetaRidge	179	12486	0.04801627	NA	NA
+Ridge	gaze_cohort	all	RC20	metabolite	UnitedMet	179	12486	-0.0243074	NA	NA
+Ridge	gaze_cohort	all	RC20	metabolite	GAZE frozen	179	12486	-0.3016607	NA	NA
+Ridge	gaze_cohort	verified	RC18	metabolite	MetaRidge	179	22209	0.005346373	NA	NA
+Ridge	gaze_cohort	verified	RC18	metabolite	UnitedMet	179	22209	-0.07079613	NA	NA
+Ridge	gaze_cohort	verified	RC18	metabolite	GAZE frozen	179	22209	-0.2790817	NA	NA
+Ridge	gaze_cohort	verified	RC20	metabolite	MetaRidge	179	12486	0.04801627	NA	NA
+Ridge	gaze_cohort	verified	RC20	metabolite	UnitedMet	179	12486	-0.0243074	NA	NA
+Ridge	gaze_cohort	verified	RC20	metabolite	GAZE frozen	179	12486	-0.3016607	NA	NA
+Ridge	gaze_cohort_resolved	all	RC18	metabolite	MetaRidge	174	17525	-0.008949536	-0.01765977	0.002527936
+Ridge	gaze_cohort_resolved	all	RC18	metabolite	UnitedMet	174	17525	-0.07297642	-0.1029753	-0.03054787
+Ridge	gaze_cohort_resolved	all	RC18	metabolite	GAZE frozen	174	17525	-0.2970851	-0.3302967	-0.2628079
+Ridge	gaze_cohort_resolved	all	RC20	metabolite	MetaRidge	176	11420	0.05433072	0.01920706	0.1026419
+Ridge	gaze_cohort_resolved	all	RC20	metabolite	UnitedMet	176	11420	-0.02589967	-0.05712054	0.007757539
+Ridge	gaze_cohort_resolved	all	RC20	metabolite	GAZE frozen	176	11420	-0.2892462	-0.3645602	-0.1957519
+Ridge	gaze_cohort_resolved	verified	RC18	metabolite	MetaRidge	174	17525	-0.008949536	-0.01765977	0.002527936
+Ridge	gaze_cohort_resolved	verified	RC18	metabolite	UnitedMet	174	17525	-0.07297642	-0.1029753	-0.03054787
+Ridge	gaze_cohort_resolved	verified	RC18	metabolite	GAZE frozen	174	17525	-0.2970851	-0.3302967	-0.2628079
+Ridge	gaze_cohort_resolved	verified	RC20	metabolite	MetaRidge	176	11420	0.05433072	0.01920706	0.1026419
+Ridge	gaze_cohort_resolved	verified	RC20	metabolite	UnitedMet	176	11420	-0.02589967	-0.05712054	0.007757539
+Ridge	gaze_cohort_resolved	verified	RC20	metabolite	GAZE frozen	176	11420	-0.2892462	-0.3645602	-0.1957519
+Ridge	gaze_cohort_plus_targets	all	RC18	metabolite	MetaRidge	15	1974	-0.01503155	NA	NA
+Ridge	gaze_cohort_plus_targets	all	RC18	metabolite	UnitedMet	15	1974	-0.009898994	NA	NA
+Ridge	gaze_cohort_plus_targets	all	RC18	metabolite	GAZE frozen	15	1974	-0.1405611	NA	NA
+Ridge	gaze_cohort_plus_targets	all	RC20	metabolite	MetaRidge	15	1113	0.01568793	NA	NA
+Ridge	gaze_cohort_plus_targets	all	RC20	metabolite	UnitedMet	15	1113	-0.02760827	NA	NA
+Ridge	gaze_cohort_plus_targets	all	RC20	metabolite	GAZE frozen	15	1113	-0.2427512	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	RC18	metabolite	MetaRidge	15	1974	-0.01503155	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	RC18	metabolite	UnitedMet	15	1974	-0.009898994	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	RC18	metabolite	GAZE frozen	15	1974	-0.1405611	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	RC20	metabolite	MetaRidge	15	1113	0.01568793	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	RC20	metabolite	UnitedMet	15	1113	-0.02760827	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	RC20	metabolite	GAZE frozen	15	1113	-0.2427512	NA	NA
+Ridge	gaze_cohort_plus_targets_resolved	all	RC18	metabolite	MetaRidge	14	1538	-0.03632941	-0.06419823	-0.006119603
+Ridge	gaze_cohort_plus_targets_resolved	all	RC18	metabolite	UnitedMet	14	1538	-0.09066002	-0.1429626	-0.0281703
+Ridge	gaze_cohort_plus_targets_resolved	all	RC18	metabolite	GAZE frozen	14	1538	-0.1958351	-0.2856077	-0.1041348
+Ridge	gaze_cohort_plus_targets_resolved	all	RC20	metabolite	MetaRidge	15	1023	0.02506586	-0.03119077	0.09219356
+Ridge	gaze_cohort_plus_targets_resolved	all	RC20	metabolite	UnitedMet	15	1023	-0.01433289	-0.0818788	0.05645838
+Ridge	gaze_cohort_plus_targets_resolved	all	RC20	metabolite	GAZE frozen	15	1023	-0.2288785	-0.3509601	-0.05835968
+Ridge	gaze_cohort_plus_targets_resolved	verified	RC18	metabolite	MetaRidge	14	1538	-0.03632941	-0.06419823	-0.006119603
+Ridge	gaze_cohort_plus_targets_resolved	verified	RC18	metabolite	UnitedMet	14	1538	-0.09066002	-0.1429626	-0.0281703
+Ridge	gaze_cohort_plus_targets_resolved	verified	RC18	metabolite	GAZE frozen	14	1538	-0.1958351	-0.2856077	-0.1041348
+Ridge	gaze_cohort_plus_targets_resolved	verified	RC20	metabolite	MetaRidge	15	1023	0.02506586	-0.03119077	0.09219356
+Ridge	gaze_cohort_plus_targets_resolved	verified	RC20	metabolite	UnitedMet	15	1023	-0.01433289	-0.0818788	0.05645838
+Ridge	gaze_cohort_plus_targets_resolved	verified	RC20	metabolite	GAZE frozen	15	1023	-0.2288785	-0.3509601	-0.05835968
+Ridge	v12_oof	all	NA	metabolite	Elastic Net	868	60539	0.01061473	-0.01960907	0.03947147
+Ridge	v12_oof	all	NA	metabolite	Random Forest	868	60539	-0.001816965	-0.02690903	0.02259427
+Ridge	v12_oof	all	NA	metabolite	MetaRidge	868	60539	0.005335937	-0.005455855	0.01562206
+Ridge	v12_oof	all	NA	metabolite	GPR v1 Pathway	868	60539	0.0001088349	3.071886e-05	0.0001865173
+Ridge	v12_oof	all	NA	metabolite	GPR v2 Hierarchical	868	60539	-7.214682e-06	-0.0001323142	0.0001249109
+Ridge	v12_oof	all	NA	metabolite	ProgramHub Direct	868	60539	-0.06560796	-0.0985041	-0.03041862
+Ridge	v12_oof	all	NA	metabolite	ProgramHub Multi-task	868	60539	-0.05678316	-0.08770021	-0.02630654
+Ridge	v12_oof	all	NA	metabolite	ProgramHub + Ridge residual	868	60539	-0.003967979	-0.0134015	0.003840856
+Ridge	v12_oof	all	NA	metabolite	ProgramHub + selected residual	868	60539	0.0001614094	-0.00143496	0.001837465
+Ridge	v12_oof	all	NA	metabolite	OmniPLE	868	60539	-0.06312744	-0.09311109	-0.03180329
+Ridge	v12_oof	all	NA	metabolite	ProgramHub Direct seed ensemble	868	60539	-0.07005003	-0.09707626	-0.03921183
+Ridge	v12_oof	all	NA	lipid	Elastic Net	256	16244	-0.02335836	-0.04913671	0.002936461
+Ridge	v12_oof	all	NA	lipid	Random Forest	256	16244	-0.0749753	-0.1123121	-0.03428885
+Ridge	v12_oof	all	NA	lipid	MetaRidge	256	16244	-0.009439827	-0.02055755	0.0008830049
+Ridge	v12_oof	all	NA	lipid	GPR v1 Pathway	256	16244	0	0	0
+Ridge	v12_oof	all	NA	lipid	GPR v2 Hierarchical	256	16244	0	0	0
+Ridge	v12_oof	all	NA	lipid	ProgramHub Direct	256	16244	-0.1532325	-0.1961277	-0.1043545
+Ridge	v12_oof	all	NA	lipid	ProgramHub Multi-task	256	16244	-0.1227927	-0.1690773	-0.07335243
+Ridge	v12_oof	all	NA	lipid	ProgramHub + Ridge residual	256	16244	0.005725349	-0.00577119	0.01653544
+Ridge	v12_oof	all	NA	lipid	ProgramHub + selected residual	256	16244	0.001644488	-0.007141481	0.01039542
+Ridge	v12_oof	all	NA	lipid	OmniPLE	256	16244	-0.1561906	-0.1982413	-0.1073687
+Ridge	v12_oof	all	NA	lipid	ProgramHub Direct seed ensemble	256	16244	-0.1239259	-0.1643607	-0.07926996
+Ridge	v12_oof	verified	NA	metabolite	Elastic Net	75	4800	-0.0389884	-0.08435539	0.006855296
+Ridge	v12_oof	verified	NA	metabolite	Random Forest	75	4800	-0.09763004	-0.1389442	-0.05637012
+Ridge	v12_oof	verified	NA	metabolite	MetaRidge	75	4800	0.0006562882	-0.01718132	0.01732586
+Ridge	v12_oof	verified	NA	metabolite	GPR v1 Pathway	75	4800	0.002971917	0.0008388295	0.005093166
+Ridge	v12_oof	verified	NA	metabolite	GPR v2 Hierarchical	75	4800	-0.0001816051	-0.003595267	0.003418745
+Ridge	v12_oof	verified	NA	metabolite	ProgramHub Direct	75	4800	-0.1787082	-0.2283262	-0.1262506
+Ridge	v12_oof	verified	NA	metabolite	ProgramHub Multi-task	75	4800	-0.1651388	-0.2061317	-0.1185584
+Ridge	v12_oof	verified	NA	metabolite	ProgramHub + Ridge residual	75	4800	0.004025641	-0.006053988	0.01281968
+Ridge	v12_oof	verified	NA	metabolite	ProgramHub + selected residual	75	4800	5.311355e-05	-0.002140979	0.002303936
+Ridge	v12_oof	verified	NA	metabolite	OmniPLE	75	4800	-0.1913913	-0.2451617	-0.1374198
+Ridge	v12_oof	verified	NA	metabolite	ProgramHub Direct seed ensemble	75	4800	-0.1639341	-0.2029481	-0.1194626
+Ridge	renal_paper_specimen	all	NA	metabolite	UnitedMet	1690	150480	-0.0340258	NA	NA
+Ridge	renal_paper_specimen	all	NA	metabolite	MetaRidge	1690	150480	0.007589754	NA	NA
+Ridge	renal_paper_specimen	all	NA	metabolite	GPR v1 Pathway	1690	150480	0.0001745028	NA	NA
+Ridge	renal_paper_specimen	all	NA	metabolite	GPR v2 Hierarchical	1690	150480	0.0001732096	NA	NA
+Ridge	renal_paper_specimen	all	NA	metabolite	Reference-only RNA MLP	1690	150480	-0.03387977	NA	NA
+Ridge	renal_paper_specimen	verified	NA	metabolite	UnitedMet	560	54106	-0.04695361	NA	NA
+Ridge	renal_paper_specimen	verified	NA	metabolite	MetaRidge	560	54106	0.02548922	NA	NA
+Ridge	renal_paper_specimen	verified	NA	metabolite	GPR v1 Pathway	560	54106	-0.001836447	NA	NA
+Ridge	renal_paper_specimen	verified	NA	metabolite	GPR v2 Hierarchical	560	54106	-0.00309336	NA	NA
+Ridge	renal_paper_specimen	verified	NA	metabolite	Reference-only RNA MLP	560	54106	-0.0292241	NA	NA
+Ridge	renal_resolved_specimen	all	NA	metabolite	UnitedMet	1658	128688	-0.03577358	-0.04571285	-0.02351421
+Ridge	renal_resolved_specimen	all	NA	metabolite	MetaRidge	1658	128688	0.006209603	-0.001667412	0.01541638
+Ridge	renal_resolved_specimen	all	NA	metabolite	GPR v1 Pathway	1658	128688	7.352826e-05	-0.0009194229	0.001001387
+Ridge	renal_resolved_specimen	all	NA	metabolite	GPR v2 Hierarchical	1658	128688	0.0001936119	-0.002081517	0.002340106
+Ridge	renal_resolved_specimen	all	NA	metabolite	Reference-only RNA MLP	1658	128688	-0.03423964	-0.04626817	-0.02203676
+Ridge	renal_resolved_specimen	verified	NA	metabolite	UnitedMet	549	45202	-0.04655545	-0.06325545	-0.02597751
+Ridge	renal_resolved_specimen	verified	NA	metabolite	MetaRidge	549	45202	0.02132138	0.006733162	0.03980051
+Ridge	renal_resolved_specimen	verified	NA	metabolite	GPR v1 Pathway	549	45202	-0.002338846	-0.005707605	0.0008057873
+Ridge	renal_resolved_specimen	verified	NA	metabolite	GPR v2 Hierarchical	549	45202	-0.002991001	-0.007837847	0.001522762
+Ridge	renal_resolved_specimen	verified	NA	metabolite	Reference-only RNA MLP	549	45202	-0.02771092	-0.04652679	-0.01218779
+Ridge	renal_strict_donor	all	NA	metabolite	UnitedMet	1655	34434	-0.05170525	-0.06603154	-0.03495591
+Ridge	renal_strict_donor	all	NA	metabolite	MetaRidge	1655	34434	-0.007298615	-0.01656697	0.002848161
+Ridge	renal_strict_donor	all	NA	metabolite	GPR v1 Pathway	1655	34434	0.0003132585	-0.002165753	0.002735851
+Ridge	renal_strict_donor	all	NA	metabolite	GPR v2 Hierarchical	1655	34434	0.001501895	-0.001567591	0.004328952
+Ridge	renal_strict_donor	all	NA	metabolite	Reference-only RNA MLP	1655	34434	-0.06095383	-0.07760758	-0.03757463
+Ridge	renal_strict_donor	verified	NA	metabolite	UnitedMet	548	7774	-0.05568643	-0.08929443	-0.01175356
+Ridge	renal_strict_donor	verified	NA	metabolite	MetaRidge	548	7774	-0.02858323	-0.0542509	-0.001095064
+Ridge	renal_strict_donor	verified	NA	metabolite	GPR v1 Pathway	548	7774	0.0006679358	-0.007422771	0.008965731
+Ridge	renal_strict_donor	verified	NA	metabolite	GPR v2 Hierarchical	548	7774	0.00289268	-0.008793488	0.01418015
+Ridge	renal_strict_donor	verified	NA	metabolite	Reference-only RNA MLP	548	7774	-0.08713817	-0.1271921	-0.03407156
+Ridge	gaze_cohort	all	NA	metabolite	MetaRidge	358	34695	0.02668132	NA	NA
+Ridge	gaze_cohort	all	NA	metabolite	UnitedMet	358	34695	-0.04755176	NA	NA
+Ridge	gaze_cohort	all	NA	metabolite	GAZE frozen	358	34695	-0.2903712	NA	NA
+Ridge	gaze_cohort	verified	NA	metabolite	MetaRidge	358	34695	0.02668132	NA	NA
+Ridge	gaze_cohort	verified	NA	metabolite	UnitedMet	358	34695	-0.04755176	NA	NA
+Ridge	gaze_cohort	verified	NA	metabolite	GAZE frozen	358	34695	-0.2903712	NA	NA
+Ridge	gaze_cohort_resolved	all	NA	metabolite	MetaRidge	350	28945	0.02269059	0.004507086	0.04745763
+Ridge	gaze_cohort_resolved	all	NA	metabolite	UnitedMet	350	28945	-0.04943805	-0.07034154	-0.02177809
+Ridge	gaze_cohort_resolved	all	NA	metabolite	GAZE frozen	350	28945	-0.2931656	-0.3341775	-0.2422668
+Ridge	gaze_cohort_resolved	verified	NA	metabolite	MetaRidge	350	28945	0.02269059	0.004507086	0.04745763
+Ridge	gaze_cohort_resolved	verified	NA	metabolite	UnitedMet	350	28945	-0.04943805	-0.07034154	-0.02177809
+Ridge	gaze_cohort_resolved	verified	NA	metabolite	GAZE frozen	350	28945	-0.2931656	-0.3341775	-0.2422668
+Ridge	gaze_cohort_plus_targets	all	NA	metabolite	MetaRidge	30	3087	0.000328192	NA	NA
+Ridge	gaze_cohort_plus_targets	all	NA	metabolite	UnitedMet	30	3087	-0.01875363	NA	NA
+Ridge	gaze_cohort_plus_targets	all	NA	metabolite	GAZE frozen	30	3087	-0.1916562	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	NA	metabolite	MetaRidge	30	3087	0.000328192	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	NA	metabolite	UnitedMet	30	3087	-0.01875363	NA	NA
+Ridge	gaze_cohort_plus_targets	verified	NA	metabolite	GAZE frozen	30	3087	-0.1916562	NA	NA
+Ridge	gaze_cohort_plus_targets_resolved	all	NA	metabolite	MetaRidge	29	2561	-0.005631776	-0.03688118	0.03176946
+Ridge	gaze_cohort_plus_targets_resolved	all	NA	metabolite	UnitedMet	29	2561	-0.05249645	-0.09686576	-0.003759456
+Ridge	gaze_cohort_plus_targets_resolved	all	NA	metabolite	GAZE frozen	29	2561	-0.2123568	-0.2895896	-0.1210751
+Ridge	gaze_cohort_plus_targets_resolved	verified	NA	metabolite	MetaRidge	29	2561	-0.005631776	-0.03688118	0.03176946
+Ridge	gaze_cohort_plus_targets_resolved	verified	NA	metabolite	UnitedMet	29	2561	-0.05249645	-0.09686576	-0.003759456
+Ridge	gaze_cohort_plus_targets_resolved	verified	NA	metabolite	GAZE frozen	29	2561	-0.2123568	-0.2895896	-0.1210751
+ProgramHub Direct	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub Multi-task	256	16244	0.03043978	0.005379605	0.05741996
+ProgramHub Direct	v12_oof	all	study_macro	lipid	ProgramHub Multi-task	256	16244	0.03043978	0.005379605	0.05741996
+ProgramHub Direct	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub Multi-task	512	32768	0.01190903	-0.0116035	0.03662428
+ProgramHub Direct	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub Multi-task	128	2816	0.0361466	-0.02958434	0.09967655
+ProgramHub Direct	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub Multi-task	100	3067	-0.0128902	-0.05402483	0.02834087
+ProgramHub Direct	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub Multi-task	128	21888	0.0001337598	-0.0148506	0.01475233
+ProgramHub Direct	v12_oof	all	study_macro	metabolite	ProgramHub Multi-task	868	60539	0.008824796	-0.01178775	0.02905653
+ProgramHub Direct	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub + Ridge residual	256	16244	0.1589579	0.1110013	0.198803
+ProgramHub Direct	v12_oof	all	study_macro	lipid	ProgramHub + Ridge residual	256	16244	0.1589579	0.1110013	0.198803
+ProgramHub Direct	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub + Ridge residual	512	32768	0.1286855	0.08814454	0.1697877
+ProgramHub Direct	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub + Ridge residual	128	2816	-0.004473108	-0.1249066	0.1038889
+ProgramHub Direct	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub + Ridge residual	100	3067	0.03283664	-0.03103849	0.09588958
+ProgramHub Direct	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub + Ridge residual	128	21888	0.08951088	0.05977459	0.120106
+ProgramHub Direct	v12_oof	all	study_macro	metabolite	ProgramHub + Ridge residual	868	60539	0.06163998	0.02477893	0.09568303
+ProgramHub + Ridge residual	v12_oof	all	CPTAC-SKCM	lipid	ProgramHub + selected residual	256	16244	-0.00408086	-0.01206476	0.004567045
+ProgramHub + Ridge residual	v12_oof	all	study_macro	lipid	ProgramHub + selected residual	256	16244	-0.00408086	-0.01206476	0.004567045
+ProgramHub + Ridge residual	v12_oof	all	CPTAC-SKCM	metabolite	ProgramHub + selected residual	512	32768	-0.0006434844	-0.00483578	0.003188731
+ProgramHub + Ridge residual	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	ProgramHub + selected residual	128	2816	0.0200187	-0.006764322	0.05685819
+ProgramHub + Ridge residual	v12_oof	all	DLBCL__abundance	metabolite	ProgramHub + selected residual	100	3067	-0.003180819	-0.01367209	0.00802912
+ProgramHub + Ridge residual	v12_oof	all	FUSCC__abundance	metabolite	ProgramHub + selected residual	128	21888	0.0003231514	-0.005256275	0.005643149
+ProgramHub + Ridge residual	v12_oof	all	study_macro	metabolite	ProgramHub + selected residual	868	60539	0.004129388	-0.003131508	0.01352072
+ProgramHub Direct	v12_oof	all	CPTAC-SKCM	lipid	OmniPLE	256	16244	-0.002958071	-0.02963091	0.02237279
+ProgramHub Direct	v12_oof	all	study_macro	lipid	OmniPLE	256	16244	-0.002958071	-0.02963091	0.02237279
+ProgramHub Direct	v12_oof	all	CPTAC-SKCM	metabolite	OmniPLE	512	32768	0.007827571	-0.008860518	0.02539005
+ProgramHub Direct	v12_oof	all	Cherkaoui_Medium1_FIA	metabolite	OmniPLE	128	2816	0.02191558	-0.06787031	0.1061789
+ProgramHub Direct	v12_oof	all	DLBCL__abundance	metabolite	OmniPLE	100	3067	-0.01295753	-0.05548159	0.03369799
+ProgramHub Direct	v12_oof	all	FUSCC__abundance	metabolite	OmniPLE	128	21888	-0.006863558	-0.02372649	0.01164111
+ProgramHub Direct	v12_oof	all	study_macro	metabolite	OmniPLE	868	60539	0.002480518	-0.02231929	0.02616829
+ProgramHub Direct	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub Multi-task	75	4800	0.01356941	-0.0173524	0.04562346
+ProgramHub Direct	v12_oof	verified	study_macro	metabolite	ProgramHub Multi-task	75	4800	0.01356941	-0.0173524	0.04562346
+ProgramHub Direct	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub + Ridge residual	75	4800	0.1827338	0.1299528	0.2319262
+ProgramHub Direct	v12_oof	verified	study_macro	metabolite	ProgramHub + Ridge residual	75	4800	0.1827338	0.1299528	0.2319262
+ProgramHub + Ridge residual	v12_oof	verified	CPTAC-SKCM	metabolite	ProgramHub + selected residual	75	4800	-0.003972527	-0.01231546	0.005338194
+ProgramHub + Ridge residual	v12_oof	verified	study_macro	metabolite	ProgramHub + selected residual	75	4800	-0.003972527	-0.01231546	0.005338194
+ProgramHub Direct	v12_oof	verified	CPTAC-SKCM	metabolite	OmniPLE	75	4800	-0.01268315	-0.03953576	0.01414085
+ProgramHub Direct	v12_oof	verified	study_macro	metabolite	OmniPLE	75	4800	-0.01268315	-0.03953576	0.01414085

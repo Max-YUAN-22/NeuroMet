@@ -1,0 +1,25 @@
+{
+  "checkpoints": {
+    "3019": {
+      "sha256": "171496cdd292b185733ac830d78dd0b84ec06c0c311dfdc6d66f3f2584715715",
+      "best_loss": 0.14648929238319397,
+      "best_epoch": 24
+    },
+    "7133": {
+      "sha256": "bf776fb710de3bb4cdf3b036fab038d5fbb8ee39fafbe661e0005ddea66c099d",
+      "best_loss": 0.14726601541042328,
+      "best_epoch": 24
+    },
+    "9419": {
+      "sha256": "96032a0c98d8825d2cd2a6e4a8b610bc3ee5615eb2b1f2f3021cdb0b43b9d66f",
+      "best_loss": 0.14639334380626678,
+      "best_epoch": 24
+    }
+  },
+  "device": "mps",
+  "torch_version": "2.10.0",
+  "parameters": 552481,
+  "config_sha256": "f92ba54ef588ee461d0426057c0d48753b49ff167195eabe108a7c762f48e785",
+  "corpus_sha256": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+  "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96"
+}

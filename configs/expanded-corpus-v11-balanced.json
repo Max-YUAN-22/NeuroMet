@@ -1,0 +1,19 @@
+{
+  "sampling": "task-assay-balanced",
+  "donor_balanced": true,
+  "observed_targets_only": true,
+  "joint_donor_teacher": true,
+  "balanced_loss": true,
+  "task_weights": {
+    "protein": 1.0,
+    "phosphosite": 1.0,
+    "rppa": 1.0,
+    "abundance": 1.0,
+    "lipid": 1.0,
+    "dependency": 1.0,
+    "drug": 1.0
+  },
+  "panel_weights": {
+    "TCGA_RPPA_WeakPair": 0.01
+  }
+}

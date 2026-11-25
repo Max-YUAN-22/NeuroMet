@@ -1,0 +1,73 @@
+{
+  "CD4_Arrayed": {
+    "license": "CZI study release MIT (see author Data Sharing README)",
+    "tier": "A",
+    "conditions": 342,
+    "fit_conditions": 245,
+    "held_conditions": 97,
+    "donor_count": 11,
+    "fitting_donors": 9,
+    "target_count": 28,
+    "excluded": {
+      "unresolved_target": 19
+    },
+    "sha256": "56b36d358419166f086393068f784cb9c34fd578912a65708c624d94cdb7982d",
+    "units": "difference of log(1+CPM); structural non-coverage remains NaN",
+    "source_context_labels": 6,
+    "finite_genomewide_response_values": 6501078,
+    "fitting_finite_genomewide_response_values": 4657205
+  },
+  "GPSAdb": {
+    "primary_source": "https://doi.org/10.5281/zenodo.23585244",
+    "license": "CC-BY-4.0",
+    "tier": "A",
+    "conditions": 4443,
+    "fit_conditions": 1532,
+    "held_conditions": 2911,
+    "donor_count": 393,
+    "fitting_donors": 163,
+    "target_count": 1838,
+    "archives_used": 19,
+    "archives_available": 20,
+    "ENCODE_annotated_conditions": 821,
+    "downstream_held_rows": 1642,
+    "excluded": {
+      "unresolved_cell_alias": 2462,
+      "unresolved_target": 197,
+      "shared_control_counts_conflict": 1,
+      "duplicate_treated_control_pair": 12,
+      "fewer_than_two_replicates": 1,
+      "ambiguous_context_or_controls": 149
+    },
+    "sha256": "85a35d82562c5fb8c17153d2f8d7e43d5dfe7133c7d082dd1f9562715be9506a",
+    "units": "difference of log(1+CPM); structural non-coverage remains NaN",
+    "source_context_labels": 442,
+    "finite_genomewide_response_values": 69271931,
+    "fitting_finite_genomewide_response_values": 24012536
+  },
+  "Parse_PBMC": {
+    "license": "CC-BY-NC-4.0",
+    "tier": "B",
+    "conditions": 1210,
+    "fit_conditions": 672,
+    "held_conditions": 538,
+    "donor_count": 12,
+    "fitting_donors": 10,
+    "target_count": 9,
+    "verified_members_used": 120,
+    "archived_members": 2090,
+    "excluded": {
+      "invalid_count_denominator": 1,
+      "insufficient_cell_count_or_control": 77
+    },
+    "sha256": "d16795429d73ff7ce077c32d9d8808efcb12d76cf22b67f30d0a08406336e4d6",
+    "units": "difference of log(1+CPM); structural non-coverage remains NaN",
+    "source_context_labels": 12,
+    "finite_genomewide_response_values": 18557770,
+    "fitting_finite_genomewide_response_values": 10306464
+  },
+  "core_new_conditions": 4785,
+  "core_new_fit_conditions": 1777,
+  "academic_new_conditions": 5995,
+  "academic_new_fit_conditions": 2449
+}

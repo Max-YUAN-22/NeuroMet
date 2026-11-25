@@ -1,0 +1,31 @@
+{
+  "fit_study": "ST005210",
+  "fit_rna_series": "GSE334029",
+  "query_study": "ST003104",
+  "query_rna_series": "GSE263566",
+  "primary": ["AN008898", "AN005082"],
+  "secondary": ["AN008899", "AN005083"],
+  "target_policy": "Match within ion polarity on a unique RefMet ID in each assay. Require equal submitted names after case folding and removal of spaces, hyphens and apostrophes. Restrict to at least eight finite fitting observations.",
+  "specimen_policy": "Fit on the 28 eligible Washington left ventricular donors. Score the 16 Sydney left ventricular donors matched by official sample identifiers with one RNA profile each.",
+  "expression_policy": "Map the deposited integer Entrez matrix through one-to-one NCBI Ensembl cross-references. For both cohorts use the identical gene universe with unique Ensembl 104 exon-union lengths to calculate the TPM proxy denominator. Restrict to identical checkpoint genes for all models.",
+  "query_phenotype_policy": "Age does not enter fitting or model selection. Report additional performance summaries within the two documented age categories only where observed donor and target support permits.",
+  "query_outcome_unit": "abundance",
+  "query_outcome_policy": "Lock predictions before obtaining quantitative values. Use measured ranks and preserve blanks as unavailable. Retain numeric zeros.",
+  "primary_contrasts": ["frozen_vs_raw", "frozen_vs_best_rna_control"],
+  "bootstrap_donor_draws": 2000,
+  "minimum_observed_donors": 8,
+  "meaningful_gain": 0.01,
+  "maximum_ci_half_width": 0.02,
+  "checkpoint": "latest-20261106-epoch20-update148300",
+  "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+  "fit_replay_sha256": "e33a68fd979bec452ced226a68fef783281fa18221db569d9a48fccd542bed19",
+  "fit_annotation_sha256": "d07d9b20f7dbf9305273d026584622dbc40b0d8893d1d53f5cf0d34a56a2d88b",
+  "query_inputs_sha256": {
+    "GSE263566-samples.txt": "b1e4b9bc26292d5c8b3d2905678ef23ccfca4bafdcd8a59dab6a959a8aa4d8cd",
+    "GSE263566-ageingRNAcounts.csv.gz": "f68fbbaa55f9876a16846cdeee0f6dabc4c21155c1959180d387ec27d1859b71",
+    "Homo_sapiens.gene_info.gz": "16956ce7817523383177da811d6b069ed1f624fd51d057cce4023a9909a51417",
+    "ST003104-factors.json": "e646c64ffc17e5456d88c405380647d01c614ef0d0fc29beebf8d1841596dde0",
+    "ST003104-metabolites.json": "0ec81bfb53b2c32edf3dfae4fe6763d6dfef1052cd6828baae5d86f86332fc1c",
+    "ST003104-analysis.json": "be4021d66057db3f8315c411376ed34f54eba85d0712765080924cda8603b363"
+  }
+}

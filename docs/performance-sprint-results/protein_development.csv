@@ -1,0 +1,323 @@
+mix,gene,program,selection,cancer
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.528801431954071,0.5868415930799118,0.5433114722355312,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.528801431954071,0.5818305258065595,0.5420587054171931,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.525055947212853,0.5908599747603036,0.5415069540997156,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.528801431954071,0.5794810285336061,0.5414713310989547,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.528801431954071,0.5767712155177074,0.5407938778449801,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.525055947212853,0.5870639624644118,0.5405579510257427,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.525055947212853,0.5858797313187801,0.5402618932393347,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5254000074960389,0.5806883176843309,0.539222085043112,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5254000074960389,0.575156724013918,0.5378391866255087,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5254000074960389,0.5744023482988809,0.5376505926967494,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.525055947212853,0.5747089022459324,0.5374691859711228,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5254000074960389,0.5704375269801129,0.5366593873670574,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.528801431954071,0.560018836616901,0.5366057831197786,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5203845053136711,0.5827146580701308,0.535967043502786,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5203845053136711,0.5756680218219705,0.534205384440746,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5254000074960389,0.5596121980389209,0.5339530551317594,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.525055947212853,0.559581194137985,0.5336872589441359,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5130465043784542,0.5937364703438683,0.5332189958698077,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5107036775842191,0.6001540546137301,0.5330662718415968,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5192635181845163,0.5740334186452825,0.5329559932997079,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5203845053136711,0.5697484849635863,0.53272550022615,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5107036775842191,0.598646567560026,0.5326894000781708,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5153232043420422,0.5840014558339098,0.532492767215009,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5153232043420422,0.5830835913339487,0.5322633010900188,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5192635181845163,0.5711340751594047,0.5322311574282385,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5153232043420422,0.5824011175757566,0.5320926826504708,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5153232043420422,0.5821997905803993,0.5320423509016314,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5107036775842191,0.5944925769948368,0.5316509024368735,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5203845053136711,0.5650554056164414,0.5315522303893636,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5130465043784542,0.5870565741499056,0.531549021821317,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5192635181845163,0.565765138148027,0.530888923175394,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5192635181845163,0.5657381780908084,0.5308821831610894,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5168676928378936,0.5709642442503254,0.5303918306910015,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5108656265186517,0.588305901526363,0.5302256952705795,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5107036775842191,0.5872733437366555,0.5298460941223282,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5153232043420422,0.5731454140047931,0.5297787567577299,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5130465043784542,0.5790796926724415,0.5295548014519511,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5168676928378936,0.5674235009096309,0.5295066448558279,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5168676928378936,0.5658883102462454,0.5291228471899815,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5203845053136711,0.5536169848625334,0.5286926252008867,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5168676928378936,0.5640617296907012,0.5286662020510955,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5130465043784542,0.5726691799098911,0.5279521732613135,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5108656265186517,0.5786294281988561,0.5278065769387028,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5192635181845163,0.551611260983868,0.5273504538843543,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5059634851854642,0.5913159439979481,0.5273015998885852,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5168676928378936,0.5575623093254921,0.5270413469597932,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5108656265186517,0.5712931581009327,0.525972509414222,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5105389955897193,0.5712945277452003,0.5257278786285895,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5107036775842191,0.5690802060276035,0.5252978096950651,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5059634851854642,0.5809182687411971,0.5247021810743975,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5130465043784542,0.5587884811721151,0.5244819985768694,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5059634851854642,0.5799590386055937,0.5244623735404965,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5059634851854642,0.5786928842854567,0.5241458349604623,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5105389955897193,0.5649478515814654,0.5241412095876559,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5108656265186517,0.5612240626449663,0.5234552355502304,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5105389955897193,0.5617286275939342,0.523336403590773,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5059634851854642,0.5749030530739775,0.5231983771575925,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5105389955897193,0.5579204745477886,0.5223843653292366,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.528801431954071,0.5000645377392583,0.5216172084003678,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5108656265186517,0.552830333867768,0.5213568033559308,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4972750603536786,0.5880563982359857,0.5199703948242553,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4972750603536786,0.5863861751748977,0.5195528390589833,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5105389955897193,0.5463122935181937,0.5194823200718379,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4972750603536786,0.5846527173559227,0.5191194746042396,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4972750603536786,0.5845379020708488,0.5190907707829711,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5254000074960389,0.5000645377392583,0.5190661400568437,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.525055947212853,0.5000645377392583,0.5188080948444542,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.498712150907979,0.5768291290967131,0.5182413954551626,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.528801431954071,0.48322103842462,0.5174063335717083,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4972750603536786,0.5756518495309271,0.5168692576479907,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.498712150907979,0.5662029264744886,0.5155848447996064,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5203845053136711,0.5000645377392583,0.5153045134200679,PDAC
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5254000074960389,0.48322103842462,0.5148552652281841,PDAC
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.525055947212853,0.48322103842462,0.5145972200157947,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5192635181845163,0.5000645377392583,0.5144637730732018,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.498712150907979,0.559763099843276,0.5139748881418033,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5168676928378936,0.5000645377392583,0.5126669040632348,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.498712150907979,0.553877012599326,0.5125033663308158,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5153232043420422,0.5000645377392583,0.5115085376913462,PDAC
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5203845053136711,0.48322103842462,0.5110936385914083,PDAC
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5192635181845163,0.48322103842462,0.5102528982445422,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.498712150907979,0.5432239776999139,0.5098401076059628,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5130465043784542,0.5000645377392583,0.5098010127186552,PDAC
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5168676928378936,0.48322103842462,0.5084560292345752,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5108656265186517,0.5000645377392583,0.5081653543238034,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5107036775842191,0.5000645377392583,0.5080438926229789,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5105389955897193,0.5000645377392583,0.507920381127104,PDAC
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5153232043420422,0.48322103842462,0.5072976628626866,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4872394632519938,0.5659553781761332,0.5069184419830286,PDAC
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5130465043784542,0.48322103842462,0.5055901378899956,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4948063546402314,0.5373050052128475,0.5054310172833855,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4872394632519938,0.5581883001974909,0.5049766724883681,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5059634851854642,0.5000645377392583,0.5044887483239127,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4948063546402314,0.5332094418844557,0.5044071264512875,PDAC
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5108656265186517,0.48322103842462,0.5039544794951438,PDAC
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5107036775842191,0.48322103842462,0.5038330177943193,PDAC
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5105389955897193,0.48322103842462,0.5037095062984445,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4948063546402314,0.5272735945159035,0.5029231646091494,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4872394632519938,0.5498332497158551,0.5028879098679591,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.48599050177268,0.5508116365514407,0.5021957854673702,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4872394632519938,0.5469673736364437,0.5021714408481063,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4948063546402314,0.5230078679055357,0.5018567329565575,PDAC
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5059634851854642,0.48322103842462,0.5002778734952531,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4771905352130343,0.5668943724582134,0.4996164945243291,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4872394632519938,0.5357659323451894,0.4993710805252926,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4948063546402314,0.5127758834877879,0.4992987368521205,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.498712150907979,0.5000645377392583,0.4990502476157988,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4972750603536786,0.5000645377392583,0.4979724297000735,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.48599050177268,0.5335290957771553,0.4978751502737989,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.48599050177268,0.5304927459051583,0.4971160628057996,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4771905352130343,0.554585442216882,0.4965392619639962,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.48599050177268,0.5277917067999327,0.4964408030294932,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4948063546402314,0.5000645377392583,0.4961209004149881,PDAC
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.498712150907979,0.48322103842462,0.4948393727871393,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4771905352130343,0.5466827564451884,0.4945635905210728,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.48599050177268,0.519473579168818,0.4943612711217146,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4771905352130343,0.5447704412127223,0.4940855117129563,PDAC
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4972750603536786,0.48322103842462,0.4937615548714139,PDAC
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4948063546402314,0.48322103842462,0.4919100255863285,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4771905352130343,0.5334901038144114,0.4912654273633786,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4872394632519938,0.5000645377392583,0.4904457318738099,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.48599050177268,0.5000645377392583,0.4895090107643246,PDAC
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4872394632519938,0.48322103842462,0.4862348570451503,PDAC
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.48599050177268,0.48322103842462,0.485298135935665,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4771905352130343,0.5000645377392583,0.4829090358445903,PDAC
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4771905352130343,0.48322103842462,0.4786981610159307,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4485136876374259,0.5568445094744867,0.4755963930966911,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4485136876374259,0.5391464059057177,0.4711718672044989,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4485136876374259,0.5304622938669877,0.4690008391948164,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4485136876374259,0.5273278751913218,0.4682172345258999,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4485136876374259,0.5237796186158366,0.4673301703820286,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4420805909281098,0.5357421951215975,0.4654959919764818,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4356235954441211,0.5423709643577933,0.4623104376725391,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4485136876374259,0.5000645377392583,0.461401400162884,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4420805909281098,0.5131156923878879,0.4598393662930544,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4420805909281098,0.5119510577413573,0.4595482076314217,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4356235954441211,0.5312242865910023,0.4595237682308414,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4420805909281098,0.5077565201125087,0.4584995732242096,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4356235954441211,0.5234680401694228,0.4575847066254465,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4356235954441211,0.5222757856113375,0.4572866429859251,PDAC
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4485136876374259,0.48322103842462,0.4571905253342245,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4356235954441211,0.5209816980294104,0.4569631210904434,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4420805909281098,0.5000645377392583,0.456576577630897,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4420805909281098,0.4938448044160071,0.4550216443000842,PDAC
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4420805909281098,0.48322103842462,0.4523657028022374,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4356235954441211,0.5000645377392583,0.4517338310179054,PDAC
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4356235954441211,0.48322103842462,0.4475229561892458,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4162409743591054,0.5334220256677168,0.4455362371862582,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4162409743591054,0.520244410001746,0.4422418332697655,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4162409743591054,0.5165585774385526,0.4413203751289672,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4162409743591054,0.5126917155392742,0.4403536596541476,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4162409743591054,0.5102035741901093,0.4397316243168564,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4162409743591054,0.5000645377392583,0.4371968652041436,PDAC
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4162409743591054,0.48322103842462,0.4329859903754841,PDAC
+"{""weights"": {}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.3813781594765425,0.5000645377392583,0.4110497540422215,PDAC
+"{""weights"": {}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.3813781594765425,0.4871275795043454,0.4078155144834933,PDAC
+"{""weights"": {}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.3813781594765425,0.48322103842462,0.4068388792135619,PDAC
+"{""weights"": {}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.3813781594765425,0.4754184262741561,0.4048882261759459,PDAC
+"{""weights"": {}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.3813781594765425,0.4588438764555169,0.4007445887212861,PDAC
+"{""weights"": {}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.3813781594765425,0.4409363013932156,0.3962676949557108,PDAC
+"{""weights"": {}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.3813781594765425,0.4190791399234316,0.3908034045882648,PDAC
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5156462486543699,0.5750192102574812,0.5304894890551477,GBM
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5156462486543699,0.5713593738691695,0.5295745299580699,GBM
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5156462486543699,0.5700162755113275,0.5292387553686093,GBM
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5156462486543699,0.5694088089624131,0.5290868887313808,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5116797608201928,0.576942343275027,0.5279954064339014,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5116797608201928,0.5714024944298317,0.5266104442226025,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5116797608201928,0.5696144442817558,0.5261634316855835,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5121408654419259,0.5676663067098132,0.5260222257588978,GBM
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5156462486543699,0.556586669371687,0.5258813538336993,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5116797608201928,0.5684731201270595,0.5258781006469095,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5121408654419259,0.56680518302536,0.5258069448377845,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5121408654419259,0.5660490502810261,0.525617911651701,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5079567832573406,0.5781438874143886,0.5255035592966026,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5121408654419259,0.5618862664825705,0.524577215702087,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5079567832573406,0.5704527649112124,0.5235807786708085,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5121408654419259,0.5551242765609016,0.5228867182216699,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5079567832573406,0.5675781949844834,0.5228621361891264,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5079567832573406,0.5643088403027481,0.5220447975186925,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5066136980800071,0.5682823199964461,0.5220308535591168,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5116797608201928,0.5522231545331037,0.5218156092484205,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5066136980800071,0.5650257753820767,0.5212167174055244,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5066136980800071,0.5650089261111261,0.5212125050877868,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5066136980800071,0.5603244867482805,0.5200413952470755,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5030610473320085,0.5635563950811038,0.5181848842692823,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.498414587785802,0.5769691075595763,0.5180532177292456,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5066136980800071,0.5516648635791704,0.5178764894547979,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5079567832573406,0.5471553780633662,0.517756431958847,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.5000808195801777,0.5704816324933694,0.5176810228084756,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4963827659346889,0.5787463188983039,0.5169736541755927,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5030610473320085,0.5579212059365641,0.5167760869831475,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5030610473320085,0.5567407252705853,0.5164809668166527,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4957012266375087,0.5782153131155816,0.516329748257027,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4988414021616168,0.5683288673909792,0.5162132684689574,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5000808195801777,0.5645395093594483,0.5161954920249954,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.5000808195801777,0.5641955119261488,0.5161094926666705,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.498414587785802,0.568863661859531,0.5160268563042343,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5000808195801777,0.5638292379835247,0.5160179241810144,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.5030610473320085,0.5537885707935047,0.5157429281973825,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4988414021616168,0.5652947206550522,0.5154547317849757,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.5000808195801777,0.561523137345141,0.5154413990214186,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.5030610473320085,0.5524845351402218,0.5154169192840619,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4957012266375087,0.5744623013741863,0.5153914953216782,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.498414587785802,0.5662668965924936,0.515377664987475,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4988414021616168,0.5629592722521191,0.5148708696842423,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.498414587785802,0.5641123259633348,0.5148390223301852,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4988414021616168,0.5626370953353252,0.5147903254550439,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4963827659346889,0.5699892434561528,0.5147843853150549,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4957012266375087,0.5679966989254185,0.5137750947094862,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4957012266375087,0.5670185177273657,0.513530549409973,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4963827659346889,0.5648027387324783,0.5134877591341362,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4963827659346889,0.5616422401424758,0.5126976344866356,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.498414587785802,0.5515616036271916,0.5117013417461495,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4988414021616168,0.5459678637364886,0.5106230175553348,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4957012266375087,0.5543510496293717,0.5103636823854745,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.490817469709347,0.5635760855508937,0.5090071236697337,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.490817469709347,0.563229170632346,0.5089203949400968,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4963827659346889,0.54572096442314,0.5087173155568017,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4851706351834126,0.5764004163994505,0.5079780804874221,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.490817469709347,0.5585421605558735,0.5077486424209786,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.490817469709347,0.5582733571030191,0.5076814415577651,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.490817469709347,0.5582039744134273,0.5076640958853671,GBM
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5156462486543699,0.4822100061367438,0.5072871880249634,GBM
+"{""weights"": {""sparse"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5156462486543699,0.4821254273078559,0.5072660433177414,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4851706351834126,0.5691862867032436,0.5061745480633704,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5121408654419259,0.4822100061367438,0.5046581506156305,GBM
+"{""weights"": {""sparse"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5121408654419259,0.4821254273078559,0.5046370059084084,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4851706351834126,0.5618704232758043,0.5043455822065105,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5116797608201928,0.4822100061367438,0.5043123221493306,GBM
+"{""weights"": {""sparse"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5116797608201928,0.4821254273078559,0.5042911774421086,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4851706351834126,0.5548129690346367,0.5025812186462186,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4823304230417709,0.5593823031353604,0.5015933930651683,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5079567832573406,0.4822100061367438,0.5015200889771915,GBM
+"{""weights"": {""neural"": 0.3333333333333333, ""sparse"": 0.3333333333333333, ""tcga"": 0.3333333333333333}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5079567832573406,0.4821254273078559,0.5014989442699694,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5066136980800071,0.4822100061367438,0.5005127750941913,GBM
+"{""weights"": {""neural"": 0.25, ""tcga"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5066136980800071,0.4821254273078559,0.5004916303869693,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4823304230417709,0.5518587758325916,0.499712511239476,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4851706351834126,0.5427914407207632,0.4995758365677502,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4764077211089373,0.5683189444477255,0.4993855269436343,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4823304230417709,0.5497657258706442,0.4991892487489892,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4823304230417709,0.5496529718756207,0.4991610602502333,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4823304230417709,0.5461688568438566,0.4982900314922923,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4847567840181913,0.538677482343915,0.4982369585996222,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4847567840181913,0.5375192396380031,0.4979473979231443,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5030610473320085,0.4822100061367438,0.4978482870331923,GBM
+"{""weights"": {""tcga"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5030610473320085,0.4821254273078559,0.4978271423259703,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4764077211089373,0.5620248930463778,0.4978120140932974,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4847567840181913,0.5365822058509347,0.4977131394763772,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4764077211089373,0.5572519013374196,0.4966187661660579,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.5000808195801777,0.4822100061367438,0.4956131162193192,GBM
+"{""weights"": {""tcga"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.5000808195801777,0.4821254273078559,0.4955919715120973,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4764077211089373,0.5526128799131441,0.495459010809989,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4988414021616168,0.4822100061367438,0.4946835531553986,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4847567840181913,0.5244305078795345,0.4946752149835272,GBM
+"{""weights"": {""neural"": 0.5, ""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4988414021616168,0.4821254273078559,0.4946624084481766,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.498414587785802,0.4822100061367438,0.4943634423735374,GBM
+"{""weights"": {""sparse"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.498414587785802,0.4821254273078559,0.4943422976663155,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4753516948944205,0.5482492795397719,0.4935760910557583,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4963827659346889,0.4822100061367438,0.4928395759852026,GBM
+"{""weights"": {""neural"": 0.25, ""sparse"": 0.75}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4963827659346889,0.4821254273078559,0.4928184312779807,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4957012266375087,0.4822100061367438,0.4923284215123175,GBM
+"{""weights"": {""sparse"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4957012266375087,0.4821254273078559,0.4923072768050955,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4764077211089373,0.5395625143220195,0.4921964194122079,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4847567840181913,0.5137989259142024,0.4920173194921941,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4650149503912836,0.5729688642223493,0.49200342884905,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4753516948944205,0.5356819700421678,0.4904342636813573,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4753516948944205,0.531848709499349,0.4894759485456526,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4753516948944205,0.5314853892418678,0.4893851184812823,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4650149503912836,0.5617741190201149,0.4892047425484914,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.490817469709347,0.4822100061367438,0.4886656038161962,GBM
+"{""weights"": {""tcga"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.490817469709347,0.4821254273078559,0.4886444591089742,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4650149503912836,0.5532160316315751,0.4870652207013565,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4753516948944205,0.5189323061786019,0.4862468477154658,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4650149503912836,0.5475296013281387,0.4856436131254974,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4851706351834126,0.4822100061367438,0.4844304779217454,GBM
+"{""weights"": {""neural"": 0.5, ""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4851706351834126,0.4821254273078559,0.4844093332145234,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4847567840181913,0.4822100061367438,0.4841200895478295,GBM
+"{""weights"": {""tcga"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4847567840181913,0.4821254273078559,0.4840989448406075,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4650149503912836,0.5378007139759325,0.4832113912874458,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4823304230417709,0.4822100061367438,0.4823003188155141,GBM
+"{""weights"": {""sparse"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4823304230417709,0.4821254273078559,0.4822791741082921,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4764077211089373,0.4822100061367438,0.4778582923658889,GBM
+"{""weights"": {""neural"": 0.75, ""tcga"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4764077211089373,0.4821254273078559,0.4778371476586669,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4753516948944205,0.4822100061367438,0.4770662727050013,GBM
+"{""weights"": {""sparse"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4753516948944205,0.4821254273078559,0.4770451279977793,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4390151367545105,0.5616043960782348,0.4696624515854416,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4650149503912836,0.4822100061367438,0.4693137143276487,GBM
+"{""weights"": {""neural"": 0.75, ""sparse"": 0.25}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4650149503912836,0.4821254273078559,0.4692925696204267,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4390151367545105,0.5469233560904537,0.4659921915884963,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4390151367545105,0.5374593701289275,0.4636261950981147,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4390151367545105,0.5346014764419678,0.4629117216763748,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.434558810771579,0.545816084925616,0.4623731293100882,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4390151367545105,0.5283660654063197,0.4613528689174628,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.434558810771579,0.5243220083834264,0.4569996101745408,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.434558810771579,0.5233882947237898,0.4567661817596317,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.434558810771579,0.5231417177509166,0.4567045375164134,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.425694665538734,0.5476891035392042,0.4561932750388516,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.425694665538734,0.5371021485045117,0.4535465362801785,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.434558810771579,0.50825819303408,0.4529836563372043,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.425694665538734,0.5300955405341237,0.4517948842875814,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.425694665538734,0.5277627495429147,0.4512116865397792,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.425694665538734,0.5270511882420752,0.4510337962145693,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4390151367545105,0.4822100061367438,0.4498138541000688,GBM
+"{""weights"": {""neural"": 1.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4390151367545105,0.4821254273078559,0.4497927093928469,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.434558810771579,0.4822100061367438,0.4464716096128702,GBM
+"{""weights"": {""neural"": 0.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.434558810771579,0.4821254273078559,0.4464504649056482,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.425694665538734,0.4822100061367438,0.4398235006882365,GBM
+"{""weights"": {""neural"": 1.5}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.425694665538734,0.4821254273078559,0.4398023559810145,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.4062641503333575,0.5260559215072614,0.4362120931268335,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.4062641503333575,0.5147950168604282,0.4333968669651252,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.4062641503333575,0.5127509234936626,0.4328858436234338,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.4062641503333575,0.5094178196474677,0.4320525676618851,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.4062641503333575,0.5049955852822023,0.4309470090705687,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.4062641503333575,0.4822100061367438,0.4252506142842041,GBM
+"{""weights"": {""neural"": 2.0}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.4062641503333575,0.4821254273078559,0.4252294695769821,GBM
+"{""weights"": {}, ""program_source"": ""neural"", ""program_mix"": 0.5}",0.3759762220725676,0.4993338276481009,0.4068156234664509,GBM
+"{""weights"": {}, ""program_source"": ""tcga"", ""program_mix"": 0.5}",0.3759762220725676,0.4864426173816908,0.4035928208998484,GBM
+"{""weights"": {}, ""program_source"": ""tcga"", ""program_mix"": 1.0}",0.3759762220725676,0.4822100061367438,0.4025346680886116,GBM
+"{""weights"": {}, ""program_source"": ""neural"", ""program_mix"": 1.0}",0.3759762220725676,0.4821254273078559,0.4025135233813897,GBM
+"{""weights"": {}, ""program_source"": ""neural"", ""program_mix"": 0.25}",0.3759762220725676,0.4726049887914468,0.4001334137522874,GBM
+"{""weights"": {}, ""program_source"": ""tcga"", ""program_mix"": 0.25}",0.3759762220725676,0.4562888813152382,0.3960543868832352,GBM
+"{""weights"": {}, ""program_source"": ""gene"", ""program_mix"": 0.0}",0.3759762220725676,0.4404831576041372,0.39210295595546,GBM

@@ -1,0 +1,88 @@
+{
+  "score": "strict mapped SKCM target coordinates, paired OOF donor bootstrap",
+  "methods": {
+    "hierarchical:matched_random_graph": {
+      "candidate": 0.26805173992673986,
+      "control": 0.2707729192104192,
+      "targets": 13,
+      "delta": -0.0027211792836793203,
+      "donor_paired_ci95": [
+        -0.052421563091011536,
+        0.042422350198063126
+      ]
+    },
+    "hierarchical:frozen_v1_pathway": {
+      "candidate": 0.26805173992673986,
+      "control": 0.26620433964183965,
+      "targets": 13,
+      "delta": 0.0018474002849002136,
+      "donor_paired_ci95": [
+        -0.03374055756403441,
+        0.036554166004085765
+      ]
+    },
+    "hierarchical:ordinary_local": {
+      "candidate": 0.26805173992673986,
+      "control": 0.2811724155474155,
+      "targets": 13,
+      "delta": -0.013120675620675648,
+      "donor_paired_ci95": [
+        -0.05501410161547054,
+        0.032709055707232315
+      ]
+    },
+    "reaction_features:reaction_random_graph": {
+      "candidate": 0.25393772893772887,
+      "control": 0.26579161579161575,
+      "targets": 13,
+      "delta": -0.011853886853886886,
+      "donor_paired_ci95": [
+        -0.05741582105200528,
+        0.032823583921186616
+      ]
+    },
+    "reaction_features:reaction_raw_local": {
+      "candidate": 0.25393772893772887,
+      "control": 0.2924399674399674,
+      "targets": 13,
+      "delta": -0.03850223850223855,
+      "donor_paired_ci95": [
+        -0.09417527919838195,
+        0.014451262738476961
+      ]
+    },
+    "adaptive:matched_random_graph": {
+      "candidate": 0.2650742775742775,
+      "control": 0.2707729192104192,
+      "targets": 13,
+      "delta": -0.005698641636141699,
+      "donor_paired_ci95": [
+        -0.04979287773118125,
+        0.037212421775494935
+      ]
+    },
+    "adaptive:matched_nonbiological": {
+      "candidate": 0.2650742775742775,
+      "control": 0.24972591066341066,
+      "targets": 13,
+      "delta": 0.015348366910866829,
+      "donor_paired_ci95": [
+        -0.024552019112920986,
+        0.05581938233659846
+      ]
+    },
+    "adaptive:ordinary_local": {
+      "candidate": 0.2650742775742775,
+      "control": 0.2811724155474155,
+      "targets": 13,
+      "delta": -0.016098137973138027,
+      "donor_paired_ci95": [
+        -0.05527221893340881,
+        0.02639854254069529
+      ]
+    }
+  },
+  "source_sha256": "2cf54f6e6f3af7857e7bb64abf51ca14fd3819485e9a63df8c24b6abfb40095b",
+  "mapping_sha256": "7124e4bd244f1c0509a9bcde9189bee1646c4b2ca5c525a6f74bdaff3ebe548b",
+  "bootstrap_draws": 2000
+}

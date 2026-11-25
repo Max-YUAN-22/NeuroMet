@@ -1,0 +1,35 @@
+{
+  "seed": 3019,
+  "threads": 3,
+  "screen_epochs": 4,
+  "promotion_epochs": 14,
+  "maximum_epochs": 72,
+  "minimum_final_epochs": 20,
+  "patience": 8,
+  "staged_epoch": 3,
+  "min_delta": 0.0005,
+  "foundation_lr_ratio": 0.15,
+  "scheduler": {"factor": 0.5, "patience": 4, "min_lr": 0.000001},
+  "clinical_reference_fold": "PDAC",
+  "default": {"width": 128, "layers": 2, "batch": 64, "lr": 0.001, "weight_decay": 0.01, "dropout": 0.1, "foundation": "frozen", "recipe": "balanced"},
+  "recipes": {
+    "balanced": {"abundance": 1.0, "residual": 0.5, "program": 0.25, "global": 0.1, "local": 0.25, "rna": 0.3},
+    "local": {"abundance": 1.0, "residual": 0.6, "program": 0.45, "global": 0.03, "local": 0.5, "rna": 0.3},
+    "residual": {"abundance": 0.75, "residual": 1.0, "program": 0.3, "global": 0.05, "local": 0.15, "rna": 0.2}
+  },
+  "candidates": [
+    {"id": "matched_frozen"},
+    {"id": "compact", "width": 64, "lr": 0.002, "batch": 32, "weight_decay": 0.003, "dropout": 0.05, "recipe": "local"},
+    {"id": "wide", "width": 256, "lr": 0.0006, "weight_decay": 0.02, "dropout": 0.15, "recipe": "residual"},
+    {"id": "deep_or_low_lr", "layers": 4, "lr": 0.00035, "batch": 32, "weight_decay": 0.04, "dropout": 0.2, "recipe": "local"},
+    {"id": "deep_fast", "layers": 6, "width": 64, "lr": 0.0015, "batch": 32, "weight_decay": 0.008, "dropout": 0.12, "recipe": "residual", "families": ["sparse", "dynamic"]},
+    {"id": "matched_partial", "foundation": "partial"},
+    {"id": "matched_staged", "foundation": "staged"}
+  ],
+  "lockstep_foundation_family": "sparse",
+  "lockstep_foundation_arms": ["matched_frozen", "matched_partial", "matched_staged"],
+  "additional_seed": 7133,
+  "rna_control_maximum_epochs": 44,
+  "readout_width": 16,
+  "probe_epochs": 16
+}

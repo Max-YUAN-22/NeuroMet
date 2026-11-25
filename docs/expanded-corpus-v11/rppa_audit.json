@@ -1,0 +1,57 @@
+{
+  "source": {
+    "source_PanCanAtlas_sha256": "06246573836865589134bd9424189f81b0d9fb436fcbf5e72024225442c400de",
+    "author_mapping_sha256": "40117b5a63826caeaf5e1bcadb7c7aa1633b5515b55ae2b48a10964dd6d69b8a",
+    "GDC_file_index_sha256": "50d579f054a323cbf138d33cfc12aeb95c51dc488cbc286d36f6948833f9ebb8",
+    "v1_A4_RNA_labels_sha256": "f87f9ace21b782c46553e22c5e98c35d869d5c16ef4d12613ab81da760beebab"
+  },
+  "profile_rows_before_historical_filter": 6885,
+  "donors_before": 6852,
+  "case_donor_overlap_with_v1": 195,
+  "protected_rows_excluded": 8,
+  "protected_donors_excluded": 8,
+  "exact_GDC_protein_barcode_rows": 6867,
+  "RNA_aliquot_candidates_available": 6885,
+  "paired_aliquot_equivalence": "Different analytes, aliquot equivalence not established",
+  "new_unique_safe_donors": 6649,
+  "tracks": {
+    "TCGA_RPPA_Vial": {
+      "profiles": 6831,
+      "donors": 6799,
+      "novel_donors": 6604,
+      "observations": 1311964,
+      "pairing_levels": {
+        "same_vial": 6818,
+        "same_vial_same_portion": 13
+      },
+      "target_descriptors": 198,
+      "exact_gene_anchors": 73
+    },
+    "TCGA_RPPA_WeakPair": {
+      "profiles": 46,
+      "donors": 46,
+      "novel_donors": 46,
+      "observations": 8792,
+      "pairing_levels": {
+        "cross_vial": 4,
+        "rna_vial_ambiguous": 42
+      },
+      "target_descriptors": 198,
+      "exact_gene_anchors": 73
+    }
+  },
+  "source_scale_review": {
+    "GDC_verified_portion_examples": [
+      {
+        "common_antibody_names": 180,
+        "numerically_equal": 0,
+        "nonzero_median_absolute_shift": 0.620708029,
+        "file_sha256": "04bed23557c2c18ec0507a8e6f77818668f992048b3d6a7130662e0bb2866188"
+      }
+    ],
+    "TCPA_RPPA500_rows": 7828,
+    "TCPA_RPPA500_endpoint_count": 447,
+    "TCPA_RPPA500_sha256": "787600590f0c08d7227ddae20c45747b29c3f91dfe50c70aa5dcebce65a1c435",
+    "PanCanAtlas_and_TCPA_RPPA500_labels_pooled": false
+  }
+}

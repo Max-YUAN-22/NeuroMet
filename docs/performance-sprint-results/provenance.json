@@ -1,0 +1,2435 @@
+{
+  "folds": {
+    "PDAC": {
+      "neural": {
+        "cancer": "PDAC",
+        "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+        "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+        "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+        "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+        "duplicates": {
+          "PDC000248": 0,
+          "PDC000270": 0,
+          "PDC000113": 0,
+          "PDC000116": 0,
+          "PDC000118": 0,
+          "PDC000120": 0,
+          "PDC000127": 0,
+          "PDC000153": 0,
+          "PDC000173": 0,
+          "PDC000180": 0,
+          "PDC000204": 0,
+          "PDC000221": 0,
+          "PDC000234": 0,
+          "PDC000434": 0,
+          "PDC000446": 0,
+          "PDC000464": 0
+        },
+        "sources": {
+          "PDC000113": {
+            "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+            "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+          },
+          "PDC000116": {
+            "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+            "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+          },
+          "PDC000118": {
+            "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+            "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+          },
+          "PDC000120": {
+            "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+            "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+          },
+          "PDC000127": {
+            "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+            "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+          },
+          "PDC000153": {
+            "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+            "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+          },
+          "PDC000173": {
+            "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+            "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+          },
+          "PDC000180": {
+            "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+            "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+          },
+          "PDC000204": {
+            "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+            "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+          },
+          "PDC000221": {
+            "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+            "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+          },
+          "PDC000234": {
+            "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+            "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+          },
+          "PDC000248": {
+            "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+            "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+          },
+          "PDC000270": {
+            "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+            "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+          },
+          "PDC000434": {
+            "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+            "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+          },
+          "PDC000446": {
+            "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+            "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+          },
+          "PDC000464": {
+            "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+            "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+          }
+        },
+        "counts": {
+          "train": {
+            "PDC000113": 74,
+            "PDC000116": 76,
+            "PDC000118": 65,
+            "PDC000120": 96,
+            "PDC000127": 88,
+            "PDC000153": 88,
+            "PDC000173": 84,
+            "PDC000180": 134,
+            "PDC000204": 79,
+            "PDC000221": 85,
+            "PDC000234": 86,
+            "PDC000434": 69,
+            "PDC000446": 76,
+            "PDC000464": 32
+          },
+          "validation": {
+            "PDC000113": 19,
+            "PDC000116": 20,
+            "PDC000118": 17,
+            "PDC000120": 25,
+            "PDC000127": 22,
+            "PDC000153": 22,
+            "PDC000173": 21,
+            "PDC000180": 34,
+            "PDC000204": 20,
+            "PDC000221": 22,
+            "PDC000234": 22,
+            "PDC000434": 18,
+            "PDC000446": 19,
+            "PDC000464": 9
+          },
+          "test": {
+            "PDC000248": 150,
+            "PDC000270": 137
+          }
+        },
+        "teacher_sha256": "caf63efc4b7feb42e5cb6cd18aa20931c7fc9c68eb70aa1782298a258e202739",
+        "preprocessing_sha256": "b6f55ee611c2198f41e15e693021b3b39a4e832872e0d663789fc1c5a67052fe",
+        "device": "mps",
+        "torch": "2.10.0",
+        "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+        "warm_start_source": "ffcb072ce8736cc1cf5ebf827896e20a2af50ca757a438fac56ec054d84b8980"
+      },
+      "selection": {
+        "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+        "selected": [
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 192,
+              "layers": 4,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "medium_scratch",
+              "lr": 0.0008,
+              "encoder_ratio": 0.75,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "scratch"
+            },
+            "supervision": "paired",
+            "seed": 3019,
+            "epochs": 44,
+            "selected_epoch": 40,
+            "score": 0.45943934277830334,
+            "checkpoint": "best.pt",
+            "sha256": "64a81eb7a84d0bbc5b6010b33c5591a265fcf821397bc91c67881fea705b1250",
+            "parameters": 3615597,
+            "updates": 1848,
+            "initialization_sha256": null
+          },
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 192,
+              "layers": 4,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "medium_scratch",
+              "lr": 0.0008,
+              "encoder_ratio": 0.75,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "scratch"
+            },
+            "supervision": "rna",
+            "seed": 3019,
+            "epochs": 32,
+            "selected_epoch": 32,
+            "score": -0.2471511640719005,
+            "checkpoint": "best.pt",
+            "sha256": "da575da7478d5ced47d6f3c2e41d3240e3de09c6a216416b6a648349049d086e",
+            "parameters": 3615597,
+            "updates": 1344,
+            "initialization_sha256": null
+          }
+        ],
+        "mandatory_wide": [
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 384,
+              "layers": 6,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "warm_wide",
+              "lr": 0.00035,
+              "encoder_ratio": 0.5,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "pr15"
+            },
+            "supervision": "paired",
+            "seed": 3019,
+            "epochs": 44,
+            "selected_epoch": 15,
+            "score": 0.4327695617532451,
+            "checkpoint": "best.pt",
+            "sha256": "3a03b42b871c8ee7fbe021bf5e5ec347f08b1f694799b7184b68ec16a1b87a78",
+            "parameters": 14181357,
+            "updates": 1848,
+            "initialization_sha256": "883e9777f43ec1b72df2c32bd05c5d5634dbdb855b52679f0e0ee954e1c5ed62"
+          },
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 384,
+              "layers": 6,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "warm_wide",
+              "lr": 0.00035,
+              "encoder_ratio": 0.5,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "pr15"
+            },
+            "supervision": "rna",
+            "seed": 3019,
+            "epochs": 32,
+            "selected_epoch": 31,
+            "score": -0.2525777816772461,
+            "checkpoint": "best.pt",
+            "sha256": "2fafc1a6dad146e06b00b5fb465d949c73e44c3ee36790d18b67bcd5c174f581",
+            "parameters": 14181357,
+            "updates": 1344,
+            "initialization_sha256": "4b9bb71c6433e906019c58802b937591418f003a50ec6a328d54f8f335537dee"
+          }
+        ],
+        "additional_finalist": {
+          "settings": {
+            "family": "sparse",
+            "width": 192,
+            "layers": 4,
+            "routing": "adaptive",
+            "foundation": "frozen",
+            "decoder": "trans",
+            "id": "medium_scratch",
+            "lr": 0.0008,
+            "encoder_ratio": 0.75,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "initialization": "scratch"
+          },
+          "supervision": "paired",
+          "seed": 3019,
+          "epochs": 44,
+          "selected_epoch": 40,
+          "score": 0.45943934277830334,
+          "checkpoint": "best.pt",
+          "sha256": "64a81eb7a84d0bbc5b6010b33c5591a265fcf821397bc91c67881fea705b1250",
+          "parameters": 3615597,
+          "updates": 1848,
+          "initialization_sha256": null
+        }
+      },
+      "classical": {
+        "sparse": {
+          "cancer": "PDAC",
+          "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000204": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000434": 0,
+            "PDC000446": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000204": 79,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000434": 69,
+              "PDC000446": 76,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000204": 20,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000434": 18,
+              "PDC000446": 19,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000248": 150,
+              "PDC000270": 137
+            }
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "selection": {
+            "scale": 1.0,
+            "gene": 0.49920946905881586,
+            "program": 0.6029570997932058,
+            "selection": 0.5251463767424134,
+            "neighbors": 48,
+            "ridge": 12.0,
+            "elapsed_neighbors_seconds": 6.793311499990523
+          },
+          "cis_reference": {
+            "scale": 0.0,
+            "gene": 0.3796083086314302,
+            "program": 0.45661744302678464,
+            "selection": 0.3988605922302688
+          },
+          "checkpoint_sha256": "66e799779d9c02c7647abd63b3963314cc42ded140d71b7f46831271dc9ed83c"
+        },
+        "sparse_refined": {
+          "cancer": "PDAC",
+          "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000204": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000434": 0,
+            "PDC000446": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000204": 79,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000434": 69,
+              "PDC000446": 76,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000204": 20,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000434": 18,
+              "PDC000446": 19,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000248": 150,
+              "PDC000270": 137
+            }
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "selection": {
+            "scale": 0.75,
+            "gene": 0.5109904784675767,
+            "program": 0.6056588890843333,
+            "selection": 0.5346575811217659,
+            "neighbors": 96,
+            "ridge": 6.0,
+            "elapsed_neighbors_seconds": 11.172939874697477
+          },
+          "cis_reference": {
+            "scale": 0.0,
+            "gene": 0.3796083086314302,
+            "program": 0.45661744302678464,
+            "selection": 0.3988605922302688
+          },
+          "checkpoint_sha256": "35edb8619aa0b51c1b93588dddf6033b151095d53480ebc77eeb9401ed9687ef",
+          "refinement_sha256": "179ee8bf76ad96f062d085dcddd76a78dbe2dd425cb20b726ee0857d6ccf48d7"
+        },
+        "tcga": {
+          "cancer": "PDAC",
+          "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000204": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000434": 0,
+            "PDC000446": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000204": 79,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000434": 69,
+              "PDC000446": 76,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000204": 20,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000434": 18,
+              "PDC000446": 19,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000248": 150,
+              "PDC000270": 137
+            }
+          },
+          "selection": {
+            "components": 192,
+            "penalty": 8.0,
+            "scale": 1.0,
+            "program_mix": 0,
+            "gene": 0.5140698716708733,
+            "program": 0.6001463399382649,
+            "selection": 0.5355889887377212,
+            "seconds": 12.311723249964416
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "tcga_pretraining": {
+            "sha256": "54b4050335243e804f820fbc03eb1f4947f8c5219226df4be8b89038cbb96ccd",
+            "sources": {
+              "tcga_RSEM_gene_tpm.gz": "2ac7215f35fbe2cdc671c03c2b40b934ac1a0c908757f05f6b8267e5ba0a1b6d",
+              "tcga_pancan_phenotype.tsv.gz": "ac3923bb155ada3391b653a811f6c8c9c4734593b0c2b0a1555728928d83e5a2",
+              "compass_gene_map.csv": "653153ecf09d739ec0dba4487a12961c28f86fb99676fdc22f1c906f9cc551df"
+            },
+            "excluded_cancer_codes": [
+              "PAAD",
+              "GBM",
+              "LGG",
+              "UCEC",
+              "UCS"
+            ],
+            "train_cases": 7864,
+            "excluded_by_cancer": 1077,
+            "blocking_policy": "Exclude CPTAC case IDs before RNA fitting",
+            "counts": {
+              "ACC": 77,
+              "BLCA": 407,
+              "BRCA": 987,
+              "CESC": 304,
+              "CHOL": 36,
+              "COAD": 288,
+              "ESCA": 181,
+              "HNSC": 518,
+              "KICH": 66,
+              "KIRC": 530,
+              "KIRP": 288,
+              "LIHC": 369,
+              "LUAD": 513,
+              "LUSC": 498,
+              "MESO": 87,
+              "OV": 327,
+              "PCPG": 177,
+              "PRAD": 495,
+              "READ": 92,
+              "SARC": 258,
+              "SKCM": 102,
+              "STAD": 414,
+              "TGCT": 148,
+              "THCA": 504,
+              "THYM": 119,
+              "UVM": 79
+            },
+            "genes_mapped": 2564,
+            "rna_components": 192,
+            "first_singular_value": 1875.3585205078125
+          },
+          "checkpoint_sha256": "bf9bba55cc8b873c2191a40ff9c847e6a36ca761ac2f47ad67f969f1d8afbc2e"
+        },
+        "tcga_refined": {
+          "cancer": "PDAC",
+          "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000204": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000434": 0,
+            "PDC000446": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000204": 79,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000434": 69,
+              "PDC000446": 76,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000204": 20,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000434": 18,
+              "PDC000446": 19,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000248": 150,
+              "PDC000270": 137
+            }
+          },
+          "selection": {
+            "components": 256,
+            "penalty": 16,
+            "scale": 1.0,
+            "program_mix": 0,
+            "gene": 0.5189020016862538,
+            "program": 0.5918139761549024,
+            "selection": 0.5371299953034159,
+            "seconds": 3.9689668752253056
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "tcga_pretraining": {
+            "sha256": "26d0f906618e2acad620b4fc1c5ad875d6d8630d767c9ddd59720235a291ce23",
+            "sources": {
+              "tcga_RSEM_gene_tpm.gz": "2ac7215f35fbe2cdc671c03c2b40b934ac1a0c908757f05f6b8267e5ba0a1b6d",
+              "tcga_pancan_phenotype.tsv.gz": "ac3923bb155ada3391b653a811f6c8c9c4734593b0c2b0a1555728928d83e5a2",
+              "compass_gene_map.csv": "653153ecf09d739ec0dba4487a12961c28f86fb99676fdc22f1c906f9cc551df"
+            },
+            "excluded_cancer_codes": [
+              "PAAD",
+              "GBM",
+              "LGG",
+              "UCEC",
+              "UCS"
+            ],
+            "train_cases": 7864,
+            "excluded_by_cancer": 1077,
+            "blocking_policy": "Exclude CPTAC case IDs before RNA fitting",
+            "counts": {
+              "ACC": 77,
+              "BLCA": 407,
+              "BRCA": 987,
+              "CESC": 304,
+              "CHOL": 36,
+              "COAD": 288,
+              "ESCA": 181,
+              "HNSC": 518,
+              "KICH": 66,
+              "KIRC": 530,
+              "KIRP": 288,
+              "LIHC": 369,
+              "LUAD": 513,
+              "LUSC": 498,
+              "MESO": 87,
+              "OV": 327,
+              "PCPG": 177,
+              "PRAD": 495,
+              "READ": 92,
+              "SARC": 258,
+              "SKCM": 102,
+              "STAD": 414,
+              "TGCT": 148,
+              "THCA": 504,
+              "THYM": 119,
+              "UVM": 79
+            },
+            "genes_mapped": 2564,
+            "rna_components": 384,
+            "first_singular_value": 1875.358642578125
+          },
+          "checkpoint_sha256": "37fa447e36b266c8cc737c15f37d13e22504725aed45f416bd429b1b4dcafb3d",
+          "refinement_sha256": "179ee8bf76ad96f062d085dcddd76a78dbe2dd425cb20b726ee0857d6ccf48d7"
+        }
+      },
+      "held_protein": {
+        "device": "mps",
+        "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+        "lock_sha256": "b42c2bfa293b267da9bc896beac337abe1c830c86a7530183a1e4765d662c204",
+        "control_weights_sha256": {
+          "long_wide": "3a03b42b871c8ee7fbe021bf5e5ec347f08b1f694799b7184b68ec16a1b87a78",
+          "pr15_wide_24": "883e9777f43ec1b72df2c32bd05c5d5634dbdb855b52679f0e0ee954e1c5ed62",
+          "pr14_partial": "6fa85781fd2920d5801754a7c0d0414447981bf06df788d82c249446491f5002",
+          "pr14_3019": "17b2ef953575701c7710244bbad564225c5512efe3432b58978e500ab20a1752",
+          "pr14_7133": "ab22a39872bd9ef187ae9e0a8fb74522598768cb323edb31bfc2027becc28d56"
+        },
+        "torch": "2.10.0",
+        "cancer": "PDAC",
+        "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+        "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+        "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+        "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+        "duplicates": {
+          "PDC000248": 0,
+          "PDC000270": 0,
+          "PDC000113": 0,
+          "PDC000116": 0,
+          "PDC000118": 0,
+          "PDC000120": 0,
+          "PDC000127": 0,
+          "PDC000153": 0,
+          "PDC000173": 0,
+          "PDC000180": 0,
+          "PDC000204": 0,
+          "PDC000221": 0,
+          "PDC000234": 0,
+          "PDC000434": 0,
+          "PDC000446": 0,
+          "PDC000464": 0
+        },
+        "sources": {
+          "PDC000113": {
+            "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+            "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+          },
+          "PDC000116": {
+            "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+            "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+          },
+          "PDC000118": {
+            "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+            "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+          },
+          "PDC000120": {
+            "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+            "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+          },
+          "PDC000127": {
+            "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+            "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+          },
+          "PDC000153": {
+            "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+            "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+          },
+          "PDC000173": {
+            "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+            "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+          },
+          "PDC000180": {
+            "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+            "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+          },
+          "PDC000204": {
+            "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+            "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+          },
+          "PDC000221": {
+            "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+            "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+          },
+          "PDC000234": {
+            "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+            "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+          },
+          "PDC000248": {
+            "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+            "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+          },
+          "PDC000270": {
+            "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+            "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+          },
+          "PDC000434": {
+            "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+            "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+          },
+          "PDC000446": {
+            "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+            "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+          },
+          "PDC000464": {
+            "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+            "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+          }
+        },
+        "counts": {
+          "train": {
+            "PDC000113": 74,
+            "PDC000116": 76,
+            "PDC000118": 65,
+            "PDC000120": 96,
+            "PDC000127": 88,
+            "PDC000153": 88,
+            "PDC000173": 84,
+            "PDC000180": 134,
+            "PDC000204": 79,
+            "PDC000221": 85,
+            "PDC000234": 86,
+            "PDC000434": 69,
+            "PDC000446": 76,
+            "PDC000464": 32
+          },
+          "validation": {
+            "PDC000113": 19,
+            "PDC000116": 20,
+            "PDC000118": 17,
+            "PDC000120": 25,
+            "PDC000127": 22,
+            "PDC000153": 22,
+            "PDC000173": 21,
+            "PDC000180": 34,
+            "PDC000204": 20,
+            "PDC000221": 22,
+            "PDC000234": 22,
+            "PDC000434": 18,
+            "PDC000446": 19,
+            "PDC000464": 9
+          },
+          "test": {
+            "PDC000248": 150,
+            "PDC000270": 137
+          }
+        }
+      },
+      "blend_lock": {
+        "fold": "PDAC",
+        "winner": {
+          "mix": {
+            "weights": {
+              "sparse": 0.5,
+              "tcga": 0.5
+            },
+            "program_source": "tcga",
+            "program_mix": 0.5
+          },
+          "gene": 0.528801431954071,
+          "program": 0.5868415930799118,
+          "selection": 0.5433114722355312
+        },
+        "neural_sha256": "64a81eb7a84d0bbc5b6010b33c5591a265fcf821397bc91c67881fea705b1250",
+        "trans_sha256": "35edb8619aa0b51c1b93588dddf6033b151095d53480ebc77eeb9401ed9687ef",
+        "tcga_sha256": "37fa447e36b266c8cc737c15f37d13e22504725aed45f416bd429b1b4dcafb3d",
+        "candidate_manifest_sha256": "45d111c02e75de7a8c08d5f342e44fef3696f1a40171606196527552010b02df",
+        "trans_stage": "refinement",
+        "tcga_stage": "refinement"
+      }
+    },
+    "GBM": {
+      "neural": {
+        "cancer": "GBM",
+        "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+        "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+        "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+        "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+        "duplicates": {
+          "PDC000204": 0,
+          "PDC000446": 0,
+          "PDC000113": 0,
+          "PDC000116": 0,
+          "PDC000118": 0,
+          "PDC000120": 0,
+          "PDC000127": 0,
+          "PDC000153": 0,
+          "PDC000173": 0,
+          "PDC000180": 0,
+          "PDC000221": 0,
+          "PDC000234": 0,
+          "PDC000248": 0,
+          "PDC000270": 0,
+          "PDC000434": 0,
+          "PDC000464": 0
+        },
+        "sources": {
+          "PDC000113": {
+            "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+            "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+          },
+          "PDC000116": {
+            "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+            "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+          },
+          "PDC000118": {
+            "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+            "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+          },
+          "PDC000120": {
+            "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+            "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+          },
+          "PDC000127": {
+            "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+            "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+          },
+          "PDC000153": {
+            "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+            "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+          },
+          "PDC000173": {
+            "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+            "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+          },
+          "PDC000180": {
+            "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+            "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+          },
+          "PDC000204": {
+            "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+            "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+          },
+          "PDC000221": {
+            "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+            "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+          },
+          "PDC000234": {
+            "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+            "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+          },
+          "PDC000248": {
+            "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+            "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+          },
+          "PDC000270": {
+            "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+            "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+          },
+          "PDC000434": {
+            "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+            "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+          },
+          "PDC000446": {
+            "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+            "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+          },
+          "PDC000464": {
+            "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+            "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+          }
+        },
+        "counts": {
+          "train": {
+            "PDC000113": 74,
+            "PDC000116": 76,
+            "PDC000118": 65,
+            "PDC000120": 96,
+            "PDC000127": 88,
+            "PDC000153": 88,
+            "PDC000173": 84,
+            "PDC000180": 134,
+            "PDC000221": 85,
+            "PDC000234": 86,
+            "PDC000248": 120,
+            "PDC000270": 109,
+            "PDC000434": 69,
+            "PDC000464": 32
+          },
+          "validation": {
+            "PDC000113": 19,
+            "PDC000116": 20,
+            "PDC000118": 17,
+            "PDC000120": 25,
+            "PDC000127": 22,
+            "PDC000153": 22,
+            "PDC000173": 21,
+            "PDC000180": 34,
+            "PDC000221": 22,
+            "PDC000234": 22,
+            "PDC000248": 30,
+            "PDC000270": 28,
+            "PDC000434": 18,
+            "PDC000464": 9
+          },
+          "test": {
+            "PDC000204": 99,
+            "PDC000446": 95
+          }
+        },
+        "teacher_sha256": "c507bb3c1c1191df5138cbb76b2e39c3a527eecade0f53d2616114b7c20a62a0",
+        "preprocessing_sha256": "60b59769315eac033488f6981beee615b794bbd04fcb9463eba357a52dc25d92",
+        "device": "mps",
+        "torch": "2.10.0",
+        "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+        "warm_start_source": "ae7dea3445a83cc0f1794121f5d1f4fce09d97cf5d165c83da207d6ef9b68a86"
+      },
+      "selection": {
+        "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+        "selected": [
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 192,
+              "layers": 4,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "medium_scratch",
+              "lr": 0.0008,
+              "encoder_ratio": 0.75,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "scratch"
+            },
+            "supervision": "paired",
+            "seed": 3019,
+            "epochs": 44,
+            "selected_epoch": 43,
+            "score": 0.45437593601804743,
+            "checkpoint": "best.pt",
+            "sha256": "3f2aeb8e483bd5d9f8dd945dbb4bfbc8214f7f25c733d59b1f03a909921482f6",
+            "parameters": 3615597,
+            "updates": 1848,
+            "initialization_sha256": null
+          },
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 192,
+              "layers": 4,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "medium_scratch",
+              "lr": 0.0008,
+              "encoder_ratio": 0.75,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "scratch"
+            },
+            "supervision": "rna",
+            "seed": 3019,
+            "epochs": 32,
+            "selected_epoch": 31,
+            "score": -0.26122770671333584,
+            "checkpoint": "best.pt",
+            "sha256": "7661c869cad99837a90a5f678787b6dc74ea9f79ebcbe0ce9b1508c772627654",
+            "parameters": 3615597,
+            "updates": 1344,
+            "initialization_sha256": null
+          }
+        ],
+        "mandatory_wide": [
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 384,
+              "layers": 6,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "warm_wide",
+              "lr": 0.00035,
+              "encoder_ratio": 0.5,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "pr15"
+            },
+            "supervision": "paired",
+            "seed": 3019,
+            "epochs": 44,
+            "selected_epoch": 22,
+            "score": 0.4288182385186901,
+            "checkpoint": "best.pt",
+            "sha256": "1bd91685c8e48839cda61e126da05151aadd12ccc04bba721059f2bd99eecb19",
+            "parameters": 14181357,
+            "updates": 1848,
+            "initialization_sha256": "d7ba484ecf3cc215ab8d7ba3a71af25b21142d23f6ea03dbd235fb0c89ef7bce"
+          },
+          {
+            "settings": {
+              "family": "sparse",
+              "width": 384,
+              "layers": 6,
+              "routing": "adaptive",
+              "foundation": "frozen",
+              "decoder": "trans",
+              "id": "warm_wide",
+              "lr": 0.00035,
+              "encoder_ratio": 0.5,
+              "weight_decay": 0.01,
+              "dropout": 0.1,
+              "initialization": "pr15"
+            },
+            "supervision": "rna",
+            "seed": 3019,
+            "epochs": 32,
+            "selected_epoch": 31,
+            "score": -0.2602212769644601,
+            "checkpoint": "best.pt",
+            "sha256": "2fdab64667f381675265ed0a2e3ab6b8ab4e8354f6d34b4f59cc4db1e5af0377",
+            "parameters": 14181357,
+            "updates": 1344,
+            "initialization_sha256": "9094678a6bc83483756a289792bda1279925dd4d1c990f73048b53435d7e038e"
+          }
+        ],
+        "additional_finalist": {
+          "settings": {
+            "family": "sparse",
+            "width": 192,
+            "layers": 4,
+            "routing": "adaptive",
+            "foundation": "frozen",
+            "decoder": "trans",
+            "id": "medium_scratch",
+            "lr": 0.0008,
+            "encoder_ratio": 0.75,
+            "weight_decay": 0.01,
+            "dropout": 0.1,
+            "initialization": "scratch"
+          },
+          "supervision": "paired",
+          "seed": 3019,
+          "epochs": 44,
+          "selected_epoch": 43,
+          "score": 0.45437593601804743,
+          "checkpoint": "best.pt",
+          "sha256": "3f2aeb8e483bd5d9f8dd945dbb4bfbc8214f7f25c733d59b1f03a909921482f6",
+          "parameters": 3615597,
+          "updates": 1848,
+          "initialization_sha256": null
+        }
+      },
+      "classical": {
+        "sparse": {
+          "cancer": "GBM",
+          "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000204": 0,
+            "PDC000446": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000434": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000248": 120,
+              "PDC000270": 109,
+              "PDC000434": 69,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000248": 30,
+              "PDC000270": 28,
+              "PDC000434": 18,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000204": 99,
+              "PDC000446": 95
+            }
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "selection": {
+            "scale": 1.0,
+            "gene": 0.48373644156599876,
+            "program": 0.580821327293182,
+            "selection": 0.5080076629977945,
+            "neighbors": 48,
+            "ridge": 12.0,
+            "elapsed_neighbors_seconds": 6.510223916731775
+          },
+          "cis_reference": {
+            "scale": 0.0,
+            "gene": 0.37537798396384986,
+            "program": 0.4724569312386768,
+            "selection": 0.3996477207825566
+          },
+          "checkpoint_sha256": "58cc082f767a5400847393182fe0985f957c99ea73a3dc9b75e416352e8ee368"
+        },
+        "sparse_refined": {
+          "cancer": "GBM",
+          "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000204": 0,
+            "PDC000446": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000434": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000248": 120,
+              "PDC000270": 109,
+              "PDC000434": 69,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000248": 30,
+              "PDC000270": 28,
+              "PDC000434": 18,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000204": 99,
+              "PDC000446": 95
+            }
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "selection": {
+            "scale": 0.75,
+            "gene": 0.49503675287834,
+            "program": 0.5791244945019843,
+            "selection": 0.516058688284251,
+            "neighbors": 96,
+            "ridge": 6.0,
+            "elapsed_neighbors_seconds": 13.9595463341102
+          },
+          "cis_reference": {
+            "scale": 0.0,
+            "gene": 0.37537798396384986,
+            "program": 0.4724569312386768,
+            "selection": 0.3996477207825566
+          },
+          "checkpoint_sha256": "fed8e77324f4f7aaa12db7950ac80bcc81d4403e382d61917e47139f834bc2f3",
+          "refinement_sha256": "179ee8bf76ad96f062d085dcddd76a78dbe2dd425cb20b726ee0857d6ccf48d7"
+        },
+        "tcga": {
+          "cancer": "GBM",
+          "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000204": 0,
+            "PDC000446": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000434": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000248": 120,
+              "PDC000270": 109,
+              "PDC000434": 69,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000248": 30,
+              "PDC000270": 28,
+              "PDC000434": 18,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000204": 99,
+              "PDC000446": 95
+            }
+          },
+          "selection": {
+            "components": 192,
+            "penalty": 8.0,
+            "scale": 1.0,
+            "program_mix": 0,
+            "gene": 0.5000836921058728,
+            "program": 0.5812398644786577,
+            "selection": 0.520372735199069,
+            "seconds": 8.92667920794338
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "tcga_pretraining": {
+            "sha256": "54b4050335243e804f820fbc03eb1f4947f8c5219226df4be8b89038cbb96ccd",
+            "sources": {
+              "tcga_RSEM_gene_tpm.gz": "2ac7215f35fbe2cdc671c03c2b40b934ac1a0c908757f05f6b8267e5ba0a1b6d",
+              "tcga_pancan_phenotype.tsv.gz": "ac3923bb155ada3391b653a811f6c8c9c4734593b0c2b0a1555728928d83e5a2",
+              "compass_gene_map.csv": "653153ecf09d739ec0dba4487a12961c28f86fb99676fdc22f1c906f9cc551df"
+            },
+            "excluded_cancer_codes": [
+              "PAAD",
+              "GBM",
+              "LGG",
+              "UCEC",
+              "UCS"
+            ],
+            "train_cases": 7864,
+            "excluded_by_cancer": 1077,
+            "blocking_policy": "Exclude CPTAC case IDs before RNA fitting",
+            "counts": {
+              "ACC": 77,
+              "BLCA": 407,
+              "BRCA": 987,
+              "CESC": 304,
+              "CHOL": 36,
+              "COAD": 288,
+              "ESCA": 181,
+              "HNSC": 518,
+              "KICH": 66,
+              "KIRC": 530,
+              "KIRP": 288,
+              "LIHC": 369,
+              "LUAD": 513,
+              "LUSC": 498,
+              "MESO": 87,
+              "OV": 327,
+              "PCPG": 177,
+              "PRAD": 495,
+              "READ": 92,
+              "SARC": 258,
+              "SKCM": 102,
+              "STAD": 414,
+              "TGCT": 148,
+              "THCA": 504,
+              "THYM": 119,
+              "UVM": 79
+            },
+            "genes_mapped": 2564,
+            "rna_components": 192,
+            "first_singular_value": 1875.3585205078125
+          },
+          "checkpoint_sha256": "1418da0bf24fa296fbbfb947322b0a544b6c3fedd0a13d1556089b2ea7492952"
+        },
+        "tcga_refined": {
+          "cancer": "GBM",
+          "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+          "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+          "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+          "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+          "duplicates": {
+            "PDC000204": 0,
+            "PDC000446": 0,
+            "PDC000113": 0,
+            "PDC000116": 0,
+            "PDC000118": 0,
+            "PDC000120": 0,
+            "PDC000127": 0,
+            "PDC000153": 0,
+            "PDC000173": 0,
+            "PDC000180": 0,
+            "PDC000221": 0,
+            "PDC000234": 0,
+            "PDC000248": 0,
+            "PDC000270": 0,
+            "PDC000434": 0,
+            "PDC000464": 0
+          },
+          "sources": {
+            "PDC000113": {
+              "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+              "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+            },
+            "PDC000116": {
+              "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+              "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+            },
+            "PDC000118": {
+              "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+              "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+            },
+            "PDC000120": {
+              "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+              "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+            },
+            "PDC000127": {
+              "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+              "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+            },
+            "PDC000153": {
+              "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+              "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+            },
+            "PDC000173": {
+              "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+              "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+            },
+            "PDC000180": {
+              "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+              "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+            },
+            "PDC000204": {
+              "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+              "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+            },
+            "PDC000221": {
+              "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+              "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+            },
+            "PDC000234": {
+              "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+              "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+            },
+            "PDC000248": {
+              "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+              "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+            },
+            "PDC000270": {
+              "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+              "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+            },
+            "PDC000434": {
+              "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+              "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+            },
+            "PDC000446": {
+              "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+              "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+            },
+            "PDC000464": {
+              "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+              "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+            }
+          },
+          "counts": {
+            "train": {
+              "PDC000113": 74,
+              "PDC000116": 76,
+              "PDC000118": 65,
+              "PDC000120": 96,
+              "PDC000127": 88,
+              "PDC000153": 88,
+              "PDC000173": 84,
+              "PDC000180": 134,
+              "PDC000221": 85,
+              "PDC000234": 86,
+              "PDC000248": 120,
+              "PDC000270": 109,
+              "PDC000434": 69,
+              "PDC000464": 32
+            },
+            "validation": {
+              "PDC000113": 19,
+              "PDC000116": 20,
+              "PDC000118": 17,
+              "PDC000120": 25,
+              "PDC000127": 22,
+              "PDC000153": 22,
+              "PDC000173": 21,
+              "PDC000180": 34,
+              "PDC000221": 22,
+              "PDC000234": 22,
+              "PDC000248": 30,
+              "PDC000270": 28,
+              "PDC000434": 18,
+              "PDC000464": 9
+            },
+            "test": {
+              "PDC000204": 99,
+              "PDC000446": 95
+            }
+          },
+          "selection": {
+            "components": 256,
+            "penalty": 16,
+            "scale": 1.0,
+            "program_mix": 0,
+            "gene": 0.5037249326809488,
+            "program": 0.580413304503806,
+            "selection": 0.5228970256366631,
+            "seconds": 7.261415333021432
+          },
+          "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+          "tcga_pretraining": {
+            "sha256": "26d0f906618e2acad620b4fc1c5ad875d6d8630d767c9ddd59720235a291ce23",
+            "sources": {
+              "tcga_RSEM_gene_tpm.gz": "2ac7215f35fbe2cdc671c03c2b40b934ac1a0c908757f05f6b8267e5ba0a1b6d",
+              "tcga_pancan_phenotype.tsv.gz": "ac3923bb155ada3391b653a811f6c8c9c4734593b0c2b0a1555728928d83e5a2",
+              "compass_gene_map.csv": "653153ecf09d739ec0dba4487a12961c28f86fb99676fdc22f1c906f9cc551df"
+            },
+            "excluded_cancer_codes": [
+              "PAAD",
+              "GBM",
+              "LGG",
+              "UCEC",
+              "UCS"
+            ],
+            "train_cases": 7864,
+            "excluded_by_cancer": 1077,
+            "blocking_policy": "Exclude CPTAC case IDs before RNA fitting",
+            "counts": {
+              "ACC": 77,
+              "BLCA": 407,
+              "BRCA": 987,
+              "CESC": 304,
+              "CHOL": 36,
+              "COAD": 288,
+              "ESCA": 181,
+              "HNSC": 518,
+              "KICH": 66,
+              "KIRC": 530,
+              "KIRP": 288,
+              "LIHC": 369,
+              "LUAD": 513,
+              "LUSC": 498,
+              "MESO": 87,
+              "OV": 327,
+              "PCPG": 177,
+              "PRAD": 495,
+              "READ": 92,
+              "SARC": 258,
+              "SKCM": 102,
+              "STAD": 414,
+              "TGCT": 148,
+              "THCA": 504,
+              "THYM": 119,
+              "UVM": 79
+            },
+            "genes_mapped": 2564,
+            "rna_components": 384,
+            "first_singular_value": 1875.358642578125
+          },
+          "checkpoint_sha256": "37c4c3e8123dccd5262d6b59501704f280674b1d529aafd287cb1292766b37be",
+          "refinement_sha256": "179ee8bf76ad96f062d085dcddd76a78dbe2dd425cb20b726ee0857d6ccf48d7"
+        }
+      },
+      "held_protein": {
+        "device": "mps",
+        "config_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+        "lock_sha256": "ef0f93f36a620a84648d520a900ec6c6d41f7308acc762e09a7d2f8d24cd8b42",
+        "control_weights_sha256": {
+          "long_wide": "1bd91685c8e48839cda61e126da05151aadd12ccc04bba721059f2bd99eecb19",
+          "pr15_wide_24": "d7ba484ecf3cc215ab8d7ba3a71af25b21142d23f6ea03dbd235fb0c89ef7bce",
+          "pr14_partial": "c7df965dae51040f9acde1e3e24adc9194425e8564a6b9cdb46cb8359a719965",
+          "pr14_3019": "38c0c0d171a4e79d4148f4bc03a0a444c79992bb90ca85ed895908572d127506",
+          "pr14_7133": "8d2e0e724decc4bd49c82e32158e9b831f2cccd60224f5d565f127954e60e949"
+        },
+        "torch": "2.10.0",
+        "cancer": "GBM",
+        "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+        "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+        "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+        "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+        "duplicates": {
+          "PDC000204": 0,
+          "PDC000446": 0,
+          "PDC000113": 0,
+          "PDC000116": 0,
+          "PDC000118": 0,
+          "PDC000120": 0,
+          "PDC000127": 0,
+          "PDC000153": 0,
+          "PDC000173": 0,
+          "PDC000180": 0,
+          "PDC000221": 0,
+          "PDC000234": 0,
+          "PDC000248": 0,
+          "PDC000270": 0,
+          "PDC000434": 0,
+          "PDC000464": 0
+        },
+        "sources": {
+          "PDC000113": {
+            "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+            "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+          },
+          "PDC000116": {
+            "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+            "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+          },
+          "PDC000118": {
+            "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+            "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+          },
+          "PDC000120": {
+            "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+            "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+          },
+          "PDC000127": {
+            "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+            "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+          },
+          "PDC000153": {
+            "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+            "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+          },
+          "PDC000173": {
+            "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+            "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+          },
+          "PDC000180": {
+            "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+            "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+          },
+          "PDC000204": {
+            "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+            "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+          },
+          "PDC000221": {
+            "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+            "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+          },
+          "PDC000234": {
+            "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+            "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+          },
+          "PDC000248": {
+            "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+            "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+          },
+          "PDC000270": {
+            "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+            "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+          },
+          "PDC000434": {
+            "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+            "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+          },
+          "PDC000446": {
+            "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+            "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+          },
+          "PDC000464": {
+            "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+            "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+          }
+        },
+        "counts": {
+          "train": {
+            "PDC000113": 74,
+            "PDC000116": 76,
+            "PDC000118": 65,
+            "PDC000120": 96,
+            "PDC000127": 88,
+            "PDC000153": 88,
+            "PDC000173": 84,
+            "PDC000180": 134,
+            "PDC000221": 85,
+            "PDC000234": 86,
+            "PDC000248": 120,
+            "PDC000270": 109,
+            "PDC000434": 69,
+            "PDC000464": 32
+          },
+          "validation": {
+            "PDC000113": 19,
+            "PDC000116": 20,
+            "PDC000118": 17,
+            "PDC000120": 25,
+            "PDC000127": 22,
+            "PDC000153": 22,
+            "PDC000173": 21,
+            "PDC000180": 34,
+            "PDC000221": 22,
+            "PDC000234": 22,
+            "PDC000248": 30,
+            "PDC000270": 28,
+            "PDC000434": 18,
+            "PDC000464": 9
+          },
+          "test": {
+            "PDC000204": 99,
+            "PDC000446": 95
+          }
+        }
+      },
+      "blend_lock": {
+        "fold": "GBM",
+        "winner": {
+          "mix": {
+            "weights": {
+              "sparse": 0.5,
+              "tcga": 0.5
+            },
+            "program_source": "tcga",
+            "program_mix": 0.5
+          },
+          "gene": 0.5156462486543699,
+          "program": 0.5750192102574812,
+          "selection": 0.5304894890551477
+        },
+        "neural_sha256": "3f2aeb8e483bd5d9f8dd945dbb4bfbc8214f7f25c733d59b1f03a909921482f6",
+        "trans_sha256": "fed8e77324f4f7aaa12db7950ac80bcc81d4403e382d61917e47139f834bc2f3",
+        "tcga_sha256": "37c4c3e8123dccd5262d6b59501704f280674b1d529aafd287cb1292766b37be",
+        "candidate_manifest_sha256": "a28956e7fa050c43c79196677d7868c09d66f699b9fe24ac3fc76301a21303b2",
+        "trans_stage": "refinement",
+        "tcga_stage": "refinement"
+      }
+    }
+  },
+  "code_and_config_sha256": {
+    "configs/performance_sprint.json": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+    "configs/performance_sprint_refinement.json": "179ee8bf76ad96f062d085dcddd76a78dbe2dd425cb20b726ee0857d6ccf48d7",
+    "metacompass/sprint_training.py": "154d063e8508813602e8a30e0714e70279c32e1a065d526e7e6831b1a9ca9ef1",
+    "metacompass/sprint_finalize.py": "7ffcb70e38d49411dcbb111bc1112ad9bd2effe259b7edf31332f0ef38bfb354",
+    "metacompass/sprint_trans.py": "397f2167917be9a81f4c3f61705676af847ede2a09740fdf68932b453c34cda2",
+    "metacompass/sprint_tcga.py": "73c60ba51a7927a843bd10813af5975e009aac1a5adf2c5dfef7e593fbcb8df8",
+    "metacompass/sprint_evaluation.py": "c0d41707c43b2a0e915c7e96a0d2eb2b5828ac4e567f316deb699c1df7996f69",
+    "metacompass/sprint_clinical.py": "29d2608334d4d964c440eb0a4cdca2e0c7b4e0065e786b73102a2f3b527efdab",
+    "models/sprint_decoder.py": "8b7a47966db8a94d0024a48495459fafce1d4446ed9839b83ebe3a92e9cafc21",
+    "models/routed_metabolic.py": "a80635277920e62fbb9dc5cf3f12c871c149b67275ae47cedd72be535b6c3b83"
+  },
+  "clinical": {
+    "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+    "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+    "compass_sha256": "4fd174b45be816f3b1b3da32541a1c99d76771b37744a3292da977b2e0f71234",
+    "cohort_data_sha256": {
+      "Gide": "4235237d000e34e93fe6f0ea9e95401bfc2626719f0489ac34c86fd588042279",
+      "Rose": "759a42814cadbe353bc4d2c42c26c98049d287944c3cd6f2f692b195e300c613",
+      "Hugo": "6174adabf2d545f9822c4b4c267e35db92d26804d44cee1989d20702d6675637",
+      "Riaz": "75e19417190f44d82be99fcf6ab9b9c839a5fa9d01a4327a2a5f52efa8a939cc",
+      "IMvigor210": "b1b28bb771c892ba517f66a7529517b6fd0777876e62fd164fcfa20e586c9522"
+    },
+    "cptac_foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+    "pr10_foundation_sha256": "5298f1de343227b3c7c7816316b7396d4e94debe93c1238cd7ef55b58a3305c9",
+    "weights_sha256": {
+      "sprint/student_paired_3019": "64a81eb7a84d0bbc5b6010b33c5591a265fcf821397bc91c67881fea705b1250",
+      "sprint/student_rna_3019": "da575da7478d5ced47d6f3c2e41d3240e3de09c6a216416b6a648349049d086e",
+      "pr12/historical_paired_3019": "8755d99ef05ba935a4ba5329e6cc0fd069acd7552c7e5b3f5f2faeca9d59099b",
+      "pr12/historical_paired_7133": "514a1f8249936c61079539fe60776a6d9ae9f3e77b6107b0dc4bb16436947051",
+      "pr10/structured_paired": "e2eb93f74af94c05d0bb0b13633fc0a5e72b7c441e341ce8c43dba5e946cd903",
+      "pr10/structured_rna": "f2fa5b66c320cef8bbac6519627b1ab2cf5950d3b9a912d850dba13b0161f7f2"
+    },
+    "feature_shapes": {
+      "sprint/student_paired_3019/raw": [
+        536,
+        51,
+        192
+      ],
+      "sprint/student_paired_3019/projected": [
+        536,
+        51,
+        192
+      ],
+      "sprint/student_paired_3019/distilled": [
+        536,
+        51,
+        192
+      ],
+      "sprint/student_paired_3019/fusion": [
+        536,
+        51,
+        384
+      ],
+      "sprint/student_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "sprint/student_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "sprint/student_rna_3019/raw": [
+        536,
+        51,
+        192
+      ],
+      "sprint/student_rna_3019/projected": [
+        536,
+        51,
+        192
+      ],
+      "sprint/student_rna_3019/distilled": [
+        536,
+        51,
+        192
+      ],
+      "sprint/student_rna_3019/fusion": [
+        536,
+        51,
+        384
+      ],
+      "pr12/historical_paired_3019/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr12/historical_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_3019/fusion": [
+        536,
+        51,
+        514
+      ],
+      "pr12/historical_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/historical_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/historical_paired_7133/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr12/historical_paired_7133/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_7133/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_7133/fusion": [
+        536,
+        51,
+        514
+      ],
+      "pr12/historical_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/historical_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "pr10/structured_paired/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr10/structured_paired/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_paired/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_paired/fusion": [
+        536,
+        51,
+        514
+      ],
+      "pr10/structured_paired/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr10/structured_paired/program": [
+        536,
+        51,
+        1
+      ],
+      "pr10/structured_rna/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr10/structured_rna/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_rna/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_rna/fusion": [
+        536,
+        51,
+        514
+      ]
+    },
+    "auxiliary_features": {
+      "sparse_sha256": "35edb8619aa0b51c1b93588dddf6033b151095d53480ebc77eeb9401ed9687ef",
+      "tcga_sha256": "37fa447e36b266c8cc737c15f37d13e22504725aed45f416bd429b1b4dcafb3d"
+    },
+    "search_sha256": "660360844a126c4e24763eab7ca5877f84fb73ef3cdfa594ef1db1114afcc967",
+    "device": "mps",
+    "heads_sha256": "0ea9e947deeb66436d8d445384f28923fe73a793db277fc0fe3a5b12803b4271",
+    "historical_heads_sha256": "062cfbcd4ec06fdc045538fd3b992743ccb444f15e9321af8032acced038da7b",
+    "clinical_config_sha256": "67581ed87d4366aa5314c72f6623cf48a938b4022daa5765019d8261dcb9d448",
+    "torch": "2.10.0",
+    "status": "retrospective_reanalysis"
+  }
+}

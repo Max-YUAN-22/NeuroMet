@@ -1,0 +1,1668 @@
+{
+  "programhub/met": {
+    "score": {
+      "panels": {
+        "DLBCL__abundance": {
+          "rho": 0.07687074691057205,
+          "targets": 56,
+          "observations": 490,
+          "rmse": 1.0482772280062949,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 30,
+              "rho": 0.08063492063492061,
+              "rmse": 1.0532310207684834
+            },
+            "other_or_unresolved": {
+              "targets": 26,
+              "rho": 0.07252747252747252,
+              "rmse": 1.0425613132806926
+            }
+          },
+          "task": "abundance",
+          "donors": 9,
+          "common_target_support": 56
+        },
+        "FUSCC__abundance": {
+          "rho": 0.11810463666915894,
+          "targets": 128,
+          "observations": 4480,
+          "rmse": 1.0029244502075016,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.08333970328488861,
+              "rmse": 0.9690839710988497
+            },
+            "other_or_unresolved": {
+              "targets": 90,
+              "rho": 0.1327831596111071,
+              "rmse": 1.0172126524978213
+            }
+          },
+          "task": "abundance",
+          "donors": 35,
+          "common_target_support": 128
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "abundance",
+          "donors": 7,
+          "common_target_support": 0
+        },
+        "PDC000739_RP_Negative": {
+          "rho": 0.11707261204719543,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8907973512541503,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 14,
+              "rho": 0.035084033613445365,
+              "rmse": 0.978593076978411
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 95,
+              "rho": 0.1353250773993808,
+              "rmse": 0.9037226808698554
+            },
+            "other_or_unresolved": {
+              "targets": 19,
+              "rho": 0.08622291021671825,
+              "rmse": 0.7614791157998537
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000739_RP_Positive": {
+          "rho": 0.09301470965147018,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.9023978302720934,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 12,
+              "rho": -0.07916666666666665,
+              "rmse": 1.0513728260993958
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 103,
+              "rho": 0.1219588806396345,
+              "rmse": 0.8833468206299161
+            },
+            "other_or_unresolved": {
+              "targets": 13,
+              "rho": 0.02262443438914028,
+              "rmse": 0.9158250643656805
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Negative": {
+          "rho": 0.1672794073820114,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.9192070884164423,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.19574303405572754,
+              "rmse": 0.8872539753976622
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 73,
+              "rho": 0.15999194198227237,
+              "rmse": 0.9312430162952371
+            },
+            "other_or_unresolved": {
+              "targets": 17,
+              "rho": 0.13494809688581316,
+              "rmse": 0.9389480036847732
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Positive": {
+          "rho": 0.1281709522008896,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.7906662079039961,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 11,
+              "rho": 0.1248663101604278,
+              "rmse": 0.6751028570261869
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 109,
+              "rho": 0.13707501349163514,
+              "rmse": 0.7785465539595403
+            },
+            "other_or_unresolved": {
+              "targets": 8,
+              "rho": 0.011397058823529406,
+              "rmse": 1.1146961003541946
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Negative": {
+          "rho": 0.19835075736045837,
+          "targets": 128,
+          "observations": 2043,
+          "rmse": 0.9051880131009966,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.19835076458468004,
+              "rmse": 0.9051880131009966
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Positive": {
+          "rho": 0.18827064335346222,
+          "targets": 128,
+          "observations": 2041,
+          "rmse": 0.9174141492694616,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.1882706447963801,
+              "rmse": 0.9174141492694616
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        }
+      },
+      "selection": {
+        "metabolite": 0.11675217747688293,
+        "lipid": 0.1933107003569603,
+        "metabolism": 0.13971973434090612,
+        "overall": 0.15503143891692162
+      }
+    },
+    "inference": "CPU FP32",
+    "best_step_from_fit_monitor": 1750,
+    "checkpoint_sha256": "1994b1744f16a2d867a33916c47cf9218cc7e1219ab9ea1f993aeafe98ba5fb2",
+    "program_buffers_sha256": "0e1c8cd4ac7b23e13208d2eca180874e1dd4f41b5c3fa3c848eee95ffbfee478"
+  },
+  "programhub/multi": {
+    "score": {
+      "panels": {
+        "DepMap__dependency": {
+          "rho": 0.018112072721123695,
+          "targets": 127,
+          "observations": 18786,
+          "rmse": 1.0492681293036994,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 127,
+              "rho": 0.018112070844849885,
+              "rmse": 1.0492681293036994
+            }
+          },
+          "task": "dependency",
+          "donors": 148,
+          "common_target_support": 127
+        },
+        "DLBCL__abundance": {
+          "rho": 0.0047193849459290504,
+          "targets": 56,
+          "observations": 490,
+          "rmse": 1.046806183776685,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 30,
+              "rho": -0.007460317460317474,
+              "rmse": 1.0183137645324072
+            },
+            "other_or_unresolved": {
+              "targets": 26,
+              "rho": 0.018772893772893776,
+              "rmse": 1.0796820521354675
+            }
+          },
+          "task": "abundance",
+          "donors": 9,
+          "common_target_support": 56
+        },
+        "FUSCC__abundance": {
+          "rho": 0.11537270992994308,
+          "targets": 128,
+          "observations": 4480,
+          "rmse": 1.0096196744125336,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.046126243536524204,
+              "rmse": 0.9812031529451671
+            },
+            "other_or_unresolved": {
+              "targets": 90,
+              "rho": 0.14461010058595306,
+              "rmse": 1.0216177612543107
+            }
+          },
+          "task": "abundance",
+          "donors": 35,
+          "common_target_support": 128
+        },
+        "PDC000125__protein": {
+          "rho": 0.39657697081565857,
+          "targets": 122,
+          "observations": 1643,
+          "rmse": 0.9209042169520112,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 122,
+              "rho": 0.39657694249754244,
+              "rmse": 0.9209042169520112
+            }
+          },
+          "task": "protein",
+          "donors": 14,
+          "common_target_support": 122
+        },
+        "PDC000120__protein": {
+          "rho": 0.41167736053466797,
+          "targets": 121,
+          "observations": 1753,
+          "rmse": 0.8780107808507178,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.4116773447892221,
+              "rmse": 0.8780107808507178
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 121
+        },
+        "PDC000116__protein": {
+          "rho": 0.29663869738578796,
+          "targets": 122,
+          "observations": 1930,
+          "rmse": 1.0490575002842262,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 122,
+              "rho": 0.2966386863004386,
+              "rmse": 1.0490575002842262
+            }
+          },
+          "task": "protein",
+          "donors": 17,
+          "common_target_support": 122
+        },
+        "PDC000118__protein": {
+          "rho": 0.4194689095020294,
+          "targets": 125,
+          "observations": 1831,
+          "rmse": 0.9580638146400452,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 125,
+              "rho": 0.41946890238949164,
+              "rmse": 0.9580638146400452
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 125
+        },
+        "PDC000127__protein": {
+          "rho": 0.4244637191295624,
+          "targets": 118,
+          "observations": 1853,
+          "rmse": 0.9402367972721488,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 118,
+              "rho": 0.4244637437050034,
+              "rmse": 0.9402367972721488
+            }
+          },
+          "task": "protein",
+          "donors": 16,
+          "common_target_support": 118
+        },
+        "PDC000221__protein": {
+          "rho": 0.4364147186279297,
+          "targets": 120,
+          "observations": 1406,
+          "rmse": 0.9027598703900973,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 120,
+              "rho": 0.4364147130764385,
+              "rmse": 0.9027598703900973
+            }
+          },
+          "task": "protein",
+          "donors": 12,
+          "common_target_support": 120
+        },
+        "PDC000234__protein": {
+          "rho": 0.5286470055580139,
+          "targets": 124,
+          "observations": 1672,
+          "rmse": 0.9199692306499327,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 124,
+              "rho": 0.5286470263180588,
+              "rmse": 0.9199692306499327
+            }
+          },
+          "task": "protein",
+          "donors": 14,
+          "common_target_support": 124
+        },
+        "PDC000153__protein": {
+          "rho": 0.4862145781517029,
+          "targets": 121,
+          "observations": 2176,
+          "rmse": 0.9736411162644378,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.4862145880808878,
+              "rmse": 0.9736411162644378
+            }
+          },
+          "task": "protein",
+          "donors": 19,
+          "common_target_support": 121
+        },
+        "PDC000113__protein": {
+          "rho": 0.4325885772705078,
+          "targets": 106,
+          "observations": 1136,
+          "rmse": 0.9376009758913292,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 106,
+              "rho": 0.4325885700026184,
+              "rmse": 0.9376009758913292
+            }
+          },
+          "task": "protein",
+          "donors": 11,
+          "common_target_support": 106
+        },
+        "PDC000173__protein": {
+          "rho": 0.32754406332969666,
+          "targets": 113,
+          "observations": 1642,
+          "rmse": 0.8600333636313413,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 113,
+              "rho": 0.32754404154494965,
+              "rmse": 0.8600333636313413
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 113
+        },
+        "PDC000434__protein": {
+          "rho": 0.448881596326828,
+          "targets": 124,
+          "observations": 1469,
+          "rmse": 0.8251254798904541,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 124,
+              "rho": 0.44888161603315496,
+              "rmse": 0.8251254798904541
+            }
+          },
+          "task": "protein",
+          "donors": 12,
+          "common_target_support": 124
+        },
+        "PDC000464__protein": {
+          "rho": 0.5702767968177795,
+          "targets": 122,
+          "observations": 976,
+          "rmse": 0.9236096869238087,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 122,
+              "rho": 0.5702767823387708,
+              "rmse": 0.9236096869238087
+            }
+          },
+          "task": "protein",
+          "donors": 8,
+          "common_target_support": 122
+        },
+        "PDC000204__protein": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "protein",
+          "donors": 4,
+          "common_target_support": 0
+        },
+        "PDC000248__protein": {
+          "rho": 0.3363354206085205,
+          "targets": 127,
+          "observations": 2859,
+          "rmse": 0.9733397505414767,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 127,
+              "rho": 0.3363354355304844,
+              "rmse": 0.9733397505414767
+            }
+          },
+          "task": "protein",
+          "donors": 23,
+          "common_target_support": 127
+        },
+        "PDC000270__protein": {
+          "rho": 0.3226017653942108,
+          "targets": 121,
+          "observations": 1739,
+          "rmse": 1.0979331941151422,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.3226017585652479,
+              "rmse": 1.0979331941151422
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 121
+        },
+        "PDC000446__protein": {
+          "rho": 0.3924393355846405,
+          "targets": 121,
+          "observations": 1768,
+          "rmse": 0.973713377536821,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.3924393508388414,
+              "rmse": 0.973713377536821
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 121
+        },
+        "BeatAML2_ex_vivo_AUC": {
+          "rho": 0.16900551319122314,
+          "targets": 128,
+          "observations": 7984,
+          "rmse": 0.9627898978069425,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.16900552569769278,
+              "rmse": 0.9627898978069425
+            }
+          },
+          "task": "drug",
+          "donors": 80,
+          "common_target_support": 128
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "abundance",
+          "donors": 7,
+          "common_target_support": 0
+        },
+        "PDC000614_CDAP": {
+          "rho": 0.3801629841327667,
+          "targets": 127,
+          "observations": 3033,
+          "rmse": 1.1009542547811673,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 127,
+              "rho": 0.38016297212940386,
+              "rmse": 1.1009542547811673
+            }
+          },
+          "task": "protein",
+          "donors": 22,
+          "common_target_support": 127
+        },
+        "PDC000615_CDAP": {
+          "rho": 0.30716317892074585,
+          "targets": 81,
+          "observations": 1543,
+          "rmse": 0.9792200474091518,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 81,
+              "rho": 0.3071631980101791,
+              "rmse": 0.9792200474091518
+            }
+          },
+          "task": "phosphosite",
+          "donors": 22,
+          "common_target_support": 81
+        },
+        "PDC000733_TMT_phosphosite": {
+          "rho": -0.009041067212820053,
+          "targets": 73,
+          "observations": 963,
+          "rmse": 1.0182822616132972,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 73,
+              "rho": -0.009041066373862513,
+              "rmse": 1.0182822616132972
+            }
+          },
+          "task": "phosphosite",
+          "donors": 16,
+          "common_target_support": 73
+        },
+        "PDC000739_RP_Negative": {
+          "rho": 0.16750919818878174,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8803930733120069,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 14,
+              "rho": 0.08739495798319326,
+              "rmse": 0.9415356303964343
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 95,
+              "rho": 0.18913312693498452,
+              "rmse": 0.8963865217409636
+            },
+            "other_or_unresolved": {
+              "targets": 19,
+              "rho": 0.11842105263157894,
+              "rmse": 0.7553734206839612
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000739_RP_Positive": {
+          "rho": 0.14267003536224365,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8848898775177076,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 12,
+              "rho": -0.03897058823529412,
+              "rmse": 1.04865097006162
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 103,
+              "rho": 0.16947458595088524,
+              "rmse": 0.8633163946056829
+            },
+            "other_or_unresolved": {
+              "targets": 13,
+              "rho": 0.0979638009049774,
+              "rmse": 0.9046541567032154
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Negative": {
+          "rho": 0.18230699002742767,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.9086106303147972,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.16153250773993807,
+              "rmse": 0.8830110015053498
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 73,
+              "rho": 0.19391619661563256,
+              "rmse": 0.9150237812571329
+            },
+            "other_or_unresolved": {
+              "targets": 17,
+              "rho": 0.17889273356401386,
+              "rmse": 0.938294505371767
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Positive": {
+          "rho": 0.15066635608673096,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.7875055149197578,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 11,
+              "rho": 0.09839572192513368,
+              "rmse": 0.6978207474405115
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 109,
+              "rho": 0.16956287101996761,
+              "rmse": 0.7739732708406011
+            },
+            "other_or_unresolved": {
+              "targets": 8,
+              "rho": -0.03492647058823531,
+              "rmse": 1.0951988957822323
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Negative": {
+          "rho": 0.22301706671714783,
+          "targets": 128,
+          "observations": 2043,
+          "rmse": 0.8909914679825306,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.22301707942792504,
+              "rmse": 0.8909914679825306
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Positive": {
+          "rho": 0.14692285656929016,
+          "targets": 128,
+          "observations": 2041,
+          "rmse": 0.9511859014164656,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.14692284966871366,
+              "rmse": 0.9511859014164656
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000742_DIA_protein": {
+          "rho": 0.40563681721687317,
+          "targets": 113,
+          "observations": 1713,
+          "rmse": 0.9965244787456715,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 113,
+              "rho": 0.4056367716961158,
+              "rmse": 0.9965244787456715
+            }
+          },
+          "task": "protein",
+          "donors": 16,
+          "common_target_support": 113
+        },
+        "PRISM": {
+          "rho": 0.009834034368395805,
+          "targets": 128,
+          "observations": 9853,
+          "rmse": 1.0088211167603731,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.009834034238677528,
+              "rmse": 1.0088211167603731
+            }
+          },
+          "task": "drug",
+          "donors": 113,
+          "common_target_support": 128
+        },
+        "PRISM_recovered": {
+          "rho": 0.10215052962303162,
+          "targets": 31,
+          "observations": 248,
+          "rmse": 1.0844854539440525,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 31,
+              "rho": 0.10215053763440864,
+              "rmse": 1.0844854539440525
+            }
+          },
+          "task": "drug",
+          "donors": 8,
+          "common_target_support": 31
+        },
+        "ProCan": {
+          "rho": 0.3328116238117218,
+          "targets": 107,
+          "observations": 5444,
+          "rmse": 0.9609719592834187,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 107,
+              "rho": 0.3328116222732126,
+              "rmse": 0.9609719592834187
+            }
+          },
+          "task": "protein",
+          "donors": 84,
+          "common_target_support": 107
+        },
+        "ProCan_recovered": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "protein",
+          "donors": 5,
+          "common_target_support": 0
+        },
+        "TCGA_RPPA_Vial": {
+          "rho": 0.18526393175125122,
+          "targets": 128,
+          "observations": 141559,
+          "rmse": 0.9524335241876543,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.18526393912152922,
+              "rmse": 0.9524335241876543
+            }
+          },
+          "task": "rppa",
+          "donors": 1131,
+          "common_target_support": 128
+        },
+        "TCGA_RPPA_WeakPair": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "rppa",
+          "donors": 7,
+          "common_target_support": 0
+        }
+      },
+      "selection": {
+        "metabolite": 0.1272074457568427,
+        "lipid": 0.184969961643219,
+        "metabolism": 0.1445362005227556,
+        "overall": 0.16665382398706344
+      }
+    },
+    "inference": "CPU FP32",
+    "best_step_from_fit_monitor": 4000,
+    "checkpoint_sha256": "44a83d04dba7755649b80e8424b522a627c7411e6cbd0244fb1ab993d0b37fbc",
+    "program_buffers_sha256": "0e1c8cd4ac7b23e13208d2eca180874e1dd4f41b5c3fa3c848eee95ffbfee478"
+  },
+  "omniple/met": {
+    "score": {
+      "panels": {
+        "DLBCL__abundance": {
+          "rho": 0.11441326141357422,
+          "targets": 56,
+          "observations": 490,
+          "rmse": 1.0454007695828165,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 30,
+              "rho": 0.00833333333333332,
+              "rmse": 1.0727200667063395
+            },
+            "other_or_unresolved": {
+              "targets": 26,
+              "rho": 0.2368131868131868,
+              "rmse": 1.0138785036710591
+            }
+          },
+          "task": "abundance",
+          "donors": 9,
+          "common_target_support": 56
+        },
+        "FUSCC__abundance": {
+          "rho": 0.10998173803091049,
+          "targets": 128,
+          "observations": 4480,
+          "rmse": 1.006835927721113,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.04527467040273153,
+              "rmse": 0.9817834857263064
+            },
+            "other_or_unresolved": {
+              "targets": 90,
+              "rho": 0.1373024948537292,
+              "rmse": 1.0174136254522534
+            }
+          },
+          "task": "abundance",
+          "donors": 35,
+          "common_target_support": 128
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "abundance",
+          "donors": 7,
+          "common_target_support": 0
+        },
+        "PDC000739_RP_Negative": {
+          "rho": 0.16702665388584137,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8775332524674013,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 14,
+              "rho": 0.07058823529411765,
+              "rmse": 0.9693867691925594
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 95,
+              "rho": 0.1802786377708978,
+              "rmse": 0.8929639568454341
+            },
+            "other_or_unresolved": {
+              "targets": 19,
+              "rho": 0.1718266253869969,
+              "rmse": 0.7326981919376474
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000739_RP_Positive": {
+          "rho": 0.15546873211860657,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8790437884163111,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 12,
+              "rho": 0.0017156862745098024,
+              "rmse": 1.0317806253830593
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 103,
+              "rho": 0.18260993717875504,
+              "rmse": 0.859395836163493
+            },
+            "other_or_unresolved": {
+              "targets": 13,
+              "rho": 0.0823529411764706,
+              "rmse": 0.8937281759885641
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Negative": {
+          "rho": 0.18685662746429443,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.897017610957846,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.19589783281733744,
+              "rmse": 0.8783372350429234
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 73,
+              "rho": 0.1910958904109589,
+              "rmse": 0.9021089391349113
+            },
+            "other_or_unresolved": {
+              "targets": 17,
+              "rho": 0.14844290657439446,
+              "rmse": 0.9169109831838047
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Positive": {
+          "rho": 0.12332260608673096,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8044820867944509,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 11,
+              "rho": 0.10080213903743314,
+              "rmse": 0.7008376094427976
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 109,
+              "rho": 0.1366162978953049,
+              "rmse": 0.7905511877952366
+            },
+            "other_or_unresolved": {
+              "targets": 8,
+              "rho": -0.02683823529411765,
+              "rmse": 1.1368017420172691
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Negative": {
+          "rho": 0.1999671757221222,
+          "targets": 128,
+          "observations": 2043,
+          "rmse": 0.9019520026631653,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.1999671743697479,
+              "rmse": 0.9019520026631653
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Positive": {
+          "rho": 0.1785530000925064,
+          "targets": 128,
+          "observations": 2041,
+          "rmse": 0.9425835532601923,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.1785529957175178,
+              "rmse": 0.9425835532601923
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        }
+      },
+      "selection": {
+        "metabolite": 0.142844936499993,
+        "lipid": 0.1892600879073143,
+        "metabolism": 0.15676948192218937,
+        "overall": 0.16605251220365363
+      }
+    },
+    "inference": "CPU FP32",
+    "best_step_from_fit_monitor": 2000,
+    "checkpoint_sha256": "e19491f96f664a7d13b78dc7fdb1315b702a97941e053a006e74c7f378526169",
+    "program_buffers_sha256": "0e1c8cd4ac7b23e13208d2eca180874e1dd4f41b5c3fa3c848eee95ffbfee478"
+  },
+  "omniple/multi": {
+    "score": {
+      "panels": {
+        "DepMap__dependency": {
+          "rho": 0.025134580209851265,
+          "targets": 127,
+          "observations": 18786,
+          "rmse": 1.049374365900445,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 127,
+              "rho": 0.025134579107160757,
+              "rmse": 1.049374365900445
+            }
+          },
+          "task": "dependency",
+          "donors": 148,
+          "common_target_support": 127
+        },
+        "DLBCL__abundance": {
+          "rho": 0.04838436096906662,
+          "targets": 56,
+          "observations": 490,
+          "rmse": 1.0420115169669901,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 30,
+              "rho": -0.056428571428571446,
+              "rmse": 1.0440158128738404
+            },
+            "other_or_unresolved": {
+              "targets": 26,
+              "rho": 0.16932234432234433,
+              "rmse": 1.0396988678437014
+            }
+          },
+          "task": "abundance",
+          "donors": 9,
+          "common_target_support": 56
+        },
+        "FUSCC__abundance": {
+          "rho": 0.12621338665485382,
+          "targets": 128,
+          "observations": 4480,
+          "rmse": 1.0101778453681618,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.04913459248679663,
+              "rmse": 0.9712408781051636
+            },
+            "other_or_unresolved": {
+              "targets": 90,
+              "rho": 0.15875775649552964,
+              "rmse": 1.026617898212539
+            }
+          },
+          "task": "abundance",
+          "donors": 35,
+          "common_target_support": 128
+        },
+        "PDC000125__protein": {
+          "rho": 0.3685148358345032,
+          "targets": 122,
+          "observations": 1643,
+          "rmse": 0.9208596663885429,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 122,
+              "rho": 0.3685148144540892,
+              "rmse": 0.9208596663885429
+            }
+          },
+          "task": "protein",
+          "donors": 14,
+          "common_target_support": 122
+        },
+        "PDC000120__protein": {
+          "rho": 0.40330949425697327,
+          "targets": 121,
+          "observations": 1753,
+          "rmse": 0.8868849952358845,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.40330949864334587,
+              "rmse": 0.8868849952358845
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 121
+        },
+        "PDC000116__protein": {
+          "rho": 0.3029683828353882,
+          "targets": 122,
+          "observations": 1930,
+          "rmse": 1.0475282595782984,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 122,
+              "rho": 0.30296837309070146,
+              "rmse": 1.0475282595782984
+            }
+          },
+          "task": "protein",
+          "donors": 17,
+          "common_target_support": 122
+        },
+        "PDC000118__protein": {
+          "rho": 0.40329939126968384,
+          "targets": 125,
+          "observations": 1831,
+          "rmse": 0.9558730993270874,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 125,
+              "rho": 0.4032994133711605,
+              "rmse": 0.9558730993270874
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 125
+        },
+        "PDC000127__protein": {
+          "rho": 0.4100813567638397,
+          "targets": 118,
+          "observations": 1853,
+          "rmse": 0.9372668869919696,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 118,
+              "rho": 0.4100813280792724,
+              "rmse": 0.9372668869919696
+            }
+          },
+          "task": "protein",
+          "donors": 16,
+          "common_target_support": 118
+        },
+        "PDC000221__protein": {
+          "rho": 0.44647887349128723,
+          "targets": 120,
+          "observations": 1406,
+          "rmse": 0.8983537907401721,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 120,
+              "rho": 0.4464788444012352,
+              "rmse": 0.8983537907401721
+            }
+          },
+          "task": "protein",
+          "donors": 12,
+          "common_target_support": 120
+        },
+        "PDC000234__protein": {
+          "rho": 0.5134169459342957,
+          "targets": 124,
+          "observations": 1672,
+          "rmse": 0.9226333261016877,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 124,
+              "rho": 0.5134169372904243,
+              "rmse": 0.9226333261016877
+            }
+          },
+          "task": "protein",
+          "donors": 14,
+          "common_target_support": 124
+        },
+        "PDC000153__protein": {
+          "rho": 0.49454551935195923,
+          "targets": 121,
+          "observations": 2176,
+          "rmse": 0.9701001626893508,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.49454553990915423,
+              "rmse": 0.9701001626893508
+            }
+          },
+          "task": "protein",
+          "donors": 19,
+          "common_target_support": 121
+        },
+        "PDC000113__protein": {
+          "rho": 0.42876628041267395,
+          "targets": 106,
+          "observations": 1136,
+          "rmse": 0.9371009328455295,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 106,
+              "rho": 0.42876628841110476,
+              "rmse": 0.9371009328455295
+            }
+          },
+          "task": "protein",
+          "donors": 11,
+          "common_target_support": 106
+        },
+        "PDC000173__protein": {
+          "rho": 0.3170565962791443,
+          "targets": 113,
+          "observations": 1642,
+          "rmse": 0.8591498479378962,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 113,
+              "rho": 0.3170566153760688,
+              "rmse": 0.8591498479378962
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 113
+        },
+        "PDC000434__protein": {
+          "rho": 0.45484793186187744,
+          "targets": 124,
+          "observations": 1469,
+          "rmse": 0.8232849072064122,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 124,
+              "rho": 0.45484791289636445,
+              "rmse": 0.8232849072064122
+            }
+          },
+          "task": "protein",
+          "donors": 12,
+          "common_target_support": 124
+        },
+        "PDC000464__protein": {
+          "rho": 0.593127965927124,
+          "targets": 122,
+          "observations": 976,
+          "rmse": 0.9220390809608288,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 122,
+              "rho": 0.593127917120711,
+              "rmse": 0.9220390809608288
+            }
+          },
+          "task": "protein",
+          "donors": 8,
+          "common_target_support": 122
+        },
+        "PDC000204__protein": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "protein",
+          "donors": 4,
+          "common_target_support": 0
+        },
+        "PDC000248__protein": {
+          "rho": 0.3221489191055298,
+          "targets": 127,
+          "observations": 2859,
+          "rmse": 0.9796773063854909,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 127,
+              "rho": 0.32214888752146914,
+              "rmse": 0.9796773063854909
+            }
+          },
+          "task": "protein",
+          "donors": 23,
+          "common_target_support": 127
+        },
+        "PDC000270__protein": {
+          "rho": 0.3076483905315399,
+          "targets": 121,
+          "observations": 1739,
+          "rmse": 1.1006734147052135,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.30764840007859734,
+              "rmse": 1.1006734147052135
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 121
+        },
+        "PDC000446__protein": {
+          "rho": 0.40487468242645264,
+          "targets": 121,
+          "observations": 1768,
+          "rmse": 0.9738070686494024,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 121,
+              "rho": 0.40487470498152434,
+              "rmse": 0.9738070686494024
+            }
+          },
+          "task": "protein",
+          "donors": 15,
+          "common_target_support": 121
+        },
+        "BeatAML2_ex_vivo_AUC": {
+          "rho": 0.17582987248897552,
+          "targets": 128,
+          "observations": 7984,
+          "rmse": 0.9618388419039547,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.1758298786116233,
+              "rmse": 0.9618388419039547
+            }
+          },
+          "task": "drug",
+          "donors": 80,
+          "common_target_support": 128
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "abundance",
+          "donors": 7,
+          "common_target_support": 0
+        },
+        "PDC000614_CDAP": {
+          "rho": 0.3690756559371948,
+          "targets": 127,
+          "observations": 3033,
+          "rmse": 1.0943396542015977,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 127,
+              "rho": 0.3690756824477993,
+              "rmse": 1.0943396542015977
+            }
+          },
+          "task": "protein",
+          "donors": 22,
+          "common_target_support": 127
+        },
+        "PDC000615_CDAP": {
+          "rho": 0.4032133221626282,
+          "targets": 81,
+          "observations": 1543,
+          "rmse": 0.9486952836130872,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 81,
+              "rho": 0.40321331263921106,
+              "rmse": 0.9486952836130872
+            }
+          },
+          "task": "phosphosite",
+          "donors": 22,
+          "common_target_support": 81
+        },
+        "PDC000733_TMT_phosphosite": {
+          "rho": -0.022616643458604813,
+          "targets": 73,
+          "observations": 963,
+          "rmse": 1.015867532524344,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 73,
+              "rho": -0.02261664604533259,
+              "rmse": 1.015867532524344
+            }
+          },
+          "task": "phosphosite",
+          "donors": 16,
+          "common_target_support": 73
+        },
+        "PDC000739_RP_Negative": {
+          "rho": 0.18336397409439087,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8873238082742319,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 14,
+              "rho": 0.17878151260504205,
+              "rmse": 0.9553834199905396
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 95,
+              "rho": 0.1942105263157895,
+              "rmse": 0.903573908617622
+            },
+            "other_or_unresolved": {
+              "targets": 19,
+              "rho": 0.1325077399380805,
+              "rmse": 0.755924118976844
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000739_RP_Positive": {
+          "rho": 0.15960478782653809,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8921920713037252,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 12,
+              "rho": 0.013235294117647059,
+              "rmse": 1.0235487620035808
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 103,
+              "rho": 0.18803540833809254,
+              "rmse": 0.8762244732634535
+            },
+            "other_or_unresolved": {
+              "targets": 13,
+              "rho": 0.06945701357466064,
+              "rmse": 0.8974522489767808
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Negative": {
+          "rho": 0.16948530077934265,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.9200183015782386,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 38,
+              "rho": 0.14620743034055728,
+              "rmse": 0.9012185915520317
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 73,
+              "rho": 0.19480257856567282,
+              "rmse": 0.9221161893785816
+            },
+            "other_or_unresolved": {
+              "targets": 17,
+              "rho": 0.11280276816608997,
+              "rmse": 0.953032605788287
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000740_HILIC_Positive": {
+          "rho": 0.07093290984630585,
+          "targets": 128,
+          "observations": 2048,
+          "rmse": 0.8056785908993334,
+          "identity_strata": {
+            "reliable_compound_or_lipid_identity": {
+              "targets": 11,
+              "rho": -0.0409090909090909,
+              "rmse": 0.703053664077412
+            },
+            "explicitly_unknown_MS_features": {
+              "targets": 109,
+              "rho": 0.08961144090663786,
+              "rmse": 0.7959144987644405
+            },
+            "other_or_unresolved": {
+              "targets": 8,
+              "rho": -0.029779411764705895,
+              "rmse": 1.0798236206173897
+            }
+          },
+          "task": "abundance",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Negative": {
+          "rho": 0.1323040872812271,
+          "targets": 128,
+          "observations": 2043,
+          "rmse": 0.9488460407592356,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.13230408148836456,
+              "rmse": 0.9488460407592356
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000741_Positive": {
+          "rho": 0.1755555123090744,
+          "targets": 128,
+          "observations": 2041,
+          "rmse": 0.9542158672120422,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.17555551066580477,
+              "rmse": 0.9542158672120422
+            }
+          },
+          "task": "lipid",
+          "donors": 16,
+          "common_target_support": 128
+        },
+        "PDC000742_DIA_protein": {
+          "rho": 0.39044368267059326,
+          "targets": 113,
+          "observations": 1713,
+          "rmse": 0.9995479752532149,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 113,
+              "rho": 0.39044369217456154,
+              "rmse": 0.9995479752532149
+            }
+          },
+          "task": "protein",
+          "donors": 16,
+          "common_target_support": 113
+        },
+        "PRISM": {
+          "rho": 0.02456565387547016,
+          "targets": 128,
+          "observations": 9853,
+          "rmse": 1.0078637478873134,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.02456565378394699,
+              "rmse": 1.0078637478873134
+            }
+          },
+          "task": "drug",
+          "donors": 113,
+          "common_target_support": 128
+        },
+        "PRISM_recovered": {
+          "rho": 0.06605222076177597,
+          "targets": 31,
+          "observations": 248,
+          "rmse": 1.0891695349447188,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 31,
+              "rho": 0.06605222734254997,
+              "rmse": 1.0891695349447188
+            }
+          },
+          "task": "drug",
+          "donors": 8,
+          "common_target_support": 31
+        },
+        "ProCan": {
+          "rho": 0.33728551864624023,
+          "targets": 107,
+          "observations": 5444,
+          "rmse": 0.9640977803234742,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 107,
+              "rho": 0.337285512695385,
+              "rmse": 0.9640977803234742
+            }
+          },
+          "task": "protein",
+          "donors": 84,
+          "common_target_support": 107
+        },
+        "ProCan_recovered": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "protein",
+          "donors": 5,
+          "common_target_support": 0
+        },
+        "TCGA_RPPA_Vial": {
+          "rho": 0.17477118968963623,
+          "targets": 128,
+          "observations": 141559,
+          "rmse": 0.9546954017132521,
+          "identity_strata": {
+            "other_or_unresolved": {
+              "targets": 128,
+              "rho": 0.17477119413861494,
+              "rmse": 0.9546954017132521
+            }
+          },
+          "task": "rppa",
+          "donors": 1131,
+          "common_target_support": 128
+        },
+        "TCGA_RPPA_WeakPair": {
+          "rho": null,
+          "targets": 0,
+          "observations": 0,
+          "identity_strata": {},
+          "task": "rppa",
+          "donors": 7,
+          "common_target_support": 0
+        }
+      },
+      "selection": {
+        "metabolite": 0.126330786695083,
+        "lipid": 0.15392979979515076,
+        "metabolism": 0.1346104906251033,
+        "overall": 0.16615032880670494
+      }
+    },
+    "inference": "CPU FP32",
+    "best_step_from_fit_monitor": 4000,
+    "checkpoint_sha256": "fddbd15704c14cfc4e91b831581442b7313d1ab69b5ba7ca0535f3f623ba8180",
+    "program_buffers_sha256": "0e1c8cd4ac7b23e13208d2eca180874e1dd4f41b5c3fa3c848eee95ffbfee478"
+  }
+}

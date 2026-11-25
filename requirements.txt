@@ -1,0 +1,10 @@
+# MetaCOMPASS runtime. PyTorch 2.10.0 is required by this upstream release.
+immuno-compass==2.5.3
+torch==2.10.0
+numpy==2.5.5
+pandas==2.2.3
+openpyxl==3.1.5
+pytest==8.4.2
+scikit-learn==1.8.0
+scipy==1.18.1
+matplotlib==3.10.8

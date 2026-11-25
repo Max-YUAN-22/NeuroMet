@@ -1,0 +1,109 @@
+{
+  "ridge": {
+    "macro_spearman": {
+      "abundance": 0.22987339521447817,
+      "dependency": 0.18224786221981049,
+      "drug": 0.060720548033714294,
+      "protein": 0.41731898734966916
+    }
+  },
+  "direct": {
+    "updates": 1500,
+    "source_counts": 23,
+    "fit_RNA_profiles": 2414,
+    "seconds_to_last_validation_before_evaluation": 115.31547658285126,
+    "parameters": {
+      "student": 7594946,
+      "student_trainable": 7594946,
+      "teacher": 0,
+      "gene": 1224512,
+      "states": 135168,
+      "query": 4933824,
+      "direct": 16640,
+      "latent": 16640,
+      "signed_weights": 1219968,
+      "target_sign": 4096,
+      "cis_view": 4416,
+      "head": 4418,
+      "predict_teacher": 16576,
+      "teacher_read": 16640
+    },
+    "loss_curve": [
+      0.49670091971755026,
+      0.4784766277074814,
+      0.48327381411194803
+    ],
+    "macro_spearman": {
+      "abundance": 0.04804017674177885,
+      "dependency": -0.00261760619468987,
+      "drug": 0.06096100062131882,
+      "protein": 0.399315066752024
+    }
+  },
+  "jepa": {
+    "updates": 1500,
+    "source_counts": 23,
+    "fit_RNA_profiles": 2414,
+    "seconds_to_last_validation_before_evaluation": 314.40684770885855,
+    "parameters": {
+      "student": 7594946,
+      "student_trainable": 7594946,
+      "teacher": 5073025,
+      "gene": 1224512,
+      "states": 135168,
+      "query": 4933824,
+      "direct": 16640,
+      "latent": 16640,
+      "signed_weights": 1219968,
+      "target_sign": 4096,
+      "cis_view": 4416,
+      "head": 4418,
+      "predict_teacher": 16576,
+      "teacher_read": 16640
+    },
+    "loss_curve": [
+      0.670445655822754,
+      0.6341229718923569,
+      0.6336345514059066
+    ],
+    "macro_spearman": {
+      "abundance": 0.023038509612282116,
+      "dependency": 0.005727796349674463,
+      "drug": 0.06557703018188477,
+      "protein": 0.39926561736501753
+    }
+  },
+  "perturb_first": {
+    "updates": 1500,
+    "source_counts": 23,
+    "fit_RNA_profiles": 2414,
+    "seconds_to_last_validation_before_evaluation": 368.5328649999574,
+    "parameters": {
+      "student": 7594946,
+      "student_trainable": 7594946,
+      "teacher": 5073025,
+      "gene": 1224512,
+      "states": 135168,
+      "query": 4933824,
+      "direct": 16640,
+      "latent": 16640,
+      "signed_weights": 1219968,
+      "target_sign": 4096,
+      "cis_view": 4416,
+      "head": 4418,
+      "predict_teacher": 16576,
+      "teacher_read": 16640
+    },
+    "loss_curve": [
+      0.6713071617484093,
+      0.6339444101750851,
+      0.6337676897644997
+    ],
+    "macro_spearman": {
+      "abundance": 0.023371888014177482,
+      "dependency": 0.005443854723125696,
+      "drug": 0.06502700597047806,
+      "protein": 0.3996492072991613
+    }
+  }
+}

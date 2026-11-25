@@ -1,0 +1,28 @@
+model	panel	fold	arm	output_scale_replay_rmse
+ProgramHub Direct	Cherkaoui_Medium1_FIA	0	0	4.224827e-07
+ProgramHub Direct	DLBCL__abundance	0	0	9.675633e-07
+ProgramHub Direct	FUSCC__abundance	0	0	4.717521e-07
+ProgramHub Direct	PDC000739_RP_Negative	0	0	4.621772e-07
+ProgramHub Direct	PDC000739_RP_Positive	0	0	5.245276e-07
+ProgramHub Direct	PDC000740_HILIC_Negative	0	0	5.360871e-07
+ProgramHub Direct	PDC000740_HILIC_Positive	0	0	3.026531e-07
+ProgramHub Direct	PDC000741_Negative	0	0	4.312825e-07
+ProgramHub Direct	PDC000741_Positive	0	0	4.915397e-07
+ProgramHub Multi-task	Cherkaoui_Medium1_FIA	0	0	6.844103e-07
+ProgramHub Multi-task	DLBCL__abundance	0	0	1.100717e-06
+ProgramHub Multi-task	FUSCC__abundance	0	0	1.433532e-06
+ProgramHub Multi-task	PDC000739_RP_Negative	0	0	7.95524e-07
+ProgramHub Multi-task	PDC000739_RP_Positive	0	0	7.482167e-07
+ProgramHub Multi-task	PDC000740_HILIC_Negative	0	0	8.920477e-07
+ProgramHub Multi-task	PDC000740_HILIC_Positive	0	0	6.917058e-07
+ProgramHub Multi-task	PDC000741_Negative	0	0	1.02097e-06
+ProgramHub Multi-task	PDC000741_Positive	0	0	1.000407e-06
+OmniPLE	Cherkaoui_Medium1_FIA	0	0	6.937385e-07
+OmniPLE	DLBCL__abundance	0	0	1.148094e-06
+OmniPLE	FUSCC__abundance	0	0	1.401341e-06
+OmniPLE	PDC000739_RP_Negative	0	0	9.007344e-07
+OmniPLE	PDC000739_RP_Positive	0	0	7.919481e-07
+OmniPLE	PDC000740_HILIC_Negative	0	0	9.754534e-07
+OmniPLE	PDC000740_HILIC_Positive	0	0	1.087857e-06
+OmniPLE	PDC000741_Negative	0	0	1.335413e-06
+OmniPLE	PDC000741_Positive	0	0	1.320341e-06

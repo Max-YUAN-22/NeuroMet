@@ -1,0 +1,20 @@
+{
+  "model": {
+    "width": 384,
+    "gene_width": 24,
+    "layers": 6,
+    "heads": 8,
+    "dropout": 0.1
+  },
+  "seed": 4138,
+  "epochs": 1,
+  "batch_size": 32,
+  "validation_fraction": 0.1,
+  "threads": 4,
+  "mask_fraction": 0.2,
+  "lr": 0.0003,
+  "withhold_cptac_studies": [
+    "PDC000439"
+  ],
+  "training_limit": 512
+}

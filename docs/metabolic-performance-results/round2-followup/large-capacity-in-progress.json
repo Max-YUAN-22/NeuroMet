@@ -1,0 +1,200 @@
+{
+  "0:2:3019:3019:met:metabolic-program-round2-large/0": {
+    "supervised_training": {
+      "environment": {
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "Tesla V100-PCIE-16GB",
+        "precision": "bf16",
+        "slurm_job": "29424",
+        "parameters": {
+          "registers": 1536,
+          "gene_tokens": 1253376,
+          "program_pool": 321792,
+          "trunk": 9471744,
+          "global_skip": 914976,
+          "panel_offsets": 14976,
+          "target_offsets": 2988672,
+          "entity_projection": 124416,
+          "descriptor_encoder": 1182720,
+          "gene_query": 24960,
+          "program_read": 591360,
+          "local_query": 24576,
+          "local_key": 4096,
+          "local_value": 24576,
+          "interactions": 1839465,
+          "residual_heads": 384
+        },
+        "total_parameters": 18783625,
+        "data_setup_seconds": 35.6390554739628,
+        "trainable_parameters": 18783625
+      },
+      "best": [-0.46176786720752716, 300],
+      "history": [
+        {
+          "step": 300,
+          "train_huber": 0.39027492643467016,
+          "rank_targets_per_update": 127.86428571428571,
+          "measured_profiles_per_second": 124.19609221818037,
+          "seconds_cumulative": 26.569926537107676,
+          "seconds_validation": 0.12615775410085917,
+          "exposure": {
+            "abundance": {
+              "labels": 250880,
+              "profiles": 1960,
+              "donors": 73,
+              "targets": 6503,
+              "target_exposure_quantiles": [5.0, 9.0, 31.0, 80.0, 199.0]
+            },
+            "lipid": {
+              "labels": 160214,
+              "profiles": 1260,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [15.0, 57.0, 104.0, 173.0, 270.0]
+            }
+          },
+          "peak_cuda_allocated": 5389964288,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5074349982397897,
+              "lipid": 0.3552112281322479
+            },
+            "encoder_selection_endpoints": ["abundance", "lipid"]
+          }
+        },
+        {
+          "step": 600,
+          "train_huber": 0.3455078307290872,
+          "rank_targets_per_update": 127.92,
+          "measured_profiles_per_second": 116.17327773799322,
+          "seconds_cumulative": 57.18234239402227,
+          "seconds_validation": 0.11669431091286242,
+          "exposure": {
+            "abundance": {
+              "labels": 501760,
+              "profiles": 3920,
+              "donors": 73,
+              "targets": 6941,
+              "target_exposure_quantiles": [5.0, 21.0, 54.0, 150.0, 344.0]
+            },
+            "lipid": {
+              "labels": 320468,
+              "profiles": 2520,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [52.0, 128.8, 205.5, 330.0, 502.0]
+            }
+          },
+          "peak_cuda_allocated": 5389964288,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5118264045034137,
+              "lipid": 0.3585054576396942
+            },
+            "encoder_selection_endpoints": ["abundance", "lipid"]
+          }
+        },
+        {
+          "step": 900,
+          "train_huber": 0.29577500735719997,
+          "rank_targets_per_update": 127.93333333333334,
+          "measured_profiles_per_second": 117.52999003760878,
+          "seconds_cumulative": 86.77427835110575,
+          "seconds_validation": 0.11575436615385115,
+          "exposure": {
+            "abundance": {
+              "labels": 752640,
+              "profiles": 5880,
+              "donors": 73,
+              "targets": 6988,
+              "target_exposure_quantiles": [5.0, 36.0, 81.0, 221.0, 468.0]
+            },
+            "lipid": {
+              "labels": 480686,
+              "profiles": 3780,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [104.0, 205.0, 301.0, 483.0, 675.0]
+            }
+          },
+          "peak_cuda_allocated": 5389964288,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5090126991271973,
+              "lipid": 0.3789690434932709
+            },
+            "encoder_selection_endpoints": ["abundance", "lipid"]
+          }
+        },
+        {
+          "step": 1200,
+          "train_huber": 0.22662301043669383,
+          "rank_targets_per_update": 127.92333333333333,
+          "measured_profiles_per_second": 117.07949102442194,
+          "seconds_cumulative": 116.46282335091382,
+          "seconds_validation": 0.11462445696815848,
+          "exposure": {
+            "abundance": {
+              "labels": 1003520,
+              "profiles": 7840,
+              "donors": 73,
+              "targets": 6992,
+              "target_exposure_quantiles": [5.0, 54.0, 108.0, 291.0, 597.0]
+            },
+            "lipid": {
+              "labels": 640892,
+              "profiles": 5040,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [171.0, 288.0, 400.0, 635.1000000000001, 887.0]
+            }
+          },
+          "peak_cuda_allocated": 5389964288,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5067650377750397,
+              "lipid": 0.37617798149585724
+            },
+            "encoder_selection_endpoints": ["abundance", "lipid"]
+          }
+        },
+        {
+          "step": 1500,
+          "train_huber": 0.17408816849191983,
+          "rank_targets_per_update": 127.91666666666667,
+          "measured_profiles_per_second": 116.53878405182722,
+          "seconds_cumulative": 146.27705961791798,
+          "seconds_validation": 0.11584971914999187,
+          "exposure": {
+            "abundance": {
+              "labels": 1254400,
+              "profiles": 9800,
+              "donors": 73,
+              "targets": 6994,
+              "target_exposure_quantiles": [18.0, 72.0, 132.0, 362.6999999999998, 730.0]
+            },
+            "lipid": {
+              "labels": 801114,
+              "profiles": 6300,
+              "donors": 21,
+              "targets": 1460,
+              "target_exposure_quantiles": [233.0, 366.0, 493.0, 793.1000000000001, 1007.0]
+            }
+          },
+          "peak_cuda_allocated": 5389964288,
+          "monitor": {
+            "encoder_internal_huber": {
+              "abundance": 0.5123445391654968,
+              "lipid": 0.37500637769699097
+            },
+            "encoder_selection_endpoints": ["abundance", "lipid"]
+          }
+        }
+      ]
+    },
+    "residual_completion": true,
+    "checkpoint_sha256": "07a5ac6cc5339796b6b6fb39913e9b99d973e414957310435b88dd4428d8495b",
+    "fit_donor_sha256": "d43d1c31194ce6574e3c31b2b45879fd4cfe33613a117207875e488e485bd117"
+  }
+}

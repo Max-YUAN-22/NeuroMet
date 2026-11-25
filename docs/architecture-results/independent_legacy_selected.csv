@@ -1,0 +1,2 @@
+protocol,cohort,model,epoch,fit_loss,dev_bce,gradient,lr,loss,gradient_metabolic,gradient_interaction,alpha_metabolic,alpha_interaction,validation_bce,is_best,heldout_input_gradient_immune_median,heldout_input_gradient_immune_q95,heldout_input_gradient_metabolic_median,heldout_input_gradient_metabolic_q95
+independent,GSE207422,C_historical_cross_attention,48,,,,0.001,0.4346970915794372,0.3525123298168182,0.261372298002243,-0.0540104061365127,-0.0565746128559112,0.556228756904602,True,0.0134206712245941,0.0328589975833892,0.010089723393321,0.1831490248441696

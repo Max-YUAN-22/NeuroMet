@@ -1,0 +1,6 @@
+Command: python -m pytest -q
+Environment: Python 3.12.14, macOS arm64, CPU
+Synthetic unit fixtures only
+
+.............                                                            [100%]
+13 passed in 0.91s

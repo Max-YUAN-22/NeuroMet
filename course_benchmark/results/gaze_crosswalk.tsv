@@ -1,0 +1,195 @@
+mode	gaze_node	gaze_target	unitedmet_target	human_gem_parent
+cohort	3409	(N(1) + N(8))-acetylspermidine	(N(1) + N(8))-acetylspermidine	MAM02503
+cohort	443	1-methylhistamine	1-methylhistamine	MAM02601
+cohort	447	1-methylimidazoleacetate	1-methylimidazoleacetate	MAM02477
+cohort	316	1-methylnicotinamide	1-methylnicotinamide	MAM00536
+cohort	797	2'-deoxyguanosine	2'-deoxyguanosine	MAM01669
+cohort	819	2'-deoxyinosine	2'-deoxyinosine	MAM01671
+cohort	1021	2'-deoxyuridine	2'-deoxyuridine	MAM01673
+cohort	2683	2-aminoadipate	2-aminoadipate	MAM02322
+cohort	2584	2-arachidonoyl glycerol	2-arachidonoyl glycerol	MAM00635
+cohort	284	3-methoxytyrosine	3-methoxytyrosine	MAM00830
+cohort	2232	3-methyl-2-oxobutyrate	3-methyl-2-oxobutyrate	MAM00824
+cohort	1416	3-sulfo-L-alanine	3-sulfo-L-alanine	MAM02350
+cohort	1758	3-ureidopropionate	3-ureidopropionate	MAM00923
+cohort	3360	4-acetamidobutanoate	4-acetamidobutanoate	MAM00952
+cohort	217	4-hydroxyphenylpyruvate	4-hydroxyphenylpyruvate	MAM01005
+cohort	460	4-imidazoleacetate	4-imidazoleacetate	MAM02166
+cohort	2244	4-methyl-2-oxopentanoate	4-methyl-2-oxopentanoate	MAM01013
+cohort	705	5-hydroxylysine	5-hydroxylysine	MAM02381
+cohort	3383	5-methylthioadenosine (MTA)	5-methylthioadenosine (MTA)	MAM01116
+cohort	231	5-oxoproline	5-oxoproline	MAM01127
+cohort	1904	6-phosphogluconate	6-phosphogluconate	MAM01169
+cohort	3406	N(1)-acetylspermine	N(1)-acetylspermine	MAM02504
+cohort	2694	N-6-trimethyllysine	N-6-trimethyllysine	MAM02517
+cohort	225	N-acetylaspartate (NAA)	N-acetylaspartate (NAA)	MAM02532
+cohort	593	N-acetylglucosaminylasparagine	N-acetylglucosaminylasparagine	MAM02513
+cohort	1381	N-acetylmethionine	N-acetylmethionine	MAM02540
+cohort	3429	N-acetylputrescine	N-acetylputrescine	MAM02547
+cohort	3416	N1,N12-diacetylspermine	N1,N12-diacetylspermine	MAM02501
+cohort	320	N1-Methyl-2-pyridone-5-carboxamide	N1-Methyl-2-pyridone-5-carboxamide	MAM02505
+cohort	21	S-adenosylhomocysteine (SAH)	S-adenosylhomocysteine (SAH)	MAM02871
+cohort	15	S-adenosylmethionine (SAM)	S-adenosylmethionine (SAM)	MAM02877
+cohort	1879	acetylcarnitine	acetylcarnitine	MAM02634
+cohort	3404	adenine	adenine	MAM01279
+cohort	774	adenosine	adenosine	MAM01280
+cohort	13	adenosine 3',5'-diphosphate	adenosine 3',5'-diphosphate	MAM02681
+cohort	1536	adrenate (22:4n6)	adrenate (22:4n6)	MAM01291
+cohort	125	alanine	alanine	MAM01307
+cohort	100	alpha-ketoglutarate	alpha-ketoglutarate	MAM01306
+cohort	1493	arachidate (20:0)	arachidate (20:0)	MAM01771
+cohort	1210	arachidonate (20:4n6)	arachidonate (20:4n6)	MAM01362
+cohort	136	arginine	arginine	MAM01365
+cohort	181	argininosuccinate	argininosuccinate	MAM01366
+cohort	626	ascorbate (Vitamin C)	ascorbate (Vitamin C)	MAM01368
+cohort	192	asparagine	asparagine	MAM01369
+cohort	183	aspartate	aspartate	MAM01370
+cohort	465	benzoate	benzoate	MAM01380
+cohort	2842	beta-alanine	beta-alanine	MAM01383
+cohort	2272	beta-hydroxyisovalerate	beta-hydroxyisovalerate	MAM03227
+cohort	144	betaine	betaine	MAM01393
+cohort	3140	bilirubin (Z,Z)	bilirubin (Z,Z)	MAM01396
+cohort	2638	biotin	biotin	MAM01401
+cohort	2186	butyrylcarnitine	butyrylcarnitine	MAM02635
+cohort	2632	caprate (10:0)	caprate (10:0)	MAM01648
+cohort	1876	carnitine	carnitine	MAM02348
+cohort	2853	carnosine	carnosine	MAM01423
+cohort	1624	chenodeoxycholate	chenodeoxycholate	MAM01435
+cohort	1594	cholate	cholate	MAM01445
+cohort	1439	cholesterol	cholesterol	MAM01450
+cohort	142	choline	choline	MAM01513
+cohort	2320	citrate	citrate	MAM01587
+cohort	182	citrulline	citrulline	MAM01588
+cohort	3613	cortisol	cortisol	MAM01615
+cohort	139	creatine	creatine	MAM01619
+cohort	138	creatine phosphate	creatine phosphate	MAM01620
+cohort	32	cysteine	cysteine	MAM01628
+cohort	195	cysteine sulfinic acid	cysteine sulfinic acid	MAM00918
+cohort	1386	cystine	cystine	MAM01629
+cohort	1057	cytidine	cytidine	MAM01630
+cohort	2888	cytidine 5'-diphosphocholine	cytidine 5'-diphosphocholine	MAM01425
+cohort	2161	cytidine-5'-diphosphoethanolamine	cytidine-5'-diphosphoethanolamine	MAM01428
+cohort	629	dehydroascorbate	dehydroascorbate	MAM01655
+cohort	416	dehydroisoandrosterone sulfate (DHEA-S)	dehydroisoandrosterone sulfate (DHEA-S)	MAM01659
+cohort	2697	deoxycarnitine	deoxycarnitine	MAM01922
+cohort	1658	deoxycholate	deoxycholate	MAM00745
+cohort	1538	dihomo-linoleate (20:2n6)	dihomo-linoleate (20:2n6)	MAM00008
+cohort	1532	dihomo-linolenate (20:3n3 or n6)	dihomo-linolenate (20:3n3 or n6)	MAM01696
+cohort	57	dihydroxyacetone phosphate (DHAP)	dihydroxyacetone phosphate (DHAP)	MAM01690
+cohort	146	dimethylglycine	dimethylglycine	MAM01708
+cohort	1540	docosadienoate (22:2n6)	docosadienoate (22:2n6)	MAM00021
+cohort	1521	docosahexaenoate (DHA; 22:6n3)	docosahexaenoate (DHA; 22:6n3)	MAM01689
+cohort	1514	eicosapentaenoate (EPA; 20:5n3)	eicosapentaenoate (EPA; 20:5n3)	MAM01784
+cohort	1499	erucate (22:1n9)	erucate (22:1n9)	MAM01583
+cohort	1	flavin mononucleotide (FMN)	flavin mononucleotide (FMN)	MAM01828
+cohort	2723	fructose 1,6-diphosphate/glucose 1,6-diphosphate/myo-inositol diphosphates	fructose 1,6-diphosphate/glucose 1,6-diphosphate/myo-inositol diphosphates	MAM01841
+cohort	185	fumarate	fumarate	MAM01862
+cohort	719	galactose 1-phosphate	galactose 1-phosphate	MAM01322
+cohort	427	galactosylsphingosine	galactosylsphingosine	MAM02810
+cohort	401	gamma-glutamylcysteine	gamma-glutamylcysteine	MAM01927
+cohort	1907	gluconate	gluconate	MAM01683
+cohort	50	glucose	glucose	MAM01965
+cohort	1254	glucuronate	glucuronate	MAM01973
+cohort	199	glutamine	glutamine	MAM01975
+cohort	197	glutathione, oxidized (GSSG)	glutathione, oxidized (GSSG)	MAM02027
+cohort	160	glutathione, reduced (GSH)	glutathione, reduced (GSH)	MAM02026
+cohort	79	glycerate	glycerate	MAM01982
+cohort	606	glycerol	glycerol	MAM01983
+cohort	176	glycerol 3-phosphate (G3P)	glycerol 3-phosphate (G3P)	MAM02914
+cohort	2884	glycerophosphorylcholine (GPC)	glycerophosphorylcholine (GPC)	MAM02912
+cohort	83	glycine	glycine	MAM01986
+cohort	1557	glycochenodeoxycholate	glycochenodeoxycholate	MAM01987
+cohort	1554	glycocholate	glycocholate	MAM01988
+cohort	135	guanidinoacetate	guanidinoacetate	MAM02036
+cohort	560	guanine	guanine	MAM02037
+cohort	483	hippurate	hippurate	MAM02123
+cohort	440	histamine	histamine	MAM02124
+cohort	441	histidine	histidine	MAM02125
+cohort	1691	hypotaurine	hypotaurine	MAM02157
+cohort	768	hypoxanthine	hypoxanthine	MAM02159
+cohort	600	indoleacetate	indoleacetate	MAM02169
+cohort	766	inosine	inosine	MAM02170
+cohort	746	inosine 5'-monophosphate (IMP)	inosine 5'-monophosphate (IMP)	MAM02167
+cohort	2146	isoleucine	isoleucine	MAM02184
+cohort	881	kynurenate	kynurenate	MAM00990
+cohort	873	kynurenine	kynurenine	MAM02319
+cohort	2720	lactate	lactate	MAM02403
+cohort	1476	laurate (12:0)	laurate (12:0)	MAM02344
+cohort	2191	laurylcarnitine	laurylcarnitine	MAM01729
+cohort	2148	leucine	leucine	MAM02360
+cohort	1526	linoleate (18:2n6)	linoleate (18:2n6)	MAM02387
+cohort	1508	linolenate [alpha or gamma; (18:3n3 or 6)]	linolenate [alpha or gamma; (18:3n3 or 6)]	MAM02389
+cohort	232	lysine	lysine	MAM02426
+cohort	2317	malate	malate	MAM02439
+cohort	1877	malonylcarnitine	malonylcarnitine	MAM02443
+cohort	2402	maltose	maltose	MAM02450
+cohort	2410	maltotetraose	maltotetraose	MAM02451
+cohort	2409	maltotriose	maltotriose	MAM02452
+cohort	72	mannose	mannose	MAM02453
+cohort	12	methionine	methionine	MAM02471
+cohort	2240	methylmalonate (MMA)	methylmalonate (MMA)	MAM02479
+cohort	610	myo-inositol	myo-inositol	MAM02171
+cohort	1481	myristate (14:0)	myristate (14:0)	MAM02494
+cohort	310	nicotinamide	nicotinamide	MAM02583
+cohort	309	nicotinamide ribonucleotide (NMN)	nicotinamide ribonucleotide (NMN)	MAM02581
+cohort	312	nicotinamide riboside	nicotinamide riboside	MAM02582
+cohort	1881	octanoylcarnitine (C8)	octanoylcarnitine (C8)	MAM02409
+cohort	2199	oleoylcarnitine	oleoylcarnitine	MAM02639
+cohort	1770	orotate	orotate	MAM02659
+cohort	2338	oxalate (ethanedioate)	oxalate (ethanedioate)	MAM02661
+cohort	511	palmitate (16:0)	palmitate (16:0)	MAM02674
+cohort	1485	palmitoleate (16:1n7)	palmitoleate (16:1n7)	MAM02675
+cohort	2195	palmitoylcarnitine	palmitoylcarnitine	MAM02411
+cohort	240	phenylalanine	phenylalanine	MAM02724
+cohort	757	phosphoenolpyruvate (PEP)	phosphoenolpyruvate (PEP)	MAM02696
+cohort	2155	phosphoethanolamine	phosphoethanolamine	MAM01798
+cohort	2145	proline	proline	MAM02770
+cohort	1883	propionylcarnitine	propionylcarnitine	MAM02657
+cohort	2574	prostaglandin F2alpha	prostaglandin F2alpha	MAM02789
+cohort	3102	pyridoxal	pyridoxal	MAM02813
+cohort	3109	pyridoxamine	pyridoxamine	MAM02815
+cohort	3108	pyridoxamine phosphate	pyridoxamine phosphate	MAM02816
+cohort	3114	pyridoxate	pyridoxate	MAM01033
+cohort	116	pyruvate	pyruvate	MAM02819
+cohort	302	quinolinate	quinolinate	MAM02822
+cohort	1808	retinol (Vitamin A)	retinol (Vitamin A)	MAM02834
+cohort	1918	ribitol	ribitol	MAM02841
+cohort	2	riboflavin (Vitamin B2)	riboflavin (Vitamin B2)	MAM02842
+cohort	1892	ribose	ribose	MAM02843
+cohort	2681	saccharopine	saccharopine	MAM02868
+cohort	2846	spermidine	spermidine	MAM02923
+cohort	2847	spermine	spermine	MAM02926
+cohort	2522	sphinganine	sphinganine	MAM02927
+cohort	426	sphingosine	sphingosine	MAM02929
+cohort	1487	stearate (18:0)	stearate (18:0)	MAM02938
+cohort	1510	stearidonate (18:4n3)	stearidonate (18:4n3)	MAM02939
+cohort	211	succinate	succinate	MAM02943
+cohort	1598	taurine	taurine	MAM02961
+cohort	1425	thiamin (Vitamin B1)	thiamin (Vitamin B1)	MAM02982
+cohort	129	threonine	threonine	MAM02993
+cohort	1009	thymidine	thymidine	MAM02996
+cohort	1762	thymine	thymine	MAM02997
+cohort	549	trimethylamine N-oxide	trimethylamine N-oxide	MAM03054
+cohort	871	tryptophan	tryptophan	MAM03089
+cohort	218	tyrosine	tyrosine	MAM03101
+cohort	744	urate	urate	MAM03120
+cohort	743	urea	urea	MAM03121
+cohort	1056	uridine	uridine	MAM03123
+cohort	2147	valine	valine	MAM03135
+cohort	788	xanthine	xanthine	MAM03148
+cohort	821	xanthosine	xanthosine	MAM03149
+cohort_plus_targets	1758	3-ureidopropionate	3-ureidopropionate	MAM00923
+cohort_plus_targets	231	5-oxoproline	5-oxoproline	MAM01127
+cohort_plus_targets	1594	cholate	cholate	MAM01445
+cohort_plus_targets	1439	cholesterol	cholesterol	MAM01450
+cohort_plus_targets	1057	cytidine	cytidine	MAM01630
+cohort_plus_targets	199	glutamine	glutamine	MAM01975
+cohort_plus_targets	768	hypoxanthine	hypoxanthine	MAM02159
+cohort_plus_targets	1508	linolenate [alpha or gamma; (18:3n3 or 6)]	linolenate [alpha or gamma; (18:3n3 or 6)]	MAM02389
+cohort_plus_targets	310	nicotinamide	nicotinamide	MAM02583
+cohort_plus_targets	309	nicotinamide ribonucleotide (NMN)	nicotinamide ribonucleotide (NMN)	MAM02581
+cohort_plus_targets	312	nicotinamide riboside	nicotinamide riboside	MAM02582
+cohort_plus_targets	2199	oleoylcarnitine	oleoylcarnitine	MAM02639
+cohort_plus_targets	240	phenylalanine	phenylalanine	MAM02724
+cohort_plus_targets	211	succinate	succinate	MAM02943
+cohort_plus_targets	871	tryptophan	tryptophan	MAM03089

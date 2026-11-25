@@ -1,0 +1,5 @@
+{
+  "Pathformer": {"url":"https://github.com/lulab/Pathformer","git":"e94b3199c3c0e9bb5d6017e544ff59e54c568bb0","license":"Apache-2.0","paper":"https://doi.org/10.1093/bioinformatics/btae316"},
+  "T2Pdecoder": {"url":"https://github.com/Lucienxy/T2Pdecoder","git":"f56595d44fc0b9b8534bb050d4d187c9547a97e6","license":"MIT","paper":"https://doi.org/10.1038/s41467-026-74209-3"},
+  "PathTIGR": {"url":"https://github.com/hanjunwei-lab/PathTIGR","git":"f0e41d49d87b7b2a2ae476b69bb6c02aded7f20a","license":"No repository software license located","paper":"https://doi.org/10.1126/sciadv.aed6373"}
+}

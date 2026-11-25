@@ -1,0 +1,274 @@
+[
+  {
+    "id": "CCLE-MET",
+    "state": "measured_mask_and_RNA_matched_terms_unresolved",
+    "audit_reason": "Original raw 928 x 225, 189615 measured. 680 QC-passing pairs, 404 proposed fitting. Missingness materialized. Broad official imputed file used for identity only. Raw workbooks have no verified training grant.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 680
+  },
+  {
+    "id": "CHERKAOUI",
+    "state": "admitted_ethz_medium1_unfilled",
+    "audit_reason": "Original ETH CC BY data-level source, CRC/SHA256 verified mzTab direct MS1 measures. Same medium, two-plus cultures per profile. 36 core profiles, 42 academic.",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "paired_profiles": 36,
+    "reported_license": "CC BY 4.0"
+  },
+  {
+    "id": "PDC000621",
+    "state": "verified_RNA_and_labels_terms_unresolved",
+    "audit_reason": "160 exact RNA specimens, 60,895 author measurements. Verified GDC, LinkedOmics and native PDC deposit file contents; no matrix-specific training terms.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 160
+  },
+  {
+    "id": "PDC000561",
+    "state": "AML_exact_joint_ID_observed_mask_pending",
+    "audit_reason": "3 exact same-parent bone-marrow RNA profiles. The HILIC/RP workbook applies cohort-level and potential imputations; direct supervision held.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 3
+  },
+  {
+    "id": "PDC000562",
+    "state": "AML_verified_native_lipid_low_support",
+    "audit_reason": "3 exact same-parent bone-marrow RNA profiles. Native positive signals with independent PDC observed-mask QC. 2,183 values in 2 modes. Two fitting profiles are below standalone model support.",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A measured low-support",
+    "paired_profiles": 3,
+    "reported_license": "CC BY 4.0 plus GDC open"
+  },
+  {
+    "id": "PDC000544",
+    "state": "retained_measured_nonccRCC",
+    "audit_reason": "Prior 21 specimens and 5,439 observed LC-MS labels retained. Twelve already held samples remain separate.",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "paired_profiles": 21
+  },
+  {
+    "id": "FUSCC-LUMINAL",
+    "state": "controlled_OMIX_HRA",
+    "audit_reason": "Official OMIX004302 confirms controlled access for both 94 HR+/HER2- and 330 pan-breast archives. RNA under parent PRJCA017539. No open paired author matrix verified.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 0
+  },
+  {
+    "id": "M07",
+    "state": "separate_exchange_and_intracellular_review",
+    "audit_reason": "Native restored per-cell rates 21 fit donors, 42 values. Joint-fit intracellular alpha estimates remain review-only due shared intercept and volume/plate parameters.",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A typed exchange track",
+    "paired_profiles": 21,
+    "reported_license": "CC BY 4.0"
+  },
+  {
+    "id": "M08",
+    "state": "nci_matched_release_mask_not_verified",
+    "audit_reason": "Official NCI aggregates 38 exact RNA pairs with 352 channels. Published Metabolon minimum replacement; replicate traceable but exact observed flags unavailable.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 38
+  },
+  {
+    "id": "M06",
+    "state": "partial_original_CORE_orthogonal",
+    "audit_reason": "20 Robinson/Huijer exchange endpoints and ten uniquely verified RNA pairs with 200 observed rates, separate orthogonal evidence. Original 219 workbook still unavailable through checked endpoints.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 10
+  },
+  {
+    "id": "NEW-ISO-CHEN",
+    "state": "all_paired_donors_retained_protected",
+    "audit_reason": "Six source MID tables joined to 73 RNA profiles, 72 canonical donors. Entire linked set protected by historical lung split.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 73
+  },
+  {
+    "id": "ROSSITER-HPLM",
+    "state": "separate_media_outcomes_held",
+    "audit_reason": "Four same-study K562 RNA libraries and 50,343 dependency values from a single existing donor; related donor guard blocks fit.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "paired_profiles": 1
+  },
+  {
+    "id": "BEZWADA",
+    "state": "frozen_isotope_functional_validation",
+    "audit_reason": "Independent clinical isotope enrichment evidence and exact pairing remain immutable. No fitting added.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit"
+  },
+  {
+    "id": "M14",
+    "state": "protected_historical_benchmark",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 144
+  },
+  {
+    "id": "M15",
+    "state": "protected_historical_benchmark",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 76
+  },
+  {
+    "id": "M01a",
+    "state": "native_array_development",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A native microarray separate",
+    "paired_profiles": 108
+  },
+  {
+    "id": "M01b",
+    "state": "protected_historical_rna_pretraining_overlap",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 18
+  },
+  {
+    "id": "M01c",
+    "state": "protected_historical_external",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 76
+  },
+  {
+    "id": "M01d",
+    "state": "measured_inherited_panel_keep_split",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 62
+  },
+  {
+    "id": "M01e",
+    "state": "protected_gbm_endpoint",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 80
+  },
+  {
+    "id": "M01g",
+    "state": "protected_historical_external_source_imputation",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 54
+  },
+  {
+    "id": "M01f",
+    "state": "protected_historical_external",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 31
+  },
+  {
+    "id": "M01h",
+    "state": "verified_donors_source_imputation",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 86
+  },
+  {
+    "id": "M01i",
+    "state": "protected_historical_external_source_preprocessing",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 45
+  },
+  {
+    "id": "M01j",
+    "state": "protected_historical_external",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 39
+  },
+  {
+    "id": "M01k",
+    "state": "measured_patient_linkage_unresolved",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 137
+  },
+  {
+    "id": "M01l",
+    "state": "protected_historical_external",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 32
+  },
+  {
+    "id": "CAMP-ccRCC2",
+    "state": "historical_unitedmet_duplicate",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 30
+  },
+  {
+    "id": "CAMP-ccRCC3",
+    "state": "historical_unitedmet_duplicate",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 114
+  },
+  {
+    "id": "CAMP-ccRCC4",
+    "state": "historical_unitedmet_duplicate",
+    "audit_reason": "See native historical usage audit. Cohort decision: preserve historical allocation. Use manuscript pre-fill measurements only.",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C separate historical audit",
+    "paired_profiles": 76
+  }
+]

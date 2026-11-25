@@ -1,0 +1,7 @@
+method,masked_smooth_l1,masked_values,model
+gene_mean,0.380828802,553110,wide
+gene_median,0.381226493,553110,wide
+random_model,0.686075268,553110,wide
+gene_mean,0.380828802,553110,small
+gene_median,0.381226493,553110,small
+random_model,0.398102751,553110,small

@@ -1,0 +1,28 @@
+{
+  "PDC000125": {
+    "platform": "TMT10",
+    "rna": "CPGTA tidy gene-symbol TPM from GDC",
+    "protein": "CDAP Unshared Log Ratio, rounded to 2 decimals in CPGTA tidy",
+    "normalization": "Gene-level CDAP ratios to shared discovery pool, median-centered separately within each sample; source paper matrices use a separate processing workflow",
+    "source": "https://doi.org/10.1016/j.cell.2020.01.026",
+    "comparison_group": "UCEC-CDAP-shared-discovery-POOL-v1",
+    "local_preprocessing": "train_only_tidy",
+    "cross_study_identity_evidence": "https://doi.org/10.1016/j.ccell.2023.07.007 (independent prospective cohort); corroborated by PDC case/sample/aliquot UUIDs",
+    "quantitation_scale_evidence": "docs/phase1/ucec_quantitation.json",
+    "reference_pool_source_study": "PDC000125",
+    "protein_sha256": "e4c3983d42db6ebd18db94394e2c47418855e578dda901c90ab1a668bb059973"
+  },
+  "PDC000439": {
+    "platform": "TMT11",
+    "rna": "CPGTA tidy gene-symbol TPM from GDC",
+    "protein": "CDAP Unshared Log Ratio, rounded to 2 decimals in CPGTA tidy",
+    "normalization": "Gene-level CDAP ratios to shared discovery pool, median-centered separately within each sample; source paper matrices use a separate processing workflow",
+    "source": "https://doi.org/10.1016/j.ccell.2023.07.007",
+    "comparison_group": "UCEC-CDAP-shared-discovery-POOL-v1",
+    "local_preprocessing": "train_only_tidy",
+    "cross_study_identity_evidence": "https://doi.org/10.1016/j.ccell.2023.07.007 (independent prospective cohort); corroborated by PDC case/sample/aliquot UUIDs",
+    "quantitation_scale_evidence": "docs/phase1/ucec_quantitation.json",
+    "reference_pool_source_study": "PDC000125",
+    "protein_sha256": "6793427e9d399eeda5b94682a299b5edfa92e52f5b0676040d3d833ee24035b3"
+  }
+}

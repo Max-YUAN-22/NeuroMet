@@ -1,0 +1,21 @@
+{
+  "checkpoints": {
+    "artifacts/metabolic-v6/pretraining/encoder.pt": "035f0c3d84dce91d58dd23137a9000ab77451abcf1a90cc870a60f5edd8091a0",
+    "artifacts/metabolic-v6/pretraining-wide/encoder.pt": "1ed34ec93450c645211ed5dac906df6b868716a3b238129391024d3ddc626b44"
+  },
+  "training": {
+    "PRAD": "3fb9ac7b3669114b3890f7f4f32d9a428785e70a3c1c023bef2ceb07fc85459c",
+    "ICC": "fdb3df9dba6a11eb1d4b2f382f7f6b1c1e591c72c1205626eb8f553149736070",
+    "DLBCL": "123366fd7ae8e607164f99ea84e1f8775b65dfa4341b56a94980c11347cd7ed8",
+    "BRCA1": "02fa82552340adf26b22714aa5008ec1fc35863f9202f1a66b058d78c395ea25",
+    "CCLE": "b6adaf6270cff89c359ebf1597ccf8968c713c1cf5ec4182eafe5d3a2743a242",
+    "IPOP": "9f37a3638abf7048c848b8af8243e597040e432ad1825828da00235ec8a61665",
+    "FUSCC": "faaafc7f685b956177f3b23bb30420f3e0a55153aa8ea712d5da47bb5ab35031"
+  },
+  "folds": [
+    "PRAD",
+    "ICC",
+    "DLBCL",
+    "BRCA1"
+  ]
+}

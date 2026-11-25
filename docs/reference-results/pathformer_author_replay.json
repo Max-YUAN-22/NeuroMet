@@ -1,0 +1,48 @@
+{
+  "BRCA_stage": {
+    "n": 150,
+    "acc": 0.68,
+    "macro_f1": 0.5972253300514656,
+    "auc": 0.6529982363315697,
+    "sha256": {
+      "predict_score.txt": "0a97ba73c123489cb736247347221416822ce2264f7fc957c3aae08ea8782685",
+      "label_test.txt": "84ecb5dfc59cc54fd39053c93be54ae339f61fddf553e51e36fddffc4ec7174e"
+    }
+  },
+  "BRCA_survival": {
+    "n": 50,
+    "acc": 0.76,
+    "macro_f1": 0.6503496503496503,
+    "auc": 0.6150793650793651,
+    "sha256": {
+      "predict_score.txt": "4a3f8ff9a570562f124c57d31f65b97514e7c9ff053653b013e527a4abfce3b1",
+      "label_test.txt": "87c35e1ac293b25b8c3fbc7bae23e1eff5a6a790b20799debfcfe8e54ab7de4c"
+    }
+  },
+  "plasma": {
+    "n": 68,
+    "acc": 0.6323529411764706,
+    "macro_f1": 0.6041636262288436,
+    "auc": 0.8336314775674465,
+    "sha256": {
+      "predict_score.txt": "38ef65b643a7925e4ca688dd1c42790d9f501e0a5021d719028ee532c684cc61",
+      "label_test.txt": "0210f0b18775e48c6709578c673a6b00579187464e98bda7ebae6ac78ecad068"
+    }
+  },
+  "author_sparse_operator": {
+    "device": "mps",
+    "published_mask_shape": [
+      11560,
+      1497
+    ],
+    "nonzero_edges": 86485,
+    "tested_output_shape": [
+      2,
+      4,
+      12
+    ],
+    "off_mask_gradients_zero": true,
+    "inputs": "Published mask with synthetic activations; original scores re-evaluated separately",
+    "mask_sha256": "e645ea66cbc3405b891fac129e97d6a810d0afef9eb7666f56f25d8df2ce3ed9"
+  }
+}

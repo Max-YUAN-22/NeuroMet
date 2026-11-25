@@ -1,0 +1,27 @@
+{
+  "seed": 3019,
+  "threads": 3,
+  "rungs": [8, 16, 44],
+  "batch_size": 64,
+  "min_delta": 0.0003,
+  "warmup_epochs": 3,
+  "auxiliary_interval": 5,
+  "protein_weights": {"direct": 0.6, "residual": 1.0, "rank": 0.35, "program": 0.5, "local": 0.2, "global": 0.025},
+  "selection_weights": {"gene": 0.75, "program": 0.25},
+  "settings": {"family": "sparse", "width": 384, "layers": 6, "routing": "adaptive", "foundation": "frozen", "decoder": "trans"},
+  "candidates": [
+    {"id": "warm_wide", "lr": 0.00035, "encoder_ratio": 0.5, "weight_decay": 0.01, "dropout": 0.10, "initialization": "pr15"},
+    {"id": "warm_wide_high_lr", "lr": 0.0009, "encoder_ratio": 0.35, "weight_decay": 0.03, "dropout": 0.16, "initialization": "pr15"},
+    {"id": "medium_scratch", "width": 192, "layers": 4, "lr": 0.0008, "encoder_ratio": 0.75, "weight_decay": 0.01, "dropout": 0.10, "initialization": "scratch"}
+  ],
+  "rna_control_epochs": 32,
+  "trans_neighbors": [8, 24, 48],
+  "trans_ridge": [12, 40, 120],
+  "blend_weights": [0.0, 0.25, 0.5, 1.0],
+  "residual_scales": [0.5, 1.0, 1.5, 2.0],
+  "program_head_weights": [0.0, 0.25, 0.5, 1.0],
+  "clinical_reference_fold": "PDAC",
+  "clinical_head_budget": 2144,
+  "probe_epochs": 16,
+  "readout_width": 16
+}

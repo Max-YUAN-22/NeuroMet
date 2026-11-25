@@ -1,0 +1,1055 @@
+{
+  "schema_version": 1,
+  "scope": "development and public-input compatibility only",
+  "compatibility": {
+    "pairs": {
+      "PRAD": {
+        "donors_or_models": 91,
+        "rna_unit": "author_normalized_microarray_intensity",
+        "source_files": [
+          "camp_atlas/PRAD/rna.local.npz",
+          "camp_atlas/PRAD/gene_registry.csv"
+        ],
+        "GEM_genes_any": 2806,
+        "GEM_genes_median_per_profile": 2806.0,
+        "GPR_with_missing_leaf_median": 227.0,
+        "GPR_with_missing_leaf_max": 227,
+        "BulkRNABert": {
+          "axis_genes_with_data": 17410,
+          "min_seen": 17410,
+          "median_seen": 17410.0,
+          "max_seen": 17410,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 17335,
+          "min_seen": 17335,
+          "median_seen": 17335.0,
+          "max_seen": 17335,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "assayed_targets": 476,
+        "targets_any_label": 462,
+        "targets_at_least_8": 424,
+        "targets_mapped_any": 240
+      },
+      "ICC": {
+        "donors_or_models": 86,
+        "rna_unit": "author_normalized_microarray_intensity",
+        "source_files": [
+          "camp_atlas/ICC/rna.local.npz",
+          "camp_atlas/ICC/gene_registry.csv"
+        ],
+        "GEM_genes_any": 2807,
+        "GEM_genes_median_per_profile": 2807.0,
+        "GPR_with_missing_leaf_median": 301.0,
+        "GPR_with_missing_leaf_max": 301,
+        "BulkRNABert": {
+          "axis_genes_with_data": 17282,
+          "min_seen": 17282,
+          "median_seen": 17282.0,
+          "max_seen": 17282,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 17323,
+          "min_seen": 17323,
+          "median_seen": 17323.0,
+          "max_seen": 17323,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "assayed_targets": 178,
+        "targets_any_label": 178,
+        "targets_at_least_8": 178,
+        "targets_mapped_any": 70
+      },
+      "DLBCL": {
+        "donors_or_models": 62,
+        "rna_unit": "TPM",
+        "source_files": [
+          "camp_atlas/DLBCL/rna.local.npz",
+          "camp_atlas/DLBCL/gene_registry.csv"
+        ],
+        "GEM_genes_any": 2821,
+        "GEM_genes_median_per_profile": 2821.0,
+        "GPR_with_missing_leaf_median": 176.0,
+        "GPR_with_missing_leaf_max": 176,
+        "BulkRNABert": {
+          "axis_genes_with_data": 17119,
+          "min_seen": 17119,
+          "median_seen": 17119.0,
+          "max_seen": 17119,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 62
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 17163,
+          "min_seen": 17163,
+          "median_seen": 17163.0,
+          "max_seen": 17163,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 62
+        },
+        "assayed_targets": 751,
+        "targets_any_label": 723,
+        "targets_at_least_8": 653,
+        "targets_mapped_any": 285
+      },
+      "BRCA1": {
+        "donors_or_models": 61,
+        "rna_unit": "author_normalized_microarray_intensity",
+        "source_files": [
+          "camp_atlas/BRCA1/rna.local.npz",
+          "camp_atlas/BRCA1/gene_registry.csv"
+        ],
+        "GEM_genes_any": 2789,
+        "GEM_genes_median_per_profile": 2789.0,
+        "GPR_with_missing_leaf_median": 343.0,
+        "GPR_with_missing_leaf_max": 343,
+        "BulkRNABert": {
+          "axis_genes_with_data": 16300,
+          "min_seen": 16300,
+          "median_seen": 16300.0,
+          "max_seen": 16300,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 16982,
+          "min_seen": 16982,
+          "median_seen": 16982.0,
+          "max_seen": 16982,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "assayed_targets": 536,
+        "targets_any_label": 527,
+        "targets_at_least_8": 437,
+        "targets_mapped_any": 211
+      },
+      "CCLE": {
+        "donors_or_models": 727,
+        "rna_unit": "log2_TPM_plus_1",
+        "source_files": [
+          "OmicsExpressionProteinCodingGenesTPMLogp1.csv"
+        ],
+        "GEM_genes_any": 2755,
+        "GEM_genes_median_per_profile": 2755.0,
+        "GPR_with_missing_leaf_median": 359.0,
+        "GPR_with_missing_leaf_max": 359,
+        "BulkRNABert": {
+          "axis_genes_with_data": 16699,
+          "min_seen": 16699,
+          "median_seen": 16699.0,
+          "max_seen": 16699,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 727
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 18128,
+          "min_seen": 18128,
+          "median_seen": 18128.0,
+          "max_seen": 18128,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 727,
+          "profiles_above_pilot_coverage_floor": 727
+        },
+        "assayed_targets": 225,
+        "targets_any_label": 225,
+        "targets_at_least_8": 225,
+        "targets_mapped_any": 79
+      },
+      "IPOP": {
+        "donors_or_models": 33,
+        "rna_unit": "author_processed_VST",
+        "source_files": [
+          "Transcriptomics_VST_excl_3participants.csv",
+          "VisitSchedules.csv"
+        ],
+        "GEM_genes_any": 2070,
+        "GEM_genes_median_per_profile": 2070.0,
+        "GPR_with_missing_leaf_median": 3721.0,
+        "GPR_with_missing_leaf_max": 3721,
+        "BulkRNABert": {
+          "axis_genes_with_data": 12250,
+          "min_seen": 12250,
+          "median_seen": 12250.0,
+          "max_seen": 12250,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 12471,
+          "min_seen": 12471,
+          "median_seen": 12471.0,
+          "max_seen": 12471,
+          "unit_is_compatible": false,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "assayed_targets": 728,
+        "targets_any_label": 728,
+        "targets_at_least_8": 728,
+        "targets_mapped_any": 27
+      },
+      "FUSCC": {
+        "donors_or_models": 258,
+        "rna_unit": "length_normalized_log2_TPM_plus_1",
+        "source_files": [
+          "sra.gene_sums.SRP157974.G026.gz",
+          "human.gene_sums.G026.gtf.gz",
+          "SRP157974_runs.tsv"
+        ],
+        "GEM_genes_any": 2868,
+        "GEM_genes_median_per_profile": 2868.0,
+        "GPR_with_missing_leaf_median": 66.0,
+        "GPR_with_missing_leaf_max": 66,
+        "BulkRNABert": {
+          "axis_genes_with_data": 19062,
+          "min_seen": 19062,
+          "median_seen": 19062.0,
+          "max_seen": 19062,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 258,
+          "profiles_above_pilot_coverage_floor": 258
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 19662,
+          "min_seen": 19662,
+          "median_seen": 19662.0,
+          "max_seen": 19662,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 258,
+          "profiles_above_pilot_coverage_floor": 258
+        },
+        "assayed_targets": 594,
+        "targets_any_label": 594,
+        "targets_at_least_8": 594,
+        "targets_mapped_any": 209
+      }
+    },
+    "outcome_union": 2328,
+    "outcome_supported": 543,
+    "outcome_supported_mapped": 292,
+    "encoder_development_support": {
+      "BulkRNABert": {
+        "donors": 1047,
+        "sources": [
+          "CCLE",
+          "DLBCL",
+          "FUSCC"
+        ],
+        "supported": 188,
+        "supported_mapped": 173
+      },
+      "BulkFormer": {
+        "donors": 1047,
+        "sources": [
+          "CCLE",
+          "DLBCL",
+          "FUSCC"
+        ],
+        "supported": 188,
+        "supported_mapped": 173
+      }
+    },
+    "chronos": {
+      "RNA_models": 1517,
+      "CRISPR_models": 1150,
+      "metadata_models": 1959,
+      "exact_three_way_ModelID_pairs": 1066,
+      "known_unique_donors": 1026,
+      "missing_donor_ID_excluded": 0,
+      "development_non_lung_donors": 907,
+      "development_genes_measured": 2710,
+      "development_genes_at_least_8": 2710,
+      "source_md5": {
+        "RNA": "f00c434db50d811544ac4d047003979f",
+        "CRISPR": "d10d73692672380b3792231549e97d5a",
+        "Model": "e5b60d1ce7636542d93f45494019eded"
+      },
+      "source_sha256": {
+        "CRISPR": "d155149181308f8e16b6a4677cde3e5af1ddef68ada1947486ae8c0bcb231452"
+      },
+      "CCLE_development_exact_same_ModelID": 526,
+      "coverage": {
+        "donors_or_models": 907,
+        "rna_unit": "log2_TPM_plus_1",
+        "source_files": [
+          "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+          "Model.csv",
+          "CRISPRGeneEffect.csv"
+        ],
+        "GEM_genes_any": 2755,
+        "GEM_genes_median_per_profile": 2755.0,
+        "GPR_with_missing_leaf_median": 359.0,
+        "GPR_with_missing_leaf_max": 359,
+        "BulkRNABert": {
+          "axis_genes_with_data": 16699,
+          "min_seen": 16699,
+          "median_seen": 16699.0,
+          "max_seen": 16699,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 907
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 18128,
+          "min_seen": 18128,
+          "median_seen": 18128.0,
+          "max_seen": 18128,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 907,
+          "profiles_above_pilot_coverage_floor": 907
+        }
+      }
+    },
+    "cptac": {
+      "PDC000125": {
+        "donors_or_models": 94,
+        "rna_unit": "TPM",
+        "source_files": [
+          "PDC000125_rna_tumor_tidy.csv",
+          "PDC000125_pro_tumor_tidy.csv"
+        ],
+        "GEM_genes_any": 2668,
+        "GEM_genes_median_per_profile": 2668.0,
+        "GPR_with_missing_leaf_median": 1021.0,
+        "GPR_with_missing_leaf_max": 1021,
+        "BulkRNABert": {
+          "axis_genes_with_data": 16057,
+          "min_seen": 16057,
+          "median_seen": 16057.0,
+          "max_seen": 16057,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 0
+        },
+        "BulkFormer": {
+          "axis_genes_with_data": 17469,
+          "min_seen": 17469,
+          "median_seen": 17469.0,
+          "max_seen": 17469,
+          "unit_is_compatible": true,
+          "coverage_floor": 0.85,
+          "profiles_at_least_90pct": 0,
+          "profiles_above_pilot_coverage_floor": 94
+        },
+        "enzyme_proteins_any": 1871,
+        "enzyme_proteins_at_least_8": 1871
+      }
+    },
+    "functional_archives": {
+      "depmap-24q2-gem.local.npz": {
+        "rows": 907,
+        "sha256": "63a9d78263efebcb30a602a475bbaf2e049ace5d94a3bceefb809ca7528e3a3f"
+      },
+      "pdc000125-enzyme-protein.local.npz": {
+        "rows": 94,
+        "sha256": "c0f37f022c4a431708718f494a3cfb4dfc59eed1f67adefaaf6955528af9cb7c"
+      }
+    },
+    "nci60": {
+      "source": "Huijer et al. FluxProfilingREGP snapshot of Robinson/Jain NCI-60 subset",
+      "RNA_profiles": 11,
+      "flux_profiles": 11,
+      "paired_line_aliases": 11,
+      "unique_DepMap_ModelID_matches": 11,
+      "ambiguous_DepMap_aliases": 0,
+      "duplicated_RNA_gene_columns_excluded": 60,
+      "RNA_GEM_exact_gene_count": 2713,
+      "measured_exchange_rows": 20,
+      "paired_finite_rates": 220,
+      "GEM_unique_extracellular_exchange_mapping": 20,
+      "source_units": "TPM and mmol / g dry weight / hour (Robinson-formatted CORE)",
+      "culture_status": "matched cell line across released collections; exact same passage/medium not verified",
+      "source_sha256": {
+        "RNA": "83e3328d5642c2293290e4513dd46760b59187671106a3bf28460d32ec3be360",
+        "exchange": "8db1011b7ac2add83419e710f145cdabd58100abd1d343d7a16e38fa680a0106"
+      },
+      "training_eligible": 0
+    }
+  },
+  "upstream_forward": {
+    "candidate": "BulkFormer Latest",
+    "checkpoint": {
+      "checkpoint_id": "latest-20261106-epoch20-update148300",
+      "epoch": 20,
+      "global_update_step": 148300,
+      "selection_metric": "mean_ID_OOD_MSE_at_mask_0.10",
+      "best_metric": 0.17343835857253415,
+      "release_date": "2026-11-06",
+      "source_architecture": "BulkFormerV3Plus-v3-mask15-calibrated",
+      "training_complete": true
+    },
+    "parameters": 154551299,
+    "device": "cpu",
+    "axis_genes": 19973,
+    "axis_sha256": "3be9c24c2348bc25ccca3f1445cedd387e4441e7e6808f8bc63b8f7f595b4543",
+    "matched_GEM_genes": 2865,
+    "verified_release": true,
+    "load_s": 3.567784750368446,
+    "seconds_for_two_example_profiles": 21.004810709040612,
+    "peak_process_RSS_MiB": 2593.34375,
+    "observed_genes": [
+      16881,
+      16040
+    ],
+    "shapes": {
+      "sample_embeddings": [
+        2,
+        768
+      ],
+      "gene_embeddings": [
+        2,
+        2865,
+        768
+      ],
+      "expression_prediction": [
+        2,
+        19973
+      ]
+    },
+    "all_values_finite": true,
+    "BulkRNABert_same_examples": {
+      "observed_genes": [
+        19062,
+        18108
+      ],
+      "shape": [
+        2,
+        2870,
+        256
+      ],
+      "all_values_finite": true,
+      "seconds_for_two_example_profiles": 12.18910108320415
+    }
+  },
+  "upstream_probe": {
+    "fit_donors": 16,
+    "validation_donors": 8,
+    "common_observed_GEM_genes": 2652,
+    "compare": {
+      "BulkRNABert": {
+        "abundance": {
+          "median_rho": 0.33333333333333337,
+          "scored_targets": 20,
+          "alpha": 8.0
+        },
+        "dependency": {
+          "median_rho": 0.11904761904761905,
+          "scored_targets": 32,
+          "alpha": 8.0
+        }
+      },
+      "BulkFormer": {
+        "abundance": {
+          "median_rho": 0.14285714285714288,
+          "scored_targets": 20,
+          "alpha": 1.0
+        },
+        "dependency": {
+          "median_rho": 0.023809523809523815,
+          "scored_targets": 32,
+          "alpha": 0.05
+        }
+      },
+      "raw_RNA": {
+        "abundance": {
+          "median_rho": 0.3571428571428572,
+          "scored_targets": 20,
+          "alpha": 0.05
+        },
+        "dependency": {
+          "median_rho": 0.09523809523809526,
+          "scored_targets": 32,
+          "alpha": 8.0
+        }
+      }
+    },
+    "development_subset_sha256": "d4abb22f1764bb5ab64c912b38f670b532d6b085b0fdc9046152a0e489fc61d9",
+    "seconds_after_loading_BulkFormer": 218.2931939996779
+  },
+  "local_profiles": {
+    "reference_cpu": {
+      "torch": "2.10.0",
+      "platform": "macOS-26.5-arm64-arm-64bit",
+      "device": "cpu",
+      "backend": "sparse",
+      "gpu": null,
+      "threads": 5,
+      "batch": 2,
+      "warmup": 1,
+      "steps": 3,
+      "dtype": "float32",
+      "capacity": "reference",
+      "physical_nnz": 54325,
+      "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+      "neural_typed_ports": 69830,
+      "permuted_neural_ports": 23940,
+      "parameters": 1564806,
+      "components": {
+        "backbone.reaction_identity": {
+          "parameters": 407936,
+          "gradient_l2": 6.745203427271917e-05,
+          "tensors_nonzero": 1
+        },
+        "backbone.species_identity": {
+          "parameters": 267968,
+          "gradient_l2": 3.318709059385583e-05,
+          "tensors_nonzero": 1
+        },
+        "backbone.context_projection": {
+          "parameters": 24576,
+          "gradient_l2": 0.03774265572428703,
+          "tensors_nonzero": 1
+        },
+        "backbone.expression_projection": {
+          "parameters": 96,
+          "gradient_l2": 0.00371313258074224,
+          "tensors_nonzero": 1
+        },
+        "backbone.gpr": {
+          "parameters": 18432,
+          "gradient_l2": 0.004246443438050436,
+          "tensors_nonzero": 2
+        },
+        "backbone.reaction_input": {
+          "parameters": 9216,
+          "gradient_l2": 0.006142974831163883,
+          "tensors_nonzero": 1
+        },
+        "backbone.compartment_identity": {
+          "parameters": 288,
+          "gradient_l2": 6.139411561889574e-05,
+          "tensors_nonzero": 1
+        },
+        "backbone.blocks": {
+          "parameters": 81920,
+          "gradient_l2": 0.007026549997303119,
+          "tensors_nonzero": 43
+        },
+        "backbone.hierarchy": {
+          "parameters": 119904,
+          "gradient_l2": 0.00014331770311171578,
+          "tensors_nonzero": 12
+        },
+        "assay": {
+          "parameters": 52671,
+          "gradient_l2": 0.00046529245241553024,
+          "tensors_nonzero": 2
+        },
+        "dependency": {
+          "parameters": 278390,
+          "gradient_l2": 0.00399412483390937,
+          "tensors_nonzero": 2
+        },
+        "protein": {
+          "parameters": 278390,
+          "gradient_l2": 0.11498271247819601,
+          "tensors_nonzero": 2
+        },
+        "unmapped": {
+          "parameters": 24347,
+          "gradient_l2": 0.003205766439734624,
+          "tensors_nonzero": 2
+        },
+        "source_gain": {
+          "parameters": 672,
+          "gradient_l2": 2.1784817363368347e-06,
+          "tensors_nonzero": 1
+        }
+      },
+      "shapes": {
+        "gene": [
+          2,
+          2870,
+          96
+        ],
+        "availability": [
+          2,
+          12748,
+          2
+        ],
+        "reaction": [
+          2,
+          12748,
+          96
+        ],
+        "species": [
+          2,
+          8374,
+          96
+        ],
+        "module": [
+          2,
+          146,
+          96
+        ],
+        "concept": [
+          2,
+          8,
+          96
+        ],
+        "assay": [
+          2,
+          543
+        ],
+        "dependency": [
+          2,
+          64
+        ],
+        "protein": [
+          2,
+          64
+        ]
+      },
+      "median_s": {
+        "forward": 0.05998979089781642,
+        "backward": 0.08274383284151554,
+        "optimizer": 0.003060499671846628
+      },
+      "memory": {
+        "peak_process_RSS_MiB": 1044.4375
+      },
+      "zero_dynamic_max_abs": 0.0,
+      "hierarchy_mapped_intervention_mean_abs": 0.00011500158871058375
+    },
+    "expressive_cpu": {
+      "torch": "2.10.0",
+      "platform": "macOS-26.5-arm64-arm-64bit",
+      "device": "cpu",
+      "backend": "sparse",
+      "gpu": null,
+      "threads": 5,
+      "batch": 2,
+      "warmup": 1,
+      "steps": 3,
+      "dtype": "float32",
+      "capacity": "expressive",
+      "physical_nnz": 54325,
+      "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+      "neural_typed_ports": 69830,
+      "permuted_neural_ports": 23940,
+      "parameters": 3739590,
+      "components": {
+        "backbone.reaction_identity": {
+          "parameters": 815872,
+          "gradient_l2": 0.00013112688611727208,
+          "tensors_nonzero": 1
+        },
+        "backbone.species_identity": {
+          "parameters": 535936,
+          "gradient_l2": 6.737055082339793e-05,
+          "tensors_nonzero": 1
+        },
+        "backbone.context_projection": {
+          "parameters": 32768,
+          "gradient_l2": 0.06174536049365997,
+          "tensors_nonzero": 1
+        },
+        "backbone.expression_projection": {
+          "parameters": 128,
+          "gradient_l2": 0.005958674941211939,
+          "tensors_nonzero": 1
+        },
+        "backbone.gpr": {
+          "parameters": 32768,
+          "gradient_l2": 0.011252848701728324,
+          "tensors_nonzero": 2
+        },
+        "backbone.reaction_input": {
+          "parameters": 16384,
+          "gradient_l2": 0.015238090418279171,
+          "tensors_nonzero": 1
+        },
+        "backbone.compartment_identity": {
+          "parameters": 576,
+          "gradient_l2": 9.784808935364708e-05,
+          "tensors_nonzero": 1
+        },
+        "backbone.blocks": {
+          "parameters": 1182720,
+          "gradient_l2": 0.025197401128977392,
+          "tensors_nonzero": 101
+        },
+        "backbone.hierarchy": {
+          "parameters": 278656,
+          "gradient_l2": 0.0004567303045022879,
+          "tensors_nonzero": 12
+        },
+        "assay": {
+          "parameters": 70047,
+          "gradient_l2": 0.002574996240479842,
+          "tensors_nonzero": 2
+        },
+        "dependency": {
+          "parameters": 370230,
+          "gradient_l2": 0.016118288868890617,
+          "tensors_nonzero": 2
+        },
+        "protein": {
+          "parameters": 370230,
+          "gradient_l2": 0.2223571592386888,
+          "tensors_nonzero": 2
+        },
+        "unmapped": {
+          "parameters": 32379,
+          "gradient_l2": 0.0026406524700221387,
+          "tensors_nonzero": 2
+        },
+        "source_gain": {
+          "parameters": 896,
+          "gradient_l2": 1.677811633271631e-05,
+          "tensors_nonzero": 1
+        }
+      },
+      "shapes": {
+        "gene": [
+          2,
+          2870,
+          128
+        ],
+        "availability": [
+          2,
+          12748,
+          2
+        ],
+        "reaction": [
+          2,
+          12748,
+          128
+        ],
+        "species": [
+          2,
+          8374,
+          128
+        ],
+        "module": [
+          2,
+          146,
+          128
+        ],
+        "concept": [
+          2,
+          8,
+          128
+        ],
+        "assay": [
+          2,
+          543
+        ],
+        "dependency": [
+          2,
+          64
+        ],
+        "protein": [
+          2,
+          64
+        ]
+      },
+      "median_s": {
+        "forward": 0.25425029220059514,
+        "backward": 0.4020279166288674,
+        "optimizer": 0.006887542083859444
+      },
+      "memory": {
+        "peak_process_RSS_MiB": 2559.625
+      },
+      "zero_dynamic_max_abs": 0.0,
+      "hierarchy_mapped_intervention_mean_abs": 0.00023635219258721918
+    },
+    "expressive_mps": {
+      "torch": "2.10.0",
+      "platform": "macOS-26.5-arm64-arm-64bit",
+      "device": "mps",
+      "backend": "index",
+      "gpu": null,
+      "threads": 5,
+      "batch": 1,
+      "warmup": 1,
+      "steps": 3,
+      "dtype": "float32",
+      "capacity": "expressive",
+      "physical_nnz": 54325,
+      "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+      "neural_typed_ports": 69830,
+      "permuted_neural_ports": 23940,
+      "parameters": 3739590,
+      "components": {
+        "backbone.reaction_identity": {
+          "parameters": 815872,
+          "gradient_l2": 0.00015609471302013844,
+          "tensors_nonzero": 1
+        },
+        "backbone.species_identity": {
+          "parameters": 535936,
+          "gradient_l2": 9.35463176574558e-05,
+          "tensors_nonzero": 1
+        },
+        "backbone.context_projection": {
+          "parameters": 32768,
+          "gradient_l2": 0.07733049243688583,
+          "tensors_nonzero": 1
+        },
+        "backbone.expression_projection": {
+          "parameters": 128,
+          "gradient_l2": 0.005846886429935694,
+          "tensors_nonzero": 1
+        },
+        "backbone.gpr": {
+          "parameters": 32768,
+          "gradient_l2": 0.011900984047441443,
+          "tensors_nonzero": 2
+        },
+        "backbone.reaction_input": {
+          "parameters": 16384,
+          "gradient_l2": 0.019704964011907578,
+          "tensors_nonzero": 1
+        },
+        "backbone.compartment_identity": {
+          "parameters": 576,
+          "gradient_l2": 0.0001205327789648436,
+          "tensors_nonzero": 1
+        },
+        "backbone.blocks": {
+          "parameters": 1182720,
+          "gradient_l2": 0.030827083307535252,
+          "tensors_nonzero": 101
+        },
+        "backbone.hierarchy": {
+          "parameters": 278656,
+          "gradient_l2": 0.0005848901607881058,
+          "tensors_nonzero": 12
+        },
+        "assay": {
+          "parameters": 70047,
+          "gradient_l2": 0.0037020203225437177,
+          "tensors_nonzero": 2
+        },
+        "dependency": {
+          "parameters": 370230,
+          "gradient_l2": 0.02155224134510099,
+          "tensors_nonzero": 2
+        },
+        "protein": {
+          "parameters": 370230,
+          "gradient_l2": 0.2357082701313002,
+          "tensors_nonzero": 2
+        },
+        "unmapped": {
+          "parameters": 32379,
+          "gradient_l2": 0.0026109879614163523,
+          "tensors_nonzero": 2
+        },
+        "source_gain": {
+          "parameters": 896,
+          "gradient_l2": 2.599288745841477e-05,
+          "tensors_nonzero": 1
+        }
+      },
+      "shapes": {
+        "gene": [
+          1,
+          2870,
+          128
+        ],
+        "availability": [
+          1,
+          12748,
+          2
+        ],
+        "reaction": [
+          1,
+          12748,
+          128
+        ],
+        "species": [
+          1,
+          8374,
+          128
+        ],
+        "module": [
+          1,
+          146,
+          128
+        ],
+        "concept": [
+          1,
+          8,
+          128
+        ],
+        "assay": [
+          1,
+          543
+        ],
+        "dependency": [
+          1,
+          64
+        ],
+        "protein": [
+          1,
+          64
+        ]
+      },
+      "median_s": {
+        "forward": 0.09648725017905235,
+        "backward": 0.130731790792197,
+        "optimizer": 0.030365541111677885
+      },
+      "memory": {
+        "peak_process_RSS_MiB": 495.359375,
+        "post_step_Metal_allocated_MiB": 108.919921875,
+        "post_step_Metal_driver_MiB": 2449.796875
+      },
+      "zero_dynamic_max_abs": 0.0,
+      "hierarchy_mapped_intervention_mean_abs": 0.00030785129638388753
+    }
+  },
+  "pilot": {
+    "scope": "single prespecified internal CCLE non-Lung donor split; intersected CRISPR models",
+    "seed": 3019,
+    "fit_donors": 48,
+    "validation_donors": 16,
+    "epochs": 8,
+    "split_sha256": "4ceb7726d86cc6cf145e24182dd30c39a3a43029ad3c5984c531e57a3440beeb",
+    "mapped_assays": 20,
+    "assays": 28,
+    "dependency_genes": 32,
+    "coverage_floor": 0.85,
+    "profiles_coverage_min": 0.8760360927499737,
+    "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+    "permuted_neural_ports": 23940,
+    "comparisons": {
+      "raw_RNA_ridge": {
+        "abundance": {
+          "median_rho": 0.3867647058823529,
+          "scored_targets": 28,
+          "alpha": 1.0
+        },
+        "dependency": {
+          "median_rho": 0.008823529411764706,
+          "scored_targets": 32,
+          "alpha": 1.0
+        }
+      },
+      "pretrained_no_graph": {
+        "parameters": 406738,
+        "train_loss": [
+          0.833940123518308,
+          0.7456621105472246,
+          0.7009375542402267,
+          0.6694886287053426,
+          0.6558293278018633,
+          0.6337527682383856,
+          0.621135801076889,
+          0.6037506610155106
+        ],
+        "elapsed_s": 0.55591508327052,
+        "optimizer_steps": 96,
+        "abundance": {
+          "median_rho": 0.3897058823529412,
+          "scored_targets": 28
+        },
+        "dependency": {
+          "median_rho": 0.10588235294117646,
+          "scored_targets": 32
+        }
+      },
+      "true_graph": {
+        "parameters": 3640912,
+        "train_loss": [
+          0.8171773503224055,
+          0.7518427496155103,
+          0.6763137678305308,
+          0.6130047192176183,
+          0.5913275803128878,
+          0.5355704153577486,
+          0.4828134551644325,
+          0.4330826948086421
+        ],
+        "elapsed_s": 154.19494549976662,
+        "optimizer_steps": 96,
+        "abundance": {
+          "median_rho": 0.31323529411764706,
+          "scored_targets": 28
+        },
+        "dependency": {
+          "median_rho": 0.011764705882352943,
+          "scored_targets": 32
+        },
+        "backbone_reload_max_abs": 0.0
+      },
+      "rewired_graph": {
+        "parameters": 3640912,
+        "train_loss": [
+          0.8165491471687952,
+          0.7470094909270605,
+          0.6733732223510742,
+          0.6118278255065283,
+          0.5725922882556915,
+          0.5420553609728813,
+          0.48472681641578674,
+          0.4317089766263962
+        ],
+        "elapsed_s": 264.75276129180565,
+        "optimizer_steps": 96,
+        "abundance": {
+          "median_rho": 0.20441176470588235,
+          "scored_targets": 28
+        },
+        "dependency": {
+          "median_rho": 0.010294117647058823,
+          "scored_targets": 32
+        }
+      }
+    }
+  },
+  "checkpoint": {
+    "graph_sha256": "8695a5af8b54afbde93caf3419d20de61c2a2ef431a01ee66456fc5c0f4909d4",
+    "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+    "sha256": "b3ce653c4b853a6052379af5227b64d101ef3173ca8d715a58a1cfb4ee8901a5",
+    "wrapper_replay_max_absolute_difference": 7.152557373046875e-07,
+    "maximum_difference_by_tensor": {
+      "gene": 0.0,
+      "availability": 0.0,
+      "reaction": 7.152557373046875e-07,
+      "species": 7.152557373046875e-07,
+      "module": 5.960464477539062e-07,
+      "concept": 2.980232238769531e-07
+    },
+    "frozen": true,
+    "bytes": 15054930
+  }
+}

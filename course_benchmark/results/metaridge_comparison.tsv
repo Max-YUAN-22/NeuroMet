@@ -1,0 +1,10 @@
+lane	task	model	label	studies	targets	observations	ridge_mean_rho	metaridge_mean_rho	paired_delta	ci95_low	ci95_high
+v12_oof	metabolite	MetaRidge-BulkFormer	v1.2 OOF · metabolite	4	868	60539	0.02484755	0.03018349	0.005335937	-0.005455855	0.01562206
+v12_oof	lipid	MetaRidge-BulkFormer	v1.2 OOF · lipid	1	256	16244	0.2534076	0.2439678	-0.009439827	-0.02055755	0.0008830049
+renal_paper_specimen	metabolite	MetaRidge-RNA	UnitedMet · all specimens	4	1690	150480	0.3101702	0.3177599	0.007589754	NA	NA
+renal_resolved_specimen	metabolite	MetaRidge-RNA	UnitedMet · resolved specimens	4	1658	128688	0.3138803	0.3200899	0.006209603	-0.001667412	0.01541638
+renal_strict_donor	metabolite	MetaRidge-RNA	UnitedMet · strict donors	4	1655	34434	0.2655418	0.2582432	-0.007298615	-0.01656697	0.002848161
+gaze_cohort	metabolite	MetaRidge-RNA	GAZE cohort · all specimens	2	358	34695	0.3071679	0.3338492	0.02668132	NA	NA
+gaze_cohort_resolved	metabolite	MetaRidge-RNA	GAZE cohort · resolved specimens	2	350	28945	0.313277	0.3359676	0.02269059	0.004507086	0.04745763
+gaze_cohort_plus_targets	metabolite	MetaRidge-RNA	GAZE joint holdout · all specimens	2	30	3087	0.1901395	0.1904677	0.000328192	NA	NA
+gaze_cohort_plus_targets_resolved	metabolite	MetaRidge-RNA	GAZE joint holdout · resolved specimens	2	29	2561	0.211935	0.2063032	-0.005631776	-0.03688118	0.03176946

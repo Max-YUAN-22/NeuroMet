@@ -1,0 +1,358 @@
+{
+  "dataset": "v1.2 open core",
+  "protected_assay_values_parsed": 0,
+  "renal": {
+    "cohorts": {
+      "CPTAC": {
+        "author_rows_from_sample_manifest": 50,
+        "rna_columns": 58387,
+        "rna_gene_symbols_on_v1p2": 16801,
+        "metabolic_columns": 182,
+        "resolved_donors": 50,
+        "rows_with_resolved_donor": 50,
+        "donor_evidence": {
+          "GDC CPTAC case prefix verified": 50
+        },
+        "historical_v3_benchmark_rows": 50,
+        "metadata_hits_by_exposure": {
+          "v3_upstream": 0,
+          "v6_upstream": 0,
+          "existing_rna_cohorts": 0,
+          "existing_donor_folds": 0
+        },
+        "project_named_chemistry_candidates": 6,
+        "independently_verified_chemical_targets": null,
+        "identity_reason": "Abundance headers provide names. Require linked chemical identifiers or source name plus formula before exact cross-study transfer.",
+        "rna_header_sha256": "f35859c38f3a1dd40437124c8d254d545e18fa5576950b9f035820ccc06da386",
+        "metabolite_header_sha256": "6ccfa6de7b7964a12dc023c79a954f348cd16a2271f608b0bb338a1c9cc03858"
+      },
+      "CPTAC_val": {
+        "author_rows_from_sample_manifest": 71,
+        "rna_columns": 58387,
+        "rna_gene_symbols_on_v1p2": 16801,
+        "metabolic_columns": 130,
+        "resolved_donors": 56,
+        "rows_with_resolved_donor": 71,
+        "donor_evidence": {
+          "GDC CPTAC case prefix verified": 71
+        },
+        "historical_v3_benchmark_rows": 56,
+        "metadata_hits_by_exposure": {
+          "v3_upstream": 0,
+          "v6_upstream": 0,
+          "existing_rna_cohorts": 0,
+          "existing_donor_folds": 0
+        },
+        "project_named_chemistry_candidates": 6,
+        "independently_verified_chemical_targets": null,
+        "identity_reason": "Abundance headers provide names. Require linked chemical identifiers or source name plus formula before exact cross-study transfer.",
+        "rna_header_sha256": "f35859c38f3a1dd40437124c8d254d545e18fa5576950b9f035820ccc06da386",
+        "metabolite_header_sha256": "198877b2d5711b2161f6b9b890f928ebf08bb62f7ee14892a4201437e3602185"
+      },
+      "RC18": {
+        "author_rows_from_sample_manifest": 144,
+        "rna_columns": 22937,
+        "rna_gene_symbols_on_v1p2": 16624,
+        "metabolic_columns": 783,
+        "resolved_donors": 17,
+        "rows_with_resolved_donor": 112,
+        "donor_evidence": {
+          "Specimen IDs only": 32,
+          "Author workbook agrees on RNA, metabolite and tissue": 112
+        },
+        "historical_v3_benchmark_rows": 89,
+        "metadata_hits_by_exposure": {
+          "v3_upstream": 0,
+          "v6_upstream": 0,
+          "existing_rna_cohorts": 0,
+          "existing_donor_folds": 0
+        },
+        "project_named_chemistry_candidates": 10,
+        "independently_verified_chemical_targets": null,
+        "identity_reason": "Abundance headers provide names. Require linked chemical identifiers or source name plus formula before exact cross-study transfer.",
+        "rna_header_sha256": "92a747cc2e5c845241be7abbc848fd3f3a6824a2cd914c9fac7dcf83501f3fb0",
+        "metabolite_header_sha256": "e2e39805c7e0ee9eaf1decd1c5fe917886e438dac11328400f159f587ee0699d"
+      },
+      "RC20": {
+        "author_rows_from_sample_manifest": 76,
+        "rna_columns": 22987,
+        "rna_gene_symbols_on_v1p2": 16635,
+        "metabolic_columns": 1012,
+        "resolved_donors": 12,
+        "rows_with_resolved_donor": 60,
+        "donor_evidence": {
+          "Author workbook agrees on RNA, metabolite and tissue": 60,
+          "Author crosswalk conflict; paired row quarantined": 1,
+          "Specimen IDs only": 15
+        },
+        "historical_v3_benchmark_rows": 51,
+        "metadata_hits_by_exposure": {
+          "v3_upstream": 0,
+          "v6_upstream": 0,
+          "existing_rna_cohorts": 0,
+          "existing_donor_folds": 0
+        },
+        "project_named_chemistry_candidates": 10,
+        "independently_verified_chemical_targets": null,
+        "identity_reason": "Abundance headers provide names. Require linked chemical identifiers or source name plus formula before exact cross-study transfer.",
+        "rna_header_sha256": "c194c4b841ff383aa6fef738311ee497616e2c12e11d91b2373fc1d1b999209c",
+        "metabolite_header_sha256": "7c0bb73bcee85fcfe10d2800afe5c53a9607a78ec903f1ed20e4fd7d977f5c8a"
+      }
+    },
+    "rotation": {
+      "CPTAC": {
+        "reference": [
+          "CPTAC_val",
+          "RC18",
+          "RC20"
+        ],
+        "query_name_columns_present_in_reference": 156,
+        "exact_rna_names_in_all_four": 21022
+      },
+      "CPTAC_val": {
+        "reference": [
+          "CPTAC",
+          "RC18",
+          "RC20"
+        ],
+        "query_name_columns_present_in_reference": 129,
+        "exact_rna_names_in_all_four": 21022
+      },
+      "RC18": {
+        "reference": [
+          "CPTAC",
+          "CPTAC_val",
+          "RC20"
+        ],
+        "query_name_columns_present_in_reference": 709,
+        "exact_rna_names_in_all_four": 21022
+      },
+      "RC20": {
+        "reference": [
+          "CPTAC",
+          "CPTAC_val",
+          "RC18"
+        ],
+        "query_name_columns_present_in_reference": 718,
+        "exact_rna_names_in_all_four": 21022
+      }
+    },
+    "author_cross_cohort_identity_signals": {
+      "CPTAC:CPTAC_val": {
+        "exact_alias_hits_by_field_sum": 0,
+        "resolved_donor_key_overlap": 0,
+        "shared_exact_target_header_names": 127
+      },
+      "CPTAC:RC18": {
+        "exact_alias_hits_by_field_sum": 0,
+        "resolved_donor_key_overlap": 0,
+        "shared_exact_target_header_names": 114
+      },
+      "CPTAC:RC20": {
+        "exact_alias_hits_by_field_sum": 0,
+        "resolved_donor_key_overlap": 0,
+        "shared_exact_target_header_names": 122
+      },
+      "CPTAC_val:RC18": {
+        "exact_alias_hits_by_field_sum": 0,
+        "resolved_donor_key_overlap": 0,
+        "shared_exact_target_header_names": 92
+      },
+      "CPTAC_val:RC20": {
+        "exact_alias_hits_by_field_sum": 0,
+        "resolved_donor_key_overlap": 0,
+        "shared_exact_target_header_names": 96
+      },
+      "RC18:RC20": {
+        "exact_alias_hits_by_field_sum": 0,
+        "resolved_donor_key_overlap": 0,
+        "shared_exact_target_header_names": 703
+      }
+    }
+  },
+  "gaze": {
+    "publisher_partitions": {
+      "cohort": {
+        "counts": {
+          "phase1": {
+            "train": 413,
+            "val": 202,
+            "test": 0,
+            "holdout": 220,
+            "excluded": 32
+          },
+          "phase2": {
+            "train": 615,
+            "val": 0,
+            "test": 0,
+            "holdout": 220,
+            "excluded": 32
+          }
+        },
+        "donor_overlaps": {
+          "phase1": {
+            "train:val": 0,
+            "train:test": 0,
+            "train:holdout": 0,
+            "train:excluded": 0,
+            "val:test": 0,
+            "val:holdout": 0,
+            "val:excluded": 0,
+            "test:holdout": 0,
+            "test:excluded": 0,
+            "holdout:excluded": 0
+          },
+          "phase2": {
+            "train:val": 0,
+            "train:test": 0,
+            "train:holdout": 0,
+            "train:excluded": 0,
+            "val:test": 0,
+            "val:holdout": 0,
+            "val:excluded": 0,
+            "test:holdout": 0,
+            "test:excluded": 0,
+            "holdout:excluded": 0
+          }
+        },
+        "checkpoint_sha256": "3d79df592314380ba3f7e1ef8327dfdc4d2d7e9bc156697cf6d38ac64af83811"
+      },
+      "cohort_plus_targets": {
+        "counts": {
+          "phase1": {
+            "train": 413,
+            "val": 202,
+            "test": 0,
+            "holdout": 220,
+            "excluded": 32
+          },
+          "phase2": {
+            "train": 615,
+            "val": 0,
+            "test": 0,
+            "holdout": 220,
+            "excluded": 32
+          }
+        },
+        "donor_overlaps": {
+          "phase1": {
+            "train:val": 0,
+            "train:test": 0,
+            "train:holdout": 0,
+            "train:excluded": 0,
+            "val:test": 0,
+            "val:holdout": 0,
+            "val:excluded": 0,
+            "test:holdout": 0,
+            "test:excluded": 0,
+            "holdout:excluded": 0
+          },
+          "phase2": {
+            "train:val": 0,
+            "train:test": 0,
+            "train:holdout": 0,
+            "train:excluded": 0,
+            "val:test": 0,
+            "val:holdout": 0,
+            "val:excluded": 0,
+            "test:holdout": 0,
+            "test:excluded": 0,
+            "holdout:excluded": 0
+          }
+        },
+        "checkpoint_sha256": "e59a02cdbc94423ac565cec452d16dc60ab464f7b1af1615fe4ae8574c00b994"
+      }
+    },
+    "holdout": {
+      "RC18": {
+        "author_rows": 144,
+        "author_source_datasets": [
+          "ccRCC2",
+          "ccRCC3"
+        ],
+        "project_camp_aliases": [
+          "ccRCC2",
+          "ccRCC3"
+        ],
+        "matched_metabolomics_ids": 144,
+        "matched_rna_ids": 144
+      },
+      "RC20": {
+        "author_rows": 76,
+        "author_source_datasets": [
+          "ccRCC4"
+        ],
+        "project_camp_aliases": [
+          "ccRCC4"
+        ],
+        "matched_metabolomics_ids": 76,
+        "matched_rna_ids": 76
+      }
+    },
+    "published_rna_axis": 2184,
+    "mapped_rna_genes_on_v1p2": 2021,
+    "published_metabolite_axis": 1152,
+    "shared_identifier_lower_bounds": {
+      "HMDB": 0,
+      "KEGG": 11
+    },
+    "target_overlap_note": "Axis metadata only; trained-target and eligible-observation coverage require evaluation approval.",
+    "source_train_studies": {
+      "PDAC": 39,
+      "BRCA1": 108,
+      "PRAD": 137,
+      "HurthleCC": 31,
+      "DLBCL": 62,
+      "BRCA2": 18,
+      "GBM": 80,
+      "HCC": 54,
+      "ICC": 86
+    }
+  },
+  "cell_lines": {
+    "nci60": {
+      "available_crosswalk_rows": 58,
+      "row_roles_from_cellosaurus_depmap_audit": {
+        "shared_with_prior_fitting_donor": 25,
+        "protected": 17,
+        "not_seen_in_frozen_rna_registry": 6,
+        "unresolved_model": 5,
+        "conflicting_related_donor": 2,
+        "cellosaurus_problematic": 3
+      },
+      "exact_hash_role_matches_if_same_representation": {},
+      "crosswalk_sha256": "e9a369ef7e13859ef11f92d09eb0f2e4a3082b0c5f6b47b92fafa924168917f3",
+      "mathe_source_cell_line_axis": 58,
+      "mathe_metabolite_annotation_rows": 280,
+      "mathe_unique_exact_source_alias_joins": 58,
+      "mathe_joins_with_rrid_and_exposure_role": {
+        "shared_with_prior_fitting_donor": 25,
+        "protected": 17,
+        "not_seen_in_frozen_rna_registry": 6
+      },
+      "mathe_unresolved_certified_joins": 10,
+      "mathe_source_metadata_sha256": "1b563c80ae9af3c62d34e05b40734f2d08c50a27bffc3210608d59ae0b9fbde6",
+      "mask_state": "Descriptive global-minimum diagnostic only. DTP columns contain no imputation flags. Original paper excluded its source imputation flags via an unpublished reference. The public export does not verify all putatively above-floor measurements or supply a fit-safe mask.",
+      "release_tier": "quarantined for primary scoring"
+    },
+    "ccle": {
+      "source_shape": [
+        928,
+        225
+      ],
+      "source_training_permission": "unconfirmed",
+      "source_admitted_to_fit": false,
+      "original_mask_audit_observed": 189615,
+      "original_mask_audit_missing": 19185,
+      "known_reserved_lung_donors": 168,
+      "note": "Dataset/source-level prior exposure via DepMap RNA, dependency and auxiliary assays. Exact paper-specific model row IDs must be intersected before any independent claim."
+    }
+  },
+  "scope_sha256": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+  "frozen_chemistry_sha256": "7124e4bd244f1c0509a9bcde9189bee1646c4b2ca5c525a6f74bdaff3ebe548b",
+  "protected_registries": {
+    "registry/protected_donors.csv": "6f1ec243179da2c6d537b77c3c200cff23c8507fafd5a230531f7fafd1141bc9",
+    "evidence/camp_unitedmet_protection.private.tsv": "be0ca228373ed5c9122cb185f5d5f1697a9d20d3f67c41481b38f55335b92ca4"
+  },
+  "source_sha256": "55f05695e859d938fdee5f2b4fa6d523b7718ec96bb7819d46bcd98e0537cd62"
+}

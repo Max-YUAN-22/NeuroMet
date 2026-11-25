@@ -1,0 +1,342 @@
+{
+  "readout_diagnostics": {
+    "core": {
+      "DepMap__dependency": {
+        "graph_to_direct_sd_ratio_median": 0.770072340965271,
+        "mapped_or_gene_targets": 2420,
+        "combined": {
+          "rho": 0.11187860936890703,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "direct": {
+          "rho": 0.1159188791118129,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "graph": {
+          "rho": 0.025479182624774416,
+          "targets": 2420,
+          "observations": 484577
+        }
+      },
+      "DLBCL__abundance": {
+        "graph_to_direct_sd_ratio_median": 1.2277164459228516,
+        "mapped_or_gene_targets": 203,
+        "combined": {
+          "rho": -0.010093525373892463,
+          "targets": 203,
+          "observations": 2764
+        },
+        "direct": {
+          "rho": 0.012824017360621874,
+          "targets": 203,
+          "observations": 2764
+        },
+        "graph": {
+          "rho": -0.015595510343840678,
+          "targets": 203,
+          "observations": 2764
+        }
+      },
+      "CCLE__abundance": {
+        "graph_to_direct_sd_ratio_median": 0.8214735984802246,
+        "mapped_or_gene_targets": 79,
+        "combined": {
+          "rho": 0.3299098141184201,
+          "targets": 79,
+          "observations": 13746
+        },
+        "direct": {
+          "rho": 0.30027869251119554,
+          "targets": 79,
+          "observations": 13746
+        },
+        "graph": {
+          "rho": 0.17350050078086587,
+          "targets": 79,
+          "observations": 13746
+        }
+      },
+      "FUSCC__abundance": {
+        "graph_to_direct_sd_ratio_median": 1.1613963842391968,
+        "mapped_or_gene_targets": 209,
+        "combined": {
+          "rho": 0.12320747603217858,
+          "targets": 209,
+          "observations": 10868
+        },
+        "direct": {
+          "rho": 0.1341870959977356,
+          "targets": 209,
+          "observations": 10868
+        },
+        "graph": {
+          "rho": 0.04405835904951973,
+          "targets": 209,
+          "observations": 10868
+        }
+      }
+    },
+    "rewired": {
+      "DepMap__dependency": {
+        "graph_to_direct_sd_ratio_median": 0.7433594465255737,
+        "mapped_or_gene_targets": 2420,
+        "combined": {
+          "rho": 0.112760168376901,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "direct": {
+          "rho": 0.11608425499243671,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "graph": {
+          "rho": 0.025912202375992937,
+          "targets": 2420,
+          "observations": 484577
+        }
+      },
+      "DLBCL__abundance": {
+        "graph_to_direct_sd_ratio_median": 1.3109198808670044,
+        "mapped_or_gene_targets": 203,
+        "combined": {
+          "rho": -0.002190252756578512,
+          "targets": 203,
+          "observations": 2764
+        },
+        "direct": {
+          "rho": 0.012918461214299728,
+          "targets": 203,
+          "observations": 2764
+        },
+        "graph": {
+          "rho": -0.00853885076808222,
+          "targets": 203,
+          "observations": 2764
+        }
+      },
+      "CCLE__abundance": {
+        "graph_to_direct_sd_ratio_median": 0.7509362101554871,
+        "mapped_or_gene_targets": 79,
+        "combined": {
+          "rho": 0.31684419414560366,
+          "targets": 79,
+          "observations": 13746
+        },
+        "direct": {
+          "rho": 0.30337968485171946,
+          "targets": 79,
+          "observations": 13746
+        },
+        "graph": {
+          "rho": 0.15044162789767027,
+          "targets": 79,
+          "observations": 13746
+        }
+      },
+      "FUSCC__abundance": {
+        "graph_to_direct_sd_ratio_median": 1.2517231702804565,
+        "mapped_or_gene_targets": 209,
+        "combined": {
+          "rho": 0.11386979123188143,
+          "targets": 209,
+          "observations": 10868
+        },
+        "direct": {
+          "rho": 0.13231702528273115,
+          "targets": 209,
+          "observations": 10868
+        },
+        "graph": {
+          "rho": 0.04560572137853994,
+          "targets": 209,
+          "observations": 10868
+        }
+      }
+    },
+    "non_graph": {
+      "DepMap__dependency": {
+        "graph_to_direct_sd_ratio_median": 0.0,
+        "mapped_or_gene_targets": 2420,
+        "combined": {
+          "rho": 0.12245037827938868,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "direct": {
+          "rho": 0.12245037827938868,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "graph": null
+      },
+      "DLBCL__abundance": {
+        "graph_to_direct_sd_ratio_median": 0.0,
+        "mapped_or_gene_targets": 203,
+        "combined": {
+          "rho": 0.015317505044565529,
+          "targets": 203,
+          "observations": 2764
+        },
+        "direct": {
+          "rho": 0.015317505044565529,
+          "targets": 203,
+          "observations": 2764
+        },
+        "graph": null
+      },
+      "CCLE__abundance": {
+        "graph_to_direct_sd_ratio_median": 0.0,
+        "mapped_or_gene_targets": 79,
+        "combined": {
+          "rho": 0.3253545270797884,
+          "targets": 79,
+          "observations": 13746
+        },
+        "direct": {
+          "rho": 0.3253545270797884,
+          "targets": 79,
+          "observations": 13746
+        },
+        "graph": null
+      },
+      "FUSCC__abundance": {
+        "graph_to_direct_sd_ratio_median": 0.0,
+        "mapped_or_gene_targets": 209,
+        "combined": {
+          "rho": 0.13708789238533206,
+          "targets": 209,
+          "observations": 10868
+        },
+        "direct": {
+          "rho": 0.13708789238533206,
+          "targets": 209,
+          "observations": 10868
+        },
+        "graph": null
+      }
+    }
+  },
+  "contrasts": {
+    "rewired": {
+      "DepMap__dependency": {
+        "core_minus_control": -0.0008815590079939706,
+        "bootstrap_95": [
+          -0.00275090138605569,
+          0.0009638491430769378
+        ],
+        "valid_replicates": 250
+      },
+      "DLBCL__abundance": {
+        "core_minus_control": -0.0046077265314161155,
+        "bootstrap_95": [
+          -0.023724999245012555,
+          0.012978554025057916
+        ],
+        "valid_replicates": 250
+      },
+      "CCLE__abundance": {
+        "core_minus_control": 0.004705164422919017,
+        "bootstrap_95": [
+          0.0013813161617470399,
+          0.008580478187119557
+        ],
+        "valid_replicates": 250
+      },
+      "FUSCC__abundance": {
+        "core_minus_control": 0.003680910629249634,
+        "bootstrap_95": [
+          -0.0025489124918841297,
+          0.007844877906931173
+        ],
+        "valid_replicates": 250
+      },
+      "abundance": {
+        "core_minus_control": 0.0012594495069175118,
+        "bootstrap_95": [
+          -0.005178775817722688,
+          0.007317238289437308
+        ],
+        "valid_replicates": 250
+      },
+      "dependency": {
+        "core_minus_control": -0.0008815590079939706,
+        "bootstrap_95": [
+          -0.00275090138605569,
+          0.0009638491430769378
+        ],
+        "valid_replicates": 250
+      },
+      "joint": {
+        "core_minus_control": 0.00018894524946177062,
+        "bootstrap_95": [
+          -0.0030182056978013388,
+          0.0032654848079089536
+        ],
+        "valid_replicates": 250
+      }
+    },
+    "non_graph": {
+      "DepMap__dependency": {
+        "core_minus_control": -0.010571768910481644,
+        "bootstrap_95": [
+          -0.013132068696705858,
+          -0.00808981577080557
+        ],
+        "valid_replicates": 250
+      },
+      "DLBCL__abundance": {
+        "core_minus_control": -0.012535221292402435,
+        "bootstrap_95": [
+          -0.0312333065705903,
+          0.0067084586656247286
+        ],
+        "valid_replicates": 250
+      },
+      "CCLE__abundance": {
+        "core_minus_control": -0.0019799166659869027,
+        "bootstrap_95": [
+          -0.008079366879184837,
+          0.004443894844909138
+        ],
+        "valid_replicates": 250
+      },
+      "FUSCC__abundance": {
+        "core_minus_control": -0.0032724247423464026,
+        "bootstrap_95": [
+          -0.010756612142769193,
+          0.0037334518071644404
+        ],
+        "valid_replicates": 250
+      },
+      "abundance": {
+        "core_minus_control": -0.005929187566911913,
+        "bootstrap_95": [
+          -0.012124160316396437,
+          0.0012985947261126905
+        ],
+        "valid_replicates": 250
+      },
+      "dependency": {
+        "core_minus_control": -0.010571768910481644,
+        "bootstrap_95": [
+          -0.013132068696705858,
+          -0.00808981577080557
+        ],
+        "valid_replicates": 250
+      },
+      "joint": {
+        "core_minus_control": -0.008250478238696778,
+        "bootstrap_95": [
+          -0.011666389602913418,
+          -0.004688559584773455
+        ],
+        "valid_replicates": 250
+      }
+    }
+  },
+  "resampling": "canonical donor Poisson multipliers shared across endpoints",
+  "replicates": 250
+}

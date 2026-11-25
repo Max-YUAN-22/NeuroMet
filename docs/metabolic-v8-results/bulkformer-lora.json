@@ -1,0 +1,25 @@
+{
+  "checkpoint": "latest-20261106-epoch20-update148300",
+  "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+  "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+  "mode": "lora",
+  "gene_axis_count": 19973,
+  "adapted_modules": [
+    "performer.net.layers.10.0.fn.to_q",
+    "performer.net.layers.10.0.fn.to_v",
+    "performer.net.layers.11.0.fn.to_q",
+    "performer.net.layers.11.0.fn.to_v"
+  ],
+  "frozen_parameters": 154551299,
+  "trainable_parameters": 49152,
+  "load_seconds": 2.859075582586229,
+  "full_profile_forward_backward_seconds": 9.754851583391428,
+  "actual_shape": [
+    1,
+    19973,
+    768
+  ],
+  "observed_genes": 16667,
+  "nonzero_adapter_output_gradients": 4,
+  "frozen_gradient_tensors": 0
+}

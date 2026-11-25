@@ -1,0 +1,146 @@
+{
+  "snapshot_time": "2026-11-23T17:13:57+08:00",
+  "original_commit": "f131ba3deb0e882058b8314472f0687559169c5c",
+  "jobs": [
+    {
+      "JobID": "29404",
+      "Partition": "a100_batch",
+      "State": "FAILED",
+      "Elapsed": "00:16:26",
+      "ExitCode": "2:0",
+      "Start": "2026-11-23T15:11:38",
+      "End": "2026-11-23T15:28:04",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29405",
+      "Partition": "a100_batch",
+      "State": "FAILED",
+      "Elapsed": "00:19:52",
+      "ExitCode": "1:0",
+      "Start": "2026-11-23T15:28:04",
+      "End": "2026-11-23T15:47:56",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29406",
+      "Partition": "v100_batch",
+      "State": "FAILED",
+      "Elapsed": "00:17:38",
+      "ExitCode": "2:0",
+      "Start": "2026-11-23T15:11:39",
+      "End": "2026-11-23T15:29:17",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29407",
+      "Partition": "gpu_batch",
+      "State": "FAILED",
+      "Elapsed": "00:21:49",
+      "ExitCode": "2:0",
+      "Start": "2026-11-23T15:14:46",
+      "End": "2026-11-23T15:36:35",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29408",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:59:48",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:21:13",
+      "End": "2026-11-23T16:21:01",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29421",
+      "Partition": "a100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:45:33",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T16:18:17",
+      "End": "2026-11-23T17:03:50",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29422",
+      "Partition": "v100_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:50:54",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:57:57",
+      "End": "2026-11-23T16:48:51",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29423",
+      "Partition": "gpu_batch",
+      "State": "COMPLETED",
+      "Elapsed": "00:59:41",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T15:57:57",
+      "End": "2026-11-23T16:57:38",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29424",
+      "Partition": "v100_batch",
+      "State": "RUNNING",
+      "Elapsed": "00:51:26",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T16:22:06",
+      "End": "Unknown",
+      "queue_reason": "None"
+    },
+    {
+      "JobID": "29425",
+      "Partition": "cpu_batch",
+      "State": "FAILED",
+      "Elapsed": "00:00:01",
+      "ExitCode": "1:0",
+      "Start": "2026-11-23T16:00:25",
+      "End": "2026-11-23T16:00:26",
+      "queue_reason": null
+    },
+    {
+      "JobID": "29426",
+      "Partition": "v100_batch",
+      "State": "RUNNING",
+      "Elapsed": "00:24:41",
+      "ExitCode": "0:0",
+      "Start": "2026-11-23T16:48:51",
+      "End": "Unknown",
+      "queue_reason": "None"
+    }
+  ],
+  "resume_snapshot": "36e6639ab86b66a2f130",
+  "ablation_snapshot": "8e09ec69b0b1d959d1fa",
+  "private_run_root": "~/metacompass-v8/performance-first/round2/runs",
+  "target_followup": "All 18 target-conditioned arms replayed from verified SICC checkpoints. Local CPU replay copied to private SICC storage and verified with SHA256.",
+  "capacity_anchor_snapshot": "8bad374ef8c5feaa9ddd",
+  "completed_receipts": {
+    "residual": 45,
+    "target-heads": 18,
+    "capacity": 13,
+    "component-ablation": 4
+  },
+  "capacity_artifacts": [
+    "capacity/0:2:3019:3019:met:metabolic-program-full/0/residual/residual.json",
+    "capacity/0:2:3019:3019:met:metabolic-program-full/1/residual/residual.json",
+    "capacity/0:2:3019:3019:met:metabolic-program-round2-large/0/residual/residual.json",
+    "capacity/0:2:3019:3019:met:metabolic-program-round2-medium/0/residual/residual.json",
+    "capacity/0:2:3019:3019:met:metabolic-program-round2-medium/1/residual/residual.json",
+    "capacity/1:2:3019:3019:met:metabolic-program-full/0/residual/residual.json",
+    "capacity/1:2:3019:3019:met:metabolic-program-full/1/residual/residual.json",
+    "capacity/1:2:3019:3019:met:metabolic-program-round2-medium/0/residual/residual.json",
+    "capacity/1:2:3019:3019:met:metabolic-program-round2-medium/1/residual/residual.json",
+    "capacity/2:2:3019:3019:met:metabolic-program-full/0/residual/residual.json",
+    "capacity/2:2:3019:3019:met:metabolic-program-full/1/residual/residual.json",
+    "capacity/2:2:3019:3019:met:metabolic-program-round2-medium/0/residual/residual.json",
+    "capacity/2:2:3019:3019:met:metabolic-program-round2-medium/1/residual/residual.json",
+    "component-ablation/0:2:3019:3019:met:metabolic-program-no-programs/0/residual/residual.json",
+    "component-ablation/0:2:3019:3019:met:metabolic-program-no-programs/1/residual/residual.json",
+    "component-ablation/0:2:3019:3019:met:metabolic-program-no-skip/0/residual/residual.json",
+    "component-ablation/0:2:3019:3019:met:metabolic-program-no-skip/1/residual/residual.json"
+  ]
+}

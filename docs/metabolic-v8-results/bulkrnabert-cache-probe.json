@@ -1,0 +1,29 @@
+{
+  "rna": {
+    "rna_sha256": "3faad5805e3c38875398290a8033d02f483344e2c6f07586f6e26a9f8c8e933d",
+    "axes_sha256": "2d9014b3e8a18971f67a78b155e7533b567f7e05cf49c9d01bc42cdb1f5aa107",
+    "upstream_revision": "4ee84d56647299e0b0143a6f1b91d9905209f6df",
+    "weights_sha256": "20769ab08873906efaec0509f065530243240b60db0090452b6aa5606863f340"
+  },
+  "upstream": "bulkrnabert",
+  "shape": [
+    3231,
+    19062,
+    48
+  ],
+  "model": {
+    "checkpoint": "4ee84d56647299e0b0143a6f1b91d9905209f6df",
+    "weight_sha256": "20769ab08873906efaec0509f065530243240b60db0090452b6aa5606863f340",
+    "mode": "frozen",
+    "frozen_parameters": 6006130,
+    "trainable_parameters": 0
+  },
+  "projection_seed": 17081,
+  "target_axis": "a93accc9a436780ee3da5bc2475539748d504caaebbc1b7adf3b2f48157d433c",
+  "device": "cpu",
+  "samples_completed": 2,
+  "new_samples": 2,
+  "seconds": 39.036853042431176,
+  "profiles_per_second": 0.05123363806570413,
+  "cache_bytes": 5912575040
+}

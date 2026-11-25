@@ -1,0 +1,10 @@
+{
+  "seeds": [3019, 7133, 9419],
+  "alphas": [2.0, 16.0, 64.0],
+  "local_weights": [0.1, 0.35, 1.0],
+  "bootstrap_replicates": 300,
+  "width": 48,
+  "pretrain_epochs": 24,
+  "adapt_epochs": 60,
+  "residual_weights": [0.15, 0.35, 0.65, 1.0]
+}

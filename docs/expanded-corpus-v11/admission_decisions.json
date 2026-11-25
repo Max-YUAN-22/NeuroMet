@@ -1,0 +1,376 @@
+[
+  {
+    "id": "P01",
+    "state": "admitted_rppa_vial_and_weak_tracks",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "PanCanAtlas supervision: 6,831 common-vial and 46 weak RNA–RPPA pairs. Eight protected donor rows were removed. Source normalization, assay targets and pair classes are documented separately.",
+    "evidence_url": "https://api.gdc.cancer.gov/data/fcbb373e-28d4-4818-92f3-601ede3da5e1",
+    "paired_profiles": 6877,
+    "reported_license": "GDC open"
+  },
+  {
+    "id": "GP08",
+    "state": "admitted_arrayed_matrix_pooled_pending",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "Original CD4 arrayed GEO validation matrices yielded 342 donor-context-target pairs with matched non-targeting controls. The 22M-cell pooled cohort is a separate outstanding acquisition.",
+    "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314342",
+    "paired_profiles": 342
+  },
+  {
+    "id": "NEW-PERT-01",
+    "state": "admitted_verified_release_subset",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "GEO and ENCODE count contrasts were filtered to exact cell identity, genetic target, original treatment and control samples, held donors and genome-wide target split. Archived subset and remaining ZIPs are identified in the release receipt.",
+    "evidence_url": "https://doi.org/10.5281/zenodo.23585244",
+    "reported_license": "CC BY 4.0"
+  },
+  {
+    "id": "GP02",
+    "state": "admitted_via_GPSAdb_deduplicated",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open via GPSAdb",
+    "audit_reason": "Source-annotated ENCODE contrasts enter through GPSAdb. No duplicate standalone ENCODE packet was appended.",
+    "evidence_url": "https://www.encodeproject.org/data-use-policy/"
+  },
+  {
+    "id": "GP01",
+    "state": "matrix_endpoint_and_metadata_checked",
+    "maturity_verified": "A3",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Original paper and project download app were inspected. A metadata response was received. No versioned human count-and-control bundle was verified or deduplicated against GPSAdb.",
+    "evidence_url": "https://doi.org/10.1093/nar/gkae851"
+  },
+  {
+    "id": "NADIG-HEPG2",
+    "state": "PIE_derived_matrix_quarantined",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Downloaded and hash-verified the derived original-condition index, control means and log2-fold changes for 1,253 HepG2 conditions. Data-specific reuse and author tested mask remain unresolved.",
+    "evidence_url": "https://huggingface.co/datasets/arcinstitute/pie_replogle_nadig_essential",
+    "paired_profiles": 1253
+  },
+  {
+    "id": "NADIG-JURKAT",
+    "state": "PIE_derived_matrix_quarantined",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Downloaded and hash-verified original-condition index, control means and log2-fold changes for 1,439 Jurkat conditions. Data-specific reuse and author tested mask remain unresolved.",
+    "evidence_url": "https://huggingface.co/datasets/arcinstitute/pie_replogle_nadig_essential",
+    "paired_profiles": 1439
+  },
+  {
+    "id": "XAIRA-HCT116",
+    "state": "academic_license_verified_matrix_pending",
+    "maturity_verified": "A2",
+    "admitted": false,
+    "admission_scope": "B academic-only",
+    "audit_reason": "Official Orion release has HCT116 Parquet files and CC BY-NC-SA terms. Matching of non-targeting guides and held backgrounds has yet to be materialized.",
+    "evidence_url": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion",
+    "reported_license": "CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "XAIRA-HEK293T",
+    "state": "academic_license_verified_matrix_pending",
+    "maturity_verified": "A2",
+    "admitted": false,
+    "admission_scope": "B academic-only",
+    "audit_reason": "Official Orion release has HEK293T Parquet files and CC BY-NC-SA terms. Matching of non-targeting guides and held backgrounds has yet to be materialized.",
+    "evidence_url": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion",
+    "reported_license": "CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "XAIRA-PISCES",
+    "state": "publisher_release_card_no_data",
+    "maturity_verified": "A2",
+    "admitted": false,
+    "admission_scope": "B academic-only",
+    "audit_reason": "Official pinned release contained a card, license and attributes only. The card marks count files as forthcoming.",
+    "evidence_url": "https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces",
+    "name": "X-Atlas/Pisces publisher release",
+    "accession_canonical": "Xaira-Therapeutics/X-Atlas-Pisces",
+    "reported_license": "CC BY-NC-SA 4.0",
+    "research_sources": "MetaCOMPASS Audit",
+    "parent_ids": [
+      "GP07"
+    ]
+  },
+  {
+    "id": "CP01",
+    "state": "retained_and_rebound_to_v11",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "Preserved the v1.0 historical packet. Rebuilt the downstream-identity receipt independently for both v1.1 versions. 64,018 matched conditions and 15,655 fitting conditions remain.",
+    "evidence_url": "https://huggingface.co/datasets/tahoebio/tahoe-de-rhaister",
+    "paired_profiles": 64018
+  },
+  {
+    "id": "CP11",
+    "state": "academic_pseudobulk_subset_admitted",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "B academic-only",
+    "audit_reason": "Used 120 verified author count members. 1,210 PBS-matched conditions span 12 donor IDs, 12 annotated cell types and nine cytokines.",
+    "evidence_url": "https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/",
+    "paired_profiles": 1210,
+    "reported_license": "CC BY-NC 4.0"
+  },
+  {
+    "id": "CP03",
+    "state": "processed_source_files_available_partial_audit",
+    "maturity_verified": "A3",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Official sci-Plex3 metadata yielded 4,992 original well design rows. The independent sci-Plex2 audit has its own source record.",
+    "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944"
+  },
+  {
+    "id": "YE-DRUG-SEQ",
+    "state": "source_controls_and_quantification_pending",
+    "maturity_verified": "A2",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "The primary study deposited GSE120222. The author data-availability statement distinguishes GEO RNA-seq from remaining data available by request. Full matched design and count matrix have yet to be reconciled.",
+    "evidence_url": "https://doi.org/10.1038/s41467-018-06500-x",
+    "accession_canonical": "GSE120222"
+  },
+  {
+    "id": "LN229-DRUGSEQ",
+    "state": "author_matrix_and_DMSO_columns_verified",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Candidate independent RNA response validation: original 12,738 × 160 author normalized values, two sequencing batches and eight DMSO columns. This one background is retained for audit until exact replicate matching and release terms are locked.",
+    "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE214965",
+    "name": "LN-229 DRUG-seq",
+    "accession_canonical": "GSE214965",
+    "research_sources": "MetaCOMPASS Audit",
+    "parent_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "TG-GATES-HUMAN",
+    "state": "human_attribute_audit",
+    "maturity_verified": "A3",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Official CEL attachment table has 2,610 human array rows. Human groups and timepoints were inspected; project requires CC BY-SA 2.1 Japan with additional terms. RNA array normalization and feature mapping remain separate.",
+    "evidence_url": "https://dbarchive.biosciencedbc.jp/en/open-tggates/download.html",
+    "reported_license": "CC BY-SA 2.1 Japan and archive terms"
+  },
+  {
+    "id": "BEATAML2",
+    "state": "admitted_patient_ex_vivo",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "520 unique exact aliquot-level RNA matches and MD5-verified GDC STAR matrices; 479 subject IDs and 53,561 study-filtered single-agent AUC entries.",
+    "evidence_url": "https://github.com/biodev/beataml2.0_data/tree/v3.0",
+    "paired_profiles": 520,
+    "reported_license": "CC BY 4.0 plus GDC open"
+  },
+  {
+    "id": "G19",
+    "state": "publisher_matrix_exact_pairs_quarantined",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Original publisher workbook yielded 178 exact PDX-model RNA/response matches, 2,577 measured single-agent best average responses and five disease backgrounds. Model-to-patient provenance and training reuse terms remain unresolved.",
+    "evidence_url": "https://doi.org/10.1038/nm.3954",
+    "paired_profiles": 178
+  },
+  {
+    "id": "PDC000621",
+    "state": "RNA_verified_matrix_terms_unresolved",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "All 160 matched GDC RNA files were verified. The LinkedOmics metabolite matrix yields 60,895 measured values. Its explicit reuse scope remains unresolved; released separately from native PDC protein and phosphosite packets.",
+    "evidence_url": "https://www.linkedomics.org/data_download/CPTAC-GC/",
+    "paired_profiles": 160
+  },
+  {
+    "id": "PDC000614",
+    "state": "admitted_specimen_level",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "The original PDC CDAP protein matrix yielded 160 specimen-level GDC RNA matches across 139 donors. A shared RNA profile key prevents double-counting.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000614",
+    "name": "CPTAC gastric cancer protein",
+    "accession_canonical": "PDC000614",
+    "reported_license": "PDC CC BY 4.0 plus GDC open",
+    "paired_profiles": 160,
+    "research_sources": "MetaCOMPASS Audit",
+    "parent_ids": [
+      "M31"
+    ]
+  },
+  {
+    "id": "PDC000615",
+    "state": "admitted_specimen_level",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "The original PDC CDAP phosphosite matrix yielded 160 specimen-level GDC RNA matches across 139 donors. A shared RNA profile key prevents double-counting.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000615",
+    "name": "CPTAC gastric cancer phosphosite",
+    "accession_canonical": "PDC000615",
+    "reported_license": "PDC CC BY 4.0 plus GDC open",
+    "paired_profiles": 160,
+    "research_sources": "MetaCOMPASS Audit",
+    "parent_ids": [
+      "M31"
+    ]
+  },
+  {
+    "id": "PDC000464",
+    "state": "paired_matrix_below_model_support",
+    "maturity_verified": "A5",
+    "admitted": false,
+    "admission_scope": "A open",
+    "audit_reason": "Exact non-ccRCC specimen/RNA match to the original protein matrix. Historic panel observations were deduplicated and existing split guards applied.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000464",
+    "name": "CPTAC non-ccRCC protein",
+    "accession_canonical": "PDC000464",
+    "reported_license": "PDC CC BY 4.0 plus GDC open",
+    "paired_profiles": 4,
+    "research_sources": "MetaCOMPASS Audit",
+    "parent_ids": [
+      "M03"
+    ]
+  },
+  {
+    "id": "PDC000465",
+    "state": "admitted_nonccrcc_fitting_only",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "Exact non-ccRCC specimen/RNA match to the original phosphosite matrix. Historic panel observations were deduplicated and existing split guards applied.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000465",
+    "name": "CPTAC non-ccRCC phosphosite",
+    "accession_canonical": "PDC000465",
+    "reported_license": "PDC CC BY 4.0 plus GDC open",
+    "paired_profiles": 18,
+    "research_sources": "MetaCOMPASS Audit",
+    "parent_ids": [
+      "M03"
+    ]
+  },
+  {
+    "id": "PDC000544",
+    "state": "measured_peaks_admitted_existing_donors",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "A open",
+    "audit_reason": "21 fitting profiles, 17 existing donors and 5,439 original finite peak areas passed annotation and identity checks. Another 12 existing held profiles stay in the separate local review packet.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000544",
+    "paired_profiles": 21
+  },
+  {
+    "id": "PDC000561",
+    "state": "case_overlap_specimen_unresolved",
+    "maturity_verified": "A3",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "PDC case-coded columns and public GDC STAR files were cross-checked. Marrow versus blood specimen identity cannot be inferred from case agreement.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000561",
+    "paired_profiles": 0
+  },
+  {
+    "id": "PDC000562",
+    "state": "case_overlap_specimen_unresolved",
+    "maturity_verified": "A3",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "PDC case-coded columns and public GDC STAR files were cross-checked. Marrow versus blood specimen identity cannot be inferred from case agreement.",
+    "evidence_url": "https://pdc.cancer.gov/pdc/study/PDC000562",
+    "paired_profiles": 0
+  },
+  {
+    "id": "NEW-PROCAN-CMPRNA",
+    "state": "admitted_with_academic_RNA_terms",
+    "maturity_verified": "A5",
+    "admitted": true,
+    "admission_scope": "B academic-only",
+    "audit_reason": "173 exact RNA–protein profiles recovered using frozen SIDM/ACH donor links and an internal academic Sanger terms review.",
+    "evidence_url": "https://depmap.sanger.ac.uk/documentation/data-usage-policy/",
+    "paired_profiles": 173
+  },
+  {
+    "id": "PRISM-CMPRNA",
+    "state": "paired_matrix_below_model_support",
+    "maturity_verified": "A5",
+    "admitted": false,
+    "admission_scope": "B academic-only",
+    "audit_reason": "Three source-matched PRISM profiles carry 20,041 measured values. Packet retained for audit; it does not currently meet the independent loader fitting target floor.",
+    "evidence_url": "https://depmap.sanger.ac.uk/documentation/data-usage-policy/",
+    "name": "PRISM with Sanger CMP RNA",
+    "accession_canonical": "CMP 2026-03-23 plus PRISM",
+    "paired_profiles": 3,
+    "research_sources": "MetaCOMPASS Audit"
+  },
+  {
+    "id": "CCLE-MET",
+    "state": "measured_observation_mask_not_cleared",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Compared candidate Broad release and source workbook provenance. Kept original recovery candidates in quarantine. The legacy imputed CCLE panel remains a historical reference.",
+    "evidence_url": "https://depmap.org/portal/ccle/"
+  },
+  {
+    "id": "CCLE-TMT",
+    "state": "raw_spectra_license_matrix_terms_unresolved",
+    "maturity_verified": "A4",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "The original MassIVE CC0 scope covers the deposited raw spectra and metadata. The separately distributed processed training matrix and Broad-derived redistribution terms remain unresolved.",
+    "evidence_url": "https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=MSV000085836"
+  },
+  {
+    "id": "CHERKAOUI",
+    "state": "raw_spectra_license_matrix_terms_unresolved",
+    "maturity_verified": "A3",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Checked MassIVE acquisition metadata against the paper’s processed intracellular matrix. Its exact data release and training scope remain unresolved.",
+    "evidence_url": "https://doi.org/10.15252/msb.202211026"
+  },
+  {
+    "id": "G28",
+    "state": "controlled_organoid_access_pending",
+    "maturity_verified": "A2",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Public evidence review did not establish reusable sample-level paired RNA and viable drug-response archives for the registered organoid candidates.",
+    "evidence_url": "https://www.pdcmfinder.org/"
+  },
+  {
+    "id": "SCIPLEX2-A549",
+    "name": "sci-Plex2 published A549 screen",
+    "maturity_verified": "A4",
+    "state": "paired_audit_only",
+    "admitted": false,
+    "admission_scope": "C audit",
+    "audit_reason": "Full author sparse counts were checked against per-cell totals. 165 treated wells met cell/hash QC and have same-compound zero-dose controls. Retained as audit-only pending reuse and downstream alias review.",
+    "evidence_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150377",
+    "accession_canonical": "GSM4150377",
+    "parent_ids": [
+      "CP03"
+    ],
+    "paired_profiles": 165,
+    "research_sources": "MetaCOMPASS Audit"
+  }
+]

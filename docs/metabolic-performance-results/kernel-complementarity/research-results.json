@@ -1,0 +1,3368 @@
+{
+  "source_pr_head": "5ebb8d65f0b9169f0d487d8845b8253d9538e507",
+  "research_commit": "69568e83d13860f99cc2c9b6c10e8051978212ef",
+  "tests": {
+    "test_suites": [
+      "tests",
+      "course_benchmark",
+      "programhub_diagnosis"
+    ],
+    "passed": 252,
+    "skipped": 2,
+    "warnings": 1
+  },
+  "archived_original_fit": {
+    "scope": "archived original fitting-only OOF",
+    "input_sha256": "18a043d964cf005af9750a0255e88410dc0934b9a651f8a2005bee1b122eb46a",
+    "paired_delta": {
+      "metabolite": 0.000698825078351159,
+      "lipid": -0.0007306411862373352,
+      "metabolism": 0.0002699851989746149
+    },
+    "paired_ci95": {
+      "metabolite": [
+        -0.0012430139198096209,
+        0.0028002577039629396
+      ],
+      "lipid": [
+        -0.0036113783081083827,
+        0.0018111407089870806
+      ],
+      "metabolism": [
+        -0.00138907198399478,
+        0.0018226859799214388
+      ]
+    },
+    "nonzero_weights": 6,
+    "panel_folds": 27,
+    "panel_delta_signs": {
+      "positive": 4,
+      "negative": 2,
+      "zero": 3
+    },
+    "panel_deltas": {
+      "Cherkaoui_Medium1_FIA": 0.0052318572998046875,
+      "DLBCL__abundance": -0.001020096242427826,
+      "FUSCC__abundance": 0.0,
+      "PDC000739_RP_Negative": 6.474554538726807e-05,
+      "PDC000739_RP_Positive": 0.0006152689456939697,
+      "PDC000740_HILIC_Negative": 0.0,
+      "PDC000740_HILIC_Positive": 0.0,
+      "PDC000741_Negative": -0.0025621503591537476,
+      "PDC000741_Positive": 0.0011008679866790771
+    },
+    "weight_counts": {
+      "Cherkaoui_Medium1_FIA": {
+        "nonzero_weights": 1,
+        "folds": 3
+      },
+      "DLBCL__abundance": {
+        "nonzero_weights": 1,
+        "folds": 3
+      },
+      "FUSCC__abundance": {
+        "nonzero_weights": 0,
+        "folds": 3
+      },
+      "PDC000739_RP_Negative": {
+        "nonzero_weights": 1,
+        "folds": 3
+      },
+      "PDC000739_RP_Positive": {
+        "nonzero_weights": 1,
+        "folds": 3
+      },
+      "PDC000740_HILIC_Negative": {
+        "nonzero_weights": 0,
+        "folds": 3
+      },
+      "PDC000740_HILIC_Positive": {
+        "nonzero_weights": 0,
+        "folds": 3
+      },
+      "PDC000741_Negative": {
+        "nonzero_weights": 1,
+        "folds": 3
+      },
+      "PDC000741_Positive": {
+        "nonzero_weights": 1,
+        "folds": 3
+      }
+    },
+    "analysis_source_sha256": "6f156124f0c48bb3182edbf96b77dfa6d645442a4fef52f8a3ff93e5bfc4202c"
+  },
+  "washington_to_sydney_latest": {
+    "scope": "cross-study held-donor assay validation conditional on the frozen checkpoint",
+    "panels": {
+      "AN005082": {
+        "all": {
+          "donors": 16,
+          "observed_cells": 208,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.1513574660633484,
+                    "right_rho": 0.1513574660633484,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.13800904977375567,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.01334841628959274,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.020434571125581724,
+                    0.04518104909980631
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.1513574660633484,
+                    "right_rho": 0.13800904977375567,
+                    "delta": 0.01334841628959274,
+                    "ci95": [
+                      -0.020434571125581724,
+                      0.04518104909980631
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.0760180995475113,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0753393665158371,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.061818910256410245,
+                    0.19796885665306718
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.1513574660633484,
+                    "right_rho": 0.0760180995475113,
+                    "delta": 0.0753393665158371,
+                    "ci95": [
+                      -0.061818910256410245,
+                      0.19796885665306718
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.13800904977375567,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.01334841628959274,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.020434571125581724,
+                    0.04518104909980631
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.1513574660633484,
+                    "right_rho": 0.13800904977375567,
+                    "delta": 0.01334841628959274,
+                    "ci95": [
+                      -0.020434571125581724,
+                      0.04518104909980631
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15203619909502267,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.0006787330316742612,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.033397487077127794,
+                    0.03081522364033574
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.1513574660633484,
+                    "right_rho": 0.15203619909502267,
+                    "delta": -0.0006787330316742612,
+                    "ci95": [
+                      -0.033397487077127794,
+                      0.03081522364033574
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15429864253393666,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.0029411764705882526,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.03077038059100839,
+                    0.024562080781468702
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.1513574660633484,
+                    "right_rho": 0.15429864253393666,
+                    "delta": -0.0029411764705882526,
+                    "ci95": [
+                      -0.03077038059100839,
+                      0.024562080781468702
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 16
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "old": {
+          "donors": 8,
+          "observed_cells": 104,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.10989010989010985,
+                    "right_rho": 0.10989010989010985,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1355311355311355,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.025641025641025647,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.10881801125703564,
+                    0.055080721747388414
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.10989010989010985,
+                    "right_rho": 0.1355311355311355,
+                    "delta": -0.025641025641025647,
+                    "ci95": [
+                      -0.10881801125703564,
+                      0.055080721747388414
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.06227106227106226,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.04761904761904759,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08877018043684713,
+                    0.13295346628679966
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.10989010989010985,
+                    "right_rho": 0.06227106227106226,
+                    "delta": 0.04761904761904759,
+                    "ci95": [
+                      -0.08877018043684713,
+                      0.13295346628679966
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1355311355311355,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.025641025641025647,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.10881801125703564,
+                    0.055080721747388414
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.10989010989010985,
+                    "right_rho": 0.1355311355311355,
+                    "delta": -0.025641025641025647,
+                    "ci95": [
+                      -0.10881801125703564,
+                      0.055080721747388414
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.12271062271062266,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.012820512820512817,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.05690395347929595,
+                    0.025359219979472904
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.10989010989010985,
+                    "right_rho": 0.12271062271062266,
+                    "delta": -0.012820512820512817,
+                    "ci95": [
+                      -0.05690395347929595,
+                      0.025359219979472904
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.11721611721611717,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.007326007326007328,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.05258033106134371,
+                    0.05325443786982246
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.10989010989010985,
+                    "right_rho": 0.11721611721611717,
+                    "delta": -0.007326007326007328,
+                    "ci95": [
+                      -0.05258033106134371,
+                      0.05325443786982246
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "young": {
+          "donors": 8,
+          "observed_cells": 104,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.0,
+                    "right_rho": 0.0,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.007326007326007326,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.007326007326007326,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.04142924976258308,
+                    0.06535393685558404
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.0,
+                    "right_rho": -0.007326007326007326,
+                    "delta": 0.007326007326007326,
+                    "ci95": [
+                      -0.04142924976258308,
+                      0.06535393685558404
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.09706959706959707,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.09706959706959707,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.28433769699592487,
+                    0.12347890567068638
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.0,
+                    "right_rho": 0.09706959706959707,
+                    "delta": -0.09706959706959707,
+                    "ci95": [
+                      -0.28433769699592487,
+                      0.12347890567068638
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.007326007326007326,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.007326007326007326,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.04142924976258308,
+                    0.06535393685558404
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.0,
+                    "right_rho": -0.007326007326007326,
+                    "delta": 0.007326007326007326,
+                    "ci95": [
+                      -0.04142924976258308,
+                      0.06535393685558404
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.016483516483516474,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.016483516483516474,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08571392904401669,
+                    0.05064913988964613
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.0,
+                    "right_rho": 0.016483516483516474,
+                    "delta": -0.016483516483516474,
+                    "ci95": [
+                      -0.08571392904401669,
+                      0.05064913988964613
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.020146520146520144,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.020146520146520144,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.07985020874738231,
+                    0.04285696452200827
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.0,
+                    "right_rho": 0.020146520146520144,
+                    "delta": -0.020146520146520144,
+                    "ci95": [
+                      -0.07985020874738231,
+                      0.04285696452200827
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        }
+      },
+      "AN005083": {
+        "all": {
+          "donors": 16,
+          "observed_cells": 221,
+          "targets": 14,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.06516991411949394,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.07168251916151078,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.006512605042016839,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.045332212485917574,
+                    0.0342698972197906
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.07168251916151078,
+                    "delta": -0.006512605042016839,
+                    "ci95": [
+                      -0.045332212485917574,
+                      0.0342698972197906
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.06522532089758981,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -5.5406778095873355e-05,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.12842068370733786,
+                    0.11131642171821922
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.06522532089758981,
+                    "delta": -5.5406778095873355e-05,
+                    "ci95": [
+                      -0.12842068370733786,
+                      0.11131642171821922
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.08350724905346754,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.018337334933973604,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.05643777690826457,
+                    0.012595615892192998
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.08350724905346754,
+                    "delta": -0.018337334933973604,
+                    "ci95": [
+                      -0.05643777690826457,
+                      0.012595615892192998
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.07168251916151078,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.006512605042016839,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.045332212485917574,
+                    0.0342698972197906
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.07168251916151078,
+                    "delta": -0.006512605042016839,
+                    "ci95": [
+                      -0.045332212485917574,
+                      0.0342698972197906
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.05886739311109058,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.00630252100840336,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.036905146035452925,
+                    0.0462316384870386
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.05886739311109058,
+                    "delta": 0.00630252100840336,
+                    "ci95": [
+                      -0.036905146035452925,
+                      0.0462316384870386
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 16
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "old": {
+          "donors": 8,
+          "observed_cells": 111,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.24175824175824165,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.2252747252747252,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.016483516483516453,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08482905982905983,
+                    0.05649327141537454
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.2252747252747252,
+                    "delta": -0.016483516483516453,
+                    "ci95": [
+                      -0.08482905982905983,
+                      0.05649327141537454
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.020146520146520134,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.22161172161172152,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.4165162562044316,
+                    0.0934761441090555
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.020146520146520134,
+                    "delta": -0.22161172161172152,
+                    "ci95": [
+                      -0.4165162562044316,
+                      0.0934761441090555
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.18864468864468859,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.053113553113553064,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.11730769230769231,
+                    0.0057016120307259366
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.18864468864468859,
+                    "delta": -0.053113553113553064,
+                    "ci95": [
+                      -0.11730769230769231,
+                      0.0057016120307259366
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.2252747252747252,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.016483516483516453,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08482905982905983,
+                    0.05649327141537454
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.2252747252747252,
+                    "delta": -0.016483516483516453,
+                    "ci95": [
+                      -0.08482905982905983,
+                      0.05649327141537454
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.2399267399267399,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.0018315018315017417,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.0864308108600346,
+                    0.06621888035390139
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.2399267399267399,
+                    "delta": -0.0018315018315017417,
+                    "ci95": [
+                      -0.0864308108600346,
+                      0.06621888035390139
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "young": {
+          "donors": 8,
+          "observed_cells": 110,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.15018315018315012,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15934065934065927,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.009157509157509153,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.12915479582146253,
+                    0.11296059037564696
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.15934065934065927,
+                    "delta": -0.009157509157509153,
+                    "ci95": [
+                      -0.12915479582146253,
+                      0.11296059037564696
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.04395604395604395,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.10622710622710617,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.02318696562670902,
+                    0.2157598499061914
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.04395604395604395,
+                    "delta": 0.10622710622710617,
+                    "ci95": [
+                      -0.02318696562670902,
+                      0.2157598499061914
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1575091575091575,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.007326007326007383,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08373904576436222,
+                    0.061117640701413095
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.1575091575091575,
+                    "delta": -0.007326007326007383,
+                    "ci95": [
+                      -0.08373904576436222,
+                      0.061117640701413095
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15934065934065927,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.009157509157509153,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.12915479582146253,
+                    0.11296059037564696
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.15934065934065927,
+                    "delta": -0.009157509157509153,
+                    "ci95": [
+                      -0.12915479582146253,
+                      0.11296059037564696
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.16117216117216115,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.010989010989011033,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.1265881996894655,
+                    0.07400375058602905
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.16117216117216115,
+                    "delta": -0.010989010989011033,
+                    "ci95": [
+                      -0.1265881996894655,
+                      0.07400375058602905
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        }
+      }
+    },
+    "primary_analysis": "AN005082",
+    "primary_thresholds": {
+      "frozen_vs_raw": {
+        "meaningful_gain_demonstrated": false,
+        "precision_met": true
+      },
+      "frozen_vs_best_rna_control": {
+        "meaningful_gain_demonstrated": false,
+        "precision_met": false
+      }
+    },
+    "checkpoint_training_membership_verified": false,
+    "original_v12_models_used": false
+  },
+  "washington_to_sydney_paper": {
+    "scope": "cross-study held-donor assay validation conditional on the frozen checkpoint",
+    "analysis_timing": "post_outcome_checkpoint_sensitivity",
+    "panels": {
+      "AN005082": {
+        "all": {
+          "donors": 16,
+          "observed_cells": 208,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.11583710407239821,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1513574660633484,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.0355203619909502,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.10172392807506712,
+                    0.03298432464382276
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.11583710407239821,
+                    "right_rho": 0.1513574660633484,
+                    "delta": -0.0355203619909502,
+                    "ci95": [
+                      -0.10172392807506712,
+                      0.03298432464382276
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.11583710407239821,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.13800904977375567,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.022171945701357457,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.09547623609078289,
+                    0.04856323609126285
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.11583710407239821,
+                    "right_rho": 0.13800904977375567,
+                    "delta": -0.022171945701357457,
+                    "ci95": [
+                      -0.09547623609078289,
+                      0.04856323609126285
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.11583710407239821,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.04457013574660633,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.07126696832579188,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.004128411381596169,
+                    0.141524101701036
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.11583710407239821,
+                    "right_rho": 0.04457013574660633,
+                    "delta": 0.07126696832579188,
+                    "ci95": [
+                      0.004128411381596169,
+                      0.141524101701036
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.11583710407239821,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.13800904977375567,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.022171945701357457,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.09547623609078289,
+                    0.04856323609126285
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.11583710407239821,
+                    "right_rho": 0.13800904977375567,
+                    "delta": -0.022171945701357457,
+                    "ci95": [
+                      -0.09547623609078289,
+                      0.04856323609126285
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.11583710407239821,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15203619909502267,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.03619909502262446,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.10584707468269111,
+                    0.03265529347469215
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.11583710407239821,
+                    "right_rho": 0.15203619909502267,
+                    "delta": -0.03619909502262446,
+                    "ci95": [
+                      -0.10584707468269111,
+                      0.03265529347469215
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.11583710407239821,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.14773755656108598,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.03190045248868777,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.09421104450034054,
+                    0.03531468531468529
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 208,
+                    "left_rho": 0.11583710407239821,
+                    "right_rho": 0.14773755656108598,
+                    "delta": -0.03190045248868777,
+                    "ci95": [
+                      -0.09421104450034054,
+                      0.03531468531468529
+                    ],
+                    "sparse_bootstrap_targets": 403,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 16
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "old": {
+          "donors": 8,
+          "observed_cells": 104,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.08058608058608055,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.10989010989010985,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.029304029304029297,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.09483667017913594,
+                    0.025316455696202535
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.08058608058608055,
+                    "right_rho": 0.10989010989010985,
+                    "delta": -0.029304029304029297,
+                    "ci95": [
+                      -0.09483667017913594,
+                      0.025316455696202535
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.08058608058608055,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1355311355311355,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.054945054945054944,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.15009184285500077,
+                    0.009740219209547336
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.08058608058608055,
+                    "right_rho": 0.1355311355311355,
+                    "delta": -0.054945054945054944,
+                    "ci95": [
+                      -0.15009184285500077,
+                      0.009740219209547336
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.08058608058608055,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.07692307692307689,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.003663003663003664,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.16719860074290455,
+                    0.11441090555014599
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.08058608058608055,
+                    "right_rho": 0.07692307692307689,
+                    "delta": 0.003663003663003664,
+                    "ci95": [
+                      -0.16719860074290455,
+                      0.11441090555014599
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.08058608058608055,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1355311355311355,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.054945054945054944,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.15009184285500077,
+                    0.009740219209547336
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.08058608058608055,
+                    "right_rho": 0.1355311355311355,
+                    "delta": -0.054945054945054944,
+                    "ci95": [
+                      -0.15009184285500077,
+                      0.009740219209547336
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.08058608058608055,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.12271062271062266,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.042124542124542114,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.11243914313534567,
+                    0.021421616358325214
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.08058608058608055,
+                    "right_rho": 0.12271062271062266,
+                    "delta": -0.042124542124542114,
+                    "ci95": [
+                      -0.11243914313534567,
+                      0.021421616358325214
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.08058608058608055,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.12087912087912084,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.04029304029304029,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.11868131868131868,
+                    0.0322886989553656
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.08058608058608055,
+                    "right_rho": 0.12087912087912084,
+                    "delta": -0.04029304029304029,
+                    "ci95": [
+                      -0.11868131868131868,
+                      0.0322886989553656
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "young": {
+          "donors": 8,
+          "observed_cells": 104,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.13968956593040538,
+                    0.06839250493096638
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.031135531135531122,
+                    "right_rho": 0.0,
+                    "delta": -0.031135531135531122,
+                    "ci95": [
+                      -0.13968956593040538,
+                      0.06839250493096638
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.007326007326007326,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.023809523809523794,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.14999599845273506,
+                    0.10133292981394208
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.031135531135531122,
+                    "right_rho": -0.007326007326007326,
+                    "delta": -0.023809523809523794,
+                    "ci95": [
+                      -0.14999599845273506,
+                      0.10133292981394208
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.07142857142857142,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0402930402930403,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08284023668639051,
+                    0.15873015873015872
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.031135531135531122,
+                    "right_rho": -0.07142857142857142,
+                    "delta": 0.0402930402930403,
+                    "ci95": [
+                      -0.08284023668639051,
+                      0.15873015873015872
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.007326007326007326,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.023809523809523794,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.14999599845273506,
+                    0.10133292981394208
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.031135531135531122,
+                    "right_rho": -0.007326007326007326,
+                    "delta": -0.023809523809523794,
+                    "ci95": [
+                      -0.14999599845273506,
+                      0.10133292981394208
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.016483516483516474,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.047619047619047596,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.14761714377098994,
+                    0.05199018395220918
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.031135531135531122,
+                    "right_rho": 0.016483516483516474,
+                    "delta": -0.047619047619047596,
+                    "ci95": [
+                      -0.14761714377098994,
+                      0.05199018395220918
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": -0.031135531135531122,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.001831501831501825,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.029304029304029297,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.13305613305613306,
+                    0.06276211979653269
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005082": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.031135531135531122,
+                    "right_rho": -0.001831501831501825,
+                    "delta": -0.029304029304029297,
+                    "ci95": [
+                      -0.13305613305613306,
+                      0.06276211979653269
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        }
+      },
+      "AN005083": {
+        "all": {
+          "donors": 16,
+          "observed_cells": 221,
+          "targets": 14,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.06516991411949394,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.07168251916151078,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.006512605042016839,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.045332212485917574,
+                    0.0342698972197906
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.07168251916151078,
+                    "delta": -0.006512605042016839,
+                    "ci95": [
+                      -0.045332212485917574,
+                      0.0342698972197906
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.04839551205097422,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.01677440206851972,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.0996039286431549,
+                    0.11580352249595491
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.04839551205097422,
+                    "delta": 0.01677440206851972,
+                    "ci95": [
+                      -0.0996039286431549,
+                      0.11580352249595491
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.08350724905346754,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.018337334933973604,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.05643777690826457,
+                    0.012595615892192998
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.08350724905346754,
+                    "delta": -0.018337334933973604,
+                    "ci95": [
+                      -0.05643777690826457,
+                      0.012595615892192998
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.07168251916151078,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.006512605042016839,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.045332212485917574,
+                    0.0342698972197906
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.07168251916151078,
+                    "delta": -0.006512605042016839,
+                    "ci95": [
+                      -0.045332212485917574,
+                      0.0342698972197906
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.06516991411949394,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.10120278880783085,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.03603287468833691,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08136420841630766,
+                    0.022613894611889604
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 14,
+                    "observations": 221,
+                    "left_rho": 0.06516991411949394,
+                    "right_rho": 0.10120278880783085,
+                    "delta": -0.03603287468833691,
+                    "ci95": [
+                      -0.08136420841630766,
+                      0.022613894611889604
+                    ],
+                    "sparse_bootstrap_targets": 894,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 16
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "old": {
+          "donors": 8,
+          "observed_cells": 111,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.24175824175824165,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.2252747252747252,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.016483516483516453,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08482905982905983,
+                    0.05649327141537454
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.2252747252747252,
+                    "delta": -0.016483516483516453,
+                    "ci95": [
+                      -0.08482905982905983,
+                      0.05649327141537454
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.06959706959706961,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.17216117216117205,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.31747087886328396,
+                    0.012145748987854253
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.06959706959706961,
+                    "delta": -0.17216117216117205,
+                    "ci95": [
+                      -0.31747087886328396,
+                      0.012145748987854253
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.18864468864468859,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.053113553113553064,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.11730769230769231,
+                    0.0057016120307259366
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.18864468864468859,
+                    "delta": -0.053113553113553064,
+                    "ci95": [
+                      -0.11730769230769231,
+                      0.0057016120307259366
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.2252747252747252,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.016483516483516453,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08482905982905983,
+                    0.05649327141537454
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.2252747252747252,
+                    "delta": -0.016483516483516453,
+                    "ci95": [
+                      -0.08482905982905983,
+                      0.05649327141537454
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": -0.24175824175824165,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.19963369963369954,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.042124542124542114,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.11638266796494644,
+                    0.025348311635231293
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": -0.24175824175824165,
+                    "right_rho": -0.19963369963369954,
+                    "delta": -0.042124542124542114,
+                    "ci95": [
+                      -0.11638266796494644,
+                      0.025348311635231293
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        },
+        "young": {
+          "donors": 8,
+          "observed_cells": 110,
+          "targets": 13,
+          "score": {
+            "paired_contrasts": {
+              "frozen_vs_raw": {
+                "left": "raw_frozen",
+                "right": "raw",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.0,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.0,
+                    0.0
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.15018315018315012,
+                    "delta": 0.0,
+                    "ci95": [
+                      0.0,
+                      0.0
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_best_rna_control": {
+                "left": "raw_frozen",
+                "right": "raw_best_rna",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15934065934065927,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.009157509157509153,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.12915479582146253,
+                    0.11296059037564696
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.15934065934065927,
+                    "delta": -0.009157509157509153,
+                    "ci95": [
+                      -0.12915479582146253,
+                      0.11296059037564696
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_frozen_alone": {
+                "left": "raw_frozen",
+                "right": "frozen",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": -0.02380952380952383,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.17399267399267396,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    0.00841641674096892,
+                    0.3057935735150922
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": -0.02380952380952383,
+                    "delta": 0.17399267399267396,
+                    "ci95": [
+                      0.00841641674096892,
+                      0.3057935735150922
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rank": {
+                "left": "raw_frozen",
+                "right": "raw_rank",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1575091575091575,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.007326007326007383,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.08373904576436222,
+                    0.061117640701413095
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.1575091575091575,
+                    "delta": -0.007326007326007383,
+                    "ci95": [
+                      -0.08373904576436222,
+                      0.061117640701413095
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_rbf": {
+                "left": "raw_frozen",
+                "right": "raw_rbf",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.15934065934065927,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": -0.009157509157509153,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.12915479582146253,
+                    0.11296059037564696
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.15934065934065927,
+                    "delta": -0.009157509157509153,
+                    "ci95": [
+                      -0.12915479582146253,
+                      0.11296059037564696
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              },
+              "frozen_vs_projection": {
+                "left": "raw_frozen",
+                "right": "raw_projection",
+                "left_rho": {
+                  "metabolite": 0.15018315018315012,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "right_rho": {
+                  "metabolite": 0.1355311355311355,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "delta": {
+                  "metabolite": 0.014652014652014628,
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "ci95": {
+                  "metabolite": [
+                    -0.11879259980525801,
+                    0.17095098993833166
+                  ],
+                  "lipid": null,
+                  "metabolism": null
+                },
+                "panels": {
+                  "AN005083": {
+                    "targets": 13,
+                    "observations": 104,
+                    "left_rho": 0.15018315018315012,
+                    "right_rho": 0.1355311355311355,
+                    "delta": 0.014652014652014628,
+                    "ci95": [
+                      -0.11879259980525801,
+                      0.17095098993833166
+                    ],
+                    "sparse_bootstrap_targets": 25870,
+                    "degenerate_bootstrap_targets": 0
+                  }
+                }
+              }
+            },
+            "study_donors": {
+              "Sydney Age-OME": 8
+            },
+            "bootstrap_replicates": 2000
+          }
+        }
+      }
+    },
+    "primary_analysis": "AN005082",
+    "primary_thresholds": {
+      "frozen_vs_raw": {
+        "meaningful_gain_demonstrated": false,
+        "precision_met": false
+      },
+      "frozen_vs_best_rna_control": {
+        "meaningful_gain_demonstrated": false,
+        "precision_met": false
+      }
+    },
+    "checkpoint_training_membership_verified": false,
+    "original_v12_models_used": false
+  },
+  "publication_model_prebulk_accession_audit": {
+    "prebulk_sha256": "c326b75b824c86cf24e0b46f473a67bbc5ef4f3699bacd92aa2a9c9762abd492",
+    "accession_audit": {
+      "GSE334029": {
+        "geo_samples": 28,
+        "biological_and_sra_aliases": 56,
+        "geo_status_dates": [
+          "Public on Sep 15 2026"
+        ],
+        "metadata_sha256": "4e77b1c1cdf469ed42180693c18a8dfec5ab7271a5fa02ac45e70be0e53bdaca",
+        "rows_by_split": {
+          "train": 580315,
+          "test": 1188
+        },
+        "series_hits_by_split": {
+          "train": 0,
+          "test": 0
+        },
+        "sample_hits_by_split": {
+          "train": 0,
+          "test": 0
+        }
+      },
+      "GSE263566": {
+        "geo_samples": 16,
+        "biological_and_sra_aliases": 32,
+        "geo_status_dates": [
+          "Public on Apr 09 2025"
+        ],
+        "metadata_sha256": "b1e4b9bc26292d5c8b3d2905678ef23ccfca4bafdcd8a59dab6a959a8aa4d8cd",
+        "rows_by_split": {
+          "train": 580315,
+          "test": 1188
+        },
+        "series_hits_by_split": {
+          "train": 0,
+          "test": 0
+        },
+        "sample_hits_by_split": {
+          "train": 0,
+          "test": 0
+        }
+      }
+    },
+    "audit_scope": "Direct accession matches in the original PreBULK map",
+    "excludes_undocumented_cross_accession_duplicate_donors": false,
+    "audits_bulkformer_latest_training_membership": false
+  },
+  "original_v12_ready": false
+}

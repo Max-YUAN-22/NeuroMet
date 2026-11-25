@@ -1,0 +1,29 @@
+{
+  "objective": "masked within-sample rank reconstruction",
+  "samples_fit": 8234,
+  "samples_validation": 619,
+  "genes": 3793,
+  "parameters": 552481,
+  "corpus_sha256": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+  "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96",
+  "config_sha256": "79cc98c08420ecd30a166a9ebdc08cc369b45fe58c9433404c54f6c4701fb9d3",
+  "torch_version": "2.10.0",
+  "device": "cpu",
+  "checkpoints": {
+    "3019": {
+      "checkpoint_sha256": "902decb33e5b4ce7ae8ff5ab81932fd25ff39500eef923666ed99f54aa8ed483",
+      "best_validation_loss": 0.008954783901572227,
+      "best_epoch": 8
+    },
+    "7133": {
+      "checkpoint_sha256": "306f3d350fb055a766b084a3c06845fa47bb54ffddc92c79cec75977ab40d34e",
+      "best_validation_loss": 0.009064019657671452,
+      "best_epoch": 8
+    },
+    "9419": {
+      "checkpoint_sha256": "c8f5938467d8b9d34c127c97db3bbbf75cdbcc2978e7613da97363f15685228f",
+      "best_validation_loss": 0.008823884651064873,
+      "best_epoch": 8
+    }
+  }
+}

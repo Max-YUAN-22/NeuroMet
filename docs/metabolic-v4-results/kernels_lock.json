@@ -1,0 +1,68 @@
+{
+  "benchmark": "UnitedMet retrospective",
+  "config_sha256": "f92ba54ef588ee461d0426057c0d48753b49ff167195eabe108a7c762f48e785",
+  "inputs": {
+    "gene_registry.csv": "a127b1ac68a4a70d8f44027998634e5c6a19d63cdbceb79cea5b0ba5dd709311",
+    "inventory.json": "bf4f656ad62253aeb189f9f9fd564762a86631f2b587066e15e91b5631ed91b6",
+    "met_CPTAC.npz": "c86018502a9ad92565486477099c8575c1c206743b8d357d98d13f58c977d585",
+    "met_CPTAC_val.npz": "4de702172ab883f78ef93152810a78b7f9c08b93829fd8590163c1800c268ad1",
+    "met_RC18.npz": "e12d2537c258f5a9964f9408a6dd2b22340908a5616087e1dc77f793166e4aee",
+    "met_RC20.npz": "e80377009ba27ee3bfff4e396cbd2babcbe3e0d6c700bd49cad07f28bd98704d",
+    "metabolite_registry.json": "cdff919d1162ceaf000a9f63c6a562a4e4f973a0ec891ded0ded67592d2302b6",
+    "network_axes.json": "021494cfefb8f1f86cc05804e0fec99b795bdd55a0476de2ec6c91982fa94d42",
+    "network_registry.json": "a99e82e99fe59b9ff10e23a0315b0d70cc1b3e46a5aa79a0497bf64aae4e9047",
+    "registry_manifest.json": "3c489ab2a7b6c553d2db9eba06ceed2b83fa82965f128b8503c7ea309d0ef565",
+    "rna_tpm.npy": "36a6a75828aea0e094982ee897ea72b821d76c4e53e3a0d13bf3ca2b6957f85d",
+    "sample_registry.local.csv": "5054ed3b15a1b5c7779a88b538fea808bc31ea0cb31e99ee62dd23b903404f5b",
+    "stoichiometry.npz": "b4d26a1a27861993e6be9ee76524c5a02fb81d5bad5f484af7347c805d1bcf31"
+  },
+  "choices": {
+    "CPTAC": {
+      "global_settings": [
+        64.0,
+        "log",
+        true,
+        true
+      ],
+      "ridge_strength": 64.0,
+      "local_weight": 0.1
+    },
+    "CPTAC_val": {
+      "global_settings": [
+        64.0,
+        "log",
+        false,
+        false
+      ],
+      "ridge_strength": 64.0,
+      "local_weight": 0.1
+    },
+    "RC18": {
+      "global_settings": [
+        64.0,
+        "log",
+        true,
+        true
+      ],
+      "ridge_strength": 64.0,
+      "local_weight": 0.1
+    },
+    "RC20": {
+      "global_settings": [
+        64.0,
+        "log",
+        true,
+        false
+      ],
+      "ridge_strength": 64.0,
+      "local_weight": 0.1
+    }
+  },
+  "forecasts": {
+    "CPTAC": "2041e24ea306ddaa7a617b07de9347c9a0f6898d4c0906539d4c090dc01ca863",
+    "CPTAC_val": "ad8a4e8abe7a80b4cc9b8359cda5d6e3a5b9e16067939e2df3c01580660b08c9",
+    "RC18": "dabe73398157449f765c90de6510de1c13003a1dcd98a0a7f044c84e95517f3c",
+    "RC20": "e20f95137a54e046a5fab4ed2b69fd3ea239e3a687318e58199084b0b4373914"
+  },
+  "development_sha256": "c532ff739ad200268804b2c8b2ea25523927430d6cec159b1aea61996950409a"
+}

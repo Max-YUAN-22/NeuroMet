@@ -1,0 +1,1682 @@
+{
+  "teacher": [
+    {
+      "step": 100,
+      "observations": 5120,
+      "mse": 1.1492581486701965,
+      "mismatched_donor_mse": 1.150659891963005
+    },
+    {
+      "step": 200,
+      "observations": 5120,
+      "mse": 1.1347015410661698,
+      "mismatched_donor_mse": 1.1365636050701142
+    },
+    {
+      "step": 300,
+      "observations": 5120,
+      "mse": 1.1375293463468552,
+      "mismatched_donor_mse": 1.14112945497036
+    },
+    {
+      "step": 400,
+      "observations": 5120,
+      "mse": 1.131560069322586,
+      "mismatched_donor_mse": 1.1383858174085617
+    },
+    {
+      "step": 500,
+      "observations": 5120,
+      "mse": 1.1264623254537582,
+      "mismatched_donor_mse": 1.1298034578561782
+    },
+    {
+      "step": 600,
+      "observations": 5120,
+      "mse": 1.1256967902183532,
+      "mismatched_donor_mse": 1.1306674867868423
+    }
+  ],
+  "student": [
+    {
+      "step": 300,
+      "mean_loss": 0.675101439456145,
+      "fit_profiles_seen": 1866,
+      "seconds": 54.761222957633436,
+      "validation": {
+        "DepMap__dependency": {
+          "seen": {
+            "combined": {
+              "rho": -0.0006550000398419797,
+              "targets": 63,
+              "observations": 1512
+            },
+            "gene": {
+              "rho": -0.006583852227777243,
+              "targets": 63,
+              "observations": 1512
+            },
+            "latent": {
+              "rho": 0.004182195756584406,
+              "targets": 63,
+              "observations": 1512
+            }
+          },
+          "held_target": {
+            "combined": {
+              "rho": -0.009157608263194561,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": -0.009619563817977905,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.008396739140152931,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "DLBCL__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.01882479153573513,
+              "targets": 47,
+              "observations": 628
+            },
+            "gene": {
+              "rho": 0.054924674332141876,
+              "targets": 47,
+              "observations": 628
+            },
+            "latent": {
+              "rho": 0.04730748012661934,
+              "targets": 47,
+              "observations": 628
+            }
+          }
+        },
+        "CCLE__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.0009782612323760986,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": 0.0053124986588954926,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.0010190214961767197,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "FUSCC__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.051232658326625824,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": 0.05286325514316559,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": 0.026216421276330948,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "PDC000125__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.04138898104429245,
+              "targets": 61,
+              "observations": 1121
+            },
+            "gene": {
+              "rho": -0.051880061626434326,
+              "targets": 61,
+              "observations": 1121
+            },
+            "latent": {
+              "rho": -0.032347217202186584,
+              "targets": 61,
+              "observations": 1121
+            }
+          }
+        },
+        "PDC000120__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.025140468031167984,
+              "targets": 64,
+              "observations": 1442
+            },
+            "gene": {
+              "rho": 0.052004341036081314,
+              "targets": 64,
+              "observations": 1442
+            },
+            "latent": {
+              "rho": 0.007684106007218361,
+              "targets": 64,
+              "observations": 1442
+            }
+          }
+        },
+        "PDC000116__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.0414217971265316,
+              "targets": 61,
+              "observations": 1294
+            },
+            "gene": {
+              "rho": -0.0561254546046257,
+              "targets": 61,
+              "observations": 1294
+            },
+            "latent": {
+              "rho": -0.01963605172932148,
+              "targets": 61,
+              "observations": 1294
+            }
+          }
+        },
+        "PDC000118__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.06474171578884125,
+              "targets": 64,
+              "observations": 1070
+            },
+            "gene": {
+              "rho": 0.05922187492251396,
+              "targets": 64,
+              "observations": 1070
+            },
+            "latent": {
+              "rho": 0.055690616369247437,
+              "targets": 64,
+              "observations": 1070
+            }
+          }
+        },
+        "PDC000127__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.04960697144269943,
+              "targets": 61,
+              "observations": 1020
+            },
+            "gene": {
+              "rho": 0.06632711738348007,
+              "targets": 61,
+              "observations": 1020
+            },
+            "latent": {
+              "rho": 0.011692238040268421,
+              "targets": 61,
+              "observations": 1020
+            }
+          }
+        },
+        "PDC000221__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.06849139928817749,
+              "targets": 62,
+              "observations": 1275
+            },
+            "gene": {
+              "rho": -0.0321202427148819,
+              "targets": 62,
+              "observations": 1275
+            },
+            "latent": {
+              "rho": -0.08799393475055695,
+              "targets": 62,
+              "observations": 1275
+            }
+          }
+        },
+        "PDC000234__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05430145561695099,
+              "targets": 64,
+              "observations": 1099
+            },
+            "gene": {
+              "rho": 0.05108913034200668,
+              "targets": 64,
+              "observations": 1099
+            },
+            "latent": {
+              "rho": 0.03692026436328888,
+              "targets": 64,
+              "observations": 1099
+            }
+          }
+        },
+        "PDC000153__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05042268708348274,
+              "targets": 60,
+              "observations": 1269
+            },
+            "gene": {
+              "rho": 0.08196647465229034,
+              "targets": 60,
+              "observations": 1269
+            },
+            "latent": {
+              "rho": 0.04219454154372215,
+              "targets": 60,
+              "observations": 1269
+            }
+          }
+        },
+        "PDC000113__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.014111978001892567,
+              "targets": 57,
+              "observations": 989
+            },
+            "gene": {
+              "rho": 0.006417236756533384,
+              "targets": 57,
+              "observations": 989
+            },
+            "latent": {
+              "rho": -0.013314438052475452,
+              "targets": 57,
+              "observations": 989
+            }
+          }
+        },
+        "PDC000173__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.05033879727125168,
+              "targets": 59,
+              "observations": 942
+            },
+            "gene": {
+              "rho": -0.0422227568924427,
+              "targets": 59,
+              "observations": 942
+            },
+            "latent": {
+              "rho": -0.04072374477982521,
+              "targets": 59,
+              "observations": 942
+            }
+          }
+        },
+        "PDC000434__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.07045435160398483,
+              "targets": 63,
+              "observations": 1043
+            },
+            "gene": {
+              "rho": -0.02113509364426136,
+              "targets": 63,
+              "observations": 1043
+            },
+            "latent": {
+              "rho": 0.029923204332590103,
+              "targets": 63,
+              "observations": 1043
+            }
+          }
+        },
+        "PDC000464__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.14567877352237701,
+              "targets": 62,
+              "observations": 556
+            },
+            "gene": {
+              "rho": 0.096563920378685,
+              "targets": 62,
+              "observations": 556
+            },
+            "latent": {
+              "rho": 0.14863674342632294,
+              "targets": 62,
+              "observations": 556
+            }
+          }
+        },
+        "PDC000204__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.04369339346885681,
+              "targets": 64,
+              "observations": 1459
+            },
+            "gene": {
+              "rho": 0.054498091340065,
+              "targets": 64,
+              "observations": 1459
+            },
+            "latent": {
+              "rho": 0.04569283500313759,
+              "targets": 64,
+              "observations": 1459
+            }
+          }
+        },
+        "PDC000248__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.032614946365356445,
+              "targets": 64,
+              "observations": 1491
+            },
+            "gene": {
+              "rho": 0.02329806424677372,
+              "targets": 64,
+              "observations": 1491
+            },
+            "latent": {
+              "rho": 0.022316360846161842,
+              "targets": 64,
+              "observations": 1491
+            }
+          }
+        },
+        "PDC000270__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.016707545146346092,
+              "targets": 64,
+              "observations": 1451
+            },
+            "gene": {
+              "rho": 0.006447389721870422,
+              "targets": 64,
+              "observations": 1451
+            },
+            "latent": {
+              "rho": 0.054788775742053986,
+              "targets": 64,
+              "observations": 1451
+            }
+          }
+        },
+        "PDC000446__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.015478651970624924,
+              "targets": 61,
+              "observations": 1074
+            },
+            "gene": {
+              "rho": -0.03045560047030449,
+              "targets": 61,
+              "observations": 1074
+            },
+            "latent": {
+              "rho": -0.001312837703153491,
+              "targets": 61,
+              "observations": 1074
+            }
+          }
+        }
+      }
+    },
+    {
+      "step": 600,
+      "mean_loss": 0.6571308104197184,
+      "fit_profiles_seen": 2414,
+      "seconds": 109.41956658288836,
+      "validation": {
+        "DepMap__dependency": {
+          "seen": {
+            "combined": {
+              "rho": -0.009579019621014595,
+              "targets": 63,
+              "observations": 1512
+            },
+            "gene": {
+              "rho": -0.0076742591336369514,
+              "targets": 63,
+              "observations": 1512
+            },
+            "latent": {
+              "rho": -0.006224981974810362,
+              "targets": 63,
+              "observations": 1512
+            }
+          },
+          "held_target": {
+            "combined": {
+              "rho": -0.01767662540078163,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": -0.006711957044899464,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.01714673824608326,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "DLBCL__abundance": {
+          "seen": {
+            "combined": {
+              "rho": -0.005819180980324745,
+              "targets": 47,
+              "observations": 628
+            },
+            "gene": {
+              "rho": 0.054223429411649704,
+              "targets": 47,
+              "observations": 628
+            },
+            "latent": {
+              "rho": -0.04240316152572632,
+              "targets": 47,
+              "observations": 628
+            }
+          }
+        },
+        "CCLE__abundance": {
+          "seen": {
+            "combined": {
+              "rho": -0.0002717338502407074,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": -0.029782610014081,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.000298917293548584,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "FUSCC__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.04842007905244827,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": 0.04661090672016144,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": 0.04979243129491806,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "PDC000125__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.03686828911304474,
+              "targets": 61,
+              "observations": 1121
+            },
+            "gene": {
+              "rho": -0.0430578738451004,
+              "targets": 61,
+              "observations": 1121
+            },
+            "latent": {
+              "rho": -0.004058077000081539,
+              "targets": 61,
+              "observations": 1121
+            }
+          }
+        },
+        "PDC000120__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.01588132418692112,
+              "targets": 64,
+              "observations": 1442
+            },
+            "gene": {
+              "rho": 0.051822561770677567,
+              "targets": 64,
+              "observations": 1442
+            },
+            "latent": {
+              "rho": -0.005797043442726135,
+              "targets": 64,
+              "observations": 1442
+            }
+          }
+        },
+        "PDC000116__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.0006893707322888076,
+              "targets": 61,
+              "observations": 1294
+            },
+            "gene": {
+              "rho": -0.02969352900981903,
+              "targets": 61,
+              "observations": 1294
+            },
+            "latent": {
+              "rho": 0.0007382885087281466,
+              "targets": 61,
+              "observations": 1294
+            }
+          }
+        },
+        "PDC000118__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.06957042217254639,
+              "targets": 64,
+              "observations": 1070
+            },
+            "gene": {
+              "rho": 0.08051647245883942,
+              "targets": 64,
+              "observations": 1070
+            },
+            "latent": {
+              "rho": 0.05918864160776138,
+              "targets": 64,
+              "observations": 1070
+            }
+          }
+        },
+        "PDC000127__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.0074890838004648685,
+              "targets": 61,
+              "observations": 1020
+            },
+            "gene": {
+              "rho": 0.03067353367805481,
+              "targets": 61,
+              "observations": 1020
+            },
+            "latent": {
+              "rho": -0.0191847812384367,
+              "targets": 61,
+              "observations": 1020
+            }
+          }
+        },
+        "PDC000221__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.0844651535153389,
+              "targets": 62,
+              "observations": 1275
+            },
+            "gene": {
+              "rho": -0.019963573664426804,
+              "targets": 62,
+              "observations": 1275
+            },
+            "latent": {
+              "rho": -0.02156130224466324,
+              "targets": 62,
+              "observations": 1275
+            }
+          }
+        },
+        "PDC000234__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.017463751137256622,
+              "targets": 64,
+              "observations": 1099
+            },
+            "gene": {
+              "rho": 0.06270040571689606,
+              "targets": 64,
+              "observations": 1099
+            },
+            "latent": {
+              "rho": -0.005439755506813526,
+              "targets": 64,
+              "observations": 1099
+            }
+          }
+        },
+        "PDC000153__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.09701313823461533,
+              "targets": 60,
+              "observations": 1269
+            },
+            "gene": {
+              "rho": 0.05223894864320755,
+              "targets": 60,
+              "observations": 1269
+            },
+            "latent": {
+              "rho": 0.07918954640626907,
+              "targets": 60,
+              "observations": 1269
+            }
+          }
+        },
+        "PDC000113__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.011362547054886818,
+              "targets": 57,
+              "observations": 989
+            },
+            "gene": {
+              "rho": 0.01210095826536417,
+              "targets": 57,
+              "observations": 989
+            },
+            "latent": {
+              "rho": -0.008012725971639156,
+              "targets": 57,
+              "observations": 989
+            }
+          }
+        },
+        "PDC000173__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.019120296463370323,
+              "targets": 59,
+              "observations": 942
+            },
+            "gene": {
+              "rho": -0.02064592018723488,
+              "targets": 59,
+              "observations": 942
+            },
+            "latent": {
+              "rho": -0.004177474416792393,
+              "targets": 59,
+              "observations": 942
+            }
+          }
+        },
+        "PDC000434__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.0017759052570909262,
+              "targets": 63,
+              "observations": 1043
+            },
+            "gene": {
+              "rho": -0.016620000824332237,
+              "targets": 63,
+              "observations": 1043
+            },
+            "latent": {
+              "rho": 0.0073998779989778996,
+              "targets": 63,
+              "observations": 1043
+            }
+          }
+        },
+        "PDC000464__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.1697542816400528,
+              "targets": 62,
+              "observations": 556
+            },
+            "gene": {
+              "rho": 0.09520565718412399,
+              "targets": 62,
+              "observations": 556
+            },
+            "latent": {
+              "rho": 0.13961611688137054,
+              "targets": 62,
+              "observations": 556
+            }
+          }
+        },
+        "PDC000204__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.002584426663815975,
+              "targets": 64,
+              "observations": 1459
+            },
+            "gene": {
+              "rho": 0.055569589138031006,
+              "targets": 64,
+              "observations": 1459
+            },
+            "latent": {
+              "rho": -0.04679451882839203,
+              "targets": 64,
+              "observations": 1459
+            }
+          }
+        },
+        "PDC000248__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05384700745344162,
+              "targets": 64,
+              "observations": 1491
+            },
+            "gene": {
+              "rho": 0.02916853129863739,
+              "targets": 64,
+              "observations": 1491
+            },
+            "latent": {
+              "rho": 0.04639439284801483,
+              "targets": 64,
+              "observations": 1491
+            }
+          }
+        },
+        "PDC000270__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.04792139679193497,
+              "targets": 64,
+              "observations": 1451
+            },
+            "gene": {
+              "rho": 0.025033731013536453,
+              "targets": 64,
+              "observations": 1451
+            },
+            "latent": {
+              "rho": 0.04871801286935806,
+              "targets": 64,
+              "observations": 1451
+            }
+          }
+        },
+        "PDC000446__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.02416953444480896,
+              "targets": 61,
+              "observations": 1074
+            },
+            "gene": {
+              "rho": -0.002841539913788438,
+              "targets": 61,
+              "observations": 1074
+            },
+            "latent": {
+              "rho": -0.015099747106432915,
+              "targets": 61,
+              "observations": 1074
+            }
+          }
+        }
+      }
+    },
+    {
+      "step": 900,
+      "mean_loss": 0.6429739108184973,
+      "fit_profiles_seen": 2414,
+      "seconds": 162.7743262075819,
+      "validation": {
+        "DepMap__dependency": {
+          "seen": {
+            "combined": {
+              "rho": -0.008240167051553726,
+              "targets": 63,
+              "observations": 1512
+            },
+            "gene": {
+              "rho": -0.00788129586726427,
+              "targets": 63,
+              "observations": 1512
+            },
+            "latent": {
+              "rho": -0.007080743554979563,
+              "targets": 63,
+              "observations": 1512
+            }
+          },
+          "held_target": {
+            "combined": {
+              "rho": -0.017445653676986694,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": -0.0035185348242521286,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.022527175024151802,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "DLBCL__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.01669217087328434,
+              "targets": 47,
+              "observations": 628
+            },
+            "gene": {
+              "rho": 0.05800813436508179,
+              "targets": 47,
+              "observations": 628
+            },
+            "latent": {
+              "rho": 0.003123473608866334,
+              "targets": 47,
+              "observations": 628
+            }
+          }
+        },
+        "CCLE__abundance": {
+          "seen": {
+            "combined": {
+              "rho": -0.0004211980849504471,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": 0.001521741971373558,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.0013586953282356262,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "FUSCC__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.05083175748586655,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": 0.052312880754470825,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": 0.050757117569446564,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "PDC000125__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.035228192806243896,
+              "targets": 61,
+              "observations": 1121
+            },
+            "gene": {
+              "rho": -0.058215800672769547,
+              "targets": 61,
+              "observations": 1121
+            },
+            "latent": {
+              "rho": -0.023528002202510834,
+              "targets": 61,
+              "observations": 1121
+            }
+          }
+        },
+        "PDC000120__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.0330919474363327,
+              "targets": 64,
+              "observations": 1442
+            },
+            "gene": {
+              "rho": 0.0598645880818367,
+              "targets": 64,
+              "observations": 1442
+            },
+            "latent": {
+              "rho": 0.02079697698354721,
+              "targets": 64,
+              "observations": 1442
+            }
+          }
+        },
+        "PDC000116__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.011134161613881588,
+              "targets": 61,
+              "observations": 1294
+            },
+            "gene": {
+              "rho": -0.03722294047474861,
+              "targets": 61,
+              "observations": 1294
+            },
+            "latent": {
+              "rho": -0.005092260427772999,
+              "targets": 61,
+              "observations": 1294
+            }
+          }
+        },
+        "PDC000118__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05892448127269745,
+              "targets": 64,
+              "observations": 1070
+            },
+            "gene": {
+              "rho": 0.08580303192138672,
+              "targets": 64,
+              "observations": 1070
+            },
+            "latent": {
+              "rho": 0.061502501368522644,
+              "targets": 64,
+              "observations": 1070
+            }
+          }
+        },
+        "PDC000127__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.02997009828686714,
+              "targets": 61,
+              "observations": 1020
+            },
+            "gene": {
+              "rho": 0.040114011615514755,
+              "targets": 61,
+              "observations": 1020
+            },
+            "latent": {
+              "rho": 0.005940980743616819,
+              "targets": 61,
+              "observations": 1020
+            }
+          }
+        },
+        "PDC000221__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.11807367950677872,
+              "targets": 62,
+              "observations": 1275
+            },
+            "gene": {
+              "rho": -0.027462244033813477,
+              "targets": 62,
+              "observations": 1275
+            },
+            "latent": {
+              "rho": -0.1084422767162323,
+              "targets": 62,
+              "observations": 1275
+            }
+          }
+        },
+        "PDC000234__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.01859424263238907,
+              "targets": 64,
+              "observations": 1099
+            },
+            "gene": {
+              "rho": 0.06409409642219543,
+              "targets": 64,
+              "observations": 1099
+            },
+            "latent": {
+              "rho": -4.354212433099747e-05,
+              "targets": 64,
+              "observations": 1099
+            }
+          }
+        },
+        "PDC000153__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.08031055331230164,
+              "targets": 60,
+              "observations": 1269
+            },
+            "gene": {
+              "rho": 0.04320173338055611,
+              "targets": 60,
+              "observations": 1269
+            },
+            "latent": {
+              "rho": 0.08073285222053528,
+              "targets": 60,
+              "observations": 1269
+            }
+          }
+        },
+        "PDC000113__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.011327333748340607,
+              "targets": 57,
+              "observations": 989
+            },
+            "gene": {
+              "rho": 0.034219853579998016,
+              "targets": 57,
+              "observations": 989
+            },
+            "latent": {
+              "rho": -0.008685372769832611,
+              "targets": 57,
+              "observations": 989
+            }
+          }
+        },
+        "PDC000173__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.027827126905322075,
+              "targets": 59,
+              "observations": 942
+            },
+            "gene": {
+              "rho": -0.02837551385164261,
+              "targets": 59,
+              "observations": 942
+            },
+            "latent": {
+              "rho": -0.011341085657477379,
+              "targets": 59,
+              "observations": 942
+            }
+          }
+        },
+        "PDC000434__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.004059385042637587,
+              "targets": 63,
+              "observations": 1043
+            },
+            "gene": {
+              "rho": -0.011342323385179043,
+              "targets": 63,
+              "observations": 1043
+            },
+            "latent": {
+              "rho": 0.011273106560111046,
+              "targets": 63,
+              "observations": 1043
+            }
+          }
+        },
+        "PDC000464__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.15959101915359497,
+              "targets": 62,
+              "observations": 556
+            },
+            "gene": {
+              "rho": 0.11027471721172333,
+              "targets": 62,
+              "observations": 556
+            },
+            "latent": {
+              "rho": 0.16439980268478394,
+              "targets": 62,
+              "observations": 556
+            }
+          }
+        },
+        "PDC000204__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.027833040803670883,
+              "targets": 64,
+              "observations": 1459
+            },
+            "gene": {
+              "rho": 0.0517088919878006,
+              "targets": 64,
+              "observations": 1459
+            },
+            "latent": {
+              "rho": -0.026352534070611,
+              "targets": 64,
+              "observations": 1459
+            }
+          }
+        },
+        "PDC000248__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05160679668188095,
+              "targets": 64,
+              "observations": 1491
+            },
+            "gene": {
+              "rho": 0.02762875333428383,
+              "targets": 64,
+              "observations": 1491
+            },
+            "latent": {
+              "rho": 0.053566306829452515,
+              "targets": 64,
+              "observations": 1491
+            }
+          }
+        },
+        "PDC000270__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.050357189029455185,
+              "targets": 64,
+              "observations": 1451
+            },
+            "gene": {
+              "rho": 0.02763979136943817,
+              "targets": 64,
+              "observations": 1451
+            },
+            "latent": {
+              "rho": 0.05610581859946251,
+              "targets": 64,
+              "observations": 1451
+            }
+          }
+        },
+        "PDC000446__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.016525395214557648,
+              "targets": 61,
+              "observations": 1074
+            },
+            "gene": {
+              "rho": 0.0065870205871760845,
+              "targets": 61,
+              "observations": 1074
+            },
+            "latent": {
+              "rho": -0.016965627670288086,
+              "targets": 61,
+              "observations": 1074
+            }
+          }
+        }
+      }
+    },
+    {
+      "step": 1200,
+      "mean_loss": 0.6503167355060577,
+      "fit_profiles_seen": 2414,
+      "seconds": 216.98274024995044,
+      "validation": {
+        "DepMap__dependency": {
+          "seen": {
+            "combined": {
+              "rho": -0.0033264311496168375,
+              "targets": 63,
+              "observations": 1512
+            },
+            "gene": {
+              "rho": -0.008723417297005653,
+              "targets": 63,
+              "observations": 1512
+            },
+            "latent": {
+              "rho": -0.00010395286517450586,
+              "targets": 63,
+              "observations": 1512
+            }
+          },
+          "held_target": {
+            "combined": {
+              "rho": -0.02282608300447464,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": -0.011277172714471817,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.02445651963353157,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "DLBCL__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.015678999945521355,
+              "targets": 47,
+              "observations": 628
+            },
+            "gene": {
+              "rho": 0.059507157653570175,
+              "targets": 47,
+              "observations": 628
+            },
+            "latent": {
+              "rho": -0.030003152787685394,
+              "targets": 47,
+              "observations": 628
+            }
+          }
+        },
+        "CCLE__abundance": {
+          "seen": {
+            "combined": {
+              "rho": -0.0029076077044010162,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": -0.015991849824786186,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": -0.004239130765199661,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "FUSCC__abundance": {
+          "seen": {
+            "combined": {
+              "rho": 0.050689104944467545,
+              "targets": 64,
+              "observations": 1536
+            },
+            "gene": {
+              "rho": 0.047339845448732376,
+              "targets": 64,
+              "observations": 1536
+            },
+            "latent": {
+              "rho": 0.05119186267256737,
+              "targets": 64,
+              "observations": 1536
+            }
+          }
+        },
+        "PDC000125__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.017294980585575104,
+              "targets": 61,
+              "observations": 1121
+            },
+            "gene": {
+              "rho": -0.04387948289513588,
+              "targets": 61,
+              "observations": 1121
+            },
+            "latent": {
+              "rho": -0.016438784077763557,
+              "targets": 61,
+              "observations": 1121
+            }
+          }
+        },
+        "PDC000120__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.018617654219269753,
+              "targets": 64,
+              "observations": 1442
+            },
+            "gene": {
+              "rho": 0.054149188101291656,
+              "targets": 64,
+              "observations": 1442
+            },
+            "latent": {
+              "rho": 0.011291762813925743,
+              "targets": 64,
+              "observations": 1442
+            }
+          }
+        },
+        "PDC000116__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.015082277357578278,
+              "targets": 61,
+              "observations": 1294
+            },
+            "gene": {
+              "rho": -0.041367169469594955,
+              "targets": 61,
+              "observations": 1294
+            },
+            "latent": {
+              "rho": -0.007915888912975788,
+              "targets": 61,
+              "observations": 1294
+            }
+          }
+        },
+        "PDC000118__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05580282211303711,
+              "targets": 64,
+              "observations": 1070
+            },
+            "gene": {
+              "rho": 0.06121576949954033,
+              "targets": 64,
+              "observations": 1070
+            },
+            "latent": {
+              "rho": 0.051959551870822906,
+              "targets": 64,
+              "observations": 1070
+            }
+          }
+        },
+        "PDC000127__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.032621752470731735,
+              "targets": 61,
+              "observations": 1020
+            },
+            "gene": {
+              "rho": 0.037881143391132355,
+              "targets": 61,
+              "observations": 1020
+            },
+            "latent": {
+              "rho": 0.012481225654482841,
+              "targets": 61,
+              "observations": 1020
+            }
+          }
+        },
+        "PDC000221__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.10817764699459076,
+              "targets": 62,
+              "observations": 1275
+            },
+            "gene": {
+              "rho": -0.028641290962696075,
+              "targets": 62,
+              "observations": 1275
+            },
+            "latent": {
+              "rho": -0.07438119500875473,
+              "targets": 62,
+              "observations": 1275
+            }
+          }
+        },
+        "PDC000234__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.016986146569252014,
+              "targets": 64,
+              "observations": 1099
+            },
+            "gene": {
+              "rho": 0.058109596371650696,
+              "targets": 64,
+              "observations": 1099
+            },
+            "latent": {
+              "rho": -0.002629877533763647,
+              "targets": 64,
+              "observations": 1099
+            }
+          }
+        },
+        "PDC000153__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.07282315939664841,
+              "targets": 60,
+              "observations": 1269
+            },
+            "gene": {
+              "rho": 0.01898021809756756,
+              "targets": 60,
+              "observations": 1269
+            },
+            "latent": {
+              "rho": 0.05137917026877403,
+              "targets": 60,
+              "observations": 1269
+            }
+          }
+        },
+        "PDC000113__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.015993405133485794,
+              "targets": 57,
+              "observations": 989
+            },
+            "gene": {
+              "rho": 0.03904770687222481,
+              "targets": 57,
+              "observations": 989
+            },
+            "latent": {
+              "rho": -0.01909712329506874,
+              "targets": 57,
+              "observations": 989
+            }
+          }
+        },
+        "PDC000173__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.015359201468527317,
+              "targets": 59,
+              "observations": 942
+            },
+            "gene": {
+              "rho": -0.010542547330260277,
+              "targets": 59,
+              "observations": 942
+            },
+            "latent": {
+              "rho": -0.012860848568379879,
+              "targets": 59,
+              "observations": 942
+            }
+          }
+        },
+        "PDC000434__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.023045169189572334,
+              "targets": 63,
+              "observations": 1043
+            },
+            "gene": {
+              "rho": -0.028401460498571396,
+              "targets": 63,
+              "observations": 1043
+            },
+            "latent": {
+              "rho": 0.016970839351415634,
+              "targets": 63,
+              "observations": 1043
+            }
+          }
+        },
+        "PDC000464__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.1583864986896515,
+              "targets": 62,
+              "observations": 556
+            },
+            "gene": {
+              "rho": 0.11552060395479202,
+              "targets": 62,
+              "observations": 556
+            },
+            "latent": {
+              "rho": 0.15719036757946014,
+              "targets": 62,
+              "observations": 556
+            }
+          }
+        },
+        "PDC000204__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.010174978524446487,
+              "targets": 64,
+              "observations": 1459
+            },
+            "gene": {
+              "rho": 0.0509004108607769,
+              "targets": 64,
+              "observations": 1459
+            },
+            "latent": {
+              "rho": -0.0197539534419775,
+              "targets": 64,
+              "observations": 1459
+            }
+          }
+        },
+        "PDC000248__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.06355445832014084,
+              "targets": 64,
+              "observations": 1491
+            },
+            "gene": {
+              "rho": 0.018472541123628616,
+              "targets": 64,
+              "observations": 1491
+            },
+            "latent": {
+              "rho": 0.058964576572179794,
+              "targets": 64,
+              "observations": 1491
+            }
+          }
+        },
+        "PDC000270__protein": {
+          "seen": {
+            "combined": {
+              "rho": 0.05489113926887512,
+              "targets": 64,
+              "observations": 1451
+            },
+            "gene": {
+              "rho": 0.014182818122208118,
+              "targets": 64,
+              "observations": 1451
+            },
+            "latent": {
+              "rho": 0.059771522879600525,
+              "targets": 64,
+              "observations": 1451
+            }
+          }
+        },
+        "PDC000446__protein": {
+          "seen": {
+            "combined": {
+              "rho": -0.020160678774118423,
+              "targets": 61,
+              "observations": 1074
+            },
+            "gene": {
+              "rho": 0.003694999497383833,
+              "targets": 61,
+              "observations": 1074
+            },
+            "latent": {
+              "rho": -0.018620004877448082,
+              "targets": 61,
+              "observations": 1074
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextual": false,
+  "device": "mps",
+  "seed": 3019,
+  "mode": "jepa",
+  "parameters": {
+    "student": 4789314,
+    "teacher": 3495873,
+    "gene": 1224512,
+    "states": 135168,
+    "query": 3356672,
+    "direct": 16640,
+    "latent": 16640,
+    "head": 4418,
+    "predict_teacher": 16576,
+    "teacher_read": 16640
+  },
+  "cache_feature_width": 1,
+  "active_gene_tokens": 19062,
+  "complete_input_genes": 19062,
+  "model_cuda_peak_mib": null
+}

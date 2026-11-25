@@ -1,0 +1,25 @@
+{
+  "parameters": {
+    "gene_and_protein": 306028,
+    "gpr": 18432,
+    "interaction_blocks": 141920,
+    "bus": 0,
+    "hierarchy": 0,
+    "observation_heads": 2595418,
+    "total": 3104733,
+    "other_backbone": 42935
+  },
+  "config": "lite",
+  "frozen_checkpoint": true,
+  "model_uses_bulk": true,
+  "gpu": "NVIDIA H800",
+  "device": "cuda",
+  "graph_sha256": "b7251690969e6f56f6e1e88e3b464ab339a2409e4ecbd827b814a0d3a97352ff",
+  "physical_sha256": "e4d53bd78e8e8c8c879fb4e38f25f543ec023c410b62f81d90ca703e8dc7afd9",
+  "prepared_sha256": "eac8adf4c2baa729ed76b86a9fcdf7e9e10452cd94d9e3970c5f8133037cdcbd",
+  "backend": "sparse",
+  "seed": 3019,
+  "withheld_CRISPR_genes": 262,
+  "checkpoint_sha256": "c69f44963eb40198bc504426c9f43b52d8a5e9493376eb72081e97bf54d91acf",
+  "original_job_export_sha256": "b4cda0aba6756ee3eb55739115538b606d1ab28bd6302b558b35806955f16c0d"
+}

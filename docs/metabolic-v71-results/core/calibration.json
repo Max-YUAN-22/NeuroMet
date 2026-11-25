@@ -1,0 +1,701 @@
+{
+  "history": [
+    {
+      "step": 95,
+      "loss": 0.5650274995126222,
+      "grad_norm": 0.43777239322662354,
+      "lr": 0.0009338214273672714,
+      "metrics": {
+        "source": {
+          "PDC000125__protein": {
+            "overall": {
+              "rho": 0.38638323481750436,
+              "targets": 1814,
+              "observations": 33122
+            }
+          },
+          "PDC000120__protein": {
+            "overall": {
+              "rho": 0.41001166887676055,
+              "targets": 1823,
+              "observations": 51321
+            }
+          },
+          "PDC000116__protein": {
+            "overall": {
+              "rho": 0.3261745701736993,
+              "targets": 1472,
+              "observations": 31349
+            }
+          },
+          "PDC000118__protein": {
+            "overall": {
+              "rho": 0.4155406412516823,
+              "targets": 1645,
+              "observations": 26814
+            }
+          },
+          "PDC000127__protein": {
+            "overall": {
+              "rho": 0.3038998260956068,
+              "targets": 1795,
+              "observations": 29258
+            }
+          },
+          "PDC000221__protein": {
+            "overall": {
+              "rho": 0.38759458904663496,
+              "targets": 1800,
+              "observations": 35940
+            }
+          },
+          "PDC000234__protein": {
+            "overall": {
+              "rho": 0.4904627539405539,
+              "targets": 1918,
+              "observations": 33097
+            }
+          },
+          "PDC000153__protein": {
+            "overall": {
+              "rho": 0.4427780095703894,
+              "targets": 1896,
+              "observations": 40978
+            }
+          },
+          "PDC000113__protein": {
+            "overall": {
+              "rho": 0.44847360374483736,
+              "targets": 1484,
+              "observations": 26210
+            }
+          },
+          "PDC000173__protein": {
+            "overall": {
+              "rho": 0.2935379705389663,
+              "targets": 1724,
+              "observations": 27816
+            }
+          },
+          "PDC000434__protein": {
+            "overall": {
+              "rho": 0.420516693210088,
+              "targets": 1656,
+              "observations": 27184
+            }
+          },
+          "PDC000464__protein": {
+            "overall": {
+              "rho": 0.46557631277956324,
+              "targets": 1551,
+              "observations": 13915
+            }
+          },
+          "PDC000204__protein": {
+            "overall": {
+              "rho": 0.4116687331127936,
+              "targets": 1914,
+              "observations": 51899
+            }
+          },
+          "PDC000248__protein": {
+            "overall": {
+              "rho": 0.35751688340138343,
+              "targets": 1917,
+              "observations": 53011
+            }
+          },
+          "PDC000270__protein": {
+            "overall": {
+              "rho": 0.31196346645991896,
+              "targets": 1850,
+              "observations": 58134
+            }
+          },
+          "PDC000446__protein": {
+            "overall": {
+              "rho": 0.35334769959820317,
+              "targets": 1884,
+              "observations": 32666
+            }
+          }
+        },
+        "task_macro": {
+          "protein": 0.38909041603866157
+        },
+        "selection": 0.38909041603866157
+      }
+    },
+    {
+      "step": 190,
+      "loss": 0.52966064779382,
+      "grad_norm": 0.3203508257865906,
+      "lr": 0.0006470203624567431,
+      "metrics": {
+        "source": {
+          "PDC000125__protein": {
+            "overall": {
+              "rho": 0.4297013832417085,
+              "targets": 1814,
+              "observations": 33122
+            }
+          },
+          "PDC000120__protein": {
+            "overall": {
+              "rho": 0.4418174982646165,
+              "targets": 1823,
+              "observations": 51321
+            }
+          },
+          "PDC000116__protein": {
+            "overall": {
+              "rho": 0.3545311938797945,
+              "targets": 1472,
+              "observations": 31349
+            }
+          },
+          "PDC000118__protein": {
+            "overall": {
+              "rho": 0.44724087230896076,
+              "targets": 1645,
+              "observations": 26814
+            }
+          },
+          "PDC000127__protein": {
+            "overall": {
+              "rho": 0.3372764668902293,
+              "targets": 1795,
+              "observations": 29258
+            }
+          },
+          "PDC000221__protein": {
+            "overall": {
+              "rho": 0.4102028086300987,
+              "targets": 1800,
+              "observations": 35940
+            }
+          },
+          "PDC000234__protein": {
+            "overall": {
+              "rho": 0.5341235045906275,
+              "targets": 1918,
+              "observations": 33097
+            }
+          },
+          "PDC000153__protein": {
+            "overall": {
+              "rho": 0.48234497217969796,
+              "targets": 1896,
+              "observations": 40978
+            }
+          },
+          "PDC000113__protein": {
+            "overall": {
+              "rho": 0.47628778681144923,
+              "targets": 1484,
+              "observations": 26210
+            }
+          },
+          "PDC000173__protein": {
+            "overall": {
+              "rho": 0.3086010855437161,
+              "targets": 1724,
+              "observations": 27816
+            }
+          },
+          "PDC000434__protein": {
+            "overall": {
+              "rho": 0.4616118691311087,
+              "targets": 1656,
+              "observations": 27184
+            }
+          },
+          "PDC000464__protein": {
+            "overall": {
+              "rho": 0.5092231717506294,
+              "targets": 1551,
+              "observations": 13915
+            }
+          },
+          "PDC000204__protein": {
+            "overall": {
+              "rho": 0.4405180983945431,
+              "targets": 1914,
+              "observations": 51899
+            }
+          },
+          "PDC000248__protein": {
+            "overall": {
+              "rho": 0.3920240383669175,
+              "targets": 1917,
+              "observations": 53011
+            }
+          },
+          "PDC000270__protein": {
+            "overall": {
+              "rho": 0.3353731182517633,
+              "targets": 1850,
+              "observations": 58134
+            }
+          },
+          "PDC000446__protein": {
+            "overall": {
+              "rho": 0.3749261914479078,
+              "targets": 1884,
+              "observations": 32666
+            }
+          }
+        },
+        "task_macro": {
+          "protein": 0.42098775373023556
+        },
+        "selection": 0.42098775373023556
+      }
+    },
+    {
+      "step": 285,
+      "loss": 0.530346953868866,
+      "grad_norm": 0.37020426988601685,
+      "lr": 0.00032100032398464185,
+      "metrics": {
+        "source": {
+          "PDC000125__protein": {
+            "overall": {
+              "rho": 0.4295539059533972,
+              "targets": 1814,
+              "observations": 33122
+            }
+          },
+          "PDC000120__protein": {
+            "overall": {
+              "rho": 0.44174707675555414,
+              "targets": 1823,
+              "observations": 51321
+            }
+          },
+          "PDC000116__protein": {
+            "overall": {
+              "rho": 0.3568765313957674,
+              "targets": 1472,
+              "observations": 31349
+            }
+          },
+          "PDC000118__protein": {
+            "overall": {
+              "rho": 0.45047246879356817,
+              "targets": 1645,
+              "observations": 26814
+            }
+          },
+          "PDC000127__protein": {
+            "overall": {
+              "rho": 0.33390859541709345,
+              "targets": 1795,
+              "observations": 29258
+            }
+          },
+          "PDC000221__protein": {
+            "overall": {
+              "rho": 0.4080986699885861,
+              "targets": 1800,
+              "observations": 35940
+            }
+          },
+          "PDC000234__protein": {
+            "overall": {
+              "rho": 0.5329342900831694,
+              "targets": 1918,
+              "observations": 33097
+            }
+          },
+          "PDC000153__protein": {
+            "overall": {
+              "rho": 0.4815655630344029,
+              "targets": 1896,
+              "observations": 40978
+            }
+          },
+          "PDC000113__protein": {
+            "overall": {
+              "rho": 0.4735725990125192,
+              "targets": 1484,
+              "observations": 26210
+            }
+          },
+          "PDC000173__protein": {
+            "overall": {
+              "rho": 0.3078470578792365,
+              "targets": 1724,
+              "observations": 27816
+            }
+          },
+          "PDC000434__protein": {
+            "overall": {
+              "rho": 0.46046937657667963,
+              "targets": 1656,
+              "observations": 27184
+            }
+          },
+          "PDC000464__protein": {
+            "overall": {
+              "rho": 0.514228281219136,
+              "targets": 1551,
+              "observations": 13915
+            }
+          },
+          "PDC000204__protein": {
+            "overall": {
+              "rho": 0.44565639370222926,
+              "targets": 1914,
+              "observations": 51899
+            }
+          },
+          "PDC000248__protein": {
+            "overall": {
+              "rho": 0.39936606292413507,
+              "targets": 1917,
+              "observations": 53011
+            }
+          },
+          "PDC000270__protein": {
+            "overall": {
+              "rho": 0.3411357050615172,
+              "targets": 1850,
+              "observations": 58134
+            }
+          },
+          "PDC000446__protein": {
+            "overall": {
+              "rho": 0.3915315959179968,
+              "targets": 1884,
+              "observations": 32666
+            }
+          }
+        },
+        "task_macro": {
+          "protein": 0.42306026085718673
+        },
+        "selection": 0.42306026085718673
+      }
+    },
+    {
+      "step": 380,
+      "loss": 0.5165659998592578,
+      "grad_norm": 0.4247843623161316,
+      "lr": 0.00017999999999999998,
+      "metrics": {
+        "source": {
+          "PDC000125__protein": {
+            "overall": {
+              "rho": 0.42866924120875566,
+              "targets": 1814,
+              "observations": 33122
+            }
+          },
+          "PDC000120__protein": {
+            "overall": {
+              "rho": 0.44189444894891045,
+              "targets": 1823,
+              "observations": 51321
+            }
+          },
+          "PDC000116__protein": {
+            "overall": {
+              "rho": 0.35350654415780786,
+              "targets": 1472,
+              "observations": 31349
+            }
+          },
+          "PDC000118__protein": {
+            "overall": {
+              "rho": 0.4514013055763067,
+              "targets": 1645,
+              "observations": 26814
+            }
+          },
+          "PDC000127__protein": {
+            "overall": {
+              "rho": 0.3363555340373316,
+              "targets": 1795,
+              "observations": 29258
+            }
+          },
+          "PDC000221__protein": {
+            "overall": {
+              "rho": 0.4080976100335439,
+              "targets": 1800,
+              "observations": 35940
+            }
+          },
+          "PDC000234__protein": {
+            "overall": {
+              "rho": 0.5345249850353496,
+              "targets": 1918,
+              "observations": 33097
+            }
+          },
+          "PDC000153__protein": {
+            "overall": {
+              "rho": 0.48394143333687256,
+              "targets": 1896,
+              "observations": 40978
+            }
+          },
+          "PDC000113__protein": {
+            "overall": {
+              "rho": 0.478093022091685,
+              "targets": 1484,
+              "observations": 26210
+            }
+          },
+          "PDC000173__protein": {
+            "overall": {
+              "rho": 0.30407710811850547,
+              "targets": 1724,
+              "observations": 27816
+            }
+          },
+          "PDC000434__protein": {
+            "overall": {
+              "rho": 0.45841631043194475,
+              "targets": 1656,
+              "observations": 27184
+            }
+          },
+          "PDC000464__protein": {
+            "overall": {
+              "rho": 0.5142682148292669,
+              "targets": 1551,
+              "observations": 13915
+            }
+          },
+          "PDC000204__protein": {
+            "overall": {
+              "rho": 0.4494616287950743,
+              "targets": 1914,
+              "observations": 51899
+            }
+          },
+          "PDC000248__protein": {
+            "overall": {
+              "rho": 0.4031197238502038,
+              "targets": 1917,
+              "observations": 53011
+            }
+          },
+          "PDC000270__protein": {
+            "overall": {
+              "rho": 0.343827458984864,
+              "targets": 1850,
+              "observations": 58134
+            }
+          },
+          "PDC000446__protein": {
+            "overall": {
+              "rho": 0.39541884544367206,
+              "targets": 1884,
+              "observations": 32666
+            }
+          }
+        },
+        "task_macro": {
+          "protein": 0.42406708843000585
+        },
+        "selection": 0.42406708843000585
+      }
+    }
+  ],
+  "completed_updates": 380,
+  "best_update": 380,
+  "early_stop": false,
+  "task_exposure": {
+    "protein": {
+      "eligible_profiles": 1296,
+      "eligible_unique_donors": 1296,
+      "exposed_unique_donors": 1296,
+      "completed_epochs": 2,
+      "sample_visits": 2902,
+      "label_visits": 4963356
+    }
+  },
+  "source_visits": {
+    "PDC000125__protein": 193,
+    "PDC000120__protein": 206,
+    "PDC000116__protein": 154,
+    "PDC000118__protein": 147,
+    "PDC000127__protein": 210,
+    "PDC000221__protein": 188,
+    "PDC000234__protein": 204,
+    "PDC000153__protein": 182,
+    "PDC000113__protein": 182,
+    "PDC000173__protein": 184,
+    "PDC000434__protein": 148,
+    "PDC000464__protein": 80,
+    "PDC000204__protein": 166,
+    "PDC000248__protein": 267,
+    "PDC000270__protein": 229,
+    "PDC000446__protein": 162
+  },
+  "source_label_visits": {
+    "PDC000125__protein": 339655,
+    "PDC000120__protein": 355330,
+    "PDC000116__protein": 211789,
+    "PDC000118__protein": 234104,
+    "PDC000127__protein": 371281,
+    "PDC000221__protein": 324838,
+    "PDC000234__protein": 376809,
+    "PDC000153__protein": 328010,
+    "PDC000113__protein": 260808,
+    "PDC000173__protein": 308846,
+    "PDC000434__protein": 238237,
+    "PDC000464__protein": 128575,
+    "PDC000204__protein": 307050,
+    "PDC000248__protein": 490833,
+    "PDC000270__protein": 390480,
+    "PDC000446__protein": 296711
+  },
+  "max_batch": 8,
+  "data_fetch_seconds": 9.89804214052856,
+  "unique_source_targets_seen": {
+    "PDC000125__protein": 1871,
+    "PDC000120__protein": 1840,
+    "PDC000116__protein": 1510,
+    "PDC000118__protein": 1674,
+    "PDC000127__protein": 1906,
+    "PDC000221__protein": 1857,
+    "PDC000234__protein": 1966,
+    "PDC000153__protein": 1946,
+    "PDC000113__protein": 1627,
+    "PDC000173__protein": 1868,
+    "PDC000434__protein": 1678,
+    "PDC000464__protein": 1653,
+    "PDC000204__protein": 1918,
+    "PDC000248__protein": 1928,
+    "PDC000270__protein": 1860,
+    "PDC000446__protein": 1942
+  },
+  "compute_seconds": 1.5838134214282036,
+  "wall_seconds_this_run": 18.01955358311534,
+  "peak_allocated_MiB": 217.34423828125,
+  "peak_reserved_MiB": 344.0,
+  "best_metrics": {
+    "source": {
+      "PDC000125__protein": {
+        "overall": {
+          "rho": 0.42866924120875566,
+          "targets": 1814,
+          "observations": 33122
+        }
+      },
+      "PDC000120__protein": {
+        "overall": {
+          "rho": 0.44189444894891045,
+          "targets": 1823,
+          "observations": 51321
+        }
+      },
+      "PDC000116__protein": {
+        "overall": {
+          "rho": 0.35350654415780786,
+          "targets": 1472,
+          "observations": 31349
+        }
+      },
+      "PDC000118__protein": {
+        "overall": {
+          "rho": 0.4514013055763067,
+          "targets": 1645,
+          "observations": 26814
+        }
+      },
+      "PDC000127__protein": {
+        "overall": {
+          "rho": 0.3363555340373316,
+          "targets": 1795,
+          "observations": 29258
+        }
+      },
+      "PDC000221__protein": {
+        "overall": {
+          "rho": 0.4080976100335439,
+          "targets": 1800,
+          "observations": 35940
+        }
+      },
+      "PDC000234__protein": {
+        "overall": {
+          "rho": 0.5345249850353496,
+          "targets": 1918,
+          "observations": 33097
+        }
+      },
+      "PDC000153__protein": {
+        "overall": {
+          "rho": 0.48394143333687256,
+          "targets": 1896,
+          "observations": 40978
+        }
+      },
+      "PDC000113__protein": {
+        "overall": {
+          "rho": 0.478093022091685,
+          "targets": 1484,
+          "observations": 26210
+        }
+      },
+      "PDC000173__protein": {
+        "overall": {
+          "rho": 0.30407710811850547,
+          "targets": 1724,
+          "observations": 27816
+        }
+      },
+      "PDC000434__protein": {
+        "overall": {
+          "rho": 0.45841631043194475,
+          "targets": 1656,
+          "observations": 27184
+        }
+      },
+      "PDC000464__protein": {
+        "overall": {
+          "rho": 0.5142682148292669,
+          "targets": 1551,
+          "observations": 13915
+        }
+      },
+      "PDC000204__protein": {
+        "overall": {
+          "rho": 0.4494616287950743,
+          "targets": 1914,
+          "observations": 51899
+        }
+      },
+      "PDC000248__protein": {
+        "overall": {
+          "rho": 0.4031197238502038,
+          "targets": 1917,
+          "observations": 53011
+        }
+      },
+      "PDC000270__protein": {
+        "overall": {
+          "rho": 0.343827458984864,
+          "targets": 1850,
+          "observations": 58134
+        }
+      },
+      "PDC000446__protein": {
+        "overall": {
+          "rho": 0.39541884544367206,
+          "targets": 1884,
+          "observations": 32666
+        }
+      }
+    },
+    "task_macro": {
+      "protein": 0.42406708843000585
+    },
+    "selection": 0.42406708843000585
+  }
+}

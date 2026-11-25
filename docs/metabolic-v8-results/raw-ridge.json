@@ -1,0 +1,611 @@
+{
+  "ridge_raw": {
+    "DepMap__dependency": {
+      "development": {
+        "rho": 0.18224786221981049,
+        "targets": 63,
+        "observations": 12663
+      },
+      "within_lineage": {
+        "lineage_macro": 0.1089699409591655,
+        "strata": {
+          "Bowel": {
+            "donors": 16,
+            "rho": 0.12063492834568024,
+            "targets": 63,
+            "observations": 1008
+          },
+          "Breast": {
+            "donors": 12,
+            "rho": 0.010989012196660042,
+            "targets": 63,
+            "observations": 756
+          },
+          "CNS/Brain": {
+            "donors": 18,
+            "rho": 0.1266728937625885,
+            "targets": 63,
+            "observations": 1134
+          },
+          "Esophagus/Stomach": {
+            "donors": 16,
+            "rho": 0.19845940172672272,
+            "targets": 63,
+            "observations": 1008
+          },
+          "Head and Neck": {
+            "donors": 13,
+            "rho": 0.13553115725517273,
+            "targets": 63,
+            "observations": 819
+          },
+          "Kidney": {
+            "donors": 11,
+            "rho": 0.17474748194217682,
+            "targets": 63,
+            "observations": 693
+          },
+          "Liver": {
+            "donors": 8,
+            "rho": 0.1318971961736679,
+            "targets": 63,
+            "observations": 504
+          },
+          "Lymphoid": {
+            "donors": 20,
+            "rho": 0.09979711472988129,
+            "targets": 63,
+            "observations": 1260
+          },
+          "Myeloid": {
+            "donors": 9,
+            "rho": -0.008465614169836044,
+            "targets": 63,
+            "observations": 567
+          },
+          "Ovary/Fallopian Tube": {
+            "donors": 9,
+            "rho": 0.029100529849529266,
+            "targets": 63,
+            "observations": 567
+          },
+          "Pancreas": {
+            "donors": 14,
+            "rho": 0.18625499308109283,
+            "targets": 63,
+            "observations": 882
+          },
+          "Skin": {
+            "donors": 11,
+            "rho": 0.10202019661664963,
+            "targets": 63,
+            "observations": 693
+          }
+        }
+      },
+      "inner_selection": 0.18980658054351807,
+      "view": "rank",
+      "penalty": 8.0,
+      "input_features": 16699,
+      "fit_donors": 706
+    },
+    "DLBCL__abundance": {
+      "development": {
+        "rho": 0.044464755803346634,
+        "targets": 47,
+        "observations": 628
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.05226282775402069,
+      "view": "rank",
+      "penalty": 8.0,
+      "input_features": 17119,
+      "fit_donors": 47
+    },
+    "CCLE__abundance": {
+      "development": {
+        "rho": 0.4132843613624573,
+        "targets": 64,
+        "observations": 11136
+      },
+      "within_lineage": {
+        "lineage_macro": 0.1968921356730991,
+        "strata": {
+          "Bowel": {
+            "donors": 15,
+            "rho": 0.07120535522699356,
+            "targets": 64,
+            "observations": 960
+          },
+          "Breast": {
+            "donors": 11,
+            "rho": 0.39772725105285645,
+            "targets": 64,
+            "observations": 704
+          },
+          "CNS/Brain": {
+            "donors": 12,
+            "rho": 0.10325612127780914,
+            "targets": 64,
+            "observations": 768
+          },
+          "Esophagus/Stomach": {
+            "donors": 19,
+            "rho": 0.2929002046585083,
+            "targets": 64,
+            "observations": 1216
+          },
+          "Kidney": {
+            "donors": 11,
+            "rho": 0.12542614340782166,
+            "targets": 64,
+            "observations": 704
+          },
+          "Lymphoid": {
+            "donors": 25,
+            "rho": 0.24933266639709473,
+            "targets": 64,
+            "observations": 1600
+          },
+          "Myeloid": {
+            "donors": 15,
+            "rho": 0.18800222873687744,
+            "targets": 64,
+            "observations": 960
+          },
+          "Pancreas": {
+            "donors": 13,
+            "rho": 0.08413461595773697,
+            "targets": 64,
+            "observations": 832
+          },
+          "Skin": {
+            "donors": 8,
+            "rho": 0.2600446343421936,
+            "targets": 64,
+            "observations": 512
+          }
+        }
+      },
+      "inner_selection": 0.43637341260910034,
+      "view": "rank",
+      "penalty": 8.0,
+      "input_features": 16699,
+      "fit_donors": 553
+    },
+    "FUSCC__abundance": {
+      "development": {
+        "rho": 0.23187106847763062,
+        "targets": 64,
+        "observations": 3328
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.1177523210644722,
+      "view": "rank",
+      "penalty": 8.0,
+      "input_features": 19062,
+      "fit_donors": 206
+    },
+    "PDC000125__protein": {
+      "development": {
+        "rho": 0.4839259386062622,
+        "targets": 61,
+        "observations": 1121
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.39443618059158325,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16057,
+      "fit_donors": 75
+    },
+    "PDC000120__protein": {
+      "development": {
+        "rho": 0.446123331785202,
+        "targets": 64,
+        "observations": 1801
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.39893120527267456,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16020,
+      "fit_donors": 91
+    },
+    "PDC000116__protein": {
+      "development": {
+        "rho": 0.3505794405937195,
+        "targets": 61,
+        "observations": 1294
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.31699633598327637,
+      "view": "rank",
+      "penalty": 1.0,
+      "input_features": 15952,
+      "fit_donors": 73
+    },
+    "PDC000118__protein": {
+      "development": {
+        "rho": 0.3769990801811218,
+        "targets": 64,
+        "observations": 1070
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.3523557782173157,
+      "view": "log",
+      "penalty": 0.05,
+      "input_features": 16000,
+      "fit_donors": 65
+    },
+    "PDC000127__protein": {
+      "development": {
+        "rho": 0.40522500872612,
+        "targets": 61,
+        "observations": 1020
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.40044325590133667,
+      "view": "log",
+      "penalty": 0.05,
+      "input_features": 16044,
+      "fit_donors": 93
+    },
+    "PDC000221__protein": {
+      "development": {
+        "rho": 0.38078010082244873,
+        "targets": 62,
+        "observations": 1275
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.40659138560295105,
+      "view": "rank",
+      "penalty": 1.0,
+      "input_features": 16069,
+      "fit_donors": 86
+    },
+    "PDC000234__protein": {
+      "development": {
+        "rho": 0.4300305247306824,
+        "targets": 64,
+        "observations": 1099
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.38928666710853577,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16054,
+      "fit_donors": 90
+    },
+    "PDC000153__protein": {
+      "development": {
+        "rho": 0.4216359853744507,
+        "targets": 60,
+        "observations": 1269
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.3749779462814331,
+      "view": "log",
+      "penalty": 0.05,
+      "input_features": 16039,
+      "fit_donors": 87
+    },
+    "PDC000113__protein": {
+      "development": {
+        "rho": 0.28315046429634094,
+        "targets": 57,
+        "observations": 989
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.316536009311676,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16034,
+      "fit_donors": 74
+    },
+    "PDC000173__protein": {
+      "development": {
+        "rho": 0.2385149449110031,
+        "targets": 59,
+        "observations": 942
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.21136270463466644,
+      "view": "rank",
+      "penalty": 1.0,
+      "input_features": 16026,
+      "fit_donors": 88
+    },
+    "PDC000434__protein": {
+      "development": {
+        "rho": 0.3225603401660919,
+        "targets": 63,
+        "observations": 1043
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.33435720205307007,
+      "view": "rank",
+      "penalty": 1.0,
+      "input_features": 16032,
+      "fit_donors": 70
+    },
+    "PDC000464__protein": {
+      "development": {
+        "rho": 0.5591310858726501,
+        "targets": 62,
+        "observations": 556
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.4825053811073303,
+      "view": "rank",
+      "penalty": 8.0,
+      "input_features": 16001,
+      "fit_donors": 32
+    },
+    "PDC000204__protein": {
+      "development": {
+        "rho": 0.5142010450363159,
+        "targets": 64,
+        "observations": 1704
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.4965682923793793,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16036,
+      "fit_donors": 71
+    },
+    "PDC000248__protein": {
+      "development": {
+        "rho": 0.536751389503479,
+        "targets": 64,
+        "observations": 1799
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.4244809150695801,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 17213,
+      "fit_donors": 121
+    },
+    "PDC000270__protein": {
+      "development": {
+        "rho": 0.4435231685638428,
+        "targets": 64,
+        "observations": 2061
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.365190327167511,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16035,
+      "fit_donors": 103
+    },
+    "PDC000446__protein": {
+      "development": {
+        "rho": 0.4362529516220093,
+        "targets": 61,
+        "observations": 1074
+      },
+      "within_lineage": {
+        "lineage_macro": null,
+        "strata": {}
+      },
+      "inner_selection": 0.36428529024124146,
+      "view": "rank",
+      "penalty": 0.05,
+      "input_features": 16041,
+      "fit_donors": 77
+    },
+    "CCLE_TMT": {
+      "development": {
+        "rho": 0.4592636227607727,
+        "targets": 58,
+        "observations": 3070
+      },
+      "within_lineage": {
+        "lineage_macro": 0.3904448598623276,
+        "strata": {
+          "Bowel": {
+            "donors": 8,
+            "rho": 0.42042607069015503,
+            "targets": 38,
+            "observations": 304
+          },
+          "Esophagus/Stomach": {
+            "donors": 9,
+            "rho": 0.3604636490345001,
+            "targets": 38,
+            "observations": 336
+          }
+        }
+      },
+      "inner_selection": 0.456070214509964,
+      "view": "log",
+      "penalty": 1.0,
+      "input_features": 16690,
+      "fit_donors": 217
+    },
+    "PRISM": {
+      "development": {
+        "rho": 0.060720548033714294,
+        "targets": 64,
+        "observations": 6624
+      },
+      "within_lineage": {
+        "lineage_macro": 0.011237180884927511,
+        "strata": {
+          "Bowel": {
+            "donors": 11,
+            "rho": 0.05269789695739746,
+            "targets": 56,
+            "observations": 479
+          },
+          "Breast": {
+            "donors": 8,
+            "rho": -0.10052910447120667,
+            "targets": 9,
+            "observations": 72
+          },
+          "CNS/Brain": {
+            "donors": 17,
+            "rho": 0.04220222309231758,
+            "targets": 56,
+            "observations": 644
+          },
+          "Esophagus/Stomach": {
+            "donors": 16,
+            "rho": 0.030833614990115166,
+            "targets": 64,
+            "observations": 738
+          },
+          "Head and Neck": {
+            "donors": 11,
+            "rho": 0.20202019810676575,
+            "targets": 9,
+            "observations": 99
+          },
+          "Kidney": {
+            "donors": 11,
+            "rho": 0.012550249695777893,
+            "targets": 56,
+            "observations": 469
+          },
+          "Liver": {
+            "donors": 8,
+            "rho": -0.039682537317276,
+            "targets": 9,
+            "observations": 72
+          },
+          "Lymphoid": {
+            "donors": 17,
+            "rho": -0.04183007776737213,
+            "targets": 9,
+            "observations": 143
+          },
+          "Myeloid": {
+            "donors": 12,
+            "rho": -0.012276615016162395,
+            "targets": 9,
+            "observations": 105
+          },
+          "Pancreas": {
+            "donors": 15,
+            "rho": -0.03361403942108154,
+            "targets": 64,
+            "observations": 739
+          }
+        }
+      },
+      "inner_selection": 0.03830075263977051,
+      "view": "rank",
+      "penalty": 1.0,
+      "input_features": 16699,
+      "fit_donors": 546
+    },
+    "ProCan": {
+      "development": {
+        "rho": 0.42309334874153137,
+        "targets": 57,
+        "observations": 5086
+      },
+      "within_lineage": {
+        "lineage_macro": 0.36238230764865875,
+        "strata": {
+          "Bowel": {
+            "donors": 12,
+            "rho": 0.3854624927043915,
+            "targets": 33,
+            "observations": 363
+          },
+          "Breast": {
+            "donors": 11,
+            "rho": 0.4587481915950775,
+            "targets": 36,
+            "observations": 373
+          },
+          "CNS/Brain": {
+            "donors": 8,
+            "rho": 0.3095237910747528,
+            "targets": 26,
+            "observations": 208
+          },
+          "Esophagus/Stomach": {
+            "donors": 16,
+            "rho": 0.42961063981056213,
+            "targets": 40,
+            "observations": 535
+          },
+          "Lymphoid": {
+            "donors": 23,
+            "rho": 0.30425652861595154,
+            "targets": 39,
+            "observations": 784
+          },
+          "Myeloid": {
+            "donors": 12,
+            "rho": 0.28669220209121704,
+            "targets": 30,
+            "observations": 326
+          }
+        }
+      },
+      "inner_selection": 0.40227875113487244,
+      "view": "log",
+      "penalty": 1.0,
+      "input_features": 16697,
+      "fit_donors": 402
+    }
+  }
+}

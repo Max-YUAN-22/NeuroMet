@@ -1,0 +1,37 @@
+{
+  "mode": "verify_compass_gide",
+  "device": "cpu",
+  "batch_size": 16,
+  "seed": 42,
+  "python": "3.12.14",
+  "platform": "Darwin arm64",
+  "immuno_compass": "2.5.3",
+  "torch": "2.10.0",
+  "config_sha256": "371671614191c749f12e3ecdb6d02703db4b9787b70903add220c0c6775b1dea",
+  "input_sha256": "7c18506350ebff9f121987526399fca86d3d7dce04953136bda7b03bbbefa745",
+  "pt_sha256": "4fd174b45be816f3b1b3da32541a1c99d76771b37744a3292da977b2e0f71234",
+  "pt_exposure": "TCGA-only COMPASS pretraining",
+  "n_samples": 73,
+  "n_genes": 15672,
+  "extract_shape": [
+    73,
+    44
+  ],
+  "extract_includes_cancer_token": true,
+  "project_long_shape": [
+    3139,
+    32
+  ],
+  "project_tensor_shape": [
+    73,
+    43,
+    32
+  ],
+  "trainable_stored_backbone_parameters": 0,
+  "gide_clinical_sha256": "68fe1ca9eef5ed09e09d9f703df8699d1c46eea78fe6ee6d9eb9ca372fc666ec",
+  "official_loco_sha256": "83f4b1dd1068713c50bb78ea0b3ee8586049da357f19ebb9bec9f6dbbfcee851",
+  "official_loco_exposure": "Official PFT excluding Gide; reference only",
+  "local_native_loco_match": true,
+  "local_native_loco_max_abs_difference": 0.0,
+  "web_server_prediction_parity": "not checked"
+}

@@ -1,0 +1,1077 @@
+{
+  "model": "official external cohort checkpoint; adapted RNA input, no refitting",
+  "gene_input": "inverse log2(TPM+1) on frozen SKCM expression; author graph and frozen training weights",
+  "official_checkpoint_sha256": "3d79df592314380ba3f7e1ef8327dfdc4d2d7e9bc156697cf6d38ac64af83811",
+  "official_config_sha256": "f8a38cc09b43b6a167ff73b8fe454556963034819cd80c5cfe4272f662f31d45",
+  "graph_sha256": "289b21ab7242fd24a21d34c6aac9245a243d6bf0f0894b3f077264c2268f5038",
+  "aliases_only_nonoverlap": true,
+  "available_rna_genes": 2021,
+  "official_rna_genes": 2184,
+  "skcm_query_profiles": 64,
+  "matched_nodes_by_target": {
+    "PDC000739_RP_Negative": {
+      "16": 182
+    },
+    "PDC000739_RP_Positive": {
+      "19": 2853
+    },
+    "PDC000740_HILIC_Negative": {
+      "145": 129,
+      "151": 871,
+      "12": 3404,
+      "28": 192,
+      "17": 125,
+      "31": 2853,
+      "169": 821
+    },
+    "PDC000740_HILIC_Positive": {
+      "67": 1691,
+      "44": 1068
+    }
+  },
+  "scores": {
+    "all": {
+      "model": {
+        "metabolite": -0.10249871987236397,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": 0.24874411302982727,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": [
+          -0.5210583266094944,
+          -0.16888605632303275
+        ],
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": -0.10249871987236397,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": 0.24874411302982727,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": [
+              -0.5210583266094944,
+              -0.16888605632303275
+            ],
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {
+        "PDC000739_RP_Negative": {
+          "targets": 1,
+          "observations": 64,
+          "model": -0.25434981684981683,
+          "ridge": 0.30558608058608056,
+          "paired_ci95": [
+            -0.929676026392018,
+            -0.13810024169945057
+          ],
+          "targets_detail": [
+            {
+              "index": 16,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.25434981684981683,
+              "ridge": 0.30558608058608056
+            }
+          ]
+        },
+        "PDC000739_RP_Positive": {
+          "targets": 1,
+          "observations": 64,
+          "model": 0.05274725274725273,
+          "ridge": 0.47472527472527465,
+          "paired_ci95": [
+            -0.7625984209711032,
+            -0.05905689024027869
+          ],
+          "targets_detail": [
+            {
+              "index": 19,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": 0.05274725274725273,
+              "ridge": 0.47472527472527465
+            }
+          ]
+        },
+        "PDC000740_HILIC_Negative": {
+          "targets": 7,
+          "observations": 448,
+          "model": -0.05021923846381501,
+          "ridge": 0.23824568288854,
+          "paired_ci95": [
+            -0.4423434061373563,
+            -0.13105800517234253
+          ],
+          "targets_detail": [
+            {
+              "index": 145,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.14281135531135533,
+              "ridge": 0.10073260073260074
+            },
+            {
+              "index": 151,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": 0.12793040293040295,
+              "ridge": 0.3888736263736264
+            },
+            {
+              "index": 12,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.1824175824175824,
+              "ridge": -0.07289377289377291
+            },
+            {
+              "index": 28,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.06870499891703469,
+              "ridge": 0.17760989010988998
+            },
+            {
+              "index": 17,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": 0.021657509157509133,
+              "ridge": 0.25027472527472516
+            },
+            {
+              "index": 31,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.04313186813186814,
+              "ridge": 0.34908424908424895
+            },
+            {
+              "index": 169,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.06405677655677654,
+              "ridge": 0.4740384615384616
+            }
+          ]
+        },
+        "PDC000740_HILIC_Positive": {
+          "targets": 2,
+          "observations": 128,
+          "model": -0.15817307692307683,
+          "ridge": -0.023580586080586097,
+          "paired_ci95": [
+            -0.34687151651972026,
+            0.09292087738419884
+          ],
+          "targets_detail": [
+            {
+              "index": 67,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.10238095238095225,
+              "ridge": 0.06153846153846148
+            },
+            {
+              "index": 44,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.21396520146520143,
+              "ridge": -0.10869963369963367
+            }
+          ]
+        }
+      }
+    },
+    "known": {
+      "model": {
+        "metabolite": -0.10249871987236397,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": 0.24874411302982727,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": [
+          -0.5210583266094944,
+          -0.16888605632303275
+        ],
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": -0.10249871987236397,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": 0.24874411302982727,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": [
+              -0.5210583266094944,
+              -0.16888605632303275
+            ],
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {
+        "PDC000739_RP_Negative": {
+          "targets": 1,
+          "observations": 64,
+          "model": -0.25434981684981683,
+          "ridge": 0.30558608058608056,
+          "paired_ci95": [
+            -0.929676026392018,
+            -0.13810024169945057
+          ]
+        },
+        "PDC000739_RP_Positive": {
+          "targets": 1,
+          "observations": 64,
+          "model": 0.05274725274725273,
+          "ridge": 0.47472527472527465,
+          "paired_ci95": [
+            -0.7625984209711032,
+            -0.05905689024027869
+          ]
+        },
+        "PDC000740_HILIC_Negative": {
+          "targets": 7,
+          "observations": 448,
+          "model": -0.05021923846381501,
+          "ridge": 0.23824568288854,
+          "paired_ci95": [
+            -0.4423434061373563,
+            -0.13105800517234253
+          ]
+        },
+        "PDC000740_HILIC_Positive": {
+          "targets": 2,
+          "observations": 128,
+          "model": -0.15817307692307683,
+          "ridge": -0.023580586080586097,
+          "paired_ci95": [
+            -0.34687151651972026,
+            0.09292087738419884
+          ]
+        }
+      }
+    },
+    "canonical": {
+      "model": {
+        "metabolite": -0.10249871987236397,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": 0.24874411302982727,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": [
+          -0.5210583266094944,
+          -0.16888605632303275
+        ],
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": -0.10249871987236397,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": 0.24874411302982727,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": [
+              -0.5210583266094944,
+              -0.16888605632303275
+            ],
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {
+        "PDC000739_RP_Negative": {
+          "targets": 1,
+          "observations": 64,
+          "model": -0.25434981684981683,
+          "ridge": 0.30558608058608056,
+          "paired_ci95": [
+            -0.929676026392018,
+            -0.13810024169945057
+          ]
+        },
+        "PDC000739_RP_Positive": {
+          "targets": 1,
+          "observations": 64,
+          "model": 0.05274725274725273,
+          "ridge": 0.47472527472527465,
+          "paired_ci95": [
+            -0.7625984209711032,
+            -0.05905689024027869
+          ]
+        },
+        "PDC000740_HILIC_Negative": {
+          "targets": 7,
+          "observations": 448,
+          "model": -0.05021923846381501,
+          "ridge": 0.23824568288854,
+          "paired_ci95": [
+            -0.4423434061373563,
+            -0.13105800517234253
+          ]
+        },
+        "PDC000740_HILIC_Positive": {
+          "targets": 2,
+          "observations": 128,
+          "model": -0.15817307692307683,
+          "ridge": -0.023580586080586097,
+          "paired_ci95": [
+            -0.34687151651972026,
+            0.09292087738419884
+          ]
+        }
+      }
+    },
+    "strict_known": {
+      "model": {
+        "metabolite": -0.10249871987236397,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": 0.24874411302982727,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": [
+          -0.5210583266094944,
+          -0.16888605632303275
+        ],
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": -0.10249871987236397,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": 0.24874411302982727,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": [
+              -0.5210583266094944,
+              -0.16888605632303275
+            ],
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {
+        "PDC000739_RP_Negative": {
+          "targets": 1,
+          "observations": 64,
+          "model": -0.25434981684981683,
+          "ridge": 0.30558608058608056,
+          "paired_ci95": [
+            -0.929676026392018,
+            -0.13810024169945057
+          ]
+        },
+        "PDC000739_RP_Positive": {
+          "targets": 1,
+          "observations": 64,
+          "model": 0.05274725274725273,
+          "ridge": 0.47472527472527465,
+          "paired_ci95": [
+            -0.7625984209711032,
+            -0.05905689024027869
+          ]
+        },
+        "PDC000740_HILIC_Negative": {
+          "targets": 7,
+          "observations": 448,
+          "model": -0.05021923846381501,
+          "ridge": 0.23824568288854,
+          "paired_ci95": [
+            -0.4423434061373563,
+            -0.13105800517234253
+          ]
+        },
+        "PDC000740_HILIC_Positive": {
+          "targets": 2,
+          "observations": 128,
+          "model": -0.15817307692307683,
+          "ridge": -0.023580586080586097,
+          "paired_ci95": [
+            -0.34687151651972026,
+            0.09292087738419884
+          ]
+        }
+      }
+    },
+    "mapped": {
+      "model": {
+        "metabolite": -0.10249871987236397,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": 0.24874411302982727,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": [
+          -0.5210583266094944,
+          -0.16888605632303275
+        ],
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": -0.10249871987236397,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": 0.24874411302982727,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": [
+              -0.5210583266094944,
+              -0.16888605632303275
+            ],
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {
+        "PDC000739_RP_Negative": {
+          "targets": 1,
+          "observations": 64,
+          "model": -0.25434981684981683,
+          "ridge": 0.30558608058608056,
+          "paired_ci95": [
+            -0.929676026392018,
+            -0.13810024169945057
+          ],
+          "targets_detail": [
+            {
+              "index": 16,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.25434981684981683,
+              "ridge": 0.30558608058608056
+            }
+          ]
+        },
+        "PDC000739_RP_Positive": {
+          "targets": 1,
+          "observations": 64,
+          "model": 0.05274725274725273,
+          "ridge": 0.47472527472527465,
+          "paired_ci95": [
+            -0.7625984209711032,
+            -0.05905689024027869
+          ],
+          "targets_detail": [
+            {
+              "index": 19,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": 0.05274725274725273,
+              "ridge": 0.47472527472527465
+            }
+          ]
+        },
+        "PDC000740_HILIC_Negative": {
+          "targets": 7,
+          "observations": 448,
+          "model": -0.05021923846381501,
+          "ridge": 0.23824568288854,
+          "paired_ci95": [
+            -0.4423434061373563,
+            -0.13105800517234253
+          ],
+          "targets_detail": [
+            {
+              "index": 145,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.14281135531135533,
+              "ridge": 0.10073260073260074
+            },
+            {
+              "index": 151,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": 0.12793040293040295,
+              "ridge": 0.3888736263736264
+            },
+            {
+              "index": 12,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.1824175824175824,
+              "ridge": -0.07289377289377291
+            },
+            {
+              "index": 28,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.06870499891703469,
+              "ridge": 0.17760989010988998
+            },
+            {
+              "index": 17,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": 0.021657509157509133,
+              "ridge": 0.25027472527472516
+            },
+            {
+              "index": 31,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.04313186813186814,
+              "ridge": 0.34908424908424895
+            },
+            {
+              "index": 169,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.06405677655677654,
+              "ridge": 0.4740384615384616
+            }
+          ]
+        },
+        "PDC000740_HILIC_Positive": {
+          "targets": 2,
+          "observations": 128,
+          "model": -0.15817307692307683,
+          "ridge": -0.023580586080586097,
+          "paired_ci95": [
+            -0.34687151651972026,
+            0.09292087738419884
+          ],
+          "targets_detail": [
+            {
+              "index": 67,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.10238095238095225,
+              "ridge": 0.06153846153846148
+            },
+            {
+              "index": 44,
+              "identity": "reliable_compound_or_lipid_identity",
+              "imputation": "none",
+              "donors": 64,
+              "model": -0.21396520146520143,
+              "ridge": -0.10869963369963367
+            }
+          ]
+        }
+      }
+    },
+    "original_mapped": {
+      "model": {
+        "metabolite": null,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": null,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": null,
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {}
+    },
+    "leave_skcm_out": {
+      "model": {
+        "metabolite": null,
+        "lipid": null,
+        "metabolism": null
+      },
+      "ridge": {
+        "metabolite": null,
+        "lipid": null,
+        "metabolism": null
+      },
+      "paired_ci95": {
+        "metabolite": null,
+        "lipid": null,
+        "metabolism": null
+      },
+      "studies": {
+        "CPTAC-SKCM": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "Cherkaoui_Medium1_FIA": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "DLBCL__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        },
+        "FUSCC__abundance": {
+          "model": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "ridge": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          },
+          "paired_ci95": {
+            "metabolite": null,
+            "lipid": null,
+            "metabolism": null
+          }
+        }
+      },
+      "panels": {}
+    }
+  }
+}

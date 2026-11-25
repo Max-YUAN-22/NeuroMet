@@ -1,0 +1,124 @@
+{
+  "enzyme_total": 1007,
+  "enzyme_single_gene": 606,
+  "enzyme_partial_ec": 66,
+  "learnable_enzyme_to_path_edges": 0,
+  "fixed_path_enzyme_edges": 2896,
+  "static_mixing_rank": 43,
+  "largest_pathways": [
+    [
+      "Metabolism",
+      1971
+    ],
+    [
+      "Metabolism of lipids",
+      687
+    ],
+    [
+      "Transport of small molecules",
+      676
+    ],
+    [
+      "Metabolism of amino acids and derivatives",
+      338
+    ],
+    [
+      "Metabolism of carbohydrates and carbohydrate derivatives",
+      279
+    ]
+  ],
+  "nested_pairs_95": 61,
+  "highest_jaccard": [
+    {
+      "path_a": "Aerobic respiration and respiratory electron transport",
+      "path_b": "Respiratory electron transport",
+      "jaccard": 0.6431924882629108,
+      "smaller_containment": 1.0
+    },
+    {
+      "path_a": "Cellular response to hypoxia",
+      "path_b": "Metabolism of polyamines",
+      "jaccard": 0.4166666666666667,
+      "smaller_containment": 0.6818181818181818
+    },
+    {
+      "path_a": "Metabolism",
+      "path_b": "Metabolism of lipids",
+      "jaccard": 0.3485540334855403,
+      "smaller_containment": 1.0
+    },
+    {
+      "path_a": "Transport of small molecules",
+      "path_b": "SLC-mediated transmembrane transport",
+      "jaccard": 0.3269230769230769,
+      "smaller_containment": 1.0
+    },
+    {
+      "path_a": "Cellular response to hypoxia",
+      "path_b": "ABC-family protein mediated transport",
+      "jaccard": 0.3063063063063063,
+      "smaller_containment": 0.5862068965517241
+    }
+  ],
+  "local_token_cosine_before_context_median": 0.7529312372207642,
+  "prior": {
+    "shape": [
+      43,
+      44
+    ],
+    "nonzero": 154,
+    "max": 0.9236700534820557
+  },
+  "actual_shapes": {
+    "rna_path": [
+      32,
+      44,
+      384
+    ],
+    "adapted": [
+      32,
+      44,
+      384
+    ],
+    "abundance": [
+      32,
+      2560
+    ],
+    "residual": [
+      32,
+      2560
+    ],
+    "contrast": [
+      32,
+      2
+    ],
+    "global_distill": [
+      32,
+      32
+    ]
+  },
+  "parameters": {
+    "foundation": 10778569,
+    "student": 208706,
+    "legacy_clinical_head": 22116
+  },
+  "default_adapter_unchanged_after_distill_bias_ablation": true,
+  "direct_head_max_delta": 1.000001072883606,
+  "legacy_no_prior_path_permutation_max_logit_diff": 0.0,
+  "clinical_gradients": [
+    {
+      "alpha_metabolic": 2.503720760345459,
+      "alpha_interaction": 0.4225047826766968,
+      "metabolic.weight": 0.0,
+      "immune_reads_metabolic.in_proj_weight": 0.0,
+      "interaction_effect.1.weight": 0.0
+    },
+    {
+      "alpha_metabolic": 2.480238914489746,
+      "alpha_interaction": 0.4202095866203308,
+      "metabolic.weight": 1.9525415897369385,
+      "immune_reads_metabolic.in_proj_weight": 0.08036056160926819,
+      "interaction_effect.1.weight": 0.12703727185726166
+    }
+  ]
+}

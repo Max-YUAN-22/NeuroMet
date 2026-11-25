@@ -1,0 +1,33 @@
+{
+  "version": "v8-search-v1",
+  "gpu_reference_profiles_s": 13.7,
+  "fixed_eval_seed": 3019,
+  "inner_split": "v8-hpo-inner-v1",
+  "full_joint_compatible_counts": {
+    "direct": 1209323520000000,
+    "jepa": 683267788800000000,
+    "tahoe": 683267788800000000
+  },
+  "factored_counts": {
+    "architecture": {
+      "direct": 1296000,
+      "jepa": 6480000,
+      "tahoe": 6480000
+    },
+    "optimizer": {
+      "direct": 933120000,
+      "jepa": 105442560000,
+      "tahoe": 105442560000
+    }
+  },
+  "core_counts": {
+    "direct": 63,
+    "jepa": 63,
+    "tahoe": 63
+  },
+  "core_reference_gpu_hours": 171.67883211678833,
+  "gpu_hours_note": "Reference student compute only at batch 8 and d=192; excludes validation, teacher and Tahoe pretraining. Larger models must be measured.",
+  "full_joint_materialization": "Core and extended batches are enumerated below. Other compatible counterparts remain unenumerated in the factored joint space.",
+  "enumerated_compatible": 944,
+  "enumerated_incompatible": 72
+}

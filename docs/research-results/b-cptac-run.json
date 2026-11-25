@@ -1,0 +1,195 @@
+{
+  "stage_a_sha256": "e15ec0ac7abb2e201ca9d77a2379dc425dd028ae28e35e7832c2b4f1eccb9147",
+  "checkpoint_sha256": "54b58f9faa688a4e69ad4b728f1191b67835ca2bd32ef7a04bd424c686d38ab8",
+  "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+  "git_revision": null,
+  "device": "cpu",
+  "config": {
+    "anchor": "PDC000125",
+    "external": "PDC000439",
+    "scope": "study_relative_auxiliary",
+    "seed": 3019,
+    "split_seed": 202411,
+    "validation_fraction": 0.2,
+    "threads": 4,
+    "batch_size": 24,
+    "width": 32,
+    "teacher_epochs": 3,
+    "student_epochs": 5,
+    "lr": 0.001,
+    "min_protein_samples": 10,
+    "ridge_penalty": 10,
+    "temperature": 0.2,
+    "contrasts": {
+      "glycolytic_vs_respiratory_proteins": [
+        "R-HSA-70171",
+        "R-HSA-611105"
+      ],
+      "cholesterol_synthesis_vs_fatty_acid_oxidation_proteins": [
+        "R-HSA-191273",
+        "R-HSA-77289"
+      ]
+    }
+  },
+  "gate": {
+    "split_approved": true,
+    "scope": "study_held_out",
+    "reasons": [],
+    "reference_pool_uses_test_study_material": false,
+    "interpretation": "shared-reference held-out evaluation"
+  },
+  "split_sha256": "a24d3ebd9e40960d41b1532a1afbcf43e2ce44ffe94997bffedae29be9ef09af",
+  "counts": {
+    "PDC000439": {
+      "test": 136
+    },
+    "PDC000125": {
+      "train": 75,
+      "validation": 19
+    },
+    "PDC000113": {
+      "train": 74,
+      "validation": 19
+    },
+    "PDC000116": {
+      "train": 76,
+      "validation": 20
+    },
+    "PDC000118": {
+      "train": 65,
+      "validation": 17
+    },
+    "PDC000120": {
+      "train": 96,
+      "validation": 25
+    },
+    "PDC000127": {
+      "train": 88,
+      "validation": 22
+    },
+    "PDC000153": {
+      "train": 88,
+      "validation": 22
+    },
+    "PDC000173": {
+      "train": 84,
+      "validation": 21
+    },
+    "PDC000180": {
+      "train": 134,
+      "validation": 34
+    },
+    "PDC000204": {
+      "train": 79,
+      "validation": 20
+    },
+    "PDC000221": {
+      "train": 85,
+      "validation": 22
+    },
+    "PDC000234": {
+      "train": 86,
+      "validation": 22
+    },
+    "PDC000248": {
+      "train": 120,
+      "validation": 30
+    },
+    "PDC000270": {
+      "train": 109,
+      "validation": 28
+    },
+    "PDC000434": {
+      "train": 69,
+      "validation": 18
+    },
+    "PDC000446": {
+      "train": 76,
+      "validation": 19
+    },
+    "PDC000464": {
+      "train": 32,
+      "validation": 9
+    }
+  },
+  "sources": {
+    "PDC000439": {
+      "rna": "212360117e8c406ba57def07faeb51bf652e74ec31d742bb575c276dfb677cce",
+      "protein": "6793427e9d399eeda5b94682a299b5edfa92e52f5b0676040d3d833ee24035b3"
+    },
+    "PDC000125": {
+      "rna": "155c6e370a58fda90fac9e3ee88b2d94f6074a2d2ce39eec4038ac97f3a0f077",
+      "protein": "e4c3983d42db6ebd18db94394e2c47418855e578dda901c90ab1a668bb059973"
+    },
+    "PDC000113": {
+      "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+      "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+    },
+    "PDC000116": {
+      "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+      "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+    },
+    "PDC000118": {
+      "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+      "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+    },
+    "PDC000120": {
+      "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+      "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+    },
+    "PDC000127": {
+      "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+      "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+    },
+    "PDC000153": {
+      "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+      "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+    },
+    "PDC000173": {
+      "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+      "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+    },
+    "PDC000180": {
+      "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+      "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+    },
+    "PDC000204": {
+      "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+      "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+    },
+    "PDC000221": {
+      "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+      "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+    },
+    "PDC000234": {
+      "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+      "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+    },
+    "PDC000248": {
+      "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+      "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+    },
+    "PDC000270": {
+      "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+      "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+    },
+    "PDC000434": {
+      "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+      "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+    },
+    "PDC000446": {
+      "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+      "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+    },
+    "PDC000464": {
+      "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+      "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+    }
+  },
+  "phase1_checkpoint_sha256": "f58e0feee8568cb876609a038dd158e25cb691d829998a41a74043cab8dbb480",
+  "parameters": {
+    "student": 208706,
+    "teacher": 249472,
+    "adapted_vae": 502048
+  }
+}

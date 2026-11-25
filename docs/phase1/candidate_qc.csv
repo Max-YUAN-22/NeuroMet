@@ -1,0 +1,24 @@
+study,official_platform,cancer,paired,case_qc_passed,qualified_for_ucec_transfer,mean_registry_rna_coverage,mean_registry_protein_coverage,tcga_barcode_cases,transfer_limitation
+PDC000113,iTRAQ4,OV,93,93,False,1.0,0.7264784946236559,93,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000116,TMT10,COAD,96,96,False,1.0,0.7214710202991453,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000118,TMT10,OV,82,82,False,1.0,0.7527360850531583,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000120,TMT10,BRCA,121,121,False,1.0,0.7948982835346472,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000125,TMT10,UCEC,95,94,True,1.0,0.8132085020242915,0,
+PDC000127,TMT10,ccRCC,110,110,False,1.0,0.8078379953379954,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000153,TMT10,LUAD,110,110,False,1.0,0.8096736596736597,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000173,iTRAQ4,BRCA,105,105,False,1.0,0.7791666666666667,105,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000180,TMT11,BC,186,168,False,0.9983974358974359,0.6151692169837331,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000198,TMT11,LIHC,0,0,False,,,,No RNA mapping in CPGTA registry
+PDC000204,TMT11,GBM,99,99,False,1.0,0.8343855218855218,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000214,iTRAQ4,GC,23,0,False,1.0,0.7837931995540691,0,no unique case/primary tumor protein crosswalk
+PDC000219,TMT10,LUAD,0,0,False,,,,No RNA mapping in CPGTA registry
+PDC000221,TMT11,HNSCC,108,107,False,1.0,0.7972162867996201,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000234,TMT11,LUSC,108,108,False,1.0,0.8164767331433999,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000248,TMT10,PDAC,150,150,False,0.9983974358974359,0.822991452991453,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000270,TMT11,PDAC,137,137,False,1.0,0.7809400149728617,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000434,TMT11,LUAD,87,87,False,1.0,0.7555813439434129,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000439,TMT11,UCEC,138,136,True,1.0,0.8172031772575251,0,
+PDC000446,TMT11,GBM,96,95,False,1.0,0.8282251602564102,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000464,TMT11,Non-ccRCC,41,41,False,1.0,0.7865462789243277,0,per-study reference/normalization scale continuity and cross-study identity unverified
+PDC000514,TMT11,GBM,0,0,False,,,,No RNA mapping in CPGTA registry
+PDC000519,TMT10,OSCC,0,0,False,,,,No RNA mapping in CPGTA registry

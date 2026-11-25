@@ -1,0 +1,146 @@
+{
+  "CCLE_metabolomics": {
+    "role": "matrix_permission_review",
+    "source": "https://doi.org/10.1038/s41591-019-0404-8",
+    "matrix_dimension": [
+      928,
+      225
+    ],
+    "source_observed_labels": 189615,
+    "paired_rows": 680,
+    "paired_profiles": 680,
+    "paired_donors": 667,
+    "historical_panel_rows": 727,
+    "historical_rows_recovered": 663,
+    "original_panel_by_reason": {
+      "paired_matrix_permission_review": 663,
+      "cellosaurus_problematic": 36,
+      "conflicting_identifiers": 16,
+      "protected": 12
+    },
+    "paired_finite_observations": 140074,
+    "fitting_rows_if_terms_clear": 404,
+    "fitting_values_if_terms_clear": 83083,
+    "RNA_sources": {
+      "DepMap_24Q2": 675,
+      "CMP_20260323": 5
+    },
+    "source_conditions": {},
+    "exclusion_funnel": {
+      "paired_matrix_permission_review": 680,
+      "protected": 184,
+      "cellosaurus_problematic": 41,
+      "conflicting_identifiers": 18,
+      "missing_or_failed_rna": 5
+    },
+    "annotations": {
+      "targeted named compound": 136,
+      "targeted lipid sum composition": 89
+    },
+    "source_sha256": {
+      "descriptors": "214a31514d813687c2c7b0786c0c57e8c6fc9aaafc3a160418c06774a73f3fea",
+      "raw_matrix": "214a31514d813687c2c7b0786c0c57e8c6fc9aaafc3a160418c06774a73f3fea",
+      "identity_ledger": "39210456d5aac776ce1b2955b71e393af4b53c6b68d44fe72f1ecacda4a7f858"
+    },
+    "paired_matrix_sha256": "c7edac52d132ecf801af59a16fc48276ee2b454c17a788bcb87ff3c40a13d9b8",
+    "methods": "Original author raw sheet, Broad cleaned export used only to prove the row alignment.",
+    "terms_sources": [
+      "https://sites.broadinstitute.org/ccle/datasets",
+      "https://forum.depmap.org/t/ccle-terms-and-conditions/1372"
+    ]
+  },
+  "Cherkaoui": {
+    "role": "matrix_permission_review",
+    "source": "https://doi.org/10.15252/msb.202211033",
+    "matrix_dimension": [
+      1139,
+      1809
+    ],
+    "source_observed_labels": 2060451,
+    "paired_rows": 497,
+    "paired_profiles": 77,
+    "paired_donors": 77,
+    "historical_panel_rows": 0,
+    "historical_rows_recovered": 0,
+    "original_panel_by_reason": {},
+    "paired_finite_observations": 899073,
+    "fitting_rows_if_terms_clear": 273,
+    "fitting_values_if_terms_clear": 493857,
+    "RNA_sources": {
+      "DepMap_24Q2": 449,
+      "CMP_20260323": 48
+    },
+    "source_conditions": {
+      "Medium1": 280,
+      "Other": 139,
+      "Medium2": 54,
+      "Medium5": 24
+    },
+    "exclusion_funnel": {
+      "protected": 546,
+      "paired_matrix_permission_review": 497,
+      "unresolved_donor": 54,
+      "cellosaurus_problematic": 24,
+      "conflicting_identifiers": 18
+    },
+    "annotations": {
+      "tentative exact-mass match": 1809
+    },
+    "source_sha256": {
+      "descriptors": "1032b65dae0cc024531cb6a89a4853ef5b82e630d75bedb8b49a2e12da87a915",
+      "raw_matrix": "6fcb34014a1aade33ed921a0ca87ab586298433abac568d738cafe33467c3a85",
+      "identity_ledger": "39210456d5aac776ce1b2955b71e393af4b53c6b68d44fe72f1ecacda4a7f858"
+    },
+    "paired_matrix_sha256": "c5f24c8b5f35b628b164d2058d99fd9c64ce069defad4473eba3040b2b398f9d",
+    "methods": "Original non-normalized ion intensities and author QC-active injection crosswalk.",
+    "terms_sources": [
+      "https://raw.githubusercontent.com/zamboni-lab/CCL180-analysis/b9b1cdc6f3730e8924321cc1ed62530c348fc040/LICENSE",
+      "https://doi.org/10.3929/ethz-b-000511784"
+    ]
+  },
+  "ethz_admission": {
+    "source": "https://doi.org/10.3929/ethz-b-000511784",
+    "bitstream": "https://www.research-collection.ethz.ch/server/api/core/bitstreams/c3737fa0-7e05-4749-b4a2-af4df64ed054",
+    "license": "CC BY 4.0",
+    "source_size": {
+      "active_MS1_injections": 1153,
+      "unresolved_injections_in_pair_candidates": 0,
+      "verified_candidate_injections": 497,
+      "measured_values_from_verified_injections": 899073
+    },
+    "mzTab_verified_sha256": "5fea3765dcb683c3b0fb5371af8eb298e8352fbc2f4b9c23bea4ff1be126ac97",
+    "schema_fix": "One entirely empty untitled column preceding the exact abundance block",
+    "released_medium": "Medium1",
+    "editions": {
+      "core": {
+        "profiles": 36,
+        "donors": 36,
+        "ions": 1809,
+        "finite_values": 65124,
+        "fitting_profiles": 22,
+        "fitting_values": 39798,
+        "retained_cultures": 122,
+        "retained_injections": 244,
+        "RNA_sources": {
+          "DepMap_24Q2": 36
+        },
+        "packet_sha256": "c3a6722ebfe2d40285221faf097005a9eb1ab067c4ad59e7536fde6896c4a3a5"
+      },
+      "academic": {
+        "profiles": 42,
+        "donors": 42,
+        "ions": 1809,
+        "finite_values": 75978,
+        "fitting_profiles": 27,
+        "fitting_values": 48843,
+        "retained_cultures": 140,
+        "retained_injections": 280,
+        "RNA_sources": {
+          "DepMap_24Q2": 36,
+          "CMP_20260323": 6
+        },
+        "packet_sha256": "d42ea5ddbac567c80903eab136c7cb50cb190db4e08d5dfa329c36999556235a"
+      }
+    }
+  }
+}

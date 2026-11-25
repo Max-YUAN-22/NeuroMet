@@ -1,0 +1,111 @@
+{
+  "source": "FUSCC",
+  "files_sha256": {
+    "supplement.xlsx": "a4165c115a90a92f2db51cfcdc806520a6117c4ec03fe0ece2db5d74cbd8c5b0",
+    "sra.gene_sums.SRP157974.G026.gz": "804cbda65727937214067639463c27774ce7917e1a304902ac622224c298af86",
+    "human.gene_sums.G026.gtf.gz": "2d1bdff8d91e08f1291fd47850d9d61cfa6768cc3a4cb8516775a873b007d0f6",
+    "SRP157974_runs.tsv": "a19c8aad16a816269c7ff56408707e2c86909bb4afc10ebc6d6b218d32cc9d1a"
+  },
+  "axis_sha256": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96",
+  "data_sha256": "66f5480af3e24317be4a8bebc5564a1500082fe85863387c62e82f7dca102429",
+  "metabolomics_tumor_donors": 330,
+  "tumor_paired_donors": 258,
+  "all_tumor_and_normal_RNA_runs": 448,
+  "gene_expression_unit": "log2(1 + TPM from exonic coverage / GENCODE v26 exonic bp)",
+  "full_rna_source_features": 63856,
+  "axis_genes": 3793,
+  "genes_with_observations": 3791,
+  "assay": "log2 relative LC-MS/MS polar metabolite peak area, author processed",
+  "assay_features": 594,
+  "shared_identifiers": 227,
+  "identification_counts": {
+    "unique_identifier_bridge": 208,
+    "cohort_local": 355,
+    "exact_unique_alias": 19,
+    "ambiguous_or_conflicting_identifiers": 8,
+    "multiple_peaks_same_identity": 4
+  },
+  "targets_metadata_class": {
+    "B(iii)": 302,
+    "B(i)": 292
+  },
+  "source_detection_mask_available": false,
+  "upstream_imputation": "half per-peak minimum for missing intensities before TIC normalization and QC LOESS",
+  "label_nan_fraction_as_released": 0.0,
+  "label_zero_fraction_as_released": 0.0,
+  "overlap_checks": {
+    "legacy_pretraining": {
+      "distinct_reference_aliases": 8853,
+      "exact_alias_overlap": 0
+    },
+    "UnitedMet": {
+      "distinct_reference_aliases": 1010,
+      "exact_alias_overlap": 0
+    },
+    "CCLE": {
+      "distinct_reference_aliases": 3628,
+      "exact_alias_overlap": 0
+    },
+    "BRCA1": {
+      "distinct_reference_aliases": 433,
+      "exact_alias_overlap": 0
+    },
+    "BRCA2": {
+      "distinct_reference_aliases": 91,
+      "exact_alias_overlap": 0
+    },
+    "COAD": {
+      "distinct_reference_aliases": 305,
+      "exact_alias_overlap": 0
+    },
+    "DLBCL": {
+      "distinct_reference_aliases": 249,
+      "exact_alias_overlap": 0
+    },
+    "GBM": {
+      "distinct_reference_aliases": 241,
+      "exact_alias_overlap": 0
+    },
+    "HCC": {
+      "distinct_reference_aliases": 217,
+      "exact_alias_overlap": 0
+    },
+    "HurthleCC": {
+      "distinct_reference_aliases": 125,
+      "exact_alias_overlap": 0
+    },
+    "ICC": {
+      "distinct_reference_aliases": 345,
+      "exact_alias_overlap": 0
+    },
+    "OV": {
+      "distinct_reference_aliases": 181,
+      "exact_alias_overlap": 0
+    },
+    "PDAC": {
+      "distinct_reference_aliases": 157,
+      "exact_alias_overlap": 0
+    },
+    "PRAD": {
+      "distinct_reference_aliases": 551,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC1": {
+      "distinct_reference_aliases": 129,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC2": {
+      "distinct_reference_aliases": 121,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC3": {
+      "distinct_reference_aliases": 457,
+      "exact_alias_overlap": 0
+    },
+    "ccRCC4": {
+      "distinct_reference_aliases": 305,
+      "exact_alias_overlap": 0
+    }
+  },
+  "gt_ex_accession_matches": 0
+}

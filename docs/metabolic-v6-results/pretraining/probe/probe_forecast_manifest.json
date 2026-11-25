@@ -1,0 +1,62 @@
+{
+  "selection": {
+    "kind": "pretrained",
+    "width": 512,
+    "strength": 8.0,
+    "full": 0.0531433562282472,
+    "mapped": 0.0669038207270205
+  },
+  "development_sha256": "3d096a7fb2e67d521edd334ed81e189e4f53d4aa47838cea7c5c4800988868d7",
+  "checkpoint_sha256": "1ed34ec93450c645211ed5dac906df6b868716a3b238129391024d3ddc626b44",
+  "forecasts_sha256": "830ef63f4817daa52835ddc8a7366f04200fd50a611dc193f813d3136a8467e2",
+  "manifest_sha256": "43f7dbc55765747830d21d974ec4b1c10c46d9284297ce2590f631d09b66a3f8",
+  "script_sha256": "f4aa3457682719b0fbb15b0b0ddb73b546bdfb73c917303bec33fd3beb2d7dd6",
+  "query_metadata": {
+    "COAD": {
+      "sample_registry.local.csv": "931362b99fb7a815953ba9b0fa754a425a0a80deade208ae69718307a4feec55",
+      "rna.local.npz": "0609812b28480875a55308f6583b68a4424eb59a464999cc62b36fed949de877",
+      "gene_registry.csv": "ad21550cd678faab1d8d04119a6b26bca4cd958cc51dc8e858ee8a45f98a2fdf",
+      "metabolite_registry.json": "9a98362de316b402a3272cf40418a77f6fd7994ecb3f542d30aec40e28ce1c92",
+      "source_metanno": "4dc819b4d79d7705c3588fdb032244e1ddfe83accd5301bb5c06541fbe0dbcf5"
+    },
+    "HCC": {
+      "sample_registry.local.csv": "6bd21bb6338cac349136fe95f8db494847887a5e6a7b1e87b5b7db60cc46b1c1",
+      "rna.local.npz": "a3bb9eb4466d9c8386fd42b3e02d6f5ab9e7ba2b59248f458d1b5fbbb32a9de7",
+      "gene_registry.csv": "d23afe430a6f5cbbec5b36e0be448e9ebb01bfb19c84c976a9787dcb5eff7a9f",
+      "metabolite_registry.json": "362e6b4cb6ae48e9bd99d61c1627f752b3a19ab48e59babec2051427892b672d",
+      "source_metanno": "a37aa97287e2fc8971c1a0223ad3a53b81d2acca36e38410a28c77d66472ea2b"
+    },
+    "HurthleCC": {
+      "sample_registry.local.csv": "98cec1a9c81da32d9626de58fbeceab16cef38cd628b80406fc0c489969f11b0",
+      "rna.local.npz": "411a5cb1a7fd32b4015d709961a0778cd99628b8b65b346d83e6b8859aa1b2b2",
+      "gene_registry.csv": "49dc5a8985c9bbf9792739878885a8f6bddc640e23cafea25722173bef336a15",
+      "metabolite_registry.json": "6abb59a9666177034e4800eca28fe65b9f9c44a010e60638563d41acf2613756",
+      "source_metanno": "da52b3b6948a12ad0f9679ed53a2c72042a845a68fbe8c8a8d004b918f3b4e1e"
+    },
+    "OV": {
+      "sample_registry.local.csv": "3dbad8206fa98275bccf3bc73e9b5ba2a846d06e7f4c55b51c4ea1409c69edbe",
+      "rna.local.npz": "ebb76fa9217d5d98b73ba4e9cc779ecbe36045fb4442373e8cfd6e24ab151df0",
+      "gene_registry.csv": "35414ef9ecf2dd76380ed9708a41ad4bc3db90ee131025031e58544e5c173877",
+      "metabolite_registry.json": "7cf4d3955594c621f1767341cee854a601c6b8d94a0c3d55007443f8e94919b9",
+      "source_metanno": "93d354ea71561433b4e188be66bf91673f84eb1f86f2ed98e7d823168ff83ff3"
+    },
+    "PDAC": {
+      "sample_registry.local.csv": "0afd9ca20bfbc5164b651f5c245324562a05069c8eedee28ae6d34e3765b2ea0",
+      "rna.local.npz": "85ef4038e84d51608432e8815e7d277743ddaf4d22d565032c5cbb30765d7e81",
+      "gene_registry.csv": "6445e66bf34342f744a4e76346dcb32c05ae2964053d1bee83ee959c09785854",
+      "metabolite_registry.json": "ca8d6e370ce0daf5742b8cb588f9bcd9fbb7efb4bbc056e93b4482407ed27e56",
+      "source_metanno": "e5f408848824394d6be875d7284b77d0a0aabd433d0f2db8ebe01886c29a7ecd"
+    },
+    "ccRCC1": {
+      "sample_registry.local.csv": "90a4b5f9492b125c8081605b446afaa830962a4f85df9f122e106ebc568a3d7c",
+      "rna.local.npz": "5f0d0b30d1a130da8f82141d5afea9a2ed2336bafe55ddb26cda08fe452bed02",
+      "gene_registry.csv": "2635d975e40759860a76ffd921af3dbff4b6decbf98e811a2128bdec52621181",
+      "metabolite_registry.json": "c1b8201742806753c73ee933e57b8a571ee73fc19243757db8ebbb9ae01822e3",
+      "source_metanno": "ab626f0f29c80edc7e3624c0741c19370f714841b76e1da802bccab052217ac2"
+    },
+    "GBM": {
+      "case_linkage": "9c565d8e95ea50480d534636a9bd8ce5071ad9c9da1b9522fd7a6c09dbd2ed94",
+      "rna": "525894e7d6ecaeb08f2d0452c29a4a5f8f85915e9257bd85322fd7381f525bc7"
+    }
+  }
+}

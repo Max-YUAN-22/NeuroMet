@@ -1,0 +1,23 @@
+{
+  "locked_branch_commit": "6911387",
+  "forecast_archive_sha256": "99e80b752941f2051bbda375a6a6d42684ff1a91ce9e6d90f0282536b7259bd4",
+  "verified_lock_dependencies": 88,
+  "individual_outcomes_included": false,
+  "portable_model_manifest_sha256": "412a97edf986f0bab816d8522744d23e0a33478860f8d4fb9cf313c3d1c3ec2e",
+  "scores_and_evidence_sha256": {
+    "lock.json": "7cd4ea3f0883f1423f0280a10ca0b87af5ac87d4ea93a8ed9651c00cf863b0f6",
+    "selection.json": "bc89573837398cd31fc356f2ae6123661f4006107de6ca1fe654cdba64604dbd",
+    "protocol.md": "574171ad87dadf618f9b1efcf0e1c347c1202ab96ccc9385990e12d00a2e468c",
+    "intervals.csv": "5a917454240425519bcc16a97480f92777b353d7e7c9c7f64b5a70ac960866fa",
+    "study_scores.csv": "11545c3fd78a6b082b7243d65333f8379de27cbd9fb15e4418b1a120a47e7b1f",
+    "per_target.csv.gz": "808878af4db12e091a1f3348f815e551e2833c1215feed63ba4ce1ff6537b500",
+    "historical_v5_comparison.csv": "7267a513fa20f4c7e3592fa88439d3511108d9d55a93ff2ceceaca5e643ae3a4",
+    "confirmation.csv": "6d96538bbd093db087dfdce711c40db0ac9ad096db1623726bead81ef4e47c7e",
+    "training/learning_curves.csv.gz": "e795b3abd3370703842c25e19e68effbb4167f60142a4dec3d488ea4be925722",
+    "training/paired_target_coverage.csv.gz": "d611cc647d84f66e174c357f51e1da4a199066fb20fd7609be813411504d7fd0",
+    "training/fits.csv": "90eb105a41277194987eed25c5bb82538d95c09c9e2996dfef7de0cbc77e843f",
+    "training/exposures.csv": "f89814b50155751920cb9522c66652c11b71f6ccdaff81b9831d960ba39f7e2a",
+    "v6_performance.svg": "fc25353930175e9cf415a39a8c2ebb78f4ee24fe45db74d8d4f0e829aa98fa3b",
+    "v6_performance.png": "37b42fccd4e8f1d11d9a249c3cf46d0ecd29e64677a398764b3d1d51ac711c10"
+  }
+}

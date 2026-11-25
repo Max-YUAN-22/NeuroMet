@@ -1,0 +1,7 @@
+scope,endpoint,observed,target,challenge_met,baseline,baseline_name
+PDAC,gene,0.4422922921180878,0.42,True,0.3925776784700778,pr14_7133
+PDAC,program,0.4933822700139372,0.45,True,0.43271962909367523,"Archived sparse_paired_7133, projected nonlinear probe"
+GBM,gene,0.5380828335222869,0.46,True,0.4386331532464887,pr14_partial
+GBM,program,0.6651148561094314,0.45,True,0.49644779126253763,"Archived wide_static_paired_3019, projected nonlinear probe"
+ICI LOCO,auroc,0.6444880532821556,0.68,False,0.6624173635937637,strong_history_auroc
+ICI LOCO,auprc,0.4994801344033455,0.55,False,0.5401843427478061,strong_history

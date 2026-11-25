@@ -1,0 +1,4 @@
+model	panel	target_offsets_changed	sorted_layout_rmse	restored_layout_rmse
+ProgramHub Direct	FUSCC__abundance	382	0.17982	8.523239e-07
+ProgramHub Multi-task	FUSCC__abundance	382	0.2578854	8.446435e-07
+OmniPLE	FUSCC__abundance	382	0.1887045	8.615366e-07

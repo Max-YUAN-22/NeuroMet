@@ -1,0 +1,21 @@
+{
+  "base_protocol_sha256": "a57099269ea7f0de03bde8f18fc649c8dda3366e03a90bef65abb133e851fb11",
+  "analysis_timing": "post_outcome_checkpoint_sensitivity",
+  "checkpoint": "BulkFormer-147M-paper",
+  "weight_sha256": "07b69eed9b74154bf6f98a5632f0b8b685124e90bea32b795f73d9e23d9e9f3f",
+  "paper_release": {
+    "source_commit": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+    "assets_sha256": {
+      "G_tcga.pt": "f37103436e56798ad542bf9d336a23335c4d780b9fed7cbb422ac9c3b00a12e1",
+      "G_tcga_weight.pt": "32ca5904aaa3ffb432256fd46e54d30f6e26f747135c091a460ace6352195cd2",
+      "bulkformer_gene_info.csv": "0ac27c1adfb3cb2548ae37ddbbac221a4aefd5ae79e7950ec13c56e0d9e5ab68"
+    },
+    "upstream_code_sha256": {
+      "utils/BulkFormer.py": "85dabcd2f05db97f5956c9390f5c1c088bc8e782329e5f31426c0a86e745ef9f",
+      "utils/BulkFormer_block.py": "37b606477f95940d06074699dc1bd8053ea71b6a65ec529db128b40055022106",
+      "utils/Rope.py": "51e493bf011f28b91cb52f9fe1f18f5c3e4d1c12ef63e5bc400fe637b2f02f63",
+      "model/config.py": "34376d3062e725cb6479a00ce162b142ff9b13d2dc2e4d7814a0b0d1f6992a54"
+    }
+  },
+  "selection_policy": "Keep the Washington donor roster, raw RNA predictor axis, fitting labels, Sydney targets, fold assignment and evaluation fixed. Mean-pool all paper-model gene output tokens including the three released summary channels. Set random RNA projection width to the paper pooled width. Compare using the original fitting-only selection and scoring."
+}

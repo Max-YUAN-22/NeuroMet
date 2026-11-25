@@ -1,0 +1,27 @@
+{
+  "device": "M5 Apple MPS",
+  "study": "CCLE donor batch",
+  "dtype": "fp32",
+  "batch": 8,
+  "gene_tokens": 19062,
+  "query_targets": 40,
+  "timed_steps_seconds": [
+    0.13552924990653992,
+    0.1406331667676568,
+    0.13449375005438924,
+    0.13444037502631545,
+    0.134402166120708
+  ],
+  "warm_fetch_seconds": [
+    0.002121041063219309,
+    0.0030570831149816513,
+    0.0017479169182479382,
+    0.0016397498548030853,
+    0.001573875080794096
+  ],
+  "median_step_seconds": 0.13449375005438924,
+  "mps_driver_MiB_after_step": 2370.890625,
+  "model_parameters": 7594946,
+  "inline_upstream": false,
+  "privileged_teacher_in_timed_step": false
+}

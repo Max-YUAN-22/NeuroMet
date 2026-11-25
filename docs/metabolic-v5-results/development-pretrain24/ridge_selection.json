@@ -1,0 +1,18 @@
+{
+  "alpha": 256.0,
+  "scores": [
+    {
+      "alpha": 16.0,
+      "full_median_spearman": 0.024183549219742417
+    },
+    {
+      "alpha": 64.0,
+      "full_median_spearman": 0.02201497054193169
+    },
+    {
+      "alpha": 256.0,
+      "full_median_spearman": 0.026120109134353697
+    }
+  ],
+  "selection": "mean leave-one-CAMP-development-study-out full-panel median Spearman"
+}

@@ -1,0 +1,163 @@
+{
+  "PDC000113": {
+    "pdc_study_id": "PDC000113",
+    "study_id": "ba4e17a5-57b8-11e8-b07a-00a098d917f8",
+    "study_name": "TCGA Ovarian JHU Proteome",
+    "experiment_type": "iTRAQ4",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000116": {
+    "pdc_study_id": "PDC000116",
+    "study_id": "bbc1441e-57b8-11e8-b07a-00a098d917f8",
+    "study_name": "Prospective Colon PNNL Proteome Qeplus",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000118": {
+    "pdc_study_id": "PDC000118",
+    "study_id": "bcdeeba0-57b8-11e8-b07a-00a098d917f8",
+    "study_name": "Prospective Ovarian PNNL Proteome Qeplus",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000120": {
+    "pdc_study_id": "PDC000120",
+    "study_id": "b91a0a02-f3a0-11ea-b1fd-0aad30af8a83",
+    "study_name": "Prospective Breast BI Proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000125": {
+    "pdc_study_id": "PDC000125",
+    "study_id": "c935c587-0cd1-11e9-a064-0a9c39d33490",
+    "study_name": "CPTAC UCEC Discovery Study - Proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000127": {
+    "pdc_study_id": "PDC000127",
+    "study_id": "dbe94609-1fb3-11e9-b7f8-0a80fada099c",
+    "study_name": "CPTAC CCRCC Discovery Study - Proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000153": {
+    "pdc_study_id": "PDC000153",
+    "study_id": "f1c59a53-ab7c-11e9-9a07-0a80fada099c",
+    "study_name": "CPTAC LUAD Discovery Study - Proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000173": {
+    "pdc_study_id": "PDC000173",
+    "study_id": "b8da9eeb-57b8-11e8-b07a-00a098d917f8",
+    "study_name": "TCGA Breast Cancer Proteome",
+    "experiment_type": "iTRAQ4",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000180": {
+    "pdc_study_id": "PDC000180",
+    "study_id": "58be6db8-f1f7-11e9-9a07-0a80fada099c",
+    "study_name": "Pediatric Brain Cancer Pilot Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000198": {
+    "pdc_study_id": "PDC000198",
+    "study_id": "f14e4c61-106f-11ea-9bfa-0a42f3c845fe",
+    "study_name": "HBV-Related Hepatocellular Carcinoma - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000204": {
+    "pdc_study_id": "PDC000204",
+    "study_id": "cfe9f4a2-1797-11ea-9bfa-0a42f3c845fe",
+    "study_name": "CPTAC GBM Discovery Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000214": {
+    "pdc_study_id": "PDC000214",
+    "study_id": "e386beb5-693a-11ea-b1fd-0aad30af8a83",
+    "study_name": "Proteogenomics of Gastric Cancer - Proteome",
+    "experiment_type": "iTRAQ4",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000219": {
+    "pdc_study_id": "PDC000219",
+    "study_id": "9dc23e84-ebff-40b8-844b-5c41a3a7384b",
+    "study_name": "Academia Sinica LUAD100-Proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000221": {
+    "pdc_study_id": "PDC000221",
+    "study_id": "96296fd1-89a4-11ea-b1fd-0aad30af8a83",
+    "study_name": "CPTAC HNSCC Discovery Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000234": {
+    "pdc_study_id": "PDC000234",
+    "study_id": "17d5c677-d028-11ea-b1fd-0aad30af8a83",
+    "study_name": "CPTAC LSCC Discovery Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000248": {
+    "pdc_study_id": "PDC000248",
+    "study_id": "4f354c22-0421-11eb-bc0e-0aad30af8a83",
+    "study_name": "KU PDAC Discovery Study - Global proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000270": {
+    "pdc_study_id": "PDC000270",
+    "study_id": "1cf6e56a-02f4-4687-8f87-ab37b0f41960",
+    "study_name": "CPTAC PDA Discovery Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000434": {
+    "pdc_study_id": "PDC000434",
+    "study_id": "c5d3598c-e1ee-4b42-880b-9f8b35338777",
+    "study_name": "APOLLO LUAD - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000439": {
+    "pdc_study_id": "PDC000439",
+    "study_id": "401b6a4e-e36e-4bd2-be2a-2926eaa44d88",
+    "study_name": "CPTAC UCEC Confirmatory Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000446": {
+    "pdc_study_id": "PDC000446",
+    "study_id": "b25c2cea-4a49-4bc3-9f87-3cf5ee026865",
+    "study_name": "CPTAC GBM Confirmatory Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000464": {
+    "pdc_study_id": "PDC000464",
+    "study_id": "7becf5c5-9d40-43f7-9c02-a71075944b30",
+    "study_name": "CPTAC non-ccRCC Study - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000514": {
+    "pdc_study_id": "PDC000514",
+    "study_id": "524d5116-b6de-4e36-892a-e35dba7d0170",
+    "study_name": "KNCC Glioblastoma Evolution - Proteome",
+    "experiment_type": "TMT11",
+    "analytical_fraction": "Proteome"
+  },
+  "PDC000519": {
+    "pdc_study_id": "PDC000519",
+    "study_id": "99efac4f-538d-4c9b-aac6-ebaee68e248b",
+    "study_name": "CGU OSCC APOBEC3A - Proteome",
+    "experiment_type": "TMT10",
+    "analytical_fraction": "Proteome"
+  }
+}

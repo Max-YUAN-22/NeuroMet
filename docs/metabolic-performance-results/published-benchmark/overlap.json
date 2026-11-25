@@ -1,0 +1,128 @@
+{
+  "train_samples": 615,
+  "selection_samples": 202,
+  "official_train_cohorts": {
+    "PDAC": 39,
+    "BRCA1": 108,
+    "PRAD": 137,
+    "HurthleCC": 31,
+    "DLBCL": 62,
+    "BRCA2": 18,
+    "GBM": 80,
+    "HCC": 54,
+    "ICC": 86
+  },
+  "matched_any_release_donors": 62,
+  "matched_profile_roles": {
+    "fitting": 38,
+    "outer_development": 15,
+    "inner_validation": 9
+  },
+  "shared_source_risk": {
+    "DLBCL": "same CAMP cohort; project pseudonyms require source crosswalk",
+    "GBM": "official exposure; project GBM protected regardless of alias counts",
+    "FUSCC": "different published source from CAMP BRCA1 and BRCA2; no exact alias hit; not used for replay",
+    "SKCM": "no official melanoma cohort and no matched release aliases"
+  },
+  "author_workbooks_for_source_review": {
+    "DLBCL": [
+      "PreprocessedData_DLBCL.xlsx"
+    ],
+    "GBM": [
+      "PreprocessedData_GBM.xlsx"
+    ],
+    "BRCA1": [
+      "PreprocessedData_BRCA1.xlsx"
+    ],
+    "BRCA2": [
+      "PreprocessedData_BRCA2.xlsx"
+    ]
+  },
+  "author_rna_inputs_for_source_review": {
+    "DLBCL": [
+      "Cornell_DLBCL.tpm.gene_symbol.csv"
+    ],
+    "GBM": [
+      "CPTAC_GBM_htseq_rna_04_09_2021.tpm.gene_symbol.csv"
+    ],
+    "BRCA1": [
+      "GSE37751.hugene10st.gene_symbol.csv"
+    ],
+    "BRCA2": [
+      "PMC4187326_BRCA.tpm.gene_symbol.csv"
+    ]
+  },
+  "by_panel": {
+    "Cherkaoui_Medium1_FIA": {
+      "fit_donors": 22,
+      "aliased_donors": 22,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "DLBCL__abundance": {
+      "fit_donors": 38,
+      "aliased_donors": 38,
+      "possibly_exposed_donors": 38,
+      "same_study_crosswalk_donors": 38,
+      "matched_public_cohorts": [
+        "DLBCL"
+      ]
+    },
+    "FUSCC__abundance": {
+      "fit_donors": 171,
+      "aliased_donors": 171,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "PDC000739_RP_Negative": {
+      "fit_donors": 64,
+      "aliased_donors": 64,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "PDC000739_RP_Positive": {
+      "fit_donors": 64,
+      "aliased_donors": 64,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "PDC000740_HILIC_Negative": {
+      "fit_donors": 64,
+      "aliased_donors": 64,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "PDC000740_HILIC_Positive": {
+      "fit_donors": 64,
+      "aliased_donors": 64,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "PDC000741_Negative": {
+      "fit_donors": 64,
+      "aliased_donors": 64,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    },
+    "PDC000741_Positive": {
+      "fit_donors": 64,
+      "aliased_donors": 64,
+      "possibly_exposed_donors": 0,
+      "same_study_crosswalk_donors": 0,
+      "matched_public_cohorts": []
+    }
+  },
+  "identifier_policy": "Exact aliases, TCGA cases and frozen same-study CAMP sample crosswalk. Collisions exclude inference.",
+  "local_crosswalk_sha256": "b6d3610c17d999ee038b5683e6837debaecd09aa487143d538136390e839f15d",
+  "manifest_sha256": {
+    "phase1": "9aa96e954157c47f99a6fd88a3f072d9a75c5412592e23d1a2b7539927554199",
+    "phase2": "4cae2a394250fbbbbf89c35d678aa43e01632e366eadbb520f7e22750e4e4dc2"
+  }
+}

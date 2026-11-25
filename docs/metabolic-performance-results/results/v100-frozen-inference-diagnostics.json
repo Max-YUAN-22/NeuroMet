@@ -1,0 +1,89 @@
+{
+  "role": "Post-hoc inference intervention on the same locked state. No parameter updates or performance selection.",
+  "runs": {
+    "programhub": {
+      "step": 4000,
+      "routes": {
+        "full": {
+          "selection": {
+            "metabolite": 0.10528417179981868,
+            "lipid": 0.22403046488761902,
+            "metabolism": 0.14090805972615877,
+            "overall": 0.16465731834371886
+          },
+          "prediction_rms_change": 0.0
+        },
+        "program_read": {
+          "selection": {
+            "metabolite": 0.10586472600698471,
+            "lipid": 0.2233985736966133,
+            "metabolism": 0.14112488031387327,
+            "overall": 0.164631649851799
+          },
+          "prediction_rms_change": 0.003223474370315671
+        },
+        "local_value": {
+          "selection": {
+            "metabolite": 0.10645011470963557,
+            "lipid": 0.22403046488761902,
+            "metabolism": 0.1417242197630306,
+            "overall": 0.1652402897986273
+          },
+          "prediction_rms_change": 0.012269747443497181
+        },
+        "global_skip": {
+          "selection": {
+            "metabolite": 0.026234717884411413,
+            "lipid": -0.052987657487392426,
+            "metabolism": 0.00246800527287026,
+            "overall": -0.013376469801490506
+          },
+          "prediction_rms_change": 0.3538466691970825
+        }
+      },
+      "checkpoint_sha256": "44a83d04dba7755649b80e8424b522a627c7411e6cbd0244fb1ab993d0b37fbc"
+    },
+    "omniple": {
+      "step": 4000,
+      "routes": {
+        "full": {
+          "selection": {
+            "metabolite": 0.10777955750624339,
+            "lipid": 0.22093608975410461,
+            "metabolism": 0.14172651718060175,
+            "overall": 0.164357823630174
+          },
+          "prediction_rms_change": 0.0
+        },
+        "program_read": {
+          "selection": {
+            "metabolite": 0.10710228731234868,
+            "lipid": 0.2234264463186264,
+            "metabolism": 0.141999535014232,
+            "overall": 0.16526436681548753
+          },
+          "prediction_rms_change": 0.06340111047029495
+        },
+        "local_value": {
+          "selection": {
+            "metabolite": 0.10800513190527757,
+            "lipid": 0.22093608975410461,
+            "metabolism": 0.14188441925992568,
+            "overall": 0.16447061082969108
+          },
+          "prediction_rms_change": 0.011247489601373672
+        },
+        "global_skip": {
+          "selection": {
+            "metabolite": -0.003012195539971193,
+            "lipid": -0.060138121247291565,
+            "metabolism": -0.020149973252167306,
+            "overall": -0.031575158393631376
+          },
+          "prediction_rms_change": 0.3425405025482178
+        }
+      },
+      "checkpoint_sha256": "fddbd15704c14cfc4e91b831581442b7313d1ab69b5ba7ca0535f3f623ba8180"
+    }
+  }
+}

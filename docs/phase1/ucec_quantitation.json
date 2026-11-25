@@ -1,0 +1,64 @@
+{
+  "PDC000125": {
+    "study": "PDC000125",
+    "source_method": "https://pdc.cancer.gov/data-dictionary/CDAP_ProteinReports_description_20180914.pdf",
+    "input_member_sha256": "e4c3983d42db6ebd18db94394e2c47418855e578dda901c90ab1a668bb059973",
+    "cdap_manifest": [
+      {
+        "study_id": "c935c587-0cd1-11e9-a064-0a9c39d33490",
+        "file_name": "CPTAC3_Uterine_Corpus_Endometrial_Carcinoma_Proteome.sample.txt",
+        "file_size": "4746",
+        "md5sum": "ab5277316e31a4a3f2ba4b0d2f57d17b"
+      },
+      {
+        "study_id": "c935c587-0cd1-11e9-a064-0a9c39d33490",
+        "file_name": "CPTAC3_Uterine_Corpus_Endometrial_Carcinoma_Proteome.tmt10.tsv",
+        "file_size": "64351983",
+        "md5sum": "b047369c098dd19a21488aab06f0a94d"
+      }
+    ],
+    "compared_cases": 94,
+    "compared_cpgta_genes": 10768,
+    "reference_channel": "126",
+    "verified_plexes": 17,
+    "quantitation": "Unshared Log Ratio",
+    "n_pairs_measured": 937734,
+    "same_missingness": 1.0,
+    "fraction_within_two_decimal_rounding": 1.0,
+    "registry_same_missingness": 1.0,
+    "registry_fraction_within_two_decimal_rounding": 1.0,
+    "registry_max_delta": 0.005049887617916693,
+    "shared_value_scale_verified": true
+  },
+  "PDC000439": {
+    "study": "PDC000439",
+    "source_method": "https://pdc.cancer.gov/data-dictionary/CDAP_ProteinReports_description_20180914.pdf",
+    "input_member_sha256": "6793427e9d399eeda5b94682a299b5edfa92e52f5b0676040d3d833ee24035b3",
+    "cdap_manifest": [
+      {
+        "study_id": "401b6a4e-e36e-4bd2-be2a-2926eaa44d88",
+        "file_name": "CPTAC3_UCEC_Confirmatory_Proteome.sample.txt",
+        "file_size": "5195",
+        "md5sum": "dd945a5eb8f8af39ec96d183f69e7568"
+      },
+      {
+        "study_id": "401b6a4e-e36e-4bd2-be2a-2926eaa44d88",
+        "file_name": "CPTAC3_UCEC_Confirmatory_Proteome.tmt11.tsv",
+        "file_size": "68792722",
+        "md5sum": "0f29f12f4e356d1d4e3ce91e941f46b4"
+      }
+    ],
+    "compared_cases": 136,
+    "compared_cpgta_genes": 10934,
+    "reference_channel": "126C",
+    "verified_plexes": 16,
+    "quantitation": "Unshared Log Ratio",
+    "n_pairs_measured": 1388514,
+    "same_missingness": 1.0,
+    "fraction_within_two_decimal_rounding": 1.0,
+    "registry_same_missingness": 1.0,
+    "registry_fraction_within_two_decimal_rounding": 1.0,
+    "registry_max_delta": 0.005049833017839012,
+    "shared_value_scale_verified": true
+  }
+}

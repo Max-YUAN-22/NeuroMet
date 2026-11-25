@@ -1,0 +1,97 @@
+{
+  "panel_sha256": "da9b2258a1749be833c1e66ce1289faf55da3bea3b4beefaaee7834152f3a1a5",
+  "role": "historical native-platform development baseline",
+  "fit_profiles": 78,
+  "development_profiles": 30,
+  "fit_donors": 46,
+  "development_donors": 17,
+  "fit_nonconstant_native_genes": 20032,
+  "preprocessing": "Exclude fit-constant genes, then fit-only center and scale. Author RMA is release-level.",
+  "inner_penalty_selection": {
+    "0.01": [
+      0.32613636363636367,
+      0.21428571428571427,
+      0.22682317682317682,
+      0.1825757575757576
+    ],
+    "0.1": [
+      0.32874493927125503,
+      0.2377450980392157,
+      0.22807017543859648,
+      0.19999999999999998
+    ],
+    "1.0": [
+      0.33333333333333337,
+      0.2368421052631579,
+      0.24510489510489514,
+      0.23356643356643353
+    ],
+    "10.0": [
+      0.33273809523809517,
+      0.2142857142857143,
+      0.2504355293828978,
+      0.28166003243402626
+    ],
+    "100.0": [
+      0.3,
+      0.21318681318681318,
+      0.24674369747899155,
+      0.3
+    ]
+  },
+  "ridge_alpha": 10.0,
+  "evaluation_minimum": "eight measured distinct donors per metabolite",
+  "scores": {
+    "panel_local_ridge": {
+      "all": {
+        "metabolites": 357,
+        "median_spearman": 0.40659340659340654,
+        "median_rmse_native_units": 1.0015622947268867
+      },
+      "Tumor": {
+        "metabolites": 346,
+        "median_spearman": 0.34097152847152845,
+        "median_rmse_native_units": 1.0512051733102958
+      },
+      "Normal": {
+        "metabolites": 196,
+        "median_spearman": 0.26593406593406593,
+        "median_rmse_native_units": 0.7801120578989472
+      }
+    },
+    "fit_mean": {
+      "all": {
+        "metabolites": 357,
+        "median_spearman": 0.0,
+        "median_rmse_native_units": 1.077492987084424
+      },
+      "Tumor": {
+        "metabolites": 346,
+        "median_spearman": 0.0,
+        "median_rmse_native_units": 1.1064415289272413
+      },
+      "Normal": {
+        "metabolites": 196,
+        "median_spearman": 0.0,
+        "median_rmse_native_units": 0.8664759552722106
+      }
+    },
+    "fit_tissue_mean": {
+      "all": {
+        "metabolites": 357,
+        "median_spearman": 0.24743582965269673,
+        "median_rmse_native_units": 1.038214837856406
+      },
+      "Tumor": {
+        "metabolites": 346,
+        "median_spearman": 0.0,
+        "median_rmse_native_units": 1.096671819308309
+      },
+      "Normal": {
+        "metabolites": 196,
+        "median_spearman": 0.0,
+        "median_rmse_native_units": 0.774576528545535
+      }
+    }
+  }
+}

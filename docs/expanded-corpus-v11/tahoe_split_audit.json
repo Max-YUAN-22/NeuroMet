@@ -1,0 +1,16 @@
+{
+  "conditions": 64018,
+  "old_fit": 30091,
+  "new_fit": 15655,
+  "fit_to_held": 14436,
+  "held_to_fit": 0,
+  "fit_lines_lost": 12,
+  "fit_to_held_restricted_lines": 14436,
+  "fit_to_held_original_plates_13_14": 1962,
+  "retained_fit_on_plates_13_14": 2244,
+  "fit_to_held_other": 0,
+  "response_panel_excluded_plates": [
+    13,
+    14
+  ]
+}

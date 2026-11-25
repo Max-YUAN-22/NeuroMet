@@ -1,0 +1,5 @@
+{
+  "width": 256, "hidden": 768, "epochs": 32, "batch_size": 256,
+  "lr": 0.0008, "weight_decay": 0.02, "mask_fraction": 0.3,
+  "seed": 3019, "validation_seed": 7311
+}

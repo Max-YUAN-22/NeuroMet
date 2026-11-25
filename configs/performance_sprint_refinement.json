@@ -1,0 +1,8 @@
+{
+  "trans_neighbors": [64, 96],
+  "trans_ridge": [3, 6, 12],
+  "residual_scales": [0.5, 0.75, 1.0, 1.5],
+  "rna_pretrain_components": 384,
+  "rna_transfer_components": [192, 256, 384],
+  "rna_transfer_penalties": [8, 16, 32]
+}

@@ -1,0 +1,9 @@
+{
+  "batch_size": 48,
+  "width": 256,
+  "lr": 0.00045,
+  "decay": 0.04,
+  "check_epochs": [1, 3, 6, 12, 20, 32, 48],
+  "seeds": [3019, 7133, 9419],
+  "paired_bootstrap": 400
+}

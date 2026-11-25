@@ -1,0 +1,60 @@
+{
+  "frozen_release": "v1.2 open core",
+  "release_fingerprint_sha256": "93456cc4912f506ec896cc9ddb7eb6a3ee50539f8e08ae2c3ef37c54c6bf6c46",
+  "scope_sha256": "058ff5f98675dd12005637522ae6da6e416bac35ba6dd538bbcd63aa7deeaad6",
+  "prepared_split_sha256": "00d2f5a562ddb49741a0bdf55219efb3a8ddeed04d4f0c7a0f749bccaffca039",
+  "mapping_sha256": "7124e4bd244f1c0509a9bcde9189bee1646c4b2ca5c525a6f74bdaff3ebe548b",
+  "base_pr_commit": "8379277c94e6fbf14752ec353cb59fd0cf9b2a1c",
+  "reference_split": "original fitting only; round2 deterministic donor grouping 3019",
+  "official_sources": {
+    "unitedmet": "a9a5a5c3d8980eab90843d47d3e7d32948e319fc",
+    "gaze": "f8e6ecfd2f220a22890ed2a7769e6f50db12a905",
+    "metab8d": "5cf3ebe19cd6f1f640da6e29ec66b3a55aba1a0a",
+    "metasage": "d547a43950b561839624c8d3d57794640199838b"
+  },
+  "verified_gaze_release_archive": "740d425a4dabb1792d3e1515259d275719fda6570543b7fdbb487624056b6632",
+  "methods": {
+    "classics": {
+      "fit_variance_widths": [
+        96,
+        768
+      ],
+      "wide_methods": [
+        "Lasso",
+        "Elastic Net"
+      ],
+      "estimator_version": {
+        "sklearn": "1.8.0",
+        "xgboost": "3.1.3"
+      },
+      "fit_only_tuning": "3 donor groups"
+    },
+    "unitedmet": {
+      "max_updates": 4000,
+      "genes": 256,
+      "latent": 30,
+      "posterior_draws": 1000,
+      "Pyro": "1.9.1"
+    },
+    "gpr": {
+      "neighborhood_weights": [
+        0,
+        0.1,
+        0.25
+      ],
+      "random_control_seeds": [
+        3019,
+        3027,
+        3041
+      ]
+    }
+  },
+  "run_artifacts": {
+    "capacity_group": "~/metacompass-v8/performance-first/round2/runs/capacity",
+    "component_group": "~/metacompass-v8/performance-first/round2/runs/component-ablation",
+    "omniple_group": "~/metacompass-v8/performance-first/round2/runs/published-omniple",
+    "omniple_job": 29447,
+    "omniple_snapshot": "de92d60e0624162ed7fd"
+  },
+  "bootstrap_donor_draws": 2000
+}

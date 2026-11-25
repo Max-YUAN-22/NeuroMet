@@ -1,0 +1,5 @@
+stage,role,source,verified_scope,unresolved
+COMPASS_PT,external backbone pretraining,TCGA pan-cancer,Official checkpoint artifact and hash,Exact patient-level pretraining crosswalk
+Stage_B,project protein supervision,CPGTA per-study tidy matrices,Case pairing and candidate source studies,Aliquot correspondence source scale coverage and approval
+Stage_C,project treatment-response supervision,Public ICI sources and controlled candidates,Source schemas baseline and label audit as recorded,Canonical overlap map and fixed cohort-grouped splits
+Official_COMPASS_LOCO,external benchmark only,COMPASS leave-Gide PFT,Official checkpoint hash and native package prediction,Gide web-service parity and additional held-out checkpoints

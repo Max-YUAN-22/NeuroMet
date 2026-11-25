@@ -1,0 +1,11 @@
+protocol,cohort,model,selected_c,development_bce
+primary,Gide,matched_compass_pt,0.03,0.5666868149595513
+primary,Gide,elastic_net,0.03,0.5935449345258579
+primary,Rose,matched_compass_pt,0.03,0.590704874754913
+primary,Rose,elastic_net,0.03,0.6297616250061893
+primary,Hugo,matched_compass_pt,0.1,0.4740667223291376
+primary,Hugo,elastic_net,0.03,0.5580093570385839
+primary,Riaz,matched_compass_pt,0.03,0.5755964710458013
+primary,Riaz,elastic_net,0.03,0.6037078960416433
+primary,IMvigor210,matched_compass_pt,0.03,0.5776828015030487
+primary,IMvigor210,elastic_net,0.1,0.6082908163374363

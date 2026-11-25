@@ -1,0 +1,32 @@
+{
+  "tumors": 74,
+  "unique_patient_uuids": 74,
+  "gdc_cases": 2208,
+  "non_tumor_excluded": 6,
+  "order_sha256": "9c565d8e95ea50480d534636a9bd8ce5071ad9c9da1b9522fd7a6c09dbd2ed94",
+  "gdc_sha256": "503341f4749100588fe8bd31d2fc6e5ba7eafac0f7e5441a58f7e3e1270d64c4",
+  "clinical_sha256": "ee5fa1c23306a2376d605b90cc944114c6676fed93169d8d48c63077d40fba7c",
+  "manifest_sha256": "4650c15facaa1817092c5fe93ffe2d60c365c2fa4d5a4f55d6393e991a8adb2b",
+  "gdc_resolved_cases": {
+    "rna_pretrain": 855,
+    "BRCA1": 0,
+    "BRCA2": 0,
+    "COAD": 0,
+    "DLBCL": 0,
+    "HCC": 0,
+    "HurthleCC": 0,
+    "ICC": 0,
+    "OV": 0,
+    "PDAC": 0,
+    "PRAD": 0,
+    "ccRCC1": 0,
+    "ccRCC2": 0,
+    "ccRCC3": 0,
+    "ccRCC4": 0
+  },
+  "resolved_cross_release_collisions": 0,
+  "chemistry_registry": {
+    "total": 713,
+    "resolved_cross_study_keys": 108
+  }
+}

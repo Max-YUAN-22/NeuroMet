@@ -1,0 +1,33 @@
+{
+  "release": "c7963cf334bec0683225d41c9586d900ca6303a2",
+  "plates": [
+    1,
+    3,
+    7
+  ],
+  "records_with_treatment_metadata": 13693,
+  "records_matched_to_same_line_and_plate_vehicle": 13425,
+  "matched_vehicle_contexts": 147,
+  "distinct_vehicle_cell_counts_by_context_median": 1857.0,
+  "fitting_conditions": 10409,
+  "held_conditions": 3016,
+  "fitting_cell_lines": 38,
+  "held_cell_lines": 11,
+  "fitting_compounds": 183,
+  "doses_uM": [
+    0.05000000074505806,
+    5.0
+  ],
+  "base_genes": 1717,
+  "trained_response_genes": 512,
+  "response_units": "published linear normalized mean(treated) - mean(same-line same-plate DMSO)",
+  "replicate_resolution": "one published line-plate-treatment delta; individual cells/replicates unavailable",
+  "split": "held cell lines; known compound-dose combinations",
+  "sha256": {
+    "tahoe-plate1.parquet": "496a7727899fd16a590e535f6a3007f3ded6f120ad2aa10edc2f5a30ea924c16",
+    "tahoe-plate3.parquet": "b7cf9a26c0f29b33fa49b98e8947c21d4101d715e3c075d6b2a8da9dbed293e8",
+    "tahoe-plate7.parquet": "b28adc4cd4d7b986a0d24639dde4a71fffc69a83fb5b8372c774e51c4add3eb3",
+    "tahoe-controls.parquet": "d88779096d3f5ff1b6421047302e918bf33afe84ded02f3e3af053271b26706a",
+    "tahoe-samples.parquet": "33167f0ce28cff8357c503cda67d1c7fea200bff6918ee1de3c4f3549175b9d3"
+  }
+}

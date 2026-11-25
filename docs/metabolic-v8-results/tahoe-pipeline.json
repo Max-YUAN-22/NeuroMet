@@ -1,0 +1,14 @@
+{
+  "cells_read": 100,
+  "limited_read": true,
+  "assay_groups": 38,
+  "lines": 38,
+  "samples": 1,
+  "genes_in_vocabulary": 62710,
+  "control_line_plate_contexts": 0,
+  "noncontrol_groups_with_matched_vehicle": 0,
+  "output": "raw CSR sums; sample rows preserved for dose and replicate joins",
+  "shard_sha256": {
+    "tahoe-preview.json": "b2f6c77e6fbe1c87794fdb8b0073a01d0cd6256d55f2a53b4bcf1ad556a3cc5f"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "d264ff9c35d18c00f804347d886249ea0933bced6aaf14070c5be10ae8d64e1c",
+  "training_donors": 41,
+  "targets": 128,
+  "weights_selected_using_fit_only": true,
+  "source_sha256": "19235f793a6f3d5b4473f9bc294d90c27e3289b0db931a78f1898342cb76bfa7",
+  "scope": "fit-only internal serialization witness",
+  "query_donors": 23,
+  "donor_overlap": 0,
+  "protected_labels_read": 0,
+  "ridge_direct_max_absolute_error": 2.2308124279390995e-05,
+  "external_transfer_eligible": false,
+  "methods": [
+    "ridge",
+    "v1_pathway",
+    "hierarchical",
+    "adaptive"
+  ],
+  "query_targets_with_eight_donors": 128
+}

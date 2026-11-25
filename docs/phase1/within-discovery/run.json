@@ -1,0 +1,131 @@
+{
+  "config": {
+    "study": "PDC000125",
+    "protocol": "patient_held_out",
+    "split_seed": 202411,
+    "training_seed": 42,
+    "test_fraction": 0.2,
+    "validation_fraction": 0.2,
+    "min_proteins": 5,
+    "min_protein_fraction": 0.5,
+    "min_train_gene_fraction": 0.5,
+    "min_case_rna_coverage": 0.85,
+    "min_case_pathway_coverage": 0.6,
+    "model": {
+      "width": 32,
+      "heads": 4,
+      "layers": 2,
+      "dropout": 0.1
+    },
+    "epochs": 120,
+    "patience": 18,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "losses": [
+      "huber",
+      "nll"
+    ],
+    "ridge_alpha": [
+      1,
+      10,
+      100,
+      1000
+    ],
+    "elastic_alpha": [
+      0.01,
+      0.05,
+      0.2,
+      0.5
+    ],
+    "elastic_l1_ratio": 0.5,
+    "cpu_threads": 2
+  },
+  "registry_version": "metabolic-v1-reactome-98",
+  "registry_sha256": "ccdb5639d05cfb8e99517db7ec94618071ecf26a05bcb470960ebe7813010b26",
+  "evidence_sha256": "e353cead2c9b6ddef8bdfd2b66b0e6718298b012b3ac091cd9174cca1ef03857",
+  "sources": {
+    "PDC000125": {
+      "protein": "e4c3983d42db6ebd18db94394e2c47418855e578dda901c90ab1a668bb059973",
+      "rna": "155c6e370a58fda90fac9e3ee88b2d94f6074a2d2ce39eec4038ac97f3a0f077"
+    }
+  },
+  "metadata_sha256": "449eef1a6f08bef57b4f5c134e51481288ce87f042b20d0e06994fea516d625f",
+  "partitions": {
+    "train": 60,
+    "validation": 15,
+    "test": 19
+  },
+  "split_gate": {
+    "split_approved": true,
+    "scope": "patient_held_out",
+    "reasons": [],
+    "reference_pool_uses_test_study_material": true,
+    "interpretation": "within-study patient holdout"
+  },
+  "device": "cpu",
+  "git_revision": "fb5a29a8a1f080cf0c144d85a41df8a833eb883f",
+  "software": {
+    "torch": "2.10.0",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0"
+  },
+  "checkpoint_sha256": "4642e62d239beb8d3734990ce6e206f30c327e2abaf0b0debcf631130ff9d8ef",
+  "neural": {
+    "huber": {
+      "best_epoch": 53,
+      "parameters": 38466
+    },
+    "nll": {
+      "best_epoch": 13,
+      "parameters": 38466
+    }
+  },
+  "linear_selected_alpha": {
+    "ridge": [
+      1000,
+      100,
+      1000,
+      100,
+      1000,
+      100,
+      100,
+      100,
+      1,
+      100,
+      1000,
+      100,
+      1000,
+      100,
+      100,
+      100,
+      10,
+      100,
+      10,
+      100
+    ],
+    "elastic_net": [
+      0.2,
+      0.01,
+      0.05,
+      0.2,
+      0.5,
+      0.2,
+      0.05,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.5,
+      0.05,
+      0.01,
+      0.2,
+      0.2,
+      0.05,
+      0.05,
+      0.05
+    ]
+  }
+}

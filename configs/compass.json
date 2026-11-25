@@ -1,0 +1,35 @@
+{
+  "package": "immuno-compass",
+  "version": "2.5.3",
+  "n_genes": 15672,
+  "extract_columns": 44,
+  "project_concepts": 43,
+  "project_channels": 32,
+  "checkpoints": {
+    "pt": {
+      "filename": "pretrainer.pt",
+      "sha256": "4fd174b45be816f3b1b3da32541a1c99d76771b37744a3292da977b2e0f71234",
+      "exposure": "TCGA-only COMPASS pretraining"
+    },
+    "gide_loco": {
+      "filename": "pft_leave_Gide.pt",
+      "sha256": "83f4b1dd1068713c50bb78ea0b3ee8586049da357f19ebb9bec9f6dbbfcee851",
+      "exposure": "Official PFT excluding Gide; reference only"
+    },
+    "rose_loco": {
+      "filename": "pft_leave_Rose.pt",
+      "sha256": "528fc175ed27a5709cffbe502cbb3034cea127b19096175dcfccd28e66dbb850",
+      "exposure": "Official PFT excluding Rose; reference only"
+    },
+    "hugo_loco": {
+      "filename": "pft_leave_Hugo.pt",
+      "sha256": "bbd5d5f5de885bbdbcabf8948dce8b914c5681caac21ca7f305a3ca0a6a85964",
+      "exposure": "Official PFT excluding Hugo; FPKM-converted RNA reference only"
+    },
+    "riaz_loco": {
+      "filename": "pft_leave_Riaz.pt",
+      "sha256": "bdebfd352d1aa1d6070e731226550163eab423380079c28b6392c57ba4ecbede",
+      "exposure": "Official PFT excluding Riaz; GEO FPKM-converted RNA reference only"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "Released classifier and pathway representations, data with original treatment groups",
+  "device": "mps",
+  "Snyder": {
+    "n": 55,
+    "positive": 14,
+    "auroc": 0.7822299651567944,
+    "auprc": 0.7284225779286568,
+    "tensors": [
+      55,
+      230,
+      6
+    ],
+    "parameters": 1482,
+    "sha256": {
+      "pathway_activity_60.pkl": "c7fada500d50226aee7995987675ee0262bd33b1e1309c15f7d61c971e633213",
+      "patient_response_60.pkl": "b38e0fc7f58ca54159a01789610914e1d4ab3f7f7de1a74e95442d06241931ae",
+      "best_model_CTLA4.pt": "a0af36e07d8bca136ccdfae72252269f0d564b546132b667e2f461147d08f71a"
+    }
+  },
+  "Hugo": {
+    "n": 37,
+    "positive": 20,
+    "auroc": 0.8058823529411765,
+    "auprc": 0.8263474991783817,
+    "tensors": [
+      37,
+      230,
+      6
+    ],
+    "parameters": 1482,
+    "sha256": {
+      "pathway_activity_30.pkl": "67d07a24a76e830ca481e463a3ed1019b60f23bcdbcdee4d315479996427ab18",
+      "patient_response_30.pkl": "9640da4b66dd5e2987f5426728a550151b0172f64b55934fb65a6368e5c8aab8",
+      "best_model_PD1.pt": "31a306f2602e4e8bdfa73ada829f917375df1f697cb7a810f1fbd972b05cf50e"
+    }
+  }
+}

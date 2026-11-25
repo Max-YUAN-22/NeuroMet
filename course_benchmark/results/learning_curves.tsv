@@ -1,0 +1,25 @@
+model	step	train_huber	metabolite	lipid	metabolite_labels	lipid_labels	evaluation_scope	archive
+ProgramHub Direct	250	0.39448218	0.072118552	0.13114375	230139	146164	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	500	0.35327631	0.058069608	0.15983968	456862	292357	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	750	0.31614341	0.031515971	0.1590955	681592	438431	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	1000	0.27594438	0.068530058	0.18362003	909780	584609	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	1250	0.24611307	0.12249173	0.18175535	1138614	730763	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	1500	0.2176202	0.10409082	0.17153868	1364612	876870	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	1750	0.19787652	0.090028078	0.17707104	1589518	1022972	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Direct	2000	0.17933223	0.094867577	0.19247583	1819700	1169151	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/met/posttrain/learning.json
+ProgramHub Multi-task	500	0.40103521	0.058349567	0.11639464	230139	146164	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	1000	0.37144748	0.060634249	0.1437251	456862	292357	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	1500	0.34606873	0.066535798	0.16431266	681592	438431	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	2000	0.32272983	0.080598824	0.16672215	909780	584609	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	2500	0.30618573	0.11538707	0.16368654	1138614	730763	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	3000	0.29305648	0.096997925	0.14956779	1364612	876870	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	3500	0.2796874	0.10193596	0.16071001	1589518	1022972	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+ProgramHub Multi-task	4000	0.2735289	0.09677133	0.16230175	1819700	1169151	historical_fit_monitor	sicc/runs/programhub-metabolic-program-full-3019-1/multi/posttrain/learning.json
+OmniPLE	250	0.39504017	0.069465505	0.084185966	230139	146164	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	500	0.34857825	0.066275804	0.14381426	456862	292357	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	750	0.30939464	0.083826122	0.16274013	681592	438431	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	1000	0.26837773	0.1045964	0.16261869	909780	584609	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	1250	0.23694008	0.11364077	0.18157154	1138614	730763	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	1500	0.21025809	0.11169047	0.18242704	1364612	876870	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	1750	0.19089572	0.10482347	0.19944814	1589518	1022972	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json
+OmniPLE	2000	0.17509233	0.091704416	0.20079332	1819700	1169151	historical_fit_monitor	sicc/runs/omniple-metabolic-program-confirm-3019-1/met/posttrain/learning.json

@@ -1,0 +1,49 @@
+model	module	parameters	changed_values	delta_rms	relative_l2_change
+ProgramHub Direct	descriptor_encoder	74496	18624	0.006828085	0.1164525
+ProgramHub Direct	entity_projection	31104	15552	0.02604819	0.4041365
+ProgramHub Direct	gene_query	3168	0	0	0
+ProgramHub Direct	gene_tokens	618496	618496	0.008960643	0.4022165
+ProgramHub Direct	global_skip	304992	304992	0.04651784	2.644382
+ProgramHub Direct	interactions	128169	28482	0.01360333	0.2445826
+ProgramHub Direct	local_key	1024	1024	0.1477042	1.46898
+ProgramHub Direct	local_query	3072	3072	0.1855168	3.19104
+ProgramHub Direct	local_value	3072	3072	0.127947	1.274361
+ProgramHub Direct	panel_offsets	3744	960	0.01341715	NA
+ProgramHub Direct	program_pool	46656	46656	0.009894314	0.2053113
+ProgramHub Direct	program_read	37248	37248	0.007398215	0.1086026
+ProgramHub Direct	registers	384	384	0.03253534	1.382183
+ProgramHub Direct	residual_heads	128	0	0	NA
+ProgramHub Direct	target_offsets	803808	803616	0.08126524	NA
+ProgramHub Direct	trunk	224544	224543	0.005950749	0.07326648
+ProgramHub Multi-task	descriptor_encoder	74496	65184	0.01262402	0.2153017
+ProgramHub Multi-task	entity_projection	31104	23328	0.03290223	0.5104766
+ProgramHub Multi-task	gene_query	3168	0	0	0
+ProgramHub Multi-task	gene_tokens	618496	618496	0.01375694	0.617508
+ProgramHub Multi-task	global_skip	304992	304992	0.06588676	3.745439
+ProgramHub Multi-task	interactions	128169	99687	0.02130687	0.3830893
+ProgramHub Multi-task	local_key	1024	1024	0.07181405	0.7142205
+ProgramHub Multi-task	local_query	3072	3072	0.06327469	1.088376
+ProgramHub Multi-task	local_value	3072	3072	0.1204775	1.199964
+ProgramHub Multi-task	panel_offsets	3744	3456	0.03910156	NA
+ProgramHub Multi-task	program_pool	46656	46656	0.01727485	0.3584607
+ProgramHub Multi-task	program_read	37248	37248	0.01026531	0.1506902
+ProgramHub Multi-task	registers	384	384	0.05003411	2.125574
+ProgramHub Multi-task	residual_heads	128	0	0	NA
+ProgramHub Multi-task	target_offsets	803808	803808	0.09949754	NA
+ProgramHub Multi-task	trunk	224544	224544	0.009424234	0.1160325
+OmniPLE	descriptor_encoder	74496	18624	0.007044634	0.1192537
+OmniPLE	entity_projection	31104	15552	0.02611378	0.404428
+OmniPLE	gene_query	3168	0	0	0
+OmniPLE	gene_tokens	618496	618496	0.01551509	0.6984038
+OmniPLE	global_skip	304992	304992	0.05098619	2.809808
+OmniPLE	interactions	128169	28482	0.01907961	0.3424311
+OmniPLE	local_key	1024	1024	0.119039	1.176325
+OmniPLE	local_query	3072	3072	0.1856323	3.14435
+OmniPLE	local_value	3072	3072	0.1668888	1.659053
+OmniPLE	panel_offsets	3744	960	0.01202587	NA
+OmniPLE	program_pool	46656	46656	0.01767709	0.3652138
+OmniPLE	program_read	37248	37248	0.01487936	0.2169529
+OmniPLE	registers	384	384	0.05473409	1.879241
+OmniPLE	residual_heads	128	0	0	NA
+OmniPLE	target_offsets	803808	803808	0.0838652	NA
+OmniPLE	trunk	898106	299046	0.006581694	0.07948144

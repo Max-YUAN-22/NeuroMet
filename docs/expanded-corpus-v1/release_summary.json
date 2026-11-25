@@ -1,0 +1,1026 @@
+{
+  "manifest_coverage": {
+    "total": 284,
+    "quick_source_rows": 193,
+    "states": {
+      "collection_audit_children": 21,
+      "duplicate_or_historical_holdout": 21,
+      "author_matrix_donor_or_provenance_review": 8,
+      "external_functional_validation": 4,
+      "source_or_specimen_join_pending": 6,
+      "awaiting_source_or_matrix_audit": 21,
+      "license_not_cleared": 149,
+      "access_review_required": 30,
+      "excluded_not_measured": 7,
+      "source_harmonized_validation": 1,
+      "academic_use_only": 2,
+      "existing_perturbation": 1,
+      "admitted_perturbation_only": 1,
+      "existing_perturbation_repartitioned": 1,
+      "admitted_fit_partition": 7,
+      "existing_with_held_targets": 1,
+      "partner_study_verified": 1,
+      "accession_conflict_pending": 1,
+      "external_rna_response": 1
+    },
+    "origins": {
+      "Gemini Round 1": 157,
+      "Gemini Round 2": 67,
+      "Quick": 239,
+      "MetaCOMPASS Audit": 3
+    },
+    "indexed_prose_citations": 85
+  },
+  "core": {
+    "rna": {
+      "profiles": 3374,
+      "donors": 3355,
+      "profiles_added": 143,
+      "donors_added": 133,
+      "features": 19062,
+      "unit": "log2_TPM_plus_1",
+      "mask": "packbits little-endian across the gene axis"
+    },
+    "splits": {
+      "fitting": 2004,
+      "inner_validation": 471,
+      "outer_development": 657,
+      "reserved_external": 242
+    },
+    "panels": 31,
+    "known_protected_overlap_in_fit": 0,
+    "excluded_inherited_panels": {
+      "CCLE__abundance": "Original screening endpoint in old corpus uses the Broad imputed matrix.",
+      "CCLE_TMT": "Repository protein matrix data-use terms remain unverified for expanded fitting."
+    },
+    "all_tasks": {
+      "dependency": {
+        "panels": 1,
+        "observations": 2423386,
+        "fitting_labels": 1490877,
+        "inner_labels": 395306,
+        "outer_labels": 537203
+      },
+      "abundance": {
+        "panels": 8,
+        "observations": 808595,
+        "fitting_labels": 504787,
+        "inner_labels": 121378,
+        "outer_labels": 182430
+      },
+      "protein": {
+        "panels": 20,
+        "observations": 9715260,
+        "fitting_labels": 6030746,
+        "inner_labels": 1478798,
+        "outer_labels": 2205716
+      },
+      "drug": {
+        "panels": 2,
+        "observations": 3363125,
+        "fitting_labels": 2052262,
+        "inner_labels": 556869,
+        "outer_labels": 753994
+      }
+    },
+    "new_open_tasks": {
+      "protein": {
+        "panels": 3,
+        "observations": 5192541,
+        "fitting_labels": 3193963,
+        "inner_labels": 805858,
+        "outer_labels": 1192720
+      },
+      "abundance": {
+        "panels": 6,
+        "observations": 628174,
+        "fitting_labels": 386469,
+        "inner_labels": 96691,
+        "outer_labels": 145014
+      },
+      "drug": {
+        "panels": 1,
+        "observations": 98432,
+        "fitting_labels": 76463,
+        "inner_labels": 17415,
+        "outer_labels": 4554
+      }
+    },
+    "academic_overlay_tasks": {},
+    "full_fingerprint_sha256": "84211c3c7f7d0a81f64d43d2a8ec5c819d77ad960bfc97b3f95261bf1c863bae",
+    "asset_count": 142,
+    "matrix_only_sha256": "9ee8d348639511e10c4723c4b1c05850891811de04598d91872742f9f0a55f6a",
+    "new_panels": {
+      "PDC000733_TMT_phosphosite": {
+        "tier": "A",
+        "task": "protein",
+        "targets": 75959,
+        "rows": 104,
+        "observations": 4164192,
+        "missing": 3735544,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 2565946
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 638337
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 959909
+          }
+        }
+      },
+      "PDC000739_RP_Negative": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 737,
+        "rows": 104,
+        "observations": 76648,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 47168
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 11792
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 17688
+          }
+        }
+      },
+      "PDC000739_RP_Positive": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 1381,
+        "rows": 104,
+        "observations": 143624,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 88384
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 22096
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 33144
+          }
+        }
+      },
+      "PDC000740_HILIC_Negative": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 655,
+        "rows": 104,
+        "observations": 68120,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 41920
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 10480
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 15720
+          }
+        }
+      },
+      "PDC000740_HILIC_Positive": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 1818,
+        "rows": 104,
+        "observations": 189072,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 116352
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 29088
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 43632
+          }
+        }
+      },
+      "PDC000741_Negative": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 540,
+        "rows": 104,
+        "observations": 55771,
+        "missing": 389,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 34284
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 8596
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 12891
+          }
+        }
+      },
+      "PDC000741_Positive": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 920,
+        "rows": 104,
+        "observations": 94939,
+        "missing": 741,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 58361
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 14639
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 21939
+          }
+        }
+      },
+      "PDC000742_DIA_protein": {
+        "tier": "A",
+        "task": "protein",
+        "targets": 11311,
+        "rows": 104,
+        "observations": 976650,
+        "missing": 199694,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 599969
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 150569
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 226112
+          }
+        }
+      },
+      "PRISM_recovered": {
+        "tier": "A",
+        "task": "drug",
+        "targets": 6789,
+        "rows": 35,
+        "observations": 98432,
+        "missing": 139183,
+        "splits": {
+          "fitting": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 76463
+          },
+          "inner_validation": {
+            "profiles": 8,
+            "donors": 8,
+            "labels": 17415
+          },
+          "outer_development": {
+            "profiles": 3,
+            "donors": 3,
+            "labels": 4554
+          }
+        }
+      },
+      "ProCan_recovered": {
+        "tier": "A",
+        "task": "protein",
+        "targets": 6692,
+        "rows": 15,
+        "observations": 51699,
+        "missing": 48681,
+        "splits": {
+          "fitting": {
+            "profiles": 8,
+            "donors": 8,
+            "labels": 28048
+          },
+          "inner_validation": {
+            "profiles": 5,
+            "donors": 5,
+            "labels": 16952
+          },
+          "outer_development": {
+            "profiles": 2,
+            "donors": 2,
+            "labels": 6699
+          }
+        }
+      }
+    }
+  },
+  "academic": {
+    "rna": {
+      "profiles": 3374,
+      "donors": 3355,
+      "profiles_added": 143,
+      "donors_added": 133,
+      "features": 19062,
+      "unit": "log2_TPM_plus_1",
+      "mask": "packbits little-endian across the gene axis"
+    },
+    "splits": {
+      "fitting": 2004,
+      "inner_validation": 471,
+      "outer_development": 657,
+      "reserved_external": 242
+    },
+    "panels": 35,
+    "known_protected_overlap_in_fit": 0,
+    "excluded_inherited_panels": {
+      "CCLE__abundance": "Original screening endpoint in old corpus uses the Broad imputed matrix.",
+      "CCLE_TMT": "Repository protein matrix data-use terms remain unverified for expanded fitting."
+    },
+    "all_tasks": {
+      "dependency": {
+        "panels": 1,
+        "observations": 2423386,
+        "fitting_labels": 1490877,
+        "inner_labels": 395306,
+        "outer_labels": 537203
+      },
+      "abundance": {
+        "panels": 8,
+        "observations": 808595,
+        "fitting_labels": 504787,
+        "inner_labels": 121378,
+        "outer_labels": 182430
+      },
+      "protein": {
+        "panels": 20,
+        "observations": 9715260,
+        "fitting_labels": 6030746,
+        "inner_labels": 1478798,
+        "outer_labels": 2205716
+      },
+      "drug": {
+        "panels": 6,
+        "observations": 4009309,
+        "fitting_labels": 2428170,
+        "inner_labels": 658493,
+        "outer_labels": 922646
+      }
+    },
+    "new_open_tasks": {
+      "protein": {
+        "panels": 3,
+        "observations": 5192541,
+        "fitting_labels": 3193963,
+        "inner_labels": 805858,
+        "outer_labels": 1192720
+      },
+      "abundance": {
+        "panels": 6,
+        "observations": 628174,
+        "fitting_labels": 386469,
+        "inner_labels": 96691,
+        "outer_labels": 145014
+      },
+      "drug": {
+        "panels": 1,
+        "observations": 98432,
+        "fitting_labels": 76463,
+        "inner_labels": 17415,
+        "outer_labels": 4554
+      }
+    },
+    "academic_overlay_tasks": {
+      "drug": {
+        "panels": 4,
+        "observations": 646184,
+        "fitting_labels": 375908,
+        "inner_labels": 101624,
+        "outer_labels": 168652
+      }
+    },
+    "full_fingerprint_sha256": "786748aaefc3bc50ad9dd8e3bb0d7be4e2e4c48d371ed5807f5f79b8c5f12b7f",
+    "asset_count": 131,
+    "matrix_only_sha256": "b83f5d5c754e6d9a0168ec07ff8cfef9989e9452dd46b3e46dbaa5cb90834693",
+    "new_panels": {
+      "GDSC1_AUC": {
+        "tier": "B",
+        "task": "drug",
+        "targets": 402,
+        "rows": 539,
+        "observations": 185262,
+        "missing": 31416,
+        "splits": {
+          "fitting": {
+            "profiles": 314,
+            "donors": 314,
+            "labels": 107971
+          },
+          "inner_validation": {
+            "profiles": 85,
+            "donors": 85,
+            "labels": 28642
+          },
+          "outer_development": {
+            "profiles": 140,
+            "donors": 140,
+            "labels": 48649
+          }
+        }
+      },
+      "GDSC1_LN_IC50": {
+        "tier": "B",
+        "task": "drug",
+        "targets": 402,
+        "rows": 539,
+        "observations": 185262,
+        "missing": 31416,
+        "splits": {
+          "fitting": {
+            "profiles": 314,
+            "donors": 314,
+            "labels": 107971
+          },
+          "inner_validation": {
+            "profiles": 85,
+            "donors": 85,
+            "labels": 28642
+          },
+          "outer_development": {
+            "profiles": 140,
+            "donors": 140,
+            "labels": 48649
+          }
+        }
+      },
+      "GDSC2_AUC": {
+        "tier": "B",
+        "task": "drug",
+        "targets": 295,
+        "rows": 540,
+        "observations": 137830,
+        "missing": 21470,
+        "splits": {
+          "fitting": {
+            "profiles": 314,
+            "donors": 314,
+            "labels": 79983
+          },
+          "inner_validation": {
+            "profiles": 86,
+            "donors": 86,
+            "labels": 22170
+          },
+          "outer_development": {
+            "profiles": 140,
+            "donors": 140,
+            "labels": 35677
+          }
+        }
+      },
+      "GDSC2_LN_IC50": {
+        "tier": "B",
+        "task": "drug",
+        "targets": 295,
+        "rows": 540,
+        "observations": 137830,
+        "missing": 21470,
+        "splits": {
+          "fitting": {
+            "profiles": 314,
+            "donors": 314,
+            "labels": 79983
+          },
+          "inner_validation": {
+            "profiles": 86,
+            "donors": 86,
+            "labels": 22170
+          },
+          "outer_development": {
+            "profiles": 140,
+            "donors": 140,
+            "labels": 35677
+          }
+        }
+      },
+      "PDC000733_TMT_phosphosite": {
+        "tier": "A",
+        "task": "protein",
+        "targets": 75959,
+        "rows": 104,
+        "observations": 4164192,
+        "missing": 3735544,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 2565946
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 638337
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 959909
+          }
+        }
+      },
+      "PDC000739_RP_Negative": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 737,
+        "rows": 104,
+        "observations": 76648,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 47168
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 11792
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 17688
+          }
+        }
+      },
+      "PDC000739_RP_Positive": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 1381,
+        "rows": 104,
+        "observations": 143624,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 88384
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 22096
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 33144
+          }
+        }
+      },
+      "PDC000740_HILIC_Negative": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 655,
+        "rows": 104,
+        "observations": 68120,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 41920
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 10480
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 15720
+          }
+        }
+      },
+      "PDC000740_HILIC_Positive": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 1818,
+        "rows": 104,
+        "observations": 189072,
+        "missing": 0,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 116352
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 29088
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 43632
+          }
+        }
+      },
+      "PDC000741_Negative": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 540,
+        "rows": 104,
+        "observations": 55771,
+        "missing": 389,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 34284
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 8596
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 12891
+          }
+        }
+      },
+      "PDC000741_Positive": {
+        "tier": "A",
+        "task": "abundance",
+        "targets": 920,
+        "rows": 104,
+        "observations": 94939,
+        "missing": 741,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 58361
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 14639
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 21939
+          }
+        }
+      },
+      "PDC000742_DIA_protein": {
+        "tier": "A",
+        "task": "protein",
+        "targets": 11311,
+        "rows": 104,
+        "observations": 976650,
+        "missing": 199694,
+        "splits": {
+          "fitting": {
+            "profiles": 64,
+            "donors": 64,
+            "labels": 599969
+          },
+          "inner_validation": {
+            "profiles": 16,
+            "donors": 16,
+            "labels": 150569
+          },
+          "outer_development": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 226112
+          }
+        }
+      },
+      "PRISM_recovered": {
+        "tier": "A",
+        "task": "drug",
+        "targets": 6789,
+        "rows": 35,
+        "observations": 98432,
+        "missing": 139183,
+        "splits": {
+          "fitting": {
+            "profiles": 24,
+            "donors": 24,
+            "labels": 76463
+          },
+          "inner_validation": {
+            "profiles": 8,
+            "donors": 8,
+            "labels": 17415
+          },
+          "outer_development": {
+            "profiles": 3,
+            "donors": 3,
+            "labels": 4554
+          }
+        }
+      },
+      "ProCan_recovered": {
+        "tier": "A",
+        "task": "protein",
+        "targets": 6692,
+        "rows": 15,
+        "observations": 51699,
+        "missing": 48681,
+        "splits": {
+          "fitting": {
+            "profiles": 8,
+            "donors": 8,
+            "labels": 28048
+          },
+          "inner_validation": {
+            "profiles": 5,
+            "donors": 5,
+            "labels": 16952
+          },
+          "outer_development": {
+            "profiles": 2,
+            "donors": 2,
+            "labels": 6699
+          }
+        }
+      }
+    }
+  },
+  "old_reference": {
+    "profiles": 3231,
+    "canonical_donors": 3222,
+    "active_panels": 23,
+    "legacy_finite_values": 13078621,
+    "globally_protected_identities": 905,
+    "historical_known_legacy_GBM_overlap": 74
+  },
+  "functional": {
+    "GEO": {
+      "GSE251905": {
+        "RNA_sample_records": 123,
+        "metadata_sha256": "038062982f3c65a0b4cbc5c87dae0aa07054111c0251266460f7e977fbc29c00",
+        "donor_tissue_join": {
+          "RNA_profiles": 123,
+          "RNA_genes": 24438,
+          "RNA_unit": "author log2(CPM)",
+          "RNA_source_sha256": "df7ffa8cf0deecfec3dd252236f4769a7d9487ef70eee26d435852772285c272",
+          "tracers": {
+            "glucose": {
+              "paired_donor_tissue_groups": 81,
+              "donors": 50,
+              "isotope_columns": 240,
+              "observed_iso_values": 15141,
+              "role": "external donor/tissue-matched isotope validation",
+              "physical_specimen": "aliquot and sub-region crosswalk unresolved",
+              "source_sha256": "a3d01194b40a754b13e8a6373899a3306ac2fbdb1f198ea4230903ff92656bb6"
+            },
+            "acetate": {
+              "paired_donor_tissue_groups": 0,
+              "source_sha256": "e87051aaec0fd1966c8d592bcbd6c7150d6220d3a3534ec7daf16f2a07c52904"
+            },
+            "glutamine": {
+              "paired_donor_tissue_groups": 0,
+              "source_sha256": "6d5f11057cb44a77bc604abff4578ac48dc8ec2724758d3aea8a357b96406a7d"
+            }
+          }
+        }
+      },
+      "GSE273646": {
+        "RNA_sample_records": 14,
+        "metadata_sha256": "741ae8b5f1b33e01614351c5f6a0c037aeaf880239d3443891df8b6508c18244",
+        "donor_contexts": 1,
+        "conditions": {
+          "BMP": 2,
+          "Calcitriol": 2,
+          "GW3965": 2,
+          "GW4064": 2,
+          "SR12813": 2,
+          "Clofibric.acid": 2,
+          "FICZ": 2
+        },
+        "genes": 21473,
+        "paired_metabolic_assay_profiles": 0,
+        "explicit_same_vehicle_controls": 0,
+        "role": "external RNA response; ER+BMP biological reference, solvent equivalence unresolved"
+      },
+      "GSE299102": {
+        "RNA_sample_records": 3,
+        "metadata_sha256": "a8d0a0fbeeb69df111e0413b9f2d94713095b650e55053714e59c44de595119f",
+        "patient_join": {
+          "RNA_profiles": 3,
+          "RNA_genes": 78937,
+          "paired_donors": 3,
+          "tumor_regions_with_labels": 6,
+          "observed_isotope_values": 1317,
+          "role": "external patient-linked validation; tumor RNA subregion unknown",
+          "rna_unit": "author GEO gene counts",
+          "label_unit": "study-reported M+n percentages",
+          "sha256": {
+            "RNA": "4075bf3632579e01165ab2bf0c71db7524ed4752d47e9e84249b7210e376e0f4",
+            "isotope": "21d24745c6a58e1837fc16e839143a44a4b6906dec6daceaaf36ef49b85e26be"
+          }
+        }
+      },
+      "GSE312748": {
+        "RNA_sample_records": 3,
+        "metadata_sha256": "b282ca38f5c3077c2d16a02335842dfc7a69710acd8452cc554085ec4aefdcc8"
+      }
+    },
+    "cell_line_function": {
+      "NCI60_CORE": {
+        "paired_profiles": 11,
+        "measured_exchange_channels": 20,
+        "finite_values": 220,
+        "source_sha256": {
+          "RNA": "83e3328d5642c2293290e4513dd46760b59187671106a3bf28460d32ec3be360",
+          "exchange": "8db1011b7ac2add83419e710f145cdabd58100abd1d343d7a16e38fa680a0106"
+        },
+        "match_type": "exact normalized reported cell-line aliases across different collections",
+        "units": "TPM; Robinson-formatted CORE rates, mmol/g dry weight/hour",
+        "role": "external_functional"
+      },
+      "Ortmayr": {
+        "source_cell_lines": 54,
+        "paired_profiles": 9,
+        "targets": 2181,
+        "abundance_observed": 19321,
+        "exchange_observed": 18,
+        "role": "external validation conditional on identity, source collection differs",
+        "label_type": "author abundance estimates derived from multiple measured ion intensities",
+        "source_sha256": {
+          "metabolic": "3f7c62650305cd4fad3c7756c9ebd5a29b642c0c9c861ab4763890839ca51b49",
+          "RNA": "83e3328d5642c2293290e4513dd46760b59187671106a3bf28460d32ec3be360"
+        }
+      },
+      "GDSC1": {
+        "source_rows": 333161,
+        "source_cell_models": 970,
+        "rna_joined_readouts": 185262,
+        "paired_profiles": 539,
+        "paired_donors": 539,
+        "unique_candidate_targets": 402,
+        "ambiguous_measurements_excluded": 0,
+        "protected_profiles": 0,
+        "available_non_protected_values": 370524,
+        "source_sha256": "837b0686500fde75179e490de08f034abd9f882d8b0253d637bafe83e156dafd",
+        "role": "quarantine",
+        "reason": "Exact COSMIC joins audited. Custom-use GDSC release and distinct endpoint policy pending approval."
+      },
+      "GDSC2": {
+        "source_rows": 242036,
+        "source_cell_models": 969,
+        "rna_joined_readouts": 137830,
+        "paired_profiles": 540,
+        "paired_donors": 540,
+        "unique_candidate_targets": 295,
+        "ambiguous_measurements_excluded": 0,
+        "protected_profiles": 0,
+        "available_non_protected_values": 275660,
+        "source_sha256": "f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560",
+        "role": "quarantine",
+        "reason": "Exact COSMIC joins audited. Custom-use GDSC release and distinct endpoint policy pending approval."
+      }
+    },
+    "RPPA": {
+      "source_RPPA_rows": 7790,
+      "matched_case_sample_type_rows": 6885,
+      "paired_donors": 6852,
+      "protected_rows": 8,
+      "targets": 198,
+      "observed_values": 1322284,
+      "rna_unit": "Xena Toil native log2(TPM + 0.001)",
+      "role": "source-harmonized RPPA validation track; full aliquot equivalence unresolved",
+      "source_sha256": {
+        "RPPA": "06246573836865589134bd9424189f81b0d9fb436fcbf5e72024225442c400de",
+        "RNA": "2ac7215f35fbe2cdc671c03c2b40b934ac1a0c908757f05f6b8267e5ba0a1b6d"
+      }
+    }
+  },
+  "perturbation": {
+    "Replogle_RPE1": {
+      "conditions": 2259,
+      "fit": 1785,
+      "held": 474
+    },
+    "Replogle_K562": {
+      "conditions": 1972,
+      "fit": 1558,
+      "held": 414
+    },
+    "replogle_global_target_union": {
+      "fitting_targets": 1801,
+      "held_targets": 478,
+      "target_overlap_between_fitting_and_held": 0
+    },
+    "Tahoe_14": {
+      "conditions": 64018,
+      "input_fit": 15655,
+      "input_hold": 48363,
+      "matched_vehicle_contexts": 687,
+      "additional_removed_for_expanded_overlap": 0,
+      "downstream_compatible_fit": 15655,
+      "plate_disjoint_fit": 13411,
+      "plate_disjoint_eval": 2244,
+      "resolution": "one reported line/plate/compound-dose delta; individual wells not available"
+    }
+  },
+  "engineering_checks": {
+    "quick_offline": {
+      "quick_offline": "........                                                                 [100%]\n8 passed in 0.24s",
+      "compileall": true,
+      "bash_syntax": true,
+      "patch": "Test bootstrap supplies the real source script path as __file__."
+    },
+    "project_pytest": {
+      "passed": 142,
+      "skipped": 10
+    },
+    "fitting_loader_smoke_completed_updates": {
+      "release-direct": 2,
+      "release-jepa": 2,
+      "release-transfer": 2,
+      "release-academic": 1,
+      "tahoe": 1,
+      "rpe1": 2
+    },
+    "official_BulkFormer_forward": {
+      "context_shape": [
+        1,
+        128,
+        96
+      ],
+      "finite": true,
+      "input_was_recovered_profile": true,
+      "upstream": {
+        "checkpoint": "latest-20261106-epoch20-update148300",
+        "code_revision": "cec8b90587691341f44e9ac6b46ce18c82c60bcd",
+        "weight_sha256": "19f2e82807edfd5638cd57e97712895d95409b328c9f0bb1ab58dd0e7fe9a50e",
+        "mode": "frozen",
+        "gene_axis_count": 19973,
+        "adapted_modules": [],
+        "frozen_parameters": 154551299,
+        "trainable_parameters": 0,
+        "context_projection_width": 96
+      },
+      "release_genes": 19973
+    },
+    "artifact_hashes_and_RNA_observation_masks_verified": true
+  }
+}

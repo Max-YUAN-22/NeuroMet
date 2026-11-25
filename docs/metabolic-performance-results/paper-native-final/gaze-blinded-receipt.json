@@ -1,0 +1,38 @@
+{
+  "protected_label_reads": 0,
+  "external_rna_only": {
+    "cohort": {
+      "rna_rows": 220,
+      "output_nodes": 1438,
+      "scope": "external RNA only",
+      "max_absolute_prediction": 30.872133255004883,
+      "sha256": "d109a436f45d011195a7d122bbd3fae9c54dc0899e9249114d1b6abc99360779",
+      "rna_array_sha256": "72bbce105c743c83bd0f4ba42fea6695aa3212d335a5f149f0accfe63a419a86",
+      "rows_by_study": {
+        "RC18": 144,
+        "RC20": 76
+      },
+      "author_split_sha256": "985af4971ba4ac1fe2c62271dfbdb226f618e0e7f62b55a4b5c7c0c0f81b3290"
+    },
+    "cohort_plus_targets": {
+      "rna_rows": 220,
+      "output_nodes": 1438,
+      "scope": "external RNA only",
+      "max_absolute_prediction": 31.53461456298828,
+      "sha256": "ef9afe8bd17758f057fb7356ba0296ff13cedc3496a58745c9f32051be60cff5",
+      "rna_array_sha256": "72bbce105c743c83bd0f4ba42fea6695aa3212d335a5f149f0accfe63a419a86",
+      "rows_by_study": {
+        "RC18": 144,
+        "RC20": 76
+      },
+      "author_split_sha256": "985af4971ba4ac1fe2c62271dfbdb226f618e0e7f62b55a4b5c7c0c0f81b3290"
+    }
+  },
+  "author_checkpoint_files": {
+    "external/runs/cohort/phase2/best_model.pt": "3d79df592314380ba3f7e1ef8327dfdc4d2d7e9bc156697cf6d38ac64af83811",
+    "external/runs/cohort/phase2/experiment_config.json": "f8a38cc09b43b6a167ff73b8fe454556963034819cd80c5cfe4272f662f31d45",
+    "external/runs/cohort_plus_targets/phase2/best_model.pt": "e59a02cdbc94423ac565cec452d16dc60ab464f7b1af1615fe4ae8574c00b994",
+    "external/runs/cohort_plus_targets/phase2/experiment_config.json": "0afbae52ea39f140af2de876ac63d7de47871bb14f227a22328feb741e3a7e78"
+  },
+  "scored_outcomes": 0
+}

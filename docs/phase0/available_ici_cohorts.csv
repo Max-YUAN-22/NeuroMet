@@ -1,0 +1,18 @@
+study_id,cohort_id,access_status,clinical_rows,distinct_patient_id_values,n_patients,n_R,n_NR,rna_rows,clinical_rna_matches,native_endpoint_matches,pt_gene_exact_match,overlap_check,qc_status,response_definition,notes
+Braun,Braun,listed_source;public_file,,,181,,,311,311,,,cross-cohort identity not resolved,schema_verified,Publisher ORR and Benefit fields are separate; no harmonized labels assigned,"Nivolumab by trial: {'CM-010': 45, 'CM-025': 120, 'CM-009': 16}; ORR: {'SD': 64, 'PR': 13, 'PD': 69, 'CR': 1, 'NE': 9, 'CRPR': 25}; normalized input, overlap with Miao/Choueiri unresolved"
+Choueiri,Choueiri,listed_source;public_file,16,16,,3,13,,,,,cross-cohort identity not resolved,schema_verified,as supplied by COMPASS; source audit pending,
+Gide,Gide,listed_source;public_file,73,48,,40,33,73,73,,15672,numeric and arm-qualified Gide identifiers require original crosswalk,schema_verified,COMPASS CR/PR vs SD/PD; original Gide includes durable SD,73 matching clinical records across releases; example has 73 patient_id values
+Hugo,Hugo,listed_source;public_file,26,26,,14,12,28,25,,,cross-cohort identity not resolved,schema_verified,as supplied by COMPASS; source audit pending,Original GEO FPKM workbook; input scale differs from COMPASS TPM
+IMmotion150,IMmotion150,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+IMvigor210,IMvigor210,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+Kim,Kim,listed_source;public_file,45,,,12,33,,,,,cross-cohort identity not resolved,schema_verified,as supplied by COMPASS; source audit pending,
+Liu,Liu,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+MGH,MGH,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+Miao,Miao,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+Ravi,Ravi-LUAD,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+Ravi,Ravi-LUSC,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+Riaz,Riaz,listed_source;public_file,51,51,,10,41,,,,,cross-cohort identity not resolved,schema_verified,as supplied by COMPASS; source audit pending,
+Rose,Rose,listed_source;public_file,89,89,89,16,73,92,89,89,15651,cross-cohort identity not resolved,schema_verified,COMPASS CR/PR vs SD/PD,Within-cohort distinct patient IDs in matched TPM; cross-cohort identity pending
+Snyder,Snyder,listed_source;public_file;public_inventory,21,21,,7,14,,,,,cross-cohort identity not resolved,schema_verified,as supplied by COMPASS; source audit pending,
+VanAllen,VanAllen,controlled_access,,,,,,,,,,cross-cohort identity not resolved,listed,,
+Zhao,Zhao,listed_source;public_file,25,,,11,14,,,,,cross-cohort identity not resolved,schema_verified,as supplied by COMPASS; source audit pending,

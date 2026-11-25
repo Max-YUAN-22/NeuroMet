@@ -1,0 +1,143 @@
+{
+  "fitting_targets": 1558,
+  "held_targets": 414,
+  "matching_control_contexts": 1,
+  "held_median_perturbed_cells": 121.0,
+  "masked_direct_cis_scored_pairs": 6,
+  "mean_relative_mse_reduction_over_zero": 0.029827658463294382,
+  "zero": {
+    "rmse": 0.3884708065180948,
+    "row_cosine": 0.0,
+    "signed_nonzero_accuracy": 0.0
+  },
+  "training_mean": {
+    "rmse": 0.38263336038312695,
+    "row_cosine": 0.17364675047175132,
+    "signed_nonzero_accuracy": 0.5758036952245832
+  },
+  "training_only_selection": [
+    {
+      "weight": 0.0,
+      "k": 8,
+      "rmse": 0.40500680337226436,
+      "row_cosine": 0.15739008382521208,
+      "signed_nonzero_accuracy": 0.565415861411594
+    },
+    {
+      "weight": 0.1,
+      "k": 8,
+      "rmse": 0.40378141156213654,
+      "row_cosine": 0.16746531872807668,
+      "signed_nonzero_accuracy": 0.5711874633809345
+    },
+    {
+      "weight": 0.25,
+      "k": 8,
+      "rmse": 0.40312559308109674,
+      "row_cosine": 0.16796134911876456,
+      "signed_nonzero_accuracy": 0.5714235743705893
+    },
+    {
+      "weight": 0.5,
+      "k": 8,
+      "rmse": 0.4051930905991318,
+      "row_cosine": 0.15384407612245785,
+      "signed_nonzero_accuracy": 0.5666051612113369
+    },
+    {
+      "weight": 0.1,
+      "k": 32,
+      "rmse": 0.40394264688692205,
+      "row_cosine": 0.1673415068638691,
+      "signed_nonzero_accuracy": 0.5706715171442813
+    },
+    {
+      "weight": 0.25,
+      "k": 32,
+      "rmse": 0.40277826928025184,
+      "row_cosine": 0.17470862508210047,
+      "signed_nonzero_accuracy": 0.5732337586246098
+    },
+    {
+      "weight": 0.5,
+      "k": 32,
+      "rmse": 0.40199914065158837,
+      "row_cosine": 0.17607103053205064,
+      "signed_nonzero_accuracy": 0.5730238821893611
+    }
+  ],
+  "held_neighbors": {
+    "rmse": 0.381020364055943,
+    "row_cosine": 0.184001685732364,
+    "signed_nonzero_accuracy": 0.5773191887273079
+  },
+  "selected": {
+    "weight": 0.5,
+    "k": 32,
+    "rmse": 0.40199914065158837,
+    "row_cosine": 0.17607103053205064,
+    "signed_nonzero_accuracy": 0.5730238821893611
+  },
+  "neighbors_minus_mean_MSE_95": [
+    -0.00226307792390641,
+    -0.0003151682448317406
+  ],
+  "strata": {
+    "under_100_cells": {
+      "conditions": 142,
+      "median_cells": 68.0,
+      "training_mean": {
+        "rmse": 0.4996753643855397,
+        "row_cosine": 0.12213887953669568,
+        "signed_nonzero_accuracy": 0.5545689655172413
+      },
+      "nested_neighbors": {
+        "rmse": 0.49934097004563904,
+        "row_cosine": 0.1299516532746398,
+        "signed_nonzero_accuracy": 0.5540689655172414
+      }
+    },
+    "at_least_100_cells": {
+      "conditions": 272,
+      "median_cells": 159.0,
+      "training_mean": {
+        "rmse": 0.30413266820818363,
+        "row_cosine": 0.20053688897461125,
+        "signed_nonzero_accuracy": 0.5884922474630402
+      },
+      "nested_neighbors": {
+        "rmse": 0.3013241671452359,
+        "row_cosine": 0.21221898208896997,
+        "signed_nonzero_accuracy": 0.5912120743831453
+      }
+    },
+    "mapped_gem": {
+      "conditions": 69,
+      "median_cells": 140.0,
+      "training_mean": {
+        "rmse": 0.34555235290570213,
+        "row_cosine": 0.13459278952815146,
+        "signed_nonzero_accuracy": 0.5554254331058434
+      },
+      "nested_neighbors": {
+        "rmse": 0.3442924590679102,
+        "row_cosine": 0.16037547173506497,
+        "signed_nonzero_accuracy": 0.5628558736825102
+      }
+    },
+    "other_targets": {
+      "conditions": 345,
+      "median_cells": 119.0,
+      "training_mean": {
+        "rmse": 0.3896263087292326,
+        "row_cosine": 0.1814575426604713,
+        "signed_nonzero_accuracy": 0.5796764439532778
+      },
+      "nested_neighbors": {
+        "rmse": 0.387948916632309,
+        "row_cosine": 0.1887269285318238,
+        "signed_nonzero_accuracy": 0.5800678423968934
+      }
+    }
+  }
+}

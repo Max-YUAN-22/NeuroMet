@@ -1,0 +1,231 @@
+{
+  "parent_profiles": 3374,
+  "parent_donors": 3355,
+  "profiles": 10952,
+  "donors": 10622,
+  "added_profiles": 7578,
+  "added_donors": 7267,
+  "fit_profiles": 6791,
+  "added_fit_profiles": 4787,
+  "fit_donors": 6565,
+  "added_fit_donors": 4576,
+  "all_panels": 39,
+  "inherited_panels_verified_equal": 31,
+  "additional_observations_by_endpoint": {
+    "patient_specimen_ex_vivo_AUC": 53561,
+    "protein_abundance": 1503034,
+    "phosphosite_abundance": 4003496,
+    "metabolite_abundance": 5439,
+    "RPPA_antibody_signal": 1320756
+  },
+  "additional_fitting_observations_by_endpoint": {
+    "patient_specimen_ex_vivo_AUC": 32812,
+    "protein_abundance": 942070,
+    "phosphosite_abundance": 2547687,
+    "metabolite_abundance": 5439,
+    "RPPA_antibody_signal": 834596
+  },
+  "new_panels": {
+    "BeatAML2_ex_vivo_AUC": {
+      "endpoint": "patient_specimen_ex_vivo_AUC",
+      "tier": "A",
+      "rows": 520,
+      "targets": 165,
+      "total_values": 53561,
+      "by_split": {
+        "fitting": {
+          "profiles": 321,
+          "donors": 298,
+          "labels": 32812
+        },
+        "inner_validation": {
+          "profiles": 90,
+          "donors": 80,
+          "labels": 9489
+        },
+        "outer_development": {
+          "profiles": 109,
+          "donors": 101,
+          "labels": 11260
+        }
+      }
+    },
+    "PDC000464_CDAP": {
+      "endpoint": "protein_abundance",
+      "tier": "A",
+      "rows": 4,
+      "targets": 8295,
+      "total_values": 31999,
+      "by_split": {
+        "fitting": {
+          "profiles": 4,
+          "donors": 4,
+          "labels": 31999
+        },
+        "inner_validation": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        },
+        "outer_development": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        }
+      }
+    },
+    "PDC000465_CDAP": {
+      "endpoint": "phosphosite_abundance",
+      "tier": "A",
+      "rows": 18,
+      "targets": 20113,
+      "total_values": 189543,
+      "by_split": {
+        "fitting": {
+          "profiles": 18,
+          "donors": 14,
+          "labels": 189543
+        },
+        "inner_validation": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        },
+        "outer_development": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        }
+      }
+    },
+    "PDC000544_measured_peak_area": {
+      "endpoint": "metabolite_abundance",
+      "tier": "A",
+      "rows": 21,
+      "targets": 259,
+      "total_values": 5439,
+      "by_split": {
+        "fitting": {
+          "profiles": 21,
+          "donors": 17,
+          "labels": 5439
+        },
+        "inner_validation": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        },
+        "outer_development": {
+          "profiles": 0,
+          "donors": 0,
+          "labels": 0
+        }
+      }
+    },
+    "PDC000614_CDAP": {
+      "endpoint": "protein_abundance",
+      "tier": "A",
+      "rows": 160,
+      "targets": 9610,
+      "total_values": 1471035,
+      "by_split": {
+        "fitting": {
+          "profiles": 99,
+          "donors": 86,
+          "labels": 910071
+        },
+        "inner_validation": {
+          "profiles": 25,
+          "donors": 22,
+          "labels": 229458
+        },
+        "outer_development": {
+          "profiles": 36,
+          "donors": 31,
+          "labels": 331506
+        }
+      }
+    },
+    "PDC000615_CDAP": {
+      "endpoint": "phosphosite_abundance",
+      "tier": "A",
+      "rows": 160,
+      "targets": 45181,
+      "total_values": 3813953,
+      "by_split": {
+        "fitting": {
+          "profiles": 99,
+          "donors": 86,
+          "labels": 2358144
+        },
+        "inner_validation": {
+          "profiles": 25,
+          "donors": 22,
+          "labels": 595500
+        },
+        "outer_development": {
+          "profiles": 36,
+          "donors": 31,
+          "labels": 860309
+        }
+      }
+    },
+    "TCGA_RPPA_Vial": {
+      "endpoint": "RPPA_antibody_signal",
+      "tier": "A",
+      "rows": 6831,
+      "targets": 198,
+      "total_values": 1311964,
+      "by_split": {
+        "fitting": {
+          "profiles": 4320,
+          "donors": 4301,
+          "labels": 829623
+        },
+        "inner_validation": {
+          "profiles": 1137,
+          "donors": 1131,
+          "labels": 218392
+        },
+        "outer_development": {
+          "profiles": 1374,
+          "donors": 1367,
+          "labels": 263949
+        }
+      }
+    },
+    "TCGA_RPPA_WeakPair": {
+      "endpoint": "RPPA_antibody_signal",
+      "tier": "A",
+      "rows": 46,
+      "targets": 198,
+      "total_values": 8792,
+      "by_split": {
+        "fitting": {
+          "profiles": 26,
+          "donors": 26,
+          "labels": 4973
+        },
+        "inner_validation": {
+          "profiles": 7,
+          "donors": 7,
+          "labels": 1337
+        },
+        "outer_development": {
+          "profiles": 13,
+          "donors": 13,
+          "labels": 2482
+        }
+      }
+    }
+  },
+  "split_counts": {
+    "fitting": 6791,
+    "inner_validation": 1730,
+    "outer_development": 2189,
+    "reserved_external": 242
+  },
+  "protected_overlap_in_fit": 0,
+  "fingerprint_sha256": "a61624437aa3a9164b5cd287220e5807cf369cd812166b5b37577abc777a240f",
+  "fingerprinted_files": 164
+}

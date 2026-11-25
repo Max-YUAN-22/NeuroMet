@@ -1,0 +1,4195 @@
+{
+  "diagnostic-skip-full-3019/multi/posttrain": {
+    "job_id": "29352",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "NVIDIA GeForce RTX 2080 Ti",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 269.18486271612346,
+    "peak_allocated_bytes": 1410914816,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.10246058231792089,
+      "lipid": 0.2072524693161856,
+      "metabolism": 0.13389814841740028,
+      "overall": 0.18803389768640733
+    },
+    "best_step": 2500,
+    "best": {
+      "metabolite": 0.0960597702716804,
+      "lipid": 0.22959717847215094,
+      "metabolism": 0.13612099273182154,
+      "overall": 0.18125286490605877
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/diagnostic-skip-full-3019.json"
+  },
+  "diagnostic-skip-skip-dropout-3019/multi/posttrain": {
+    "job_id": "29352",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "NVIDIA GeForce RTX 2080 Ti",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 268.9426775742322,
+    "peak_allocated_bytes": 1410914816,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.09417086768004072,
+      "lipid": 0.18690877651034482,
+      "metabolism": 0.12199224032913195,
+      "overall": 0.17288862693992055
+    },
+    "best_step": 3500,
+    "best": {
+      "metabolite": 0.10428622164051952,
+      "lipid": 0.22205701491816002,
+      "metabolism": 0.13961745962381167,
+      "overall": 0.18086236030169942
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/diagnostic-skip-skip-dropout-3019.json"
+  },
+  "omniple-metabolic-program-confirm-3019-1/met/fine-tune": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "fine-tune",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 18.59965697582811,
+    "peak_allocated_bytes": 834329088,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.14592557644355716,
+      "lipid": 0.30651504370731686,
+      "metabolism": 0.19410241662268507,
+      "overall": 0.22622031007543703
+    },
+    "best_step": 100,
+    "best": {
+      "metabolite": 0.1583126378660221,
+      "lipid": 0.319414759485944,
+      "metabolism": 0.20664327435199864,
+      "overall": 0.23886369867598306
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 921436,
+        "profiles": 7691,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          267.0,
+          623.0,
+          1116.0,
+          1358.0,
+          1358.0
+        ]
+      },
+      "lipid": {
+        "labels": 279806,
+        "profiles": 2216,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          836.0,
+          1056.0,
+          1100.0,
+          1116.0,
+          1116.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-1.json"
+  },
+  "omniple-metabolic-program-confirm-3019-1/met/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 114.74639343703166,
+    "peak_allocated_bytes": 1417596416,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09170441596386973,
+      "lipid": 0.20079331949010054,
+      "metabolism": 0.12443108702173897,
+      "overall": 0.14624886772698514
+    },
+    "best_step": 1250,
+    "best": {
+      "metabolite": 0.11364077190871613,
+      "lipid": 0.18157154045888624,
+      "metabolism": 0.13402000247376716,
+      "overall": 0.14760615618380118
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1819700,
+        "profiles": 14666,
+        "donors": 116,
+        "targets": 7449,
+        "target_exposure_quantiles": [
+          23.0,
+          99.0,
+          171.0,
+          485.0,
+          1024.0
+        ]
+      },
+      "lipid": {
+        "labels": 1169151,
+        "profiles": 9200,
+        "donors": 23,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          405.0,
+          551.0,
+          708.0,
+          1150.0,
+          1386.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-1.json"
+  },
+  "omniple-metabolic-program-confirm-3019-1/multi/fine-tune": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "fine-tune",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 19.96492527308874,
+    "peak_allocated_bytes": 834329088,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.15777659694211274,
+      "lipid": 0.31353496934815656,
+      "metabolism": 0.20450410866392588,
+      "overall": 0.23565578314513463
+    },
+    "best_step": 200,
+    "best": {
+      "metabolite": 0.15953822930483294,
+      "lipid": 0.318648285550156,
+      "metabolism": 0.20727124617842985,
+      "overall": 0.2390932574274945
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 921436,
+        "profiles": 7691,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          267.0,
+          623.0,
+          1116.0,
+          1358.0,
+          1358.0
+        ]
+      },
+      "lipid": {
+        "labels": 279806,
+        "profiles": 2216,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          836.0,
+          1056.0,
+          1100.0,
+          1116.0,
+          1116.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-1.json"
+  },
+  "omniple-metabolic-program-confirm-3019-1/multi/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 247.13769713812508,
+    "peak_allocated_bytes": 1423000576,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.08103035821734604,
+      "lipid": 0.17459596959005835,
+      "metabolism": 0.10910004162915973,
+      "overall": 0.17195211190173196
+    },
+    "best_step": 3500,
+    "best": {
+      "metabolite": 0.09862408962412712,
+      "lipid": 0.16634401450180694,
+      "metabolism": 0.11894006708743107,
+      "overall": 0.17319239760380858
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1819700,
+        "profiles": 14666,
+        "donors": 116,
+        "targets": 7449,
+        "target_exposure_quantiles": [
+          23.0,
+          99.0,
+          171.0,
+          485.0,
+          1024.0
+        ]
+      },
+      "protein": {
+        "labels": 885631,
+        "profiles": 7483,
+        "donors": 573,
+        "targets": 34346,
+        "target_exposure_quantiles": [
+          1.0,
+          7.0,
+          20.0,
+          48.0,
+          144.0
+        ]
+      },
+      "lipid": {
+        "labels": 1169151,
+        "profiles": 9200,
+        "donors": 23,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          405.0,
+          551.0,
+          708.0,
+          1150.0,
+          1386.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 516195,
+        "profiles": 5500,
+        "donors": 55,
+        "targets": 37225,
+        "target_exposure_quantiles": [
+          1.0,
+          5.0,
+          13.0,
+          28.0,
+          112.0
+        ]
+      },
+      "drug": {
+        "labels": 563508,
+        "profiles": 5644,
+        "donors": 295,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          3.0,
+          10.0,
+          31.0,
+          144.0,
+          1768.0
+        ]
+      },
+      "dependency": {
+        "labels": 808208,
+        "profiles": 6340,
+        "donors": 206,
+        "targets": 2420,
+        "target_exposure_quantiles": [
+          52.0,
+          252.0,
+          332.0,
+          426.0,
+          634.0
+        ]
+      },
+      "rppa": {
+        "labels": 398454,
+        "profiles": 3197,
+        "donors": 1741,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          128.0,
+          1913.1000000000001,
+          2077.0,
+          2195.9,
+          2429.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-1.json"
+  },
+  "omniple-metabolic-program-confirm-3019-1/pretrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 55.91110730613582,
+    "peak_allocated_bytes": 1393176576,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.3796864543110132,
+      "observed_masked_values": 9052
+    },
+    "best_step": 1200,
+    "best": {
+      "rna_huber": 0.3796864543110132,
+      "observed_masked_values": 9052
+    },
+    "exposure": {
+      "rna": {
+        "labels": 908062,
+        "profiles": 19200,
+        "donors": 2629,
+        "targets": 14100,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-1.json"
+  },
+  "omniple-metabolic-program-confirm-3019-full/met/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 120.95894009293988,
+    "peak_allocated_bytes": 1416853504,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.11769897592289118,
+      "lipid": 0.24315804497120028,
+      "metabolism": 0.15533669663738392,
+      "overall": 0.18042851044704572
+    },
+    "best_step": 2000,
+    "best": {
+      "metabolite": 0.11769897592289118,
+      "lipid": 0.24315804497120028,
+      "metabolism": 0.15533669663738392,
+      "overall": 0.18042851044704572
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-full.json"
+  },
+  "omniple-metabolic-program-confirm-3019-full/multi/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 266.0191107301507,
+    "peak_allocated_bytes": 1423950336,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.10287909339235694,
+      "lipid": 0.23606042908575414,
+      "metabolism": 0.1428334941003761,
+      "overall": 0.19080771568747992
+    },
+    "best_step": 4000,
+    "best": {
+      "metabolite": 0.10287909339235694,
+      "lipid": 0.23606042908575414,
+      "metabolism": 0.1428334941003761,
+      "overall": 0.19080771568747992
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-full.json"
+  },
+  "omniple-metabolic-program-confirm-3019-full/pretrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 55.7044328909833,
+    "peak_allocated_bytes": 1393469440,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.39238585252314806,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.35411812365055084,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3019-full.json"
+  },
+  "omniple-metabolic-program-confirm-3027-full/met/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3027,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 120.99100225395523,
+    "peak_allocated_bytes": 1416853504,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09949835702665953,
+      "lipid": 0.2213669285315666,
+      "metabolism": 0.13605892847813164,
+      "overall": 0.16043264277911307
+    },
+    "best_step": 2000,
+    "best": {
+      "metabolite": 0.09949835702665953,
+      "lipid": 0.2213669285315666,
+      "metabolism": 0.13605892847813164,
+      "overall": 0.16043264277911307
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3027-full.json"
+  },
+  "omniple-metabolic-program-confirm-3027-full/multi/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3027,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 264.6322813080624,
+    "peak_allocated_bytes": 1423950336,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.1257340243918989,
+      "lipid": 0.2549082469268229,
+      "metabolism": 0.16448629115237612,
+      "overall": 0.18639916089250308
+    },
+    "best_step": 4000,
+    "best": {
+      "metabolite": 0.1257340243918989,
+      "lipid": 0.2549082469268229,
+      "metabolism": 0.16448629115237612,
+      "overall": 0.18639916089250308
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3027-full.json"
+  },
+  "omniple-metabolic-program-confirm-3027-full/pretrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3027,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 47.464093703078106,
+    "peak_allocated_bytes": 1393469440,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.39039159938693047,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.35956635884940624,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3027-full.json"
+  },
+  "omniple-metabolic-program-confirm-3041-full/met/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3041,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 121.20732034696266,
+    "peak_allocated_bytes": 1416853504,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09550157596495805,
+      "lipid": 0.29170808390544206,
+      "metabolism": 0.15436352834710326,
+      "overall": 0.19360482993520006
+    },
+    "best_step": 1500,
+    "best": {
+      "metabolite": 0.11520755707556192,
+      "lipid": 0.28445327016026234,
+      "metabolism": 0.16598127100097204,
+      "overall": 0.19983041361791212
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3041-full.json"
+  },
+  "omniple-metabolic-program-confirm-3041-full/multi/posttrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3041,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 238.57501991395839,
+    "peak_allocated_bytes": 1423950336,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.08617460243483817,
+      "lipid": 0.27782133150814586,
+      "metabolism": 0.14366862115683046,
+      "overall": 0.18418300294051956
+    },
+    "best_step": 3000,
+    "best": {
+      "metabolite": 0.0810598296980438,
+      "lipid": 0.2944052135342047,
+      "metabolism": 0.14506344484889205,
+      "overall": 0.18691054261654833
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3041-full.json"
+  },
+  "omniple-metabolic-program-confirm-3041-full/pretrain": {
+    "job_id": "29336",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3041,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 53.49416344403289,
+    "peak_allocated_bytes": 1393469440,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.4026535814628005,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.35823909752070904,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-confirm-3041-full.json"
+  },
+  "omniple-metabolic-program-full-3019-0/met/fine-tune": {
+    "job_id": "29327",
+    "arch": "omniple",
+    "stage": "fine-tune",
+    "regime": "met",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2774595,
+    "seconds": 45.06565545871854,
+    "peak_allocated_bytes": 601027072,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.16088426274863132,
+      "lipid": 0.3141864481663436,
+      "metabolism": 0.206874918373945,
+      "overall": 0.23753535545748747
+    },
+    "best_step": 300,
+    "best": {
+      "metabolite": 0.16158216456407046,
+      "lipid": 0.3170731720872597,
+      "metabolism": 0.20822946682102722,
+      "overall": 0.2393276683256651
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 876220,
+        "profiles": 7540,
+        "donors": 106,
+        "targets": 727,
+        "target_exposure_quantiles": [
+          500.0,
+          1150.0,
+          1150.0,
+          1340.0,
+          1600.0
+        ]
+      },
+      "lipid": {
+        "labels": 292700,
+        "profiles": 2300,
+        "donors": 23,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          1000.0,
+          1100.0,
+          1150.0,
+          1150.0,
+          1150.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-0.json"
+  },
+  "omniple-metabolic-program-full-3019-0/met/posttrain": {
+    "job_id": "29327",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2774595,
+    "seconds": 187.33549240417778,
+    "peak_allocated_bytes": 1176526336,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.0630150747184008,
+      "lipid": 0.24260151234138427,
+      "metabolism": 0.11689100600529584,
+      "overall": 0.15280829352989253
+    },
+    "best_step": 2000,
+    "best": {
+      "metabolite": 0.0630150747184008,
+      "lipid": 0.24260151234138427,
+      "metabolism": 0.11689100600529584,
+      "overall": 0.15280829352989253
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1878107,
+        "profiles": 14971,
+        "donors": 108,
+        "targets": 5876,
+        "target_exposure_quantiles": [
+          25.0,
+          123.0,
+          243.0,
+          626.5,
+          980.0
+        ]
+      },
+      "lipid": {
+        "labels": 1264903,
+        "profiles": 10000,
+        "donors": 25,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          421.0,
+          596.9,
+          761.5,
+          1249.0,
+          1494.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-0.json"
+  },
+  "omniple-metabolic-program-full-3019-0/multi/fine-tune": {
+    "job_id": "29327",
+    "arch": "omniple",
+    "stage": "fine-tune",
+    "regime": "multi",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2774595,
+    "seconds": 50.21884984523058,
+    "peak_allocated_bytes": 601027072,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.15677543009698855,
+      "lipid": 0.3073811776217828,
+      "metabolism": 0.2019571543544268,
+      "overall": 0.23207830385938566
+    },
+    "best_step": 100,
+    "best": {
+      "metabolite": 0.15763996649632356,
+      "lipid": 0.3168009555509085,
+      "metabolism": 0.20538826321269904,
+      "overall": 0.23722046102361602
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 876220,
+        "profiles": 7540,
+        "donors": 106,
+        "targets": 727,
+        "target_exposure_quantiles": [
+          500.0,
+          1150.0,
+          1150.0,
+          1340.0,
+          1600.0
+        ]
+      },
+      "lipid": {
+        "labels": 292700,
+        "profiles": 2300,
+        "donors": 23,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          1000.0,
+          1100.0,
+          1150.0,
+          1150.0,
+          1150.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-0.json"
+  },
+  "omniple-metabolic-program-full-3019-0/multi/posttrain": {
+    "job_id": "29327",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2774595,
+    "seconds": 491.0775392856449,
+    "peak_allocated_bytes": 1182076416,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.0697954647576965,
+      "lipid": 0.1924458427279172,
+      "metabolism": 0.10659057814876272,
+      "overall": 0.17508830919340718
+    },
+    "best_step": 3500,
+    "best": {
+      "metabolite": 0.06697615253307829,
+      "lipid": 0.199116293452459,
+      "metabolism": 0.10661819480889248,
+      "overall": 0.17363312411519288
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1878107,
+        "profiles": 14971,
+        "donors": 108,
+        "targets": 5876,
+        "target_exposure_quantiles": [
+          25.0,
+          123.0,
+          243.0,
+          626.5,
+          980.0
+        ]
+      },
+      "protein": {
+        "labels": 878808,
+        "profiles": 7443,
+        "donors": 593,
+        "targets": 34239,
+        "target_exposure_quantiles": [
+          1.0,
+          6.0,
+          20.0,
+          50.0,
+          146.0
+        ]
+      },
+      "lipid": {
+        "labels": 1264903,
+        "profiles": 10000,
+        "donors": 25,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          421.0,
+          596.9,
+          761.5,
+          1249.0,
+          1494.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 432489,
+        "profiles": 4292,
+        "donors": 70,
+        "targets": 33190,
+        "target_exposure_quantiles": [
+          1.0,
+          4.0,
+          11.0,
+          25.0,
+          84.0
+        ]
+      },
+      "drug": {
+        "labels": 514052,
+        "profiles": 6143,
+        "donors": 309,
+        "targets": 6818,
+        "target_exposure_quantiles": [
+          3.0,
+          15.0,
+          36.0,
+          76.0,
+          2379.0
+        ]
+      },
+      "dependency": {
+        "labels": 784064,
+        "profiles": 6150,
+        "donors": 246,
+        "targets": 2420,
+        "target_exposure_quantiles": [
+          50.0,
+          240.0,
+          320.0,
+          412.0,
+          620.0
+        ]
+      },
+      "rppa": {
+        "labels": 399199,
+        "profiles": 3200,
+        "donors": 1728,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          118.0,
+          1899.2,
+          2064.0,
+          2224.0,
+          2368.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-0.json"
+  },
+  "omniple-metabolic-program-full-3019-0/pretrain": {
+    "job_id": "29327",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2774595,
+    "seconds": 79.80594532564282,
+    "peak_allocated_bytes": 1157430784,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.39879660960286856,
+      "observed_masked_values": 9136
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.3965320698916912,
+      "observed_masked_values": 9136
+    },
+    "exposure": {
+      "rna": {
+        "labels": 904500,
+        "profiles": 19137,
+        "donors": 2644,
+        "targets": 14186,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-0.json"
+  },
+  "omniple-metabolic-program-full-3019-1/pretrain": {
+    "job_id": "29329",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 5.688732349080965,
+    "peak_allocated_bytes": 1393160192,
+    "last_step": 120,
+    "last": {
+      "rna_huber": 0.4987517911940813,
+      "observed_masked_values": 9052
+    },
+    "best_step": 120,
+    "best": {
+      "rna_huber": 0.4987517911940813,
+      "observed_masked_values": 9052
+    },
+    "exposure": {
+      "rna": {
+        "labels": 91332,
+        "profiles": 1920,
+        "donors": 1879,
+        "targets": 3496,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          16.0,
+          48.0,
+          352.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-1.json"
+  },
+  "omniple-metabolic-program-full-3019-full/met/posttrain": {
+    "job_id": "29332",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 120.74757769610733,
+    "peak_allocated_bytes": 1416853504,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.08434354392429809,
+      "lipid": 0.24388677788929963,
+      "metabolism": 0.13220651411379852,
+      "overall": 0.16411516090679887
+    },
+    "best_step": 2000,
+    "best": {
+      "metabolite": 0.08434354392429809,
+      "lipid": 0.24388677788929963,
+      "metabolism": 0.13220651411379852,
+      "overall": 0.16411516090679887
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163778,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622481,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1600.0,
+          1876.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-full.json"
+  },
+  "omniple-metabolic-program-full-3019-full/multi/posttrain": {
+    "job_id": "29332",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 229.06415783101693,
+    "peak_allocated_bytes": 1423950336,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.10777956340033597,
+      "lipid": 0.2209360848854783,
+      "metabolism": 0.14172651984587864,
+      "overall": 0.1794434485485524
+    },
+    "best_step": 4000,
+    "best": {
+      "metabolite": 0.10777956340033597,
+      "lipid": 0.2209360848854783,
+      "metabolism": 0.14172651984587864,
+      "overall": 0.1794434485485524
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163778,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 992147,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34640,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          23.0,
+          56.0,
+          158.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622481,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1600.0,
+          1876.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 486132,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36607,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          25.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506938,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          2.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793336,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          596.0
+        ]
+      },
+      "rppa": {
+        "labels": 398984,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          114.0,
+          1915.2,
+          2080.0,
+          2208.0,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-full.json"
+  },
+  "omniple-metabolic-program-full-3019-full/pretrain": {
+    "job_id": "29332",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957667,
+    "seconds": 55.10341856791638,
+    "peak_allocated_bytes": 1393469440,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.3925062706694007,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.35404844861477613,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-full-3019-full.json"
+  },
+  "omniple-metabolic-program-pilot-3019-1/met/fine-tune": {
+    "job_id": "29330",
+    "arch": "omniple",
+    "stage": "fine-tune",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 2.5738855379167944,
+    "peak_allocated_bytes": 834329088,
+    "last_step": 100,
+    "last": {
+      "metabolite": 0.1588226440752595,
+      "lipid": 0.3192847194891761,
+      "metabolism": 0.20696126669943446,
+      "overall": 0.2390536817822178
+    },
+    "best_step": 100,
+    "best": {
+      "metabolite": 0.1588226440752595,
+      "lipid": 0.3192847194891761,
+      "metabolism": 0.20696126669943446,
+      "overall": 0.2390536817822178
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 116628,
+        "profiles": 972,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          33.0,
+          84.0,
+          141.0,
+          170.0,
+          170.0
+        ]
+      },
+      "lipid": {
+        "labels": 35598,
+        "profiles": 282,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          107.0,
+          135.0,
+          141.0,
+          141.0,
+          141.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-pilot-3019-1.json"
+  },
+  "omniple-metabolic-program-pilot-3019-1/met/posttrain": {
+    "job_id": "29330",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 7.270901903044432,
+    "peak_allocated_bytes": 1417596416,
+    "last_step": 120,
+    "last": {
+      "metabolite": 0.05702876764949999,
+      "lipid": 0.13370506446671793,
+      "metabolism": 0.08003165669466536,
+      "overall": 0.09536691605810896
+    },
+    "best_step": 120,
+    "best": {
+      "metabolite": 0.05702876764949999,
+      "lipid": 0.13370506446671793,
+      "metabolism": 0.08003165669466536,
+      "overall": 0.09536691605810896
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 109547,
+        "profiles": 886,
+        "donors": 116,
+        "targets": 4956,
+        "target_exposure_quantiles": [
+          3.0,
+          7.0,
+          16.0,
+          45.0,
+          112.0
+        ]
+      },
+      "lipid": {
+        "labels": 70095,
+        "profiles": 552,
+        "donors": 23,
+        "targets": 1435,
+        "target_exposure_quantiles": [
+          7.0,
+          19.400000000000006,
+          46.0,
+          85.0,
+          163.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-pilot-3019-1.json"
+  },
+  "omniple-metabolic-program-pilot-3019-1/multi/fine-tune": {
+    "job_id": "29330",
+    "arch": "omniple",
+    "stage": "fine-tune",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 2.639511459041387,
+    "peak_allocated_bytes": 834329088,
+    "last_step": 100,
+    "last": {
+      "metabolite": 0.15890363947565433,
+      "lipid": 0.31912387390094077,
+      "metabolism": 0.20696970980324025,
+      "overall": 0.23901375668829755
+    },
+    "best_step": 100,
+    "best": {
+      "metabolite": 0.15890363947565433,
+      "lipid": 0.31912387390094077,
+      "metabolism": 0.20696970980324025,
+      "overall": 0.23901375668829755
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 116628,
+        "profiles": 972,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          33.0,
+          84.0,
+          141.0,
+          170.0,
+          170.0
+        ]
+      },
+      "lipid": {
+        "labels": 35598,
+        "profiles": 282,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          107.0,
+          135.0,
+          141.0,
+          141.0,
+          141.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-pilot-3019-1.json"
+  },
+  "omniple-metabolic-program-pilot-3019-1/multi/posttrain": {
+    "job_id": "29330",
+    "arch": "omniple",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 16.575335272122175,
+    "peak_allocated_bytes": 1423000576,
+    "last_step": 240,
+    "last": {
+      "metabolite": 0.07200381829336004,
+      "lipid": 0.14020602921646638,
+      "metabolism": 0.09246448157029194,
+      "overall": 0.10570191514256001
+    },
+    "best_step": 240,
+    "best": {
+      "metabolite": 0.07200381829336004,
+      "lipid": 0.14020602921646638,
+      "metabolism": 0.09246448157029194,
+      "overall": 0.10570191514256001
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 109547,
+        "profiles": 886,
+        "donors": 116,
+        "targets": 4956,
+        "target_exposure_quantiles": [
+          3.0,
+          7.0,
+          16.0,
+          45.0,
+          112.0
+        ]
+      },
+      "protein": {
+        "labels": 56602,
+        "profiles": 480,
+        "donors": 471,
+        "targets": 4466,
+        "target_exposure_quantiles": [
+          1.0,
+          5.0,
+          16.0,
+          16.0,
+          32.0
+        ]
+      },
+      "lipid": {
+        "labels": 70095,
+        "profiles": 552,
+        "donors": 23,
+        "targets": 1435,
+        "target_exposure_quantiles": [
+          7.0,
+          19.400000000000006,
+          46.0,
+          85.0,
+          163.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 30629,
+        "profiles": 330,
+        "donors": 55,
+        "targets": 3016,
+        "target_exposure_quantiles": [
+          1.0,
+          4.0,
+          9.0,
+          16.0,
+          32.0
+        ]
+      },
+      "drug": {
+        "labels": 33981,
+        "profiles": 344,
+        "donors": 255,
+        "targets": 1873,
+        "target_exposure_quantiles": [
+          5.0,
+          8.0,
+          12.0,
+          24.0,
+          114.0
+        ]
+      },
+      "dependency": {
+        "labels": 48739,
+        "profiles": 382,
+        "donors": 206,
+        "targets": 1784,
+        "target_exposure_quantiles": [
+          4.0,
+          16.0,
+          16.0,
+          48.0,
+          110.0
+        ]
+      },
+      "rppa": {
+        "labels": 23916,
+        "profiles": 192,
+        "donors": 192,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          5.0,
+          80.0,
+          128.0,
+          160.0,
+          192.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-pilot-3019-1.json"
+  },
+  "omniple-metabolic-program-pilot-3019-1/pretrain": {
+    "job_id": "29330",
+    "arch": "omniple",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2925315,
+    "seconds": 5.540559375891462,
+    "peak_allocated_bytes": 1393160192,
+    "last_step": 120,
+    "last": {
+      "rna_huber": 0.5020119361579418,
+      "observed_masked_values": 9052
+    },
+    "best_step": 120,
+    "best": {
+      "rna_huber": 0.5020119361579418,
+      "observed_masked_values": 9052
+    },
+    "exposure": {
+      "rna": {
+        "labels": 91332,
+        "profiles": 1920,
+        "donors": 1879,
+        "targets": 3496,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          16.0,
+          48.0,
+          352.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/omniple-metabolic-program-pilot-3019-1.json"
+  },
+  "programhub-metabolic-program-capacity-3019-full/met/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957161,
+    "seconds": 136.93006827682257,
+    "peak_allocated_bytes": 1424514048,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09669673714987786,
+      "lipid": 0.22639451812944694,
+      "metabolism": 0.1356060714437486,
+      "overall": 0.1615456276396624
+    },
+    "best_step": 2000,
+    "best": {
+      "metabolite": 0.09669673714987786,
+      "lipid": 0.22639451812944694,
+      "metabolism": 0.1356060714437486,
+      "overall": 0.1615456276396624
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-capacity-3019-full.json"
+  },
+  "programhub-metabolic-program-capacity-3019-full/multi/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957161,
+    "seconds": 278.5410565789789,
+    "peak_allocated_bytes": 1425539072,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.08933117422395194,
+      "lipid": 0.25511545161984356,
+      "metabolism": 0.1390664574427194,
+      "overall": 0.18691442383690746
+    },
+    "best_step": 3000,
+    "best": {
+      "metabolite": 0.10922533145568834,
+      "lipid": 0.24389561102850404,
+      "metabolism": 0.14962641532753304,
+      "overall": 0.1815012009999117
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-capacity-3019-full.json"
+  },
+  "programhub-metabolic-program-capacity-3019-full/pretrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2957161,
+    "seconds": 82.6820567860268,
+    "peak_allocated_bytes": 1402805248,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.3970587458461523,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.36284591536968946,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-capacity-3019-full.json"
+  },
+  "programhub-metabolic-program-confirm-3019-full/met/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 93.2614590479061,
+    "peak_allocated_bytes": 1409889792,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09529460850552335,
+      "lipid": 0.19868370098603994,
+      "metabolism": 0.12631133624967833,
+      "overall": 0.14698915474578164
+    },
+    "best_step": 1000,
+    "best": {
+      "metabolite": 0.0850496721898235,
+      "lipid": 0.2405269979149895,
+      "metabolism": 0.13169286990737328,
+      "overall": 0.1627883350524065
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3019-full.json"
+  },
+  "programhub-metabolic-program-confirm-3019-full/multi/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 216.33268444705755,
+    "peak_allocated_bytes": 1410914816,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.1147171617330053,
+      "lipid": 0.20618118064938631,
+      "metabolism": 0.1421563674079196,
+      "overall": 0.18571933173709304
+    },
+    "best_step": 4000,
+    "best": {
+      "metabolite": 0.1147171617330053,
+      "lipid": 0.20618118064938631,
+      "metabolism": 0.1421563674079196,
+      "overall": 0.18571933173709304
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3019-full.json"
+  },
+  "programhub-metabolic-program-confirm-3019-full/pretrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 65.10431044921279,
+    "peak_allocated_bytes": 1391384576,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.3881637081503868,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.3582946667447686,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3019-full.json"
+  },
+  "programhub-metabolic-program-confirm-3027-full/met/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3027,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 102.00088041718118,
+    "peak_allocated_bytes": 1409889792,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.11778604696168282,
+      "lipid": 0.2491211061337238,
+      "metabolism": 0.15718656471329512,
+      "overall": 0.1834535765477033
+    },
+    "best_step": 2000,
+    "best": {
+      "metabolite": 0.11778604696168282,
+      "lipid": 0.2491211061337238,
+      "metabolism": 0.15718656471329512,
+      "overall": 0.1834535765477033
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3027-full.json"
+  },
+  "programhub-metabolic-program-confirm-3027-full/multi/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3027,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 233.5965537179727,
+    "peak_allocated_bytes": 1410914816,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.11371321604762784,
+      "lipid": 0.2715341374836121,
+      "metabolism": 0.1610594924784231,
+      "overall": 0.18424739689015285
+    },
+    "best_step": 2500,
+    "best": {
+      "metabolite": 0.11276740334169655,
+      "lipid": 0.2828951065383063,
+      "metabolism": 0.16380571430067947,
+      "overall": 0.18933581334402502
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3027-full.json"
+  },
+  "programhub-metabolic-program-confirm-3027-full/pretrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3027,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 54.640617227880284,
+    "peak_allocated_bytes": 1391384576,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.39463534485548735,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.3589069787412882,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3027-full.json"
+  },
+  "programhub-metabolic-program-confirm-3041-full/met/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3041,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 115.69442583085038,
+    "peak_allocated_bytes": 1409889792,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09877062438093091,
+      "lipid": 0.24690203553704437,
+      "metabolism": 0.14321004772776497,
+      "overall": 0.17283632995898765
+    },
+    "best_step": 1500,
+    "best": {
+      "metabolite": 0.10577275906584187,
+      "lipid": 0.25924521281024776,
+      "metabolism": 0.15181449518916362,
+      "overall": 0.18250898593804482
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3041-full.json"
+  },
+  "programhub-metabolic-program-confirm-3041-full/multi/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3041,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 246.7746949889697,
+    "peak_allocated_bytes": 1410914816,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.09500124522724522,
+      "lipid": 0.26902348117492686,
+      "metabolism": 0.1472079160115497,
+      "overall": 0.1961091417827466
+    },
+    "best_step": 3000,
+    "best": {
+      "metabolite": 0.10872370887632271,
+      "lipid": 0.27004420514191946,
+      "metabolism": 0.15711985775600174,
+      "overall": 0.184767015015308
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163800,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 991167,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34668,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          22.0,
+          56.0,
+          160.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622830,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1598.2000000000003,
+          1920.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 485874,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36581,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          26.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506488,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          1.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793639,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          580.0
+        ]
+      },
+      "rppa": {
+        "labels": 398844,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          117.0,
+          1920.0,
+          2064.0,
+          2196.8,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3041-full.json"
+  },
+  "programhub-metabolic-program-confirm-3041-full/pretrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3041,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 68.77770616696216,
+    "peak_allocated_bytes": 1391384576,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.3882007412612438,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.35816099494695663,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-confirm-3041-full.json"
+  },
+  "programhub-metabolic-program-full-3019-0/met/fine-tune": {
+    "job_id": "29326",
+    "arch": "programhub",
+    "stage": "fine-tune",
+    "regime": "met",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2101033,
+    "seconds": 14.67322344519198,
+    "peak_allocated_bytes": 595595776,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.1606166986613605,
+      "lipid": 0.32291450990482373,
+      "metabolism": 0.20930604203439945,
+      "overall": 0.24176560428309213
+    },
+    "best_step": 700,
+    "best": {
+      "metabolite": 0.16087249456567146,
+      "lipid": 0.32314018611280687,
+      "metabolism": 0.20955280202981208,
+      "overall": 0.24200634033923918
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 876220,
+        "profiles": 7540,
+        "donors": 106,
+        "targets": 727,
+        "target_exposure_quantiles": [
+          500.0,
+          1150.0,
+          1150.0,
+          1340.0,
+          1600.0
+        ]
+      },
+      "lipid": {
+        "labels": 292700,
+        "profiles": 2300,
+        "donors": 23,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          1000.0,
+          1100.0,
+          1150.0,
+          1150.0,
+          1150.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-0.json"
+  },
+  "programhub-metabolic-program-full-3019-0/met/posttrain": {
+    "job_id": "29326",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2101033,
+    "seconds": 104.09271162003279,
+    "peak_allocated_bytes": 1170191872,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.0531143122259849,
+      "lipid": 0.1872603316669756,
+      "metabolism": 0.0933581180582821,
+      "overall": 0.12018732194648024
+    },
+    "best_step": 1250,
+    "best": {
+      "metabolite": 0.044876851554682955,
+      "lipid": 0.2099308277349532,
+      "metabolism": 0.09439304440876403,
+      "overall": 0.12740383964481808
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1878107,
+        "profiles": 14971,
+        "donors": 108,
+        "targets": 5876,
+        "target_exposure_quantiles": [
+          25.0,
+          123.0,
+          243.0,
+          626.5,
+          980.0
+        ]
+      },
+      "lipid": {
+        "labels": 1264903,
+        "profiles": 10000,
+        "donors": 25,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          421.0,
+          596.9,
+          761.5,
+          1249.0,
+          1494.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-0.json"
+  },
+  "programhub-metabolic-program-full-3019-0/multi/fine-tune": {
+    "job_id": "29326",
+    "arch": "programhub",
+    "stage": "fine-tune",
+    "regime": "multi",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2101033,
+    "seconds": 15.100006762892008,
+    "peak_allocated_bytes": 595595776,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.1613664711966247,
+      "lipid": 0.3209893960287594,
+      "metabolism": 0.2092533486462651,
+      "overall": 0.24117793361269207
+    },
+    "best_step": 400,
+    "best": {
+      "metabolite": 0.16054022533942422,
+      "lipid": 0.32299670023287796,
+      "metabolism": 0.20927716780746033,
+      "overall": 0.2417684627861511
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 876220,
+        "profiles": 7540,
+        "donors": 106,
+        "targets": 727,
+        "target_exposure_quantiles": [
+          500.0,
+          1150.0,
+          1150.0,
+          1340.0,
+          1600.0
+        ]
+      },
+      "lipid": {
+        "labels": 292700,
+        "profiles": 2300,
+        "donors": 23,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          1000.0,
+          1100.0,
+          1150.0,
+          1150.0,
+          1150.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-0.json"
+  },
+  "programhub-metabolic-program-full-3019-0/multi/posttrain": {
+    "job_id": "29326",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2101033,
+    "seconds": 217.40871281176805,
+    "peak_allocated_bytes": 1171216896,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.09256715324739904,
+      "lipid": 0.20748432336517791,
+      "metabolism": 0.1270423042827327,
+      "overall": 0.1764938033868477
+    },
+    "best_step": 3500,
+    "best": {
+      "metabolite": 0.09286671175315873,
+      "lipid": 0.21021194811634097,
+      "metabolism": 0.1280702826621134,
+      "overall": 0.17769705092895766
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1878107,
+        "profiles": 14971,
+        "donors": 108,
+        "targets": 5876,
+        "target_exposure_quantiles": [
+          25.0,
+          123.0,
+          243.0,
+          626.5,
+          980.0
+        ]
+      },
+      "protein": {
+        "labels": 878808,
+        "profiles": 7443,
+        "donors": 593,
+        "targets": 34239,
+        "target_exposure_quantiles": [
+          1.0,
+          6.0,
+          20.0,
+          50.0,
+          146.0
+        ]
+      },
+      "lipid": {
+        "labels": 1264903,
+        "profiles": 10000,
+        "donors": 25,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          421.0,
+          596.9,
+          761.5,
+          1249.0,
+          1494.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 432489,
+        "profiles": 4292,
+        "donors": 70,
+        "targets": 33190,
+        "target_exposure_quantiles": [
+          1.0,
+          4.0,
+          11.0,
+          25.0,
+          84.0
+        ]
+      },
+      "drug": {
+        "labels": 514052,
+        "profiles": 6143,
+        "donors": 309,
+        "targets": 6818,
+        "target_exposure_quantiles": [
+          3.0,
+          15.0,
+          36.0,
+          76.0,
+          2379.0
+        ]
+      },
+      "dependency": {
+        "labels": 784064,
+        "profiles": 6150,
+        "donors": 246,
+        "targets": 2420,
+        "target_exposure_quantiles": [
+          50.0,
+          240.0,
+          320.0,
+          412.0,
+          620.0
+        ]
+      },
+      "rppa": {
+        "labels": 399199,
+        "profiles": 3200,
+        "donors": 1728,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          118.0,
+          1899.2,
+          2064.0,
+          2224.0,
+          2368.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-0.json"
+  },
+  "programhub-metabolic-program-full-3019-0/pretrain": {
+    "job_id": "29326",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "0",
+    "seed": 3019,
+    "hardware": "NVIDIA A100-SXM4-40GB",
+    "precision": "bf16",
+    "parameters": 2101033,
+    "seconds": 61.76463049650192,
+    "peak_allocated_bytes": 1155625984,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.38777914363890886,
+      "observed_masked_values": 9136
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.38587980903685093,
+      "observed_masked_values": 9136
+    },
+    "exposure": {
+      "rna": {
+        "labels": 904500,
+        "profiles": 19137,
+        "donors": 2644,
+        "targets": 14186,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-0.json"
+  },
+  "programhub-metabolic-program-full-3019-1/met/fine-tune": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "fine-tune",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 18.044472312089056,
+    "peak_allocated_bytes": 828897792,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.1617426519834141,
+      "lipid": 0.3018776447769101,
+      "metabolism": 0.2037831498214629,
+      "overall": 0.2318101483801621
+    },
+    "best_step": 200,
+    "best": {
+      "metabolite": 0.16090052575547933,
+      "lipid": 0.3160134605865167,
+      "metabolism": 0.20743440620479053,
+      "overall": 0.238456993170998
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 921436,
+        "profiles": 7691,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          267.0,
+          623.0,
+          1116.0,
+          1358.0,
+          1358.0
+        ]
+      },
+      "lipid": {
+        "labels": 279806,
+        "profiles": 2216,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          836.0,
+          1056.0,
+          1100.0,
+          1116.0,
+          1116.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-1.json"
+  },
+  "programhub-metabolic-program-full-3019-1/met/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 86.33112139999866,
+    "peak_allocated_bytes": 1408994304,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09486757745540104,
+      "lipid": 0.1924758306346198,
+      "metabolism": 0.12415005340916666,
+      "overall": 0.14367170404501042
+    },
+    "best_step": 1250,
+    "best": {
+      "metabolite": 0.12249173153360643,
+      "lipid": 0.1817553516046939,
+      "metabolism": 0.14027081755493265,
+      "overall": 0.15212354156915014
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1819700,
+        "profiles": 14666,
+        "donors": 116,
+        "targets": 7449,
+        "target_exposure_quantiles": [
+          23.0,
+          99.0,
+          171.0,
+          485.0,
+          1024.0
+        ]
+      },
+      "lipid": {
+        "labels": 1169151,
+        "profiles": 9200,
+        "donors": 23,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          405.0,
+          551.0,
+          708.0,
+          1150.0,
+          1386.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-1.json"
+  },
+  "programhub-metabolic-program-full-3019-1/multi/fine-tune": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "fine-tune",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 18.157728338846937,
+    "peak_allocated_bytes": 828897792,
+    "last_step": 800,
+    "last": {
+      "metabolite": 0.16184894838071162,
+      "lipid": 0.3068984472498901,
+      "metabolism": 0.20536379804146515,
+      "overall": 0.23437369781530087
+    },
+    "best_step": 400,
+    "best": {
+      "metabolite": 0.1611941537472577,
+      "lipid": 0.31390361796927113,
+      "metabolism": 0.20700699301386172,
+      "overall": 0.23754888585826442
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 921436,
+        "profiles": 7691,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          267.0,
+          623.0,
+          1116.0,
+          1358.0,
+          1358.0
+        ]
+      },
+      "lipid": {
+        "labels": 279806,
+        "profiles": 2216,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          836.0,
+          1056.0,
+          1100.0,
+          1116.0,
+          1116.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-1.json"
+  },
+  "programhub-metabolic-program-full-3019-1/multi/posttrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 221.07720397412777,
+    "peak_allocated_bytes": 1410019328,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.09677133028102024,
+      "lipid": 0.16230175318824866,
+      "metabolism": 0.11643045715318875,
+      "overall": 0.1689560854139238
+    },
+    "best_step": 2500,
+    "best": {
+      "metabolite": 0.11538707088621052,
+      "lipid": 0.16368654021575116,
+      "metabolism": 0.1298769116850727,
+      "overall": 0.16623081482455546
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 1819700,
+        "profiles": 14666,
+        "donors": 116,
+        "targets": 7449,
+        "target_exposure_quantiles": [
+          23.0,
+          99.0,
+          171.0,
+          485.0,
+          1024.0
+        ]
+      },
+      "protein": {
+        "labels": 885631,
+        "profiles": 7483,
+        "donors": 573,
+        "targets": 34346,
+        "target_exposure_quantiles": [
+          1.0,
+          7.0,
+          20.0,
+          48.0,
+          144.0
+        ]
+      },
+      "lipid": {
+        "labels": 1169151,
+        "profiles": 9200,
+        "donors": 23,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          405.0,
+          551.0,
+          708.0,
+          1150.0,
+          1386.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 516195,
+        "profiles": 5500,
+        "donors": 55,
+        "targets": 37225,
+        "target_exposure_quantiles": [
+          1.0,
+          5.0,
+          13.0,
+          28.0,
+          112.0
+        ]
+      },
+      "drug": {
+        "labels": 563508,
+        "profiles": 5644,
+        "donors": 295,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          3.0,
+          10.0,
+          31.0,
+          144.0,
+          1768.0
+        ]
+      },
+      "dependency": {
+        "labels": 808208,
+        "profiles": 6340,
+        "donors": 206,
+        "targets": 2420,
+        "target_exposure_quantiles": [
+          52.0,
+          252.0,
+          332.0,
+          426.0,
+          634.0
+        ]
+      },
+      "rppa": {
+        "labels": 398454,
+        "profiles": 3197,
+        "donors": 1741,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          128.0,
+          1913.1000000000001,
+          2077.0,
+          2195.9,
+          2429.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-1.json"
+  },
+  "programhub-metabolic-program-full-3019-1/pretrain": {
+    "job_id": "29335",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 58.5661103380844,
+    "peak_allocated_bytes": 1390962176,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.37225797306746244,
+      "observed_masked_values": 9052
+    },
+    "best_step": 1200,
+    "best": {
+      "rna_huber": 0.37225797306746244,
+      "observed_masked_values": 9052
+    },
+    "exposure": {
+      "rna": {
+        "labels": 908062,
+        "profiles": 19200,
+        "donors": 2629,
+        "targets": 14100,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-1.json"
+  },
+  "programhub-metabolic-program-full-3019-full/met/posttrain": {
+    "job_id": "29331",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 103.14393242704682,
+    "peak_allocated_bytes": 1409889792,
+    "last_step": 2000,
+    "last": {
+      "metabolite": 0.09785185290670549,
+      "lipid": 0.21153825131912005,
+      "metabolism": 0.13195777243042986,
+      "overall": 0.15469505211291276
+    },
+    "best_step": 1750,
+    "best": {
+      "metabolite": 0.09457197597751647,
+      "lipid": 0.2273862052469807,
+      "metabolism": 0.13441624475835573,
+      "overall": 0.16097909061224858
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163778,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622481,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1600.0,
+          1876.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-full.json"
+  },
+  "programhub-metabolic-program-full-3019-full/multi/posttrain": {
+    "job_id": "29331",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 229.5358082591556,
+    "peak_allocated_bytes": 1410914816,
+    "last_step": 4000,
+    "last": {
+      "metabolite": 0.10528416877136315,
+      "lipid": 0.2240304680686709,
+      "metabolism": 0.1409080585605555,
+      "overall": 0.18274058699494167
+    },
+    "best_step": 4000,
+    "best": {
+      "metabolite": 0.10528416877136315,
+      "lipid": 0.2240304680686709,
+      "metabolism": 0.1409080585605555,
+      "overall": 0.18274058699494167
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 2163778,
+        "profiles": 17475,
+        "donors": 236,
+        "targets": 7820,
+        "target_exposure_quantiles": [
+          2.0,
+          82.0,
+          208.0,
+          528.0,
+          1157.0
+        ]
+      },
+      "protein": {
+        "labels": 992147,
+        "profiles": 8498,
+        "donors": 1166,
+        "targets": 34640,
+        "target_exposure_quantiles": [
+          1.0,
+          8.0,
+          23.0,
+          56.0,
+          158.0
+        ]
+      },
+      "lipid": {
+        "labels": 1622481,
+        "profiles": 12800,
+        "donors": 48,
+        "targets": 1460,
+        "target_exposure_quantiles": [
+          544.0,
+          768.0,
+          976.0,
+          1600.0,
+          1876.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 486132,
+        "profiles": 5470,
+        "donors": 129,
+        "targets": 36607,
+        "target_exposure_quantiles": [
+          1.0,
+          3.0,
+          12.0,
+          25.0,
+          88.0
+        ]
+      },
+      "drug": {
+        "labels": 506938,
+        "profiles": 5352,
+        "donors": 607,
+        "targets": 7951,
+        "target_exposure_quantiles": [
+          2.0,
+          10.0,
+          31.0,
+          101.0,
+          1780.0
+        ]
+      },
+      "dependency": {
+        "labels": 793336,
+        "profiles": 6244,
+        "donors": 452,
+        "targets": 2448,
+        "target_exposure_quantiles": [
+          1.0,
+          240.0,
+          324.0,
+          420.0,
+          596.0
+        ]
+      },
+      "rppa": {
+        "labels": 398984,
+        "profiles": 3200,
+        "donors": 3200,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          114.0,
+          1915.2,
+          2080.0,
+          2208.0,
+          2336.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-full.json"
+  },
+  "programhub-metabolic-program-full-3019-full/pretrain": {
+    "job_id": "29331",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "full",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2284105,
+    "seconds": 62.35292045795359,
+    "peak_allocated_bytes": 1391384576,
+    "last_step": 1200,
+    "last": {
+      "rna_huber": 0.38809460029006004,
+      "observed_masked_values": 9164
+    },
+    "best_step": 1000,
+    "best": {
+      "rna_huber": 0.3582922164350748,
+      "observed_masked_values": 9164
+    },
+    "exposure": {
+      "rna": {
+        "labels": 910559,
+        "profiles": 19173,
+        "donors": 5273,
+        "targets": 14303,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          32.0,
+          128.0,
+          2688.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-full-3019-full.json"
+  },
+  "programhub-metabolic-program-v100-smoke-3019-1/met/fine-tune": {
+    "job_id": "29328",
+    "arch": "programhub",
+    "stage": "fine-tune",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 2.481529875891283,
+    "peak_allocated_bytes": 828897792,
+    "last_step": 100,
+    "last": {
+      "metabolite": 0.1587243556732185,
+      "lipid": 0.3180783144511994,
+      "metabolism": 0.20653054330661275,
+      "overall": 0.23840133506220895
+    },
+    "best_step": 100,
+    "best": {
+      "metabolite": 0.1587243556732185,
+      "lipid": 0.3180783144511994,
+      "metabolism": 0.20653054330661275,
+      "overall": 0.23840133506220895
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 116628,
+        "profiles": 972,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          33.0,
+          84.0,
+          141.0,
+          170.0,
+          170.0
+        ]
+      },
+      "lipid": {
+        "labels": 35586,
+        "profiles": 282,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          106.0,
+          135.0,
+          141.0,
+          141.0,
+          141.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-v100-smoke-3019-1.json"
+  },
+  "programhub-metabolic-program-v100-smoke-3019-1/met/posttrain": {
+    "job_id": "29328",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 9.166168802883476,
+    "peak_allocated_bytes": 1408994304,
+    "last_step": 120,
+    "last": {
+      "metabolite": 0.03612853246307173,
+      "lipid": 0.10384778304599057,
+      "metabolism": 0.056444307637947375,
+      "overall": 0.009027600169313385
+    },
+    "best_step": 120,
+    "best": {
+      "metabolite": 0.03612853246307173,
+      "lipid": 0.10384778304599057,
+      "metabolism": 0.056444307637947375,
+      "overall": 0.009027600169313385
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 109547,
+        "profiles": 886,
+        "donors": 116,
+        "targets": 4956,
+        "target_exposure_quantiles": [
+          3.0,
+          7.0,
+          16.0,
+          45.0,
+          112.0
+        ]
+      },
+      "lipid": {
+        "labels": 70095,
+        "profiles": 552,
+        "donors": 23,
+        "targets": 1435,
+        "target_exposure_quantiles": [
+          7.0,
+          19.400000000000006,
+          46.0,
+          85.0,
+          163.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-v100-smoke-3019-1.json"
+  },
+  "programhub-metabolic-program-v100-smoke-3019-1/multi/fine-tune": {
+    "job_id": "29328",
+    "arch": "programhub",
+    "stage": "fine-tune",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 2.5138214980252087,
+    "peak_allocated_bytes": 828897792,
+    "last_step": 100,
+    "last": {
+      "metabolite": 0.15802521119338378,
+      "lipid": 0.3189567788177152,
+      "metabolism": 0.2063046814806832,
+      "overall": 0.2384909950055495
+    },
+    "best_step": 100,
+    "best": {
+      "metabolite": 0.15802521119338378,
+      "lipid": 0.3189567788177152,
+      "metabolism": 0.2063046814806832,
+      "overall": 0.2384909950055495
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 116628,
+        "profiles": 972,
+        "donors": 107,
+        "targets": 863,
+        "target_exposure_quantiles": [
+          33.0,
+          84.0,
+          141.0,
+          170.0,
+          170.0
+        ]
+      },
+      "lipid": {
+        "labels": 35586,
+        "profiles": 282,
+        "donors": 25,
+        "targets": 256,
+        "target_exposure_quantiles": [
+          106.0,
+          135.0,
+          141.0,
+          141.0,
+          141.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-v100-smoke-3019-1.json"
+  },
+  "programhub-metabolic-program-v100-smoke-3019-1/multi/posttrain": {
+    "job_id": "29328",
+    "arch": "programhub",
+    "stage": "posttrain",
+    "regime": "multi",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 15.461840915959328,
+    "peak_allocated_bytes": 1410019328,
+    "last_step": 240,
+    "last": {
+      "metabolite": 0.03489745491197572,
+      "lipid": 0.09403585330826798,
+      "metabolism": 0.05263897443086339,
+      "overall": 0.106295563807143
+    },
+    "best_step": 240,
+    "best": {
+      "metabolite": 0.03489745491197572,
+      "lipid": 0.09403585330826798,
+      "metabolism": 0.05263897443086339,
+      "overall": 0.106295563807143
+    },
+    "exposure": {
+      "abundance": {
+        "labels": 109547,
+        "profiles": 886,
+        "donors": 116,
+        "targets": 4956,
+        "target_exposure_quantiles": [
+          3.0,
+          7.0,
+          16.0,
+          45.0,
+          112.0
+        ]
+      },
+      "protein": {
+        "labels": 56602,
+        "profiles": 480,
+        "donors": 471,
+        "targets": 4466,
+        "target_exposure_quantiles": [
+          1.0,
+          5.0,
+          16.0,
+          16.0,
+          32.0
+        ]
+      },
+      "lipid": {
+        "labels": 70095,
+        "profiles": 552,
+        "donors": 23,
+        "targets": 1435,
+        "target_exposure_quantiles": [
+          7.0,
+          19.400000000000006,
+          46.0,
+          85.0,
+          163.0
+        ]
+      },
+      "phosphosite": {
+        "labels": 30629,
+        "profiles": 330,
+        "donors": 55,
+        "targets": 3016,
+        "target_exposure_quantiles": [
+          1.0,
+          4.0,
+          9.0,
+          16.0,
+          32.0
+        ]
+      },
+      "drug": {
+        "labels": 33981,
+        "profiles": 344,
+        "donors": 255,
+        "targets": 1873,
+        "target_exposure_quantiles": [
+          5.0,
+          8.0,
+          12.0,
+          24.0,
+          114.0
+        ]
+      },
+      "dependency": {
+        "labels": 48739,
+        "profiles": 382,
+        "donors": 206,
+        "targets": 1784,
+        "target_exposure_quantiles": [
+          4.0,
+          16.0,
+          16.0,
+          48.0,
+          110.0
+        ]
+      },
+      "rppa": {
+        "labels": 23916,
+        "profiles": 192,
+        "donors": 192,
+        "targets": 198,
+        "target_exposure_quantiles": [
+          5.0,
+          80.0,
+          128.0,
+          160.0,
+          192.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-v100-smoke-3019-1.json"
+  },
+  "programhub-metabolic-program-v100-smoke-3019-1/pretrain": {
+    "job_id": "29328",
+    "arch": "programhub",
+    "stage": "pretrain",
+    "regime": "met",
+    "arm": "1",
+    "seed": 3019,
+    "hardware": "Tesla V100-PCIE-16GB",
+    "precision": "bf16",
+    "parameters": 2251753,
+    "seconds": 6.421360790031031,
+    "peak_allocated_bytes": 1390945792,
+    "last_step": 120,
+    "last": {
+      "rna_huber": 0.49844169057905674,
+      "observed_masked_values": 9052
+    },
+    "best_step": 120,
+    "best": {
+      "rna_huber": 0.49844169057905674,
+      "observed_masked_values": 9052
+    },
+    "exposure": {
+      "rna": {
+        "labels": 91332,
+        "profiles": 1920,
+        "donors": 1879,
+        "targets": 3496,
+        "target_exposure_quantiles": [
+          1.0,
+          16.0,
+          16.0,
+          48.0,
+          352.0
+        ]
+      }
+    },
+    "curve_file": "program-curves/programhub-metabolic-program-v100-smoke-3019-1.json"
+  }
+}

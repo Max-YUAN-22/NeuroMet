@@ -1,0 +1,186 @@
+{
+  "unitedmet_code": {
+    "url": "https://github.com/reznik-lab/UnitedMet.git",
+    "commit": "a9a5a5c3d8980eab90843d47d3e7d32948e319fc",
+    "license": "MIT",
+    "mapping_sha256": "89d332e20d85b266b1d7a9c0170de1b2015ceb349a911d961b1a603425662b4c"
+  },
+  "human_gem": {
+    "release": "v2.1.1",
+    "commit": "6812be2a5c1504a89ea9e84d770786a84f5f3ce2",
+    "license": "CC-BY-4.0"
+  },
+  "records": {
+    "unitedmet": "https://zenodo.org/records/11286535",
+    "camp_concept": "https://zenodo.org/records/7150252",
+    "camp_release": "https://zenodo.org/records/7874228",
+    "depmap_rna": "https://doi.org/10.25452/figshare.plus.25880521.v1",
+    "ccle_metabolomics": "https://doi.org/10.1038/s41591-019-0404-8"
+  },
+  "assets": [
+    {
+      "path": "unitedmet/matched_Harmonized_RawData_RC18.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_Harmonized_RawData_RC18.csv/content",
+      "bytes": 959734,
+      "md5": "9f3e4e93f28df97ba0c06f43c4fe1c2e",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "da43ca24d247a76b0d5caf3a0e3fee679ff0765bc52d2736eb8396de51c2e913"
+    },
+    {
+      "path": "unitedmet/matched_Harmonized_Met_CPTAC_val.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_Harmonized_Met_CPTAC_val.csv/content",
+      "bytes": 171798,
+      "md5": "bb21dcdb2d7ab0d4f4432f85ad416b38",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "03b6005adb847024460213f8f27f94269dcffc725a021855d6c1bbc5ea4f6f8b"
+    },
+    {
+      "path": "unitedmet/matched_Harmonized_RawData_RC20.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_Harmonized_RawData_RC20.csv/content",
+      "bytes": 716497,
+      "md5": "e74a125d82a4c50b7b4ae789e82a1149",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "47620db37a6b4d11a18c32f84f370271fd7dab1858c4595d6f7fd8a966e3073d"
+    },
+    {
+      "path": "unitedmet/matched_Harmonized_Met_CPTAC.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_Harmonized_Met_CPTAC.csv/content",
+      "bytes": 172133,
+      "md5": "975051161652da898a06fcdb53a32c1f",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "554f6fe9376ee31dfcfec5827e89bb271e31bc167beede0e71dd0d6380f12e01"
+    },
+    {
+      "path": "unitedmet/matched_tpm_RC18.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_tpm_RC18.csv/content",
+      "bytes": 52043135,
+      "md5": "3f820bce36822b54e0ef4c4c5d65004e",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "4345471c0349a24bd54b4a4e1f107f18f4ee1c1567cdd156e71101388e283650"
+    },
+    {
+      "path": "unitedmet/matched_tpm_CPTAC.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_tpm_CPTAC.csv/content",
+      "bytes": 38885867,
+      "md5": "4061ca949c2355bd298dd5577de8842b",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "bdc889989e1b475a298293d45a3764d9f699bc3aa40332344d7766031f112bf8"
+    },
+    {
+      "path": "unitedmet/matched_tpm_RC20.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_tpm_RC20.csv/content",
+      "bytes": 28367278,
+      "md5": "27ae571dcd23b21f49d5fc360e1753c9",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "8da2d1901973d28424ff8a3c20baefe4e294366aca7547cb4cb1864a008e2f12"
+    },
+    {
+      "path": "unitedmet/matched_tpm_CPTAC_val.csv",
+      "url": "https://zenodo.org/api/records/11286535/files/matched_tpm_CPTAC_val.csv/content",
+      "bytes": 54986663,
+      "md5": "29cbc7ad1915278e2fb89ce607178ea5",
+      "license": "CC-BY-4.0",
+      "extension": false,
+      "sha256": "d1d1766ef29df5b973c1cec7e5168cf8df8799714bdd7d8b11363c380c9d6036"
+    },
+    {
+      "path": "camp/supplementary_dataset_v0.3.4.zip",
+      "url": "https://zenodo.org/api/records/7874228/files/supplementary_dataset_v0.3.4.zip/content",
+      "bytes": 8099238,
+      "md5": "5f96216ce52d314cfe7405e977ba0075",
+      "license": "CC-BY-4.0",
+      "extension": true,
+      "sha256": "036fff8d8bfb65dd30a5c11d557cf5ca89405c835af86504dd1ceffac5d4cffb"
+    },
+    {
+      "path": "camp/pancancer_metabolomics_v.0.3.4.tar.gz",
+      "url": "https://zenodo.org/api/records/7874228/files/pancancer_metabolomics_v.0.3.4.tar.gz/content",
+      "bytes": 408007225,
+      "md5": "d86574fff5395b88e9888cc40f92d1cf",
+      "license": "CC-BY-4.0",
+      "extension": true,
+      "sha256": "5ca89ca9258101fbc066b857d08b71590e4613bd4df007561eeb494c7d3f6216"
+    },
+    {
+      "path": "human-gem/Human-GEM.xml",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/Human-GEM/6812be2a5c1504a89ea9e84d770786a84f5f3ce2/model/Human-GEM.xml",
+      "sha256": "dc0efd8009a8b680bde7040440f2e3592027dd118833445092ebd8d7bc425ddf",
+      "bytes": 50689543,
+      "license": "CC-BY-4.0",
+      "extension": false
+    },
+    {
+      "path": "human-gem/genes.tsv",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/Human-GEM/6812be2a5c1504a89ea9e84d770786a84f5f3ce2/model/genes.tsv",
+      "sha256": "3d56ce634b26f7d327702e0bee2b309533e9e4b75435b9d2b063af8238ccf0e4",
+      "bytes": 1092372,
+      "license": "CC-BY-4.0",
+      "extension": false
+    },
+    {
+      "path": "human-gem/metabolites.tsv",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/Human-GEM/6812be2a5c1504a89ea9e84d770786a84f5f3ce2/model/metabolites.tsv",
+      "sha256": "0b7509a37fe4e92bea3d1cbf2d0e7f87183ecf7bda81173770fa4a1a1ee32a96",
+      "bytes": 2499013,
+      "license": "CC-BY-4.0",
+      "extension": false
+    },
+    {
+      "path": "human-gem/reactions.tsv",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/Human-GEM/6812be2a5c1504a89ea9e84d770786a84f5f3ce2/model/reactions.tsv",
+      "sha256": "fc24110e552538a88a0c40fbdcae4be4adc00485824b0d6c8773a08a3420405e",
+      "bytes": 953268,
+      "license": "CC-BY-4.0",
+      "extension": false
+    },
+    {
+      "path": "human-gem/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/SysBioChalmers/Human-GEM/6812be2a5c1504a89ea9e84d770786a84f5f3ce2/LICENSE.md",
+      "sha256": "bb5e0179a1e9bdb55634a4303784cf73c297a1dcee27b92cd546bf398075531c",
+      "bytes": 17068,
+      "license": "CC-BY-4.0",
+      "extension": false
+    },
+    {
+      "path": "ccle/Model.csv",
+      "url": "https://ndownloader.figshare.com/files/46489732",
+      "md5": "e5b60d1ce7636542d93f45494019eded",
+      "sha256": "a4cac376131b41aa10b60a075b11c80264bfa860a5509d22cde259c5e85867f8",
+      "bytes": 559182,
+      "license": "CC-BY-4.0",
+      "extension": true
+    },
+    {
+      "path": "ccle/OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "url": "https://ndownloader.figshare.com/files/46490878",
+      "md5": "f00c434db50d811544ac4d047003979f",
+      "sha256": "39eff342bbbbe0a40208545e93a69cc85a945899592f9d683f87e3b2bb121670",
+      "bytes": 460868099,
+      "license": "CC-BY-4.0",
+      "extension": true
+    },
+    {
+      "path": "ccle/CCLE_metabolomics_20190502.csv",
+      "url": "https://data.broadinstitute.org/ccle/CCLE_metabolomics_20190502.csv",
+      "sha256": "7c1d24aa575f4c58a29019026b5df8e6d1142a56925aba32ff3f1d1d5a7fd0ac",
+      "bytes": 2098255,
+      "license": "Broad CCLE public release; source terms",
+      "extension": true
+    },
+    {
+      "path": "unitedmet_paper/43018_2025_943_MOESM3_ESM.xlsx",
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43018-025-00943-0/MediaObjects/43018_2025_943_MOESM3_ESM.xlsx",
+      "bytes": 433380,
+      "sha256": "e8e77beffb8b3601845d893e46b7cc90f71b60101be2283045ab7d279b39d203",
+      "license": "Publisher source data; article terms",
+      "extension": false
+    }
+  ]
+}

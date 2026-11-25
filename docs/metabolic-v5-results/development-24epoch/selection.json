@@ -1,0 +1,226 @@
+{
+  "config_sha256": "cb2399abf9a2e2315d3c1e9cb3ef09a4b204a425e2e839cb807c89c909e70197",
+  "input_manifest": {
+    "development": {
+      "PRAD": {
+        "sample_registry.local.csv": "43aa0339fa932cd95f5d596b86d5f2fb6d1c6bbdd18ad47651ed77880ae3591b",
+        "rna.local.npz": "751822264faa4c9b3ea6f6ed614c99f13420c89aaa75a65031681276f9692da0",
+        "gene_registry.csv": "c4a625b1ca75906b3f744d0d481f9628b7a2ca7a9afaaf8ef9ddd8edc1d29b91",
+        "metabolite_registry.json": "e9dffc865b918f5a86d1fd95a2a09151bd983c782e5a1f160ce9bf073c25f100",
+        "source_metanno": "8056077273afabdfb756955fa82999a65105ef258f663fa568ee422570aa8597"
+      },
+      "ICC": {
+        "sample_registry.local.csv": "5a24c10673e9f7a7d8a4ff8b1621011a689c4b2bfe22ca235754d1aa897b79d1",
+        "rna.local.npz": "d6e60e689a08d2af95cccea7c9996f69980455f032f0f1aa1b20cf67859f9f5f",
+        "gene_registry.csv": "d23afe430a6f5cbbec5b36e0be448e9ebb01bfb19c84c976a9787dcb5eff7a9f",
+        "metabolite_registry.json": "49228154b42d17996d9656635811a640e7ae1adabf6877e759b2d7317ffe9551",
+        "source_metanno": "6682234f35926edb8037f1d3f71cf1af72dccc428bb93788079c1c88bec199f3"
+      },
+      "DLBCL": {
+        "sample_registry.local.csv": "b2b5696ec2bef4631996875670a3840729e5bcef00c3f4ad5494a5a85551403e",
+        "rna.local.npz": "59fc4ec92aca9d22d76b898df54f2a4489c695cec58be1ca180dc25456b077bd",
+        "gene_registry.csv": "aaf6eb44a4c0bb9de5ee29e516299ede6be01c1a649a836ad8eeca413097aff9",
+        "metabolite_registry.json": "9cfbd53c141fd12c8fd8294ba9c228ae36bf6a5b42f151edd7ed8ad1b24cd866",
+        "source_metanno": "a8a84e7590896860aa7cad2eba3254cb4eefc1b92fe6828bc40effbbab6b7f7e"
+      },
+      "BRCA1": {
+        "sample_registry.local.csv": "65aa8fd3af37b4386af5e2e5eebc1fc8bee861cbdda317e7ebb2aa67e1e07ac3",
+        "rna.local.npz": "36413b51043452505caf58c3a6d12287c408e63c66de23e5181c41fec126fc6a",
+        "gene_registry.csv": "6445e66bf34342f744a4e76346dcb32c05ae2964053d1bee83ee959c09785854",
+        "metabolite_registry.json": "2bcfe8177aca823694ce6a1bec84ed5f2fe31ccf6645a5a4eb04c151efee53ef",
+        "source_metanno": "db794682a04b62ccedd295cee8247d951ce39059549eaae7d39999bf66b3bf17"
+      }
+    },
+    "external_metadata": {
+      "BRCA2": {
+        "sample_registry.local.csv": "f7d61457e7d7890537bcbca4d286ada6f4e8dee210c2d96cab5bc4b37c2c4755",
+        "rna.local.npz": "bcf94d64e2a9e407c93ba67f28b96560761996879e820f5039bd426f1f2bb2e9",
+        "gene_registry.csv": "266589566c4bcfef6001de7f27d1b2c3d181e6b574e60739ffca0db9f810b3ad",
+        "metabolite_registry.json": "b17da6eadab2e5d126abd1bee33e3353d17bd1aaffe68ecfa0d9de61130701de",
+        "source_metanno": "48fa7c23cb6a83d44ca6cfd808f600d5862f8decbfa1447f40ac74bd6b895248"
+      },
+      "COAD": {
+        "sample_registry.local.csv": "931362b99fb7a815953ba9b0fa754a425a0a80deade208ae69718307a4feec55",
+        "rna.local.npz": "0609812b28480875a55308f6583b68a4424eb59a464999cc62b36fed949de877",
+        "gene_registry.csv": "ad21550cd678faab1d8d04119a6b26bca4cd958cc51dc8e858ee8a45f98a2fdf",
+        "metabolite_registry.json": "9a98362de316b402a3272cf40418a77f6fd7994ecb3f542d30aec40e28ce1c92",
+        "source_metanno": "4dc819b4d79d7705c3588fdb032244e1ddfe83accd5301bb5c06541fbe0dbcf5"
+      },
+      "HCC": {
+        "sample_registry.local.csv": "6bd21bb6338cac349136fe95f8db494847887a5e6a7b1e87b5b7db60cc46b1c1",
+        "rna.local.npz": "a3bb9eb4466d9c8386fd42b3e02d6f5ab9e7ba2b59248f458d1b5fbbb32a9de7",
+        "gene_registry.csv": "d23afe430a6f5cbbec5b36e0be448e9ebb01bfb19c84c976a9787dcb5eff7a9f",
+        "metabolite_registry.json": "362e6b4cb6ae48e9bd99d61c1627f752b3a19ab48e59babec2051427892b672d",
+        "source_metanno": "a37aa97287e2fc8971c1a0223ad3a53b81d2acca36e38410a28c77d66472ea2b"
+      },
+      "HurthleCC": {
+        "sample_registry.local.csv": "98cec1a9c81da32d9626de58fbeceab16cef38cd628b80406fc0c489969f11b0",
+        "rna.local.npz": "411a5cb1a7fd32b4015d709961a0778cd99628b8b65b346d83e6b8859aa1b2b2",
+        "gene_registry.csv": "49dc5a8985c9bbf9792739878885a8f6bddc640e23cafea25722173bef336a15",
+        "metabolite_registry.json": "6abb59a9666177034e4800eca28fe65b9f9c44a010e60638563d41acf2613756",
+        "source_metanno": "da52b3b6948a12ad0f9679ed53a2c72042a845a68fbe8c8a8d004b918f3b4e1e"
+      },
+      "OV": {
+        "sample_registry.local.csv": "3dbad8206fa98275bccf3bc73e9b5ba2a846d06e7f4c55b51c4ea1409c69edbe",
+        "rna.local.npz": "ebb76fa9217d5d98b73ba4e9cc779ecbe36045fb4442373e8cfd6e24ab151df0",
+        "gene_registry.csv": "35414ef9ecf2dd76380ed9708a41ad4bc3db90ee131025031e58544e5c173877",
+        "metabolite_registry.json": "7cf4d3955594c621f1767341cee854a601c6b8d94a0c3d55007443f8e94919b9",
+        "source_metanno": "93d354ea71561433b4e188be66bf91673f84eb1f86f2ed98e7d823168ff83ff3"
+      },
+      "PDAC": {
+        "sample_registry.local.csv": "0afd9ca20bfbc5164b651f5c245324562a05069c8eedee28ae6d34e3765b2ea0",
+        "rna.local.npz": "85ef4038e84d51608432e8815e7d277743ddaf4d22d565032c5cbb30765d7e81",
+        "gene_registry.csv": "6445e66bf34342f744a4e76346dcb32c05ae2964053d1bee83ee959c09785854",
+        "metabolite_registry.json": "ca8d6e370ce0daf5742b8cb588f9bcd9fbb7efb4bbc056e93b4482407ed27e56",
+        "source_metanno": "e5f408848824394d6be875d7284b77d0a0aabd433d0f2db8ebe01886c29a7ecd"
+      },
+      "ccRCC1": {
+        "sample_registry.local.csv": "90a4b5f9492b125c8081605b446afaa830962a4f85df9f122e106ebc568a3d7c",
+        "rna.local.npz": "5f0d0b30d1a130da8f82141d5afea9a2ed2336bafe55ddb26cda08fe452bed02",
+        "gene_registry.csv": "2635d975e40759860a76ffd921af3dbff4b6decbf98e811a2128bdec52621181",
+        "metabolite_registry.json": "c1b8201742806753c73ee933e57b8a571ee73fc19243757db8ebbb9ae01822e3",
+        "source_metanno": "ab626f0f29c80edc7e3624c0741c19370f714841b76e1da802bccab052217ac2"
+      }
+    },
+    "ccle_development": {
+      "sample_registry.local.csv": "5ed41d6cbcd760717763b504cdb7d81d9db1741df6a7f15ea53bcc859e16b23e",
+      "rna.local.npz": "4326adda91a71395311f5f34f7c9092d5784bae80a1264abdb85ac0e892c2227",
+      "gene_registry.csv": "22d09249b4626c1a6388b840141cbe6b2c2826d3a39a35fd09065efc0cae583e",
+      "metabolite_registry.json": "2c3acb8961d0627ae6e33771052021679638fa560930b55e05af01fd2f8ba870",
+      "ccle_development_pairing_sha256": "6cef6124d88f9b415647e3d7be17f5890403f7e82382ef16eda59ce7b4433eef",
+      "network": "a99e82e99fe59b9ff10e23a0315b0d70cc1b3e46a5aa79a0497bf64aae4e9047"
+    },
+    "corpus": {
+      "rna_axis": "750c46a8a53635970aaf063d38e6661e31bf1ca2d59d01fd068c58ac09dafe96",
+      "corpus": "e50eb8b216a0da18e0ae19a70b3ba9bba6826effceb90db934a709f4ed2286de",
+      "network": "a99e82e99fe59b9ff10e23a0315b0d70cc1b3e46a5aa79a0497bf64aae4e9047"
+    },
+    "identity_audit": {
+      "camp_id_collisions": {
+        "PRAD": [
+          "M41754"
+        ],
+        "ICC": [],
+        "DLBCL": [],
+        "BRCA1": [
+          "M35290",
+          "M40061"
+        ],
+        "BRCA2": [],
+        "COAD": [],
+        "HCC": [],
+        "HurthleCC": [],
+        "OV": [],
+        "PDAC": [],
+        "ccRCC1": []
+      },
+      "gem_parent_conflicts": [
+        "MAM00913",
+        "MAM01033",
+        "MAM01183",
+        "MAM01334",
+        "MAM01419",
+        "MAM01644",
+        "MAM01682",
+        "MAM02049",
+        "MAM02120",
+        "MAM02171",
+        "MAM02501",
+        "MAM02527",
+        "MAM02546",
+        "MAM02577",
+        "MAM02642",
+        "MAM02646",
+        "MAM02661",
+        "MAM03054",
+        "MAM03108",
+        "MAM03247",
+        "MAM03402",
+        "MAM03832",
+        "MAM03834",
+        "MAM03856",
+        "MAM03861"
+      ],
+      "target_records": 5247,
+      "metabolon_targets": 4933,
+      "gem_mapped_records": 2250
+    },
+    "sample_overlap_audit": {
+      "pretraining_donor_rows": 18,
+      "reused_identifier_rows": 0,
+      "unitedmet_overlap_rows": 0,
+      "excluded_rows": 18
+    }
+  },
+  "sample_overlap_audit": {
+    "pretraining_donor_rows": 18,
+    "reused_identifier_rows": 0,
+    "unitedmet_overlap_rows": 0,
+    "excluded_rows": 18
+  },
+  "graph_sha256": {
+    "real": "03e420589215f1dde4a53be7b4d8dad1ead8baaf3c3ee97e4294baf87b4a9aa3",
+    "ports_shuffled": "84336c5a1f26adf2a0de0abf2756ce600af1618c360280a9a9573d9278924c1e",
+    "gpr_shuffled": "1942b6ce0f3b67f6472cefbf3bea17fc5fb2e7b0e78009a48943134516a652be",
+    "no_gpr": "2e253f0126a967a146e5a5e6c052557d979ca8369ef3f218ed85beb5d6538d25",
+    "randomized": "80e7ca8f9dec11bffc12da12f663dc206a871c1990db4605bccb0ec41791c71b",
+    "generic": "4a1e23ed3f43ca941b1ba15a93d03dab71af73f4d4c1a0fc40c192246f16e3bb"
+  },
+  "random_forest_config": {
+    "rf_estimators": 100,
+    "rf_max_depth": 10,
+    "rf_min_samples_leaf": 2,
+    "rf_max_features": "sqrt"
+  },
+  "random_forest_development": null,
+  "sample_manifest_sha256": "cad78c2174a32231453a3b36d7bbb5539936b9dd5594fcb455bb6ba3df6e9ae5",
+  "ridge_alpha": 256.0,
+  "selection": {
+    "randomized": {
+      "epoch": 24,
+      "mean_study_spearman": 0.027470064628384232,
+      "mean_mapped_spearman": 0.02012482436839491
+    },
+    "real": {
+      "epoch": 24,
+      "mean_study_spearman": 0.02728216764444369,
+      "mean_mapped_spearman": 0.020079262207824893
+    },
+    "rna_only": {
+      "epoch": 6,
+      "mean_study_spearman": 0.02621384139638394,
+      "mean_mapped_spearman": 0.017989738284086343
+    },
+    "rna_v4_pretrained": {
+      "epoch": 19,
+      "mean_study_spearman": 0.02848120739023822,
+      "mean_mapped_spearman": 0.02457096524570564
+    }
+  },
+  "pretraining_sha256": {
+    "real/3019": "902decb33e5b4ce7ae8ff5ab81932fd25ff39500eef923666ed99f54aa8ed483",
+    "real/7133": "306f3d350fb055a766b084a3c06845fa47bb54ffddc92c79cec75977ab40d34e",
+    "real/9419": "c8f5938467d8b9d34c127c97db3bbbf75cdbcc2978e7613da97363f15685228f",
+    "randomized/3019": "902decb33e5b4ce7ae8ff5ab81932fd25ff39500eef923666ed99f54aa8ed483",
+    "randomized/7133": "306f3d350fb055a766b084a3c06845fa47bb54ffddc92c79cec75977ab40d34e",
+    "randomized/9419": "c8f5938467d8b9d34c127c97db3bbbf75cdbcc2978e7613da97363f15685228f",
+    "rna_only/3019": "902decb33e5b4ce7ae8ff5ab81932fd25ff39500eef923666ed99f54aa8ed483",
+    "rna_only/7133": "306f3d350fb055a766b084a3c06845fa47bb54ffddc92c79cec75977ab40d34e",
+    "rna_only/9419": "c8f5938467d8b9d34c127c97db3bbbf75cdbcc2978e7613da97363f15685228f",
+    "rna_v4_pretrained/3019": "171496cdd292b185733ac830d78dd0b84ec06c0c311dfdc6d66f3f2584715715",
+    "rna_v4_pretrained/7133": "bf776fb710de3bb4cdf3b036fab038d5fbb8ee39fafbe661e0005ddea66c099d",
+    "rna_v4_pretrained/9419": "96032a0c98d8825d2cd2a6e4a8b610bc3ee5615eb2b1f2f3021cdb0b43b9d66f"
+  },
+  "seeds": [
+    3019,
+    7133,
+    9419
+  ],
+  "modes": [
+    "real",
+    "randomized",
+    "rna_only",
+    "rna_v4_pretrained"
+  ],
+  "note": "Development cohorts are used for model and epoch selection. CAMP outcomes were partially exposed as assay masks in the initial audit."
+}

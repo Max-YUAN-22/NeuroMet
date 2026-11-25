@@ -1,0 +1,83 @@
+[
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "real",
+    "study": "CPTAC_val",
+    "samples": 56,
+    "mapped_median_local_channel_sd": 0.00043188786366954446,
+    "global_channel_median_sd": 0.10269603133201599,
+    "assays_with_two_or_more_local_genes": 145
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "real",
+    "study": "RC18",
+    "samples": 89,
+    "mapped_median_local_channel_sd": 0.0006897062994539738,
+    "global_channel_median_sd": 0.5873469710350037,
+    "assays_with_two_or_more_local_genes": 145
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "real",
+    "study": "RC20",
+    "samples": 51,
+    "mapped_median_local_channel_sd": 0.0006890975637361407,
+    "global_channel_median_sd": 0.30793875455856323,
+    "assays_with_two_or_more_local_genes": 145
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "randomized",
+    "study": "CPTAC_val",
+    "samples": 56,
+    "mapped_median_local_channel_sd": 0.00028362899320200086,
+    "global_channel_median_sd": 0.10404403507709503,
+    "assays_with_two_or_more_local_genes": 159
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "randomized",
+    "study": "RC18",
+    "samples": 89,
+    "mapped_median_local_channel_sd": 0.00042081973515450954,
+    "global_channel_median_sd": 0.5865330696105957,
+    "assays_with_two_or_more_local_genes": 159
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "randomized",
+    "study": "RC20",
+    "samples": 51,
+    "mapped_median_local_channel_sd": 0.00039428164018318057,
+    "global_channel_median_sd": 0.30616819858551025,
+    "assays_with_two_or_more_local_genes": 159
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "generic",
+    "study": "CPTAC_val",
+    "samples": 56,
+    "mapped_median_local_channel_sd": 0.00020209254580549896,
+    "global_channel_median_sd": 0.110259510576725,
+    "assays_with_two_or_more_local_genes": 145
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "generic",
+    "study": "RC18",
+    "samples": 89,
+    "mapped_median_local_channel_sd": 0.0006637034239247441,
+    "global_channel_median_sd": 0.5915422439575195,
+    "assays_with_two_or_more_local_genes": 145
+  },
+  {
+    "scope": "CPTAC outer fold development only",
+    "mode": "generic",
+    "study": "RC20",
+    "samples": 51,
+    "mapped_median_local_channel_sd": 0.00039292723522521555,
+    "global_channel_median_sd": 0.28783828020095825,
+    "assays_with_two_or_more_local_genes": 145
+  }
+]

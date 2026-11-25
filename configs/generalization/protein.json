@@ -1,0 +1,23 @@
+{
+  "folds": {
+    "PDAC": ["PDC000248", "PDC000270"],
+    "GBM": ["PDC000204", "PDC000446"]
+  },
+  "reserved": ["PDC000125", "PDC000439"],
+  "split_seed": 202411,
+  "validation_fraction": 0.2,
+  "seeds": [3019, 7133],
+  "min_development_studies": 4,
+  "min_evaluation_patients": 10,
+  "min_pathway_coverage": 0.5,
+  "bootstrap_replicates": 500,
+  "bootstrap_seed": 92311,
+  "optimization": {
+    "teacher_epochs": 25,
+    "student_epochs": 30,
+    "min_epochs": 12,
+    "patience": 7,
+    "batch_size": 32,
+    "threads": 3
+  }
+}

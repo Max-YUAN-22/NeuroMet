@@ -1,0 +1,1752 @@
+{
+  "code_and_config_sha256": {
+    "configs/architecture_search.json": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+    "configs/structured_clinical.json": "67581ed87d4366aa5314c72f6623cf48a938b4022daa5765019d8261dcb9d448",
+    "metacompass/architecture_search.py": "8330c21aeed206d5f4f8a907b530e3ed9fcbd844b9576a8011248925541d636c",
+    "metacompass/architecture_evaluation.py": "1af74f3a4a18d42dd8d1957c4a307e1f00834dff7e7242cad3a1291670fa45d4",
+    "metacompass/architecture_clinical.py": "460290bd38e3dc4aae46cb11f8532a128914a0add18bcc107ad6daed47a51ce5",
+    "models/routed_metabolic.py": "3483bc738cb5e66a0cb7ca9f789809d738b5aa757e43917309e61082cd0539ad",
+    "models/proteomic_transfer.py": "84ab1b83760e4058aee982b63b594a8af8f6ede33e55221cf00ffe2e70320f1b",
+    "data_pipeline/research.py": "6e3bbc0930ab7f51cc304b79c160d811192abaed0c74087c30e931ddad888650",
+    "metacompass/reference_benchmark.py": "1c0817b79ed63230d34c6068ee49abe11ea968fb4ee6838c09673ac68cd69103"
+  },
+  "search": {
+    "PDAC": {
+      "cancer": "PDAC",
+      "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+      "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+      "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+      "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+      "duplicates": {
+        "PDC000248": 0,
+        "PDC000270": 0,
+        "PDC000113": 0,
+        "PDC000116": 0,
+        "PDC000118": 0,
+        "PDC000120": 0,
+        "PDC000127": 0,
+        "PDC000153": 0,
+        "PDC000173": 0,
+        "PDC000180": 0,
+        "PDC000204": 0,
+        "PDC000221": 0,
+        "PDC000234": 0,
+        "PDC000434": 0,
+        "PDC000446": 0,
+        "PDC000464": 0
+      },
+      "sources": {
+        "PDC000113": {
+          "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+          "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+        },
+        "PDC000116": {
+          "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+          "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+        },
+        "PDC000118": {
+          "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+          "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+        },
+        "PDC000120": {
+          "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+          "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+        },
+        "PDC000127": {
+          "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+          "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+        },
+        "PDC000153": {
+          "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+          "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+        },
+        "PDC000173": {
+          "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+          "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+        },
+        "PDC000180": {
+          "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+          "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+        },
+        "PDC000204": {
+          "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+          "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+        },
+        "PDC000221": {
+          "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+          "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+        },
+        "PDC000234": {
+          "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+          "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+        },
+        "PDC000248": {
+          "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+          "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+        },
+        "PDC000270": {
+          "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+          "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+        },
+        "PDC000434": {
+          "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+          "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+        },
+        "PDC000446": {
+          "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+          "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+        },
+        "PDC000464": {
+          "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+          "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+        }
+      },
+      "counts": {
+        "train": {
+          "PDC000113": 74,
+          "PDC000116": 76,
+          "PDC000118": 65,
+          "PDC000120": 96,
+          "PDC000127": 88,
+          "PDC000153": 88,
+          "PDC000173": 84,
+          "PDC000180": 134,
+          "PDC000204": 79,
+          "PDC000221": 85,
+          "PDC000234": 86,
+          "PDC000434": 69,
+          "PDC000446": 76,
+          "PDC000464": 32
+        },
+        "validation": {
+          "PDC000113": 19,
+          "PDC000116": 20,
+          "PDC000118": 17,
+          "PDC000120": 25,
+          "PDC000127": 22,
+          "PDC000153": 22,
+          "PDC000173": 21,
+          "PDC000180": 34,
+          "PDC000204": 20,
+          "PDC000221": 22,
+          "PDC000234": 22,
+          "PDC000434": 18,
+          "PDC000446": 19,
+          "PDC000464": 9
+        },
+        "test": {
+          "PDC000248": 150,
+          "PDC000270": 137
+        }
+      },
+      "teacher_sha256": "caf63efc4b7feb42e5cb6cd18aa20931c7fc9c68eb70aa1782298a258e202739",
+      "preprocessing_sha256": "b6f55ee611c2198f41e15e693021b3b39a4e832872e0d663789fc1c5a67052fe",
+      "config_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+      "device": "mps",
+      "torch": "2.10.0",
+      "base_git": "673732dee264cb0fa6f6e3201303be9c838294a1"
+    },
+    "GBM": {
+      "cancer": "GBM",
+      "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+      "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+      "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+      "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+      "duplicates": {
+        "PDC000204": 0,
+        "PDC000446": 0,
+        "PDC000113": 0,
+        "PDC000116": 0,
+        "PDC000118": 0,
+        "PDC000120": 0,
+        "PDC000127": 0,
+        "PDC000153": 0,
+        "PDC000173": 0,
+        "PDC000180": 0,
+        "PDC000221": 0,
+        "PDC000234": 0,
+        "PDC000248": 0,
+        "PDC000270": 0,
+        "PDC000434": 0,
+        "PDC000464": 0
+      },
+      "sources": {
+        "PDC000113": {
+          "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+          "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+        },
+        "PDC000116": {
+          "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+          "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+        },
+        "PDC000118": {
+          "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+          "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+        },
+        "PDC000120": {
+          "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+          "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+        },
+        "PDC000127": {
+          "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+          "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+        },
+        "PDC000153": {
+          "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+          "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+        },
+        "PDC000173": {
+          "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+          "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+        },
+        "PDC000180": {
+          "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+          "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+        },
+        "PDC000204": {
+          "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+          "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+        },
+        "PDC000221": {
+          "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+          "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+        },
+        "PDC000234": {
+          "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+          "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+        },
+        "PDC000248": {
+          "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+          "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+        },
+        "PDC000270": {
+          "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+          "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+        },
+        "PDC000434": {
+          "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+          "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+        },
+        "PDC000446": {
+          "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+          "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+        },
+        "PDC000464": {
+          "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+          "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+        }
+      },
+      "counts": {
+        "train": {
+          "PDC000113": 74,
+          "PDC000116": 76,
+          "PDC000118": 65,
+          "PDC000120": 96,
+          "PDC000127": 88,
+          "PDC000153": 88,
+          "PDC000173": 84,
+          "PDC000180": 134,
+          "PDC000221": 85,
+          "PDC000234": 86,
+          "PDC000248": 120,
+          "PDC000270": 109,
+          "PDC000434": 69,
+          "PDC000464": 32
+        },
+        "validation": {
+          "PDC000113": 19,
+          "PDC000116": 20,
+          "PDC000118": 17,
+          "PDC000120": 25,
+          "PDC000127": 22,
+          "PDC000153": 22,
+          "PDC000173": 21,
+          "PDC000180": 34,
+          "PDC000221": 22,
+          "PDC000234": 22,
+          "PDC000248": 30,
+          "PDC000270": 28,
+          "PDC000434": 18,
+          "PDC000464": 9
+        },
+        "test": {
+          "PDC000204": 99,
+          "PDC000446": 95
+        }
+      },
+      "teacher_sha256": "c507bb3c1c1191df5138cbb76b2e39c3a527eecade0f53d2616114b7c20a62a0",
+      "preprocessing_sha256": "60b59769315eac033488f6981beee615b794bbd04fcb9463eba357a52dc25d92",
+      "config_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+      "device": "mps",
+      "torch": "2.10.0",
+      "base_git": "673732dee264cb0fa6f6e3201303be9c838294a1"
+    }
+  },
+  "protein": {
+    "PDAC": {
+      "cancer": "PDAC",
+      "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+      "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+      "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+      "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+      "duplicates": {
+        "PDC000248": 0,
+        "PDC000270": 0,
+        "PDC000113": 0,
+        "PDC000116": 0,
+        "PDC000118": 0,
+        "PDC000120": 0,
+        "PDC000127": 0,
+        "PDC000153": 0,
+        "PDC000173": 0,
+        "PDC000180": 0,
+        "PDC000204": 0,
+        "PDC000221": 0,
+        "PDC000234": 0,
+        "PDC000434": 0,
+        "PDC000446": 0,
+        "PDC000464": 0
+      },
+      "sources": {
+        "PDC000113": {
+          "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+          "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+        },
+        "PDC000116": {
+          "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+          "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+        },
+        "PDC000118": {
+          "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+          "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+        },
+        "PDC000120": {
+          "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+          "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+        },
+        "PDC000127": {
+          "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+          "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+        },
+        "PDC000153": {
+          "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+          "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+        },
+        "PDC000173": {
+          "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+          "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+        },
+        "PDC000180": {
+          "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+          "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+        },
+        "PDC000204": {
+          "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+          "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+        },
+        "PDC000221": {
+          "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+          "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+        },
+        "PDC000234": {
+          "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+          "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+        },
+        "PDC000248": {
+          "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+          "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+        },
+        "PDC000270": {
+          "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+          "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+        },
+        "PDC000434": {
+          "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+          "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+        },
+        "PDC000446": {
+          "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+          "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+        },
+        "PDC000464": {
+          "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+          "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+        }
+      },
+      "counts": {
+        "train": {
+          "PDC000113": 74,
+          "PDC000116": 76,
+          "PDC000118": 65,
+          "PDC000120": 96,
+          "PDC000127": 88,
+          "PDC000153": 88,
+          "PDC000173": 84,
+          "PDC000180": 134,
+          "PDC000204": 79,
+          "PDC000221": 85,
+          "PDC000234": 86,
+          "PDC000434": 69,
+          "PDC000446": 76,
+          "PDC000464": 32
+        },
+        "validation": {
+          "PDC000113": 19,
+          "PDC000116": 20,
+          "PDC000118": 17,
+          "PDC000120": 25,
+          "PDC000127": 22,
+          "PDC000153": 22,
+          "PDC000173": 21,
+          "PDC000180": 34,
+          "PDC000204": 20,
+          "PDC000221": 22,
+          "PDC000234": 22,
+          "PDC000434": 18,
+          "PDC000446": 19,
+          "PDC000464": 9
+        },
+        "test": {
+          "PDC000248": 150,
+          "PDC000270": 137
+        }
+      },
+      "weight_sha256": {
+        "pr12/historical_paired_3019": "8755d99ef05ba935a4ba5329e6cc0fd069acd7552c7e5b3f5f2faeca9d59099b",
+        "pr12/historical_paired_7133": "514a1f8249936c61079539fe60776a6d9ae9f3e77b6107b0dc4bb16436947051",
+        "pr12/sparse_paired_3019": "4ce499af9965b7297a81e5609ff32aafd5c082322200939d79cfae4ed176d956",
+        "pr12/sparse_rna_3019": "efc507ea475e2137d1d999ed6899139334bc657feeb15e81f26e565b5586fcbd",
+        "pr12/sparse_paired_7133": "1432812fb07b408ba188edcbc5aebb5191b1e2e196b490a1c064cdd7ae8fef41",
+        "pr12/sparse_rna_7133": "3b3ae81c515d3193cabb205038a91eb1c15f8a913142d741adaa9457bd379f84",
+        "pr12/dynamic_paired_3019": "6d0cae481b85bedec891997e56cf1fa4c2d67f353e86e8e6d50ea24c471e400e",
+        "pr12/dynamic_rna_3019": "072112ce4a237aebc955bccfba235a0a7f4b74dd138f3e2dac394a27dad08be7",
+        "pr12/dynamic_paired_7133": "4a4107ef6cdcf849899de4c58c954e3351675e2831048d123a31b663829859ae",
+        "pr12/dynamic_rna_7133": "ed5ba869d4a0657ab5e89aab204229f11f2beb58b0461ff2582f072bf79827f4",
+        "optimized/historical_paired_3019": "1e66dab7b3d8c74c12e91029a14c6ba72de9e1e71c329d85360ac8b4b2c73b51",
+        "optimized/historical_paired_7133": "19763e97d3dc2163db530cb2ee4360f2512b4b5c5feb91012c8b654785fa8a67",
+        "optimized/historical_rna_3019": "d4342a679e440063e87a91fdbc2fe73167bb87e157ddc7a16eceaf2ef5c9f890",
+        "optimized/historical_rna_7133": "fd786927088cf0024016278d00afe7577d4017447ad15c0a810ebcb815604111",
+        "optimized/sparse_paired_3019": "17b2ef953575701c7710244bbad564225c5512efe3432b58978e500ab20a1752",
+        "optimized/sparse_paired_7133": "ab22a39872bd9ef187ae9e0a8fb74522598768cb323edb31bfc2027becc28d56",
+        "optimized/sparse_rna_3019": "c46058bfe60f61dbc7056bf3d253ccd6e8be23ae8759dec0c2b6f668d7ec33e3",
+        "optimized/sparse_rna_7133": "b5de785e1c0ae6f0a103428d5445da924ffbb3ccea2466cee8e4ecf6d24df222",
+        "optimized/dynamic_paired_3019": "127e5c86affb2cc410a74af6ffe89c921b2083b8061c156cd39e0a0a6e1d0ef4",
+        "optimized/dynamic_paired_7133": "195ab5eb1a3fec056989dd68c47c8683046e8fad12bbfb51786d24a090cbbe34",
+        "optimized/dynamic_rna_3019": "93cd3a784f306e72416fe11f4751fc03819da94e84e1f958edd7aaaf47fdd6a3",
+        "optimized/dynamic_rna_7133": "398d7f1dd55d884558476a03982a555b086bdc0859f722b7538d47c417b073f6",
+        "foundation_control/partial_paired_3019": "6fa85781fd2920d5801754a7c0d0414447981bf06df788d82c249446491f5002",
+        "foundation_control/frozen_paired_3019": "a5c9c5f595558c07795952667d05dd5e8cb8196b4b7dbe1ea69f506bc64f98e9",
+        "foundation_control/staged_paired_3019": "5049b3d9d5b4ff9e6d964a07d09c0c446c24868553160ff3672b2adee4fdbc62"
+      },
+      "scope": "test",
+      "config_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+      "device": "mps"
+    },
+    "GBM": {
+      "cancer": "GBM",
+      "foundation_sha256": "4fcab31087fa2608046896dc581f161027f3078b357ec5d4aaed3b4cf020d0f0",
+      "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+      "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+      "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+      "duplicates": {
+        "PDC000204": 0,
+        "PDC000446": 0,
+        "PDC000113": 0,
+        "PDC000116": 0,
+        "PDC000118": 0,
+        "PDC000120": 0,
+        "PDC000127": 0,
+        "PDC000153": 0,
+        "PDC000173": 0,
+        "PDC000180": 0,
+        "PDC000221": 0,
+        "PDC000234": 0,
+        "PDC000248": 0,
+        "PDC000270": 0,
+        "PDC000434": 0,
+        "PDC000464": 0
+      },
+      "sources": {
+        "PDC000113": {
+          "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+          "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+        },
+        "PDC000116": {
+          "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+          "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+        },
+        "PDC000118": {
+          "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+          "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+        },
+        "PDC000120": {
+          "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+          "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+        },
+        "PDC000127": {
+          "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+          "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+        },
+        "PDC000153": {
+          "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+          "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+        },
+        "PDC000173": {
+          "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+          "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+        },
+        "PDC000180": {
+          "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+          "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+        },
+        "PDC000204": {
+          "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+          "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+        },
+        "PDC000221": {
+          "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+          "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+        },
+        "PDC000234": {
+          "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+          "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+        },
+        "PDC000248": {
+          "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+          "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+        },
+        "PDC000270": {
+          "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+          "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+        },
+        "PDC000434": {
+          "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+          "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+        },
+        "PDC000446": {
+          "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+          "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+        },
+        "PDC000464": {
+          "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+          "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+        }
+      },
+      "counts": {
+        "train": {
+          "PDC000113": 74,
+          "PDC000116": 76,
+          "PDC000118": 65,
+          "PDC000120": 96,
+          "PDC000127": 88,
+          "PDC000153": 88,
+          "PDC000173": 84,
+          "PDC000180": 134,
+          "PDC000221": 85,
+          "PDC000234": 86,
+          "PDC000248": 120,
+          "PDC000270": 109,
+          "PDC000434": 69,
+          "PDC000464": 32
+        },
+        "validation": {
+          "PDC000113": 19,
+          "PDC000116": 20,
+          "PDC000118": 17,
+          "PDC000120": 25,
+          "PDC000127": 22,
+          "PDC000153": 22,
+          "PDC000173": 21,
+          "PDC000180": 34,
+          "PDC000221": 22,
+          "PDC000234": 22,
+          "PDC000248": 30,
+          "PDC000270": 28,
+          "PDC000434": 18,
+          "PDC000464": 9
+        },
+        "test": {
+          "PDC000204": 99,
+          "PDC000446": 95
+        }
+      },
+      "weight_sha256": {
+        "pr12/historical_paired_3019": "db15fe334fe8d8470f77d7a6272492baa14f872f5257348c5a69e5d85dffc3b4",
+        "pr12/historical_paired_7133": "e4712d232aec3133a2a38b26cfa679a882ab5eae5dd24fcedb58dd284300d010",
+        "pr12/sparse_paired_3019": "b3b71e39e3fff3269e8dc3acc3b732ed68b8396cab072acbb0638a2cc09002b1",
+        "pr12/sparse_rna_3019": "355e777af4c679bb52872ed482b8e1f523de664dff8b7b852bcb7a40be730b33",
+        "pr12/sparse_paired_7133": "292ac378c003ca697cffe18e7c80df85cb6cf84da4c479cef19d882eb96e6f6d",
+        "pr12/sparse_rna_7133": "e34b0b451b06c4fd472ba264a52e22076bedfdb80449d723ddcbc4062ff2ce69",
+        "pr12/dynamic_paired_3019": "6c41740cd1f78f055aceec408a5d0e4e93d3736e5594c820ae35a41c0ce24a3d",
+        "pr12/dynamic_rna_3019": "b313ad5288ed5e080af901a7f17521e453f1f3ce7e82e6a669a94ab587c4ebf7",
+        "pr12/dynamic_paired_7133": "701602753ed1002cf92ff9854c2e893a7b6ab2270743735d5a0773aabbfabc84",
+        "pr12/dynamic_rna_7133": "dbe4d5868bb54c5b3078fb4ddc0daa97e253de2eec404913cfe6762c3185a76d",
+        "optimized/historical_paired_3019": "7b2a60eec3c22792283ab4bd6c0ee5f6f1f0c23db3d2742c7890afd528c48b5b",
+        "optimized/historical_paired_7133": "7e5d3864f0611bc8d16c23710355e85f2f26a5823bc69a4bc97c11c1467aa195",
+        "optimized/historical_rna_3019": "57648a5c90ddc90b184f763ef762e868e2fedef46593e1e7cb443e1935a97139",
+        "optimized/historical_rna_7133": "835d6e274c5e1ca681e127939a086a0fb1cd5a7e4779f239e01591e82259dccf",
+        "optimized/sparse_paired_3019": "38c0c0d171a4e79d4148f4bc03a0a444c79992bb90ca85ed895908572d127506",
+        "optimized/sparse_paired_7133": "8d2e0e724decc4bd49c82e32158e9b831f2cccd60224f5d565f127954e60e949",
+        "optimized/sparse_rna_3019": "604d0fbf0b4d39c6944fb9e9826c7158fe3fe79a90a12a446265da23e810e06a",
+        "optimized/sparse_rna_7133": "124d830d664c7d61b8d24b8bf2870ded650e337822108a9bb8b5649af4d78b56",
+        "optimized/dynamic_paired_3019": "045933d64d9373757fe5d9f88d3108e23aa03d545e08c48912ba3f40f8ec49ca",
+        "optimized/dynamic_paired_7133": "748cbdc2ae13a885ee116550c195295fe7e9d66a7cc22914347ad7aca5468305",
+        "optimized/dynamic_rna_3019": "e60a6ca8e82b449b855ea6c6642abd8bbb5d2af06e213746ddd542b082999ae0",
+        "optimized/dynamic_rna_7133": "b3075dd404da5c34b22076186e100d1a08df0b4e3ef7117c1dd369f6ebf9c187",
+        "foundation_control/frozen_paired_3019": "dd62353ae65b2d98fac5e387b0a9b8b56a83ca805c473da4b2f91f3c85e33c35",
+        "foundation_control/partial_paired_3019": "c7df965dae51040f9acde1e3e24adc9194425e8564a6b9cdb46cb8359a719965",
+        "foundation_control/staged_paired_3019": "5c5612096dfe7b41afb6dbfc9009db5d9a0ce4ec829865be8dfce45bfb0d8d40"
+      },
+      "scope": "test",
+      "config_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+      "device": "mps"
+    }
+  },
+  "development_audit": {
+    "cancer": "PDAC",
+    "foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+    "registry_sha256": "63f53d8aeb408995003847b32e5651e98aef71ee7b78742b686384b23bd2ea55",
+    "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+    "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+    "duplicates": {
+      "PDC000248": 0,
+      "PDC000270": 0,
+      "PDC000113": 0,
+      "PDC000116": 0,
+      "PDC000118": 0,
+      "PDC000120": 0,
+      "PDC000127": 0,
+      "PDC000153": 0,
+      "PDC000173": 0,
+      "PDC000180": 0,
+      "PDC000204": 0,
+      "PDC000221": 0,
+      "PDC000234": 0,
+      "PDC000434": 0,
+      "PDC000446": 0,
+      "PDC000464": 0
+    },
+    "sources": {
+      "PDC000113": {
+        "rna": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+        "protein": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79"
+      },
+      "PDC000116": {
+        "rna": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+        "protein": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2"
+      },
+      "PDC000118": {
+        "rna": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+        "protein": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d"
+      },
+      "PDC000120": {
+        "rna": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+        "protein": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439"
+      },
+      "PDC000127": {
+        "rna": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+        "protein": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606"
+      },
+      "PDC000153": {
+        "rna": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+        "protein": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461"
+      },
+      "PDC000173": {
+        "rna": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+        "protein": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237"
+      },
+      "PDC000180": {
+        "rna": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+        "protein": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921"
+      },
+      "PDC000204": {
+        "rna": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+        "protein": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc"
+      },
+      "PDC000221": {
+        "rna": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+        "protein": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2"
+      },
+      "PDC000234": {
+        "rna": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+        "protein": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab"
+      },
+      "PDC000248": {
+        "rna": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+        "protein": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a"
+      },
+      "PDC000270": {
+        "rna": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+        "protein": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965"
+      },
+      "PDC000434": {
+        "rna": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+        "protein": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5"
+      },
+      "PDC000446": {
+        "rna": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+        "protein": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e"
+      },
+      "PDC000464": {
+        "rna": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+        "protein": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74"
+      }
+    },
+    "counts": {
+      "train": {
+        "PDC000113": 74,
+        "PDC000116": 76,
+        "PDC000118": 65,
+        "PDC000120": 96,
+        "PDC000127": 88,
+        "PDC000153": 88,
+        "PDC000173": 84,
+        "PDC000180": 134,
+        "PDC000204": 79,
+        "PDC000221": 85,
+        "PDC000234": 86,
+        "PDC000434": 69,
+        "PDC000446": 76,
+        "PDC000464": 32
+      },
+      "validation": {
+        "PDC000113": 19,
+        "PDC000116": 20,
+        "PDC000118": 17,
+        "PDC000120": 25,
+        "PDC000127": 22,
+        "PDC000153": 22,
+        "PDC000173": 21,
+        "PDC000180": 34,
+        "PDC000204": 20,
+        "PDC000221": 22,
+        "PDC000234": 22,
+        "PDC000434": 18,
+        "PDC000446": 19,
+        "PDC000464": 9
+      },
+      "test": {
+        "PDC000248": 150,
+        "PDC000270": 137
+      }
+    },
+    "teacher_sha256": "caf63efc4b7feb42e5cb6cd18aa20931c7fc9c68eb70aa1782298a258e202739",
+    "preprocessing_sha256": "b6f55ee611c2198f41e15e693021b3b39a4e832872e0d663789fc1c5a67052fe",
+    "weight_sha256": {
+      "pr12/historical_paired_3019": "8755d99ef05ba935a4ba5329e6cc0fd069acd7552c7e5b3f5f2faeca9d59099b",
+      "pr12/historical_paired_7133": "514a1f8249936c61079539fe60776a6d9ae9f3e77b6107b0dc4bb16436947051",
+      "pr12/sparse_paired_3019": "4ce499af9965b7297a81e5609ff32aafd5c082322200939d79cfae4ed176d956",
+      "pr12/sparse_rna_3019": "efc507ea475e2137d1d999ed6899139334bc657feeb15e81f26e565b5586fcbd",
+      "pr12/sparse_paired_7133": "1432812fb07b408ba188edcbc5aebb5191b1e2e196b490a1c064cdd7ae8fef41",
+      "pr12/sparse_rna_7133": "3b3ae81c515d3193cabb205038a91eb1c15f8a913142d741adaa9457bd379f84",
+      "pr12/dynamic_paired_3019": "6d0cae481b85bedec891997e56cf1fa4c2d67f353e86e8e6d50ea24c471e400e",
+      "pr12/dynamic_rna_3019": "072112ce4a237aebc955bccfba235a0a7f4b74dd138f3e2dac394a27dad08be7",
+      "pr12/dynamic_paired_7133": "4a4107ef6cdcf849899de4c58c954e3351675e2831048d123a31b663829859ae",
+      "pr12/dynamic_rna_7133": "ed5ba869d4a0657ab5e89aab204229f11f2beb58b0461ff2582f072bf79827f4"
+    },
+    "scope": "validation",
+    "config_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+    "device": "mps"
+  },
+  "clinical": {
+    "program_sha256": "8499f75764b1bd74fa71ca805b4e7052da826223525bbd06b00877dffc097464",
+    "reaction_sha256": "cea03cec3d0680907cf3e5ce5580058a56ab5d4e65cd103b6ea8220a450300fe",
+    "compass_sha256": "4fd174b45be816f3b1b3da32541a1c99d76771b37744a3292da977b2e0f71234",
+    "cohort_data_sha256": {
+      "Gide": "4235237d000e34e93fe6f0ea9e95401bfc2626719f0489ac34c86fd588042279",
+      "Rose": "759a42814cadbe353bc4d2c42c26c98049d287944c3cd6f2f692b195e300c613",
+      "Hugo": "6174adabf2d545f9822c4b4c267e35db92d26804d44cee1989d20702d6675637",
+      "Riaz": "75e19417190f44d82be99fcf6ab9b9c839a5fa9d01a4327a2a5f52efa8a939cc",
+      "IMvigor210": "b1b28bb771c892ba517f66a7529517b6fd0777876e62fd164fcfa20e586c9522"
+    },
+    "cptac_foundation_sha256": "712587fef78c93007fd00299b649c76a3a1a57972153b3aab9568338cc11c011",
+    "pr10_foundation_sha256": "5298f1de343227b3c7c7816316b7396d4e94debe93c1238cd7ef55b58a3305c9",
+    "weights_sha256": {
+      "pr12/historical_paired_3019": "8755d99ef05ba935a4ba5329e6cc0fd069acd7552c7e5b3f5f2faeca9d59099b",
+      "pr12/historical_paired_7133": "514a1f8249936c61079539fe60776a6d9ae9f3e77b6107b0dc4bb16436947051",
+      "pr12/sparse_paired_3019": "4ce499af9965b7297a81e5609ff32aafd5c082322200939d79cfae4ed176d956",
+      "pr12/sparse_rna_3019": "efc507ea475e2137d1d999ed6899139334bc657feeb15e81f26e565b5586fcbd",
+      "pr12/sparse_paired_7133": "1432812fb07b408ba188edcbc5aebb5191b1e2e196b490a1c064cdd7ae8fef41",
+      "pr12/sparse_rna_7133": "3b3ae81c515d3193cabb205038a91eb1c15f8a913142d741adaa9457bd379f84",
+      "pr12/dynamic_paired_3019": "6d0cae481b85bedec891997e56cf1fa4c2d67f353e86e8e6d50ea24c471e400e",
+      "pr12/dynamic_rna_3019": "072112ce4a237aebc955bccfba235a0a7f4b74dd138f3e2dac394a27dad08be7",
+      "pr12/dynamic_paired_7133": "4a4107ef6cdcf849899de4c58c954e3351675e2831048d123a31b663829859ae",
+      "pr12/dynamic_rna_7133": "ed5ba869d4a0657ab5e89aab204229f11f2beb58b0461ff2582f072bf79827f4",
+      "optimized/historical_paired_3019": "1e66dab7b3d8c74c12e91029a14c6ba72de9e1e71c329d85360ac8b4b2c73b51",
+      "optimized/historical_paired_7133": "19763e97d3dc2163db530cb2ee4360f2512b4b5c5feb91012c8b654785fa8a67",
+      "optimized/historical_rna_3019": "d4342a679e440063e87a91fdbc2fe73167bb87e157ddc7a16eceaf2ef5c9f890",
+      "optimized/historical_rna_7133": "fd786927088cf0024016278d00afe7577d4017447ad15c0a810ebcb815604111",
+      "optimized/sparse_paired_3019": "17b2ef953575701c7710244bbad564225c5512efe3432b58978e500ab20a1752",
+      "optimized/sparse_paired_7133": "ab22a39872bd9ef187ae9e0a8fb74522598768cb323edb31bfc2027becc28d56",
+      "optimized/sparse_rna_3019": "c46058bfe60f61dbc7056bf3d253ccd6e8be23ae8759dec0c2b6f668d7ec33e3",
+      "optimized/sparse_rna_7133": "b5de785e1c0ae6f0a103428d5445da924ffbb3ccea2466cee8e4ecf6d24df222",
+      "optimized/dynamic_paired_3019": "127e5c86affb2cc410a74af6ffe89c921b2083b8061c156cd39e0a0a6e1d0ef4",
+      "optimized/dynamic_paired_7133": "195ab5eb1a3fec056989dd68c47c8683046e8fad12bbfb51786d24a090cbbe34",
+      "optimized/dynamic_rna_3019": "93cd3a784f306e72416fe11f4751fc03819da94e84e1f958edd7aaaf47fdd6a3",
+      "optimized/dynamic_rna_7133": "398d7f1dd55d884558476a03982a555b086bdc0859f722b7538d47c417b073f6",
+      "foundation_control/partial_paired_3019": "6fa85781fd2920d5801754a7c0d0414447981bf06df788d82c249446491f5002",
+      "foundation_control/frozen_paired_3019": "a5c9c5f595558c07795952667d05dd5e8cb8196b4b7dbe1ea69f506bc64f98e9",
+      "foundation_control/staged_paired_3019": "5049b3d9d5b4ff9e6d964a07d09c0c446c24868553160ff3672b2adee4fdbc62",
+      "pr10/structured_paired": "e2eb93f74af94c05d0bb0b13633fc0a5e72b7c441e341ce8c43dba5e946cd903",
+      "pr10/structured_rna": "f2fa5b66c320cef8bbac6519627b1ab2cf5950d3b9a912d850dba13b0161f7f2"
+    },
+    "feature_shapes": {
+      "pr12/historical_paired_3019/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr12/historical_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_3019/fusion": [
+        536,
+        51,
+        514
+      ],
+      "pr12/historical_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr12/historical_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/historical_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/historical_paired_7133/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr12/historical_paired_7133/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_7133/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/historical_paired_7133/fusion": [
+        536,
+        51,
+        514
+      ],
+      "pr12/historical_paired_7133/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr12/historical_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/historical_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/sparse_paired_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_paired_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/sparse_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr12/sparse_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/sparse_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/sparse_rna_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_rna_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_rna_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_rna_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/sparse_paired_7133/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_paired_7133/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_paired_7133/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_paired_7133/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/sparse_paired_7133/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr12/sparse_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/sparse_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/sparse_rna_7133/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_rna_7133/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_rna_7133/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/sparse_rna_7133/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/dynamic_paired_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_paired_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/dynamic_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr12/dynamic_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/dynamic_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/dynamic_rna_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_rna_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_rna_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_rna_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/dynamic_paired_7133/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_paired_7133/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_paired_7133/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_paired_7133/fusion": [
+        536,
+        51,
+        256
+      ],
+      "pr12/dynamic_paired_7133/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr12/dynamic_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr12/dynamic_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "pr12/dynamic_rna_7133/raw": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_rna_7133/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_rna_7133/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr12/dynamic_rna_7133/fusion": [
+        536,
+        51,
+        256
+      ],
+      "optimized/historical_paired_3019/raw": [
+        536,
+        51,
+        386
+      ],
+      "optimized/historical_paired_3019/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_paired_3019/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_paired_3019/fusion": [
+        536,
+        51,
+        450
+      ],
+      "optimized/historical_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "optimized/historical_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "optimized/historical_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "optimized/historical_paired_7133/raw": [
+        536,
+        51,
+        386
+      ],
+      "optimized/historical_paired_7133/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_paired_7133/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_paired_7133/fusion": [
+        536,
+        51,
+        450
+      ],
+      "optimized/historical_paired_7133/abundance": [
+        536,
+        51,
+        16
+      ],
+      "optimized/historical_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "optimized/historical_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "optimized/historical_rna_3019/raw": [
+        536,
+        51,
+        386
+      ],
+      "optimized/historical_rna_3019/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_rna_3019/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_rna_3019/fusion": [
+        536,
+        51,
+        450
+      ],
+      "optimized/historical_rna_7133/raw": [
+        536,
+        51,
+        386
+      ],
+      "optimized/historical_rna_7133/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_rna_7133/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/historical_rna_7133/fusion": [
+        536,
+        51,
+        450
+      ],
+      "optimized/sparse_paired_3019/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_paired_3019/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_paired_3019/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_paired_3019/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/sparse_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "optimized/sparse_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "optimized/sparse_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "optimized/sparse_paired_7133/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_paired_7133/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_paired_7133/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_paired_7133/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/sparse_paired_7133/abundance": [
+        536,
+        51,
+        16
+      ],
+      "optimized/sparse_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "optimized/sparse_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "optimized/sparse_rna_3019/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_rna_3019/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_rna_3019/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_rna_3019/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/sparse_rna_7133/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_rna_7133/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_rna_7133/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/sparse_rna_7133/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/dynamic_paired_3019/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_paired_3019/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_paired_3019/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_paired_3019/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/dynamic_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "optimized/dynamic_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "optimized/dynamic_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "optimized/dynamic_paired_7133/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_paired_7133/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_paired_7133/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_paired_7133/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/dynamic_paired_7133/abundance": [
+        536,
+        51,
+        16
+      ],
+      "optimized/dynamic_paired_7133/residual": [
+        536,
+        51,
+        16
+      ],
+      "optimized/dynamic_paired_7133/program": [
+        536,
+        51,
+        1
+      ],
+      "optimized/dynamic_rna_3019/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_rna_3019/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_rna_3019/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_rna_3019/fusion": [
+        536,
+        51,
+        128
+      ],
+      "optimized/dynamic_rna_7133/raw": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_rna_7133/projected": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_rna_7133/distilled": [
+        536,
+        51,
+        64
+      ],
+      "optimized/dynamic_rna_7133/fusion": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/partial_paired_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/partial_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/partial_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/partial_paired_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "foundation_control/partial_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "foundation_control/partial_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "foundation_control/partial_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "foundation_control/frozen_paired_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/frozen_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/frozen_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/frozen_paired_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "foundation_control/frozen_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "foundation_control/frozen_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "foundation_control/frozen_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "foundation_control/staged_paired_3019/raw": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/staged_paired_3019/projected": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/staged_paired_3019/distilled": [
+        536,
+        51,
+        128
+      ],
+      "foundation_control/staged_paired_3019/fusion": [
+        536,
+        51,
+        256
+      ],
+      "foundation_control/staged_paired_3019/abundance": [
+        536,
+        51,
+        16
+      ],
+      "foundation_control/staged_paired_3019/residual": [
+        536,
+        51,
+        16
+      ],
+      "foundation_control/staged_paired_3019/program": [
+        536,
+        51,
+        1
+      ],
+      "pr10/structured_paired/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr10/structured_paired/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_paired/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_paired/fusion": [
+        536,
+        51,
+        514
+      ],
+      "pr10/structured_paired/abundance": [
+        536,
+        51,
+        16
+      ],
+      "pr10/structured_paired/residual": [
+        536,
+        51,
+        16
+      ],
+      "pr10/structured_paired/program": [
+        536,
+        51,
+        1
+      ],
+      "pr10/structured_rna/raw": [
+        536,
+        51,
+        386
+      ],
+      "pr10/structured_rna/projected": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_rna/distilled": [
+        536,
+        51,
+        128
+      ],
+      "pr10/structured_rna/fusion": [
+        536,
+        51,
+        514
+      ]
+    },
+    "search_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41",
+    "clinical_sha256": "67581ed87d4366aa5314c72f6623cf48a938b4022daa5765019d8261dcb9d448",
+    "effective_config": {
+      "primary_cohorts": [
+        "Gide",
+        "Rose",
+        "Hugo",
+        "Riaz",
+        "IMvigor210"
+      ],
+      "sensitivity_cohorts": [
+        "Gide",
+        "Rose",
+        "Hugo",
+        "Riaz",
+        "IMvigor210",
+        "CheckMate009"
+      ],
+      "seed": 3019,
+      "threads": 3,
+      "epochs": 100,
+      "lr": 0.001,
+      "weight_decay": 0.01,
+      "residual_l2": 0.02,
+      "width": 32,
+      "heads": 4,
+      "matched_c": 0.1,
+      "elastic_c": 0.1,
+      "elastic_l1_ratio": 0.5,
+      "bootstrap_replicates": 500,
+      "min_epochs": 15,
+      "patience": 12,
+      "min_delta": 0.0005,
+      "validation_fraction": 0.24,
+      "schedule": {
+        "factor": 0.5,
+        "patience": 6,
+        "min_lr": 1e-06
+      },
+      "protein_fusion": true,
+      "token_controls": true,
+      "overfit_debug": true,
+      "tide_reference": true,
+      "conditional_interaction": true,
+      "feature_diagnostics": true,
+      "matched_grid": [
+        0.03,
+        0.1,
+        0.3
+      ],
+      "elastic_grid": [
+        0.03,
+        0.1,
+        0.3
+      ],
+      "independent_cohorts": [
+        "GSE207422"
+      ],
+      "structured_head_width": 32,
+      "screen_epochs": 4,
+      "promotion_epochs": 14,
+      "maximum_epochs": 72,
+      "minimum_final_epochs": 20,
+      "staged_epoch": 3,
+      "foundation_lr_ratio": 0.15,
+      "scheduler": {
+        "factor": 0.5,
+        "patience": 4,
+        "min_lr": 1e-06
+      },
+      "clinical_reference_fold": "PDAC",
+      "default": {
+        "width": 128,
+        "layers": 2,
+        "batch": 64,
+        "lr": 0.001,
+        "weight_decay": 0.01,
+        "dropout": 0.1,
+        "foundation": "frozen",
+        "recipe": "balanced"
+      },
+      "recipes": {
+        "balanced": {
+          "abundance": 1.0,
+          "residual": 0.5,
+          "program": 0.25,
+          "global": 0.1,
+          "local": 0.25,
+          "rna": 0.3
+        },
+        "local": {
+          "abundance": 1.0,
+          "residual": 0.6,
+          "program": 0.45,
+          "global": 0.03,
+          "local": 0.5,
+          "rna": 0.3
+        },
+        "residual": {
+          "abundance": 0.75,
+          "residual": 1.0,
+          "program": 0.3,
+          "global": 0.05,
+          "local": 0.15,
+          "rna": 0.2
+        }
+      },
+      "candidates": [
+        {
+          "id": "matched_frozen"
+        },
+        {
+          "id": "compact",
+          "width": 64,
+          "lr": 0.002,
+          "batch": 32,
+          "weight_decay": 0.003,
+          "dropout": 0.05,
+          "recipe": "local"
+        },
+        {
+          "id": "wide",
+          "width": 256,
+          "lr": 0.0006,
+          "weight_decay": 0.02,
+          "dropout": 0.15,
+          "recipe": "residual"
+        },
+        {
+          "id": "deep_or_low_lr",
+          "layers": 4,
+          "lr": 0.00035,
+          "batch": 32,
+          "weight_decay": 0.04,
+          "dropout": 0.2,
+          "recipe": "local"
+        },
+        {
+          "id": "deep_fast",
+          "layers": 6,
+          "width": 64,
+          "lr": 0.0015,
+          "batch": 32,
+          "weight_decay": 0.008,
+          "dropout": 0.12,
+          "recipe": "residual",
+          "families": [
+            "sparse",
+            "dynamic"
+          ]
+        },
+        {
+          "id": "matched_partial",
+          "foundation": "partial"
+        },
+        {
+          "id": "matched_staged",
+          "foundation": "staged"
+        }
+      ],
+      "lockstep_foundation_family": "sparse",
+      "lockstep_foundation_arms": [
+        "matched_frozen",
+        "matched_partial",
+        "matched_staged"
+      ],
+      "additional_seed": 7133,
+      "rna_control_maximum_epochs": 44,
+      "readout_width": 16,
+      "probe_epochs": 16,
+      "selection_seed": 202411,
+      "search_sha256": "699858097500eb730d98d73a4a86e6f08b610e6b96564cb4518dd7772e546e41"
+    },
+    "checkpoint_sha256": "062cfbcd4ec06fdc045538fd3b992743ccb444f15e9321af8032acced038da7b",
+    "device": "mps",
+    "status": "retrospective_reanalysis"
+  }
+}

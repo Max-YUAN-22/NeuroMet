@@ -1,0 +1,10 @@
+{
+  "evidence_scope": "Reviewed human enzyme-to-reaction anchors. Each group contains catalytic gene products for the cited reaction or explicitly paired reverse isoenzymes. Association to model pathways requires subset membership.",
+  "reactions": [
+    {"id":"R-HSA-70510","genes":["LDHA","LDHB"],"evidence":"https://reactome.org/content/detail/R-HSA-70510"},
+    {"id":"R-HSA-109278","genes":["NT5E"],"evidence":"https://reactome.org/content/detail/R-HSA-109278"},
+    {"id":"KEGG:R00551","genes":["ARG1","ARG2"],"evidence":"https://www.kegg.jp/entry/R00551"},
+    {"id":"KEGG:R00256","genes":["GLS","GLS2"],"evidence":"https://www.kegg.jp/entry/R00256"},
+    {"id":"KEGG:R00253","genes":["GLUL"],"evidence":"https://www.kegg.jp/entry/R00253"}
+  ]
+}

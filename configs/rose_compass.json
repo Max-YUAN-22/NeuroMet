@@ -1,0 +1,9 @@
+{
+  "source": "GSE176307_salmon_tpm_gene.matrix.tsv.gz",
+  "matching": "Exact, case-sensitive gene symbol; abort if absent gene set differs from this release",
+  "zero_fill_symbols": [
+    "ACOD1", "AGAP9", "AK6", "ALKAL1", "ALKAL2", "ASB3", "CBWD6",
+    "IRAG2", "NBPF20", "NSG1", "OTULINL", "PLSCR3", "SHISAL2A", "STBD1",
+    "STING1", "TAFA5", "TMIGD3", "VSIR", "WARS1", "YARS1", "ZNF670-ZNF695"
+  ]
+}

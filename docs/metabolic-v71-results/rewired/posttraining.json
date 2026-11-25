@@ -1,0 +1,911 @@
+{
+  "history": [
+    {
+      "step": 300,
+      "loss": 0.4106138432025909,
+      "grad_norm": 0.0888226106762886,
+      "lr": 0.000977525369545936,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.08252738424084285,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": -0.00020958222999035406,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": 0.014597260659922623,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": -0.004058224043785544,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.0784194765916958,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.2876131006815183,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.2706038518917749,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.2972044616676413,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.2915436567092177,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.07549704005918387,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.07499962457412553,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.07665575588512262,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": -0.008880683267182915,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.08252738424084285,
+          "abundance": 0.12096685283690393
+        },
+        "selection": 0.10174711853887339
+      }
+    },
+    {
+      "step": 600,
+      "loss": 0.38246555303533875,
+      "grad_norm": 0.08855997771024704,
+      "lr": 0.0008825801633088184,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.09793681155030777,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.030284332470949426,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": 0.020697131830721104,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.05610467365175239,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.0957053318277606,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.3189362607874346,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.3063441174383034,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.32575407453338395,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.3256919263006601,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.10671142542284436,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.10400638752090482,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.1085330663738576,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.07453835521517459,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.09793681155030777,
+          "abundance": 0.15197733956040946
+        },
+        "selection": 0.12495707555535862
+      }
+    },
+    {
+      "step": 900,
+      "loss": 0.37988213111956914,
+      "grad_norm": 0.08456725627183914,
+      "lr": 0.0007310190566399106,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.10928308772755202,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.030392988483121174,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": 0.02354561498566312,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.05660249822536054,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.11840698456583461,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.31973094642496874,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.3156457922355991,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.32188580683120466,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.3226975629961803,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.1192088420898019,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.1103711875310402,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.12421873696111473,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.1037838062925516,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.10928308772755202,
+          "abundance": 0.15644425899929726
+        },
+        "selection": 0.13286367336342464
+      }
+    },
+    {
+      "step": 1200,
+      "loss": 0.3718805905183156,
+      "grad_norm": 0.08846765756607056,
+      "lr": 0.0005521699726200462,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.11011766426478106,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.02814401202627066,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": 0.022125104352315617,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.052382392845066995,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.11173807639415598,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.3309589611805802,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.3223992508843524,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.3345566782467755,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.3496517204205244,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.12363681013448896,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.10947867993795274,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.131901626138751,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.07617538849754861,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.11011766426478106,
+          "abundance": 0.16091326111377993
+        },
+        "selection": 0.1355154626892805
+      }
+    },
+    {
+      "step": 1500,
+      "loss": 0.3648056311408679,
+      "grad_norm": 0.10398393124341965,
+      "lr": 0.00038064121079582825,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.11235500243470312,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.02276362472334142,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": 0.007493440490420766,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.05227825597428107,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.08999546191652692,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.3328923744041217,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.31874935306038527,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.3405535649302585,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.3404300518641802,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.12758645119469364,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.11081915240414703,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.1371392629068975,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.09377249741334139,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.11235500243470312,
+          "abundance": 0.16108081677405225
+        },
+        "selection": 0.13671790960437769
+      }
+    },
+    {
+      "step": 1800,
+      "loss": 0.36458828498919804,
+      "grad_norm": 0.09619475156068802,
+      "lr": 0.0002496245473656243,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.11312895605909142,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.023574594318682425,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": 0.0047751136007929285,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.058291013543878764,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.1029820588959623,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.33361049724328423,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.3180318330207447,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.34173397561081853,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.3462026388028808,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.13247568193768375,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.11161407261324754,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.14376530405541132,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.14715826242592553,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.11312895605909142,
+          "abundance": 0.1632202578332168
+        },
+        "selection": 0.1381746069461541
+      }
+    },
+    {
+      "step": 2100,
+      "loss": 0.3540737363696098,
+      "grad_norm": 0.09271826595067978,
+      "lr": 0.00018447244056783016,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.11178170706587696,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.019142417837346225,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": -0.008566556115834725,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.05840164193232051,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.07721593200689712,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.33380760470112275,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.3109404355236361,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.3457271993245343,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.3523517543248702,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.13286974474390667,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.11036898631685957,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.14525243112331365,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.12908349491860766,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.11178170706587696,
+          "abundance": 0.16193992242745855
+        },
+        "selection": 0.13686081474666775
+      }
+    },
+    {
+      "step": 2200,
+      "loss": 0.35274754628539085,
+      "grad_norm": 0.1027340367436409,
+      "lr": 0.00017999999999999998,
+      "metrics": {
+        "source": {
+          "DepMap__dependency": {
+            "overall": {
+              "rho": 0.11276400069923971,
+              "targets": 2420,
+              "observations": 484577
+            }
+          },
+          "DLBCL__abundance": {
+            "overall": {
+              "rho": 0.022141545095964995,
+              "targets": 443,
+              "observations": 5771
+            },
+            "mapped": {
+              "rho": -0.002190252756578512,
+              "targets": 203,
+              "observations": 2764
+            },
+            "unmapped": {
+              "rho": 0.06026666345367855,
+              "targets": 212,
+              "observations": 2633
+            },
+            "ambiguous": {
+              "rho": -0.09011453089578288,
+              "targets": 28,
+              "observations": 374
+            }
+          },
+          "CCLE__abundance": {
+            "overall": {
+              "rho": 0.33280135229983226,
+              "targets": 225,
+              "observations": 39150
+            },
+            "mapped": {
+              "rho": 0.3168369539718858,
+              "targets": 79,
+              "observations": 13746
+            },
+            "unmapped": {
+              "rho": 0.3411481895192343,
+              "targets": 136,
+              "observations": 23664
+            },
+            "ambiguous": {
+              "rho": 0.34540311290674014,
+              "targets": 10,
+              "observations": 1740
+            }
+          },
+          "FUSCC__abundance": {
+            "overall": {
+              "rho": 0.1359982768791582,
+              "targets": 594,
+              "observations": 30888
+            },
+            "mapped": {
+              "rho": 0.11386878365870258,
+              "targets": 209,
+              "observations": 10868
+            },
+            "unmapped": {
+              "rho": 0.14812718034163663,
+              "targets": 381,
+              "observations": 19812
+            },
+            "ambiguous": {
+              "rho": 0.1369862428468897,
+              "targets": 4,
+              "observations": 208
+            }
+          }
+        },
+        "task_macro": {
+          "dependency": 0.11276400069923971,
+          "abundance": 0.1636470580916518
+        },
+        "selection": 0.13820552939544575
+      }
+    }
+  ],
+  "completed_updates": 2200,
+  "best_update": 2200,
+  "early_stop": false,
+  "task_exposure": {
+    "abundance": {
+      "eligible_profiles": 806,
+      "eligible_unique_donors": 806,
+      "exposed_unique_donors": 806,
+      "completed_epochs": 10,
+      "sample_visits": 8692,
+      "label_visits": 2882654
+    },
+    "dependency": {
+      "eligible_profiles": 706,
+      "eligible_unique_donors": 706,
+      "exposed_unique_donors": 706,
+      "completed_epochs": 12,
+      "sample_visits": 8728,
+      "label_visits": 21038214
+    }
+  },
+  "source_visits": {
+    "DLBCL__abundance": 517,
+    "CCLE__abundance": 5963,
+    "FUSCC__abundance": 2212,
+    "DepMap__dependency": 8728
+  },
+  "source_label_visits": {
+    "DLBCL__abundance": 227051,
+    "CCLE__abundance": 1341675,
+    "FUSCC__abundance": 1313928,
+    "DepMap__dependency": 21038214
+  },
+  "max_batch": 8,
+  "data_fetch_seconds": 62.97679225541651,
+  "unique_source_targets_seen": {
+    "DLBCL__abundance": 627,
+    "CCLE__abundance": 225,
+    "FUSCC__abundance": 594,
+    "DepMap__dependency": 2448
+  },
+  "compute_seconds": 224.8941949326545,
+  "wall_seconds_this_run": 316.56656338088214,
+  "peak_allocated_MiB": 4544.0126953125,
+  "peak_reserved_MiB": 5258.0,
+  "best_metrics": {
+    "source": {
+      "DepMap__dependency": {
+        "overall": {
+          "rho": 0.11276240020292885,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "direct": {
+          "rho": 0.11608425499243671,
+          "targets": 2420,
+          "observations": 484577
+        },
+        "graph": {
+          "rho": 0.02591235327324359,
+          "targets": 2420,
+          "observations": 484577
+        }
+      },
+      "DLBCL__abundance": {
+        "overall": {
+          "rho": 0.022141545095964995,
+          "targets": 443,
+          "observations": 5771
+        },
+        "mapped": {
+          "rho": -0.002190252756578512,
+          "targets": 203,
+          "observations": 2764
+        },
+        "unmapped": {
+          "rho": 0.06026666345367855,
+          "targets": 212,
+          "observations": 2633
+        },
+        "ambiguous": {
+          "rho": -0.09011453089578288,
+          "targets": 28,
+          "observations": 374
+        },
+        "direct": {
+          "rho": 0.029064951272236513,
+          "targets": 443,
+          "observations": 5771
+        },
+        "graph": {
+          "rho": -0.003912836807947386,
+          "targets": 443,
+          "observations": 5771
+        },
+        "mapped_components": {
+          "direct": {
+            "rho": 0.012918461214299728,
+            "targets": 203,
+            "observations": 2764
+          },
+          "graph": {
+            "rho": -0.00853885076808222,
+            "targets": 203,
+            "observations": 2764
+          }
+        }
+      },
+      "CCLE__abundance": {
+        "overall": {
+          "rho": 0.3328025549417522,
+          "targets": 225,
+          "observations": 39150
+        },
+        "mapped": {
+          "rho": 0.3168403792178604,
+          "targets": 79,
+          "observations": 13746
+        },
+        "unmapped": {
+          "rho": 0.3411481895192343,
+          "targets": 136,
+          "observations": 23664
+        },
+        "ambiguous": {
+          "rho": 0.34540311290674014,
+          "targets": 10,
+          "observations": 1740
+        },
+        "direct": {
+          "rho": 0.3280763555865294,
+          "targets": 225,
+          "observations": 39150
+        },
+        "graph": {
+          "rho": 0.05281994674559774,
+          "targets": 225,
+          "observations": 39150
+        },
+        "mapped_components": {
+          "direct": {
+            "rho": 0.30337968485171946,
+            "targets": 79,
+            "observations": 13746
+          },
+          "graph": {
+            "rho": 0.15043655718682902,
+            "targets": 79,
+            "observations": 13746
+          }
+        }
+      },
+      "FUSCC__abundance": {
+        "overall": {
+          "rho": 0.13599977706113525,
+          "targets": 594,
+          "observations": 30888
+        },
+        "mapped": {
+          "rho": 0.11387304733379532,
+          "targets": 209,
+          "observations": 10868
+        },
+        "unmapped": {
+          "rho": 0.14812718034163663,
+          "targets": 381,
+          "observations": 19812
+        },
+        "ambiguous": {
+          "rho": 0.1369862428468897,
+          "targets": 4,
+          "observations": 208
+        },
+        "direct": {
+          "rho": 0.14248932485798305,
+          "targets": 594,
+          "observations": 30888
+        },
+        "graph": {
+          "rho": 0.016044976040415382,
+          "targets": 594,
+          "observations": 30888
+        },
+        "mapped_components": {
+          "direct": {
+            "rho": 0.13231702528273115,
+            "targets": 209,
+            "observations": 10868
+          },
+          "graph": {
+            "rho": 0.04560151085170688,
+            "targets": 209,
+            "observations": 10868
+          }
+        }
+      }
+    },
+    "task_macro": {
+      "dependency": 0.11276240020292885,
+      "abundance": 0.16364795903295082
+    },
+    "selection": 0.13820517961793982
+  }
+}

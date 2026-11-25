@@ -1,0 +1,23 @@
+{
+  "seed": 3019,
+  "seeds": [3019, 7133, 9419],
+  "threads": 3,
+  "ports_per_anchor": 4,
+  "rank": 12,
+  "pretrain_epochs": 10,
+  "pretrain_min_epochs": 8,
+  "pretrain_patience": 4,
+  "pretrain_min_delta": 0.0001,
+  "pretrain_batch_size": 96,
+  "pretrain_lr": 0.0012,
+  "pretrain_wd": 0.02,
+  "pretrain_dropout": 0.10,
+  "mask_fraction": 0.30,
+  "adaptation_epochs": 80,
+  "adaptation_patience": 16,
+  "adaptation_min_epochs": 26,
+  "adaptation_dropout": [0.10, 0.30],
+  "adaptation_lr": 0.002,
+  "elastic_weights": [0.0, 0.15, 0.35, 0.60, 1.0],
+  "bootstrap_replicates": 160
+}

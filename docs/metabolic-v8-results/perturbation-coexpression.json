@@ -1,0 +1,118 @@
+{
+  "history": [
+    {
+      "updates": 200,
+      "objective": -0.1591777301952243,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 7.867888041771948,
+      "held_target_metrics": {
+        "rmse": 0.3899020169149188,
+        "row_cosine": 0.14852565808466267,
+        "signed_nonzero_accuracy": 0.5643762293231871
+      }
+    },
+    {
+      "updates": 400,
+      "objective": -0.31465952754020693,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 12.89854883402586,
+      "held_target_metrics": {
+        "rmse": 0.38645917552330983,
+        "row_cosine": 0.160653943500053,
+        "signed_nonzero_accuracy": 0.566536613678135
+      }
+    },
+    {
+      "updates": 600,
+      "objective": -0.3284064259380102,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 17.97879420919344,
+      "held_target_metrics": {
+        "rmse": 0.38520014765264027,
+        "row_cosine": 0.1640383963193957,
+        "signed_nonzero_accuracy": 0.5657756424725116
+      }
+    },
+    {
+      "updates": 800,
+      "objective": -0.33405019626021387,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 23.101018083747476,
+      "held_target_metrics": {
+        "rmse": 0.3842124248592939,
+        "row_cosine": 0.16994165550385362,
+        "signed_nonzero_accuracy": 0.5713474994357205
+      }
+    },
+    {
+      "updates": 1000,
+      "objective": -0.3438256733864546,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 28.226978584192693,
+      "held_target_metrics": {
+        "rmse": 0.383804283939788,
+        "row_cosine": 0.1741894558938175,
+        "signed_nonzero_accuracy": 0.5750749685615709
+      }
+    },
+    {
+      "updates": 1200,
+      "objective": -0.35298777155578137,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 33.418604500126094,
+      "held_target_metrics": {
+        "rmse": 0.38334061881297693,
+        "row_cosine": 0.17637450470373142,
+        "signed_nonzero_accuracy": 0.5743913842582143
+      }
+    },
+    {
+      "updates": 1400,
+      "objective": -0.34621785368770364,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 38.37716104183346,
+      "held_target_metrics": {
+        "rmse": 0.38327949889317514,
+        "row_cosine": 0.17664516226406687,
+        "signed_nonzero_accuracy": 0.5724502627930222
+      }
+    },
+    {
+      "updates": 1600,
+      "objective": -0.36498244673013686,
+      "actual_fit_conditions_seen": 1558,
+      "seconds": 43.7344842501916,
+      "held_target_metrics": {
+        "rmse": 0.3831218522566971,
+        "row_cosine": 0.17768436503671614,
+        "signed_nonzero_accuracy": 0.5766549511495179
+      }
+    }
+  ],
+  "baselines": {
+    "zero_change": {
+      "rmse": 0.3884708065180948,
+      "row_cosine": 0.0,
+      "signed_nonzero_accuracy": 0.0
+    },
+    "training_mean_change": {
+      "rmse": 0.38263336038312695,
+      "row_cosine": 0.17364675047175132,
+      "signed_nonzero_accuracy": 0.5758036952245832
+    },
+    "coexpression_ridge": {
+      "rmse": 0.3848008968375041,
+      "row_cosine": 0.1681058535904619,
+      "signed_nonzero_accuracy": 0.5670202818173025
+    }
+  },
+  "device": "mps",
+  "rna_coexpression_fit_only": true,
+  "seed": 3019,
+  "parameters": {
+    "gene": 1224512,
+    "latent": 135168,
+    "transition": 104384,
+    "anchor": 3264
+  }
+}

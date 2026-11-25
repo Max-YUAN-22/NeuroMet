@@ -1,0 +1,228 @@
+{
+  "internal_panels": [
+    {
+      "panel": "Cherkaoui_Medium1_FIA",
+      "study": "Cherkaoui_Medium1_FIA",
+      "task": "metabolite",
+      "profiles": 22,
+      "donors": 22,
+      "candidate_targets": 128,
+      "finite_released_values": 2816,
+      "fit_rows_by_outer_fold": [
+        4,
+        9,
+        9
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    },
+    {
+      "panel": "DLBCL__abundance",
+      "study": "DLBCL__abundance",
+      "task": "metabolite",
+      "profiles": 38,
+      "donors": 38,
+      "candidate_targets": 128,
+      "finite_released_values": 3374,
+      "fit_rows_by_outer_fold": [
+        16,
+        14,
+        8
+      ],
+      "imputation_status_by_target": {
+        "unverified inherited release": 128
+      }
+    },
+    {
+      "panel": "FUSCC__abundance",
+      "study": "FUSCC__abundance",
+      "task": "metabolite",
+      "profiles": 171,
+      "donors": 171,
+      "candidate_targets": 128,
+      "finite_released_values": 21888,
+      "fit_rows_by_outer_fold": [
+        54,
+        56,
+        61
+      ],
+      "imputation_status_by_target": {
+        "published upstream imputation; observation-level mask unavailable": 128
+      }
+    },
+    {
+      "panel": "PDC000739_RP_Negative",
+      "study": "CPTAC-SKCM",
+      "task": "metabolite",
+      "profiles": 64,
+      "donors": 64,
+      "candidate_targets": 128,
+      "finite_released_values": 8192,
+      "fit_rows_by_outer_fold": [
+        23,
+        25,
+        16
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    },
+    {
+      "panel": "PDC000739_RP_Positive",
+      "study": "CPTAC-SKCM",
+      "task": "metabolite",
+      "profiles": 64,
+      "donors": 64,
+      "candidate_targets": 128,
+      "finite_released_values": 8192,
+      "fit_rows_by_outer_fold": [
+        23,
+        25,
+        16
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    },
+    {
+      "panel": "PDC000740_HILIC_Negative",
+      "study": "CPTAC-SKCM",
+      "task": "metabolite",
+      "profiles": 64,
+      "donors": 64,
+      "candidate_targets": 128,
+      "finite_released_values": 8192,
+      "fit_rows_by_outer_fold": [
+        23,
+        25,
+        16
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    },
+    {
+      "panel": "PDC000740_HILIC_Positive",
+      "study": "CPTAC-SKCM",
+      "task": "metabolite",
+      "profiles": 64,
+      "donors": 64,
+      "candidate_targets": 128,
+      "finite_released_values": 8192,
+      "fit_rows_by_outer_fold": [
+        23,
+        25,
+        16
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    },
+    {
+      "panel": "PDC000741_Negative",
+      "study": "CPTAC-SKCM",
+      "task": "lipid",
+      "profiles": 64,
+      "donors": 64,
+      "candidate_targets": 128,
+      "finite_released_values": 8135,
+      "fit_rows_by_outer_fold": [
+        23,
+        25,
+        16
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    },
+    {
+      "panel": "PDC000741_Positive",
+      "study": "CPTAC-SKCM",
+      "task": "lipid",
+      "profiles": 64,
+      "donors": 64,
+      "candidate_targets": 128,
+      "finite_released_values": 8109,
+      "fit_rows_by_outer_fold": [
+        23,
+        25,
+        16
+      ],
+      "imputation_status_by_target": {
+        "none": 128
+      }
+    }
+  ],
+  "renal_studies": [
+    {
+      "scope": "paper_specimen",
+      "study": "CPTAC",
+      "specimens": 50,
+      "resolved_specimens": 50,
+      "resolved_donors": 50,
+      "assay_header_targets": 182
+    },
+    {
+      "scope": "paper_specimen",
+      "study": "CPTAC_val",
+      "specimens": 71,
+      "resolved_specimens": 71,
+      "resolved_donors": 56,
+      "assay_header_targets": 130
+    },
+    {
+      "scope": "paper_specimen",
+      "study": "RC18",
+      "specimens": 144,
+      "resolved_specimens": 114,
+      "resolved_donors": 17,
+      "assay_header_targets": 783
+    },
+    {
+      "scope": "paper_specimen",
+      "study": "RC20",
+      "specimens": 76,
+      "resolved_specimens": 70,
+      "resolved_donors": 12,
+      "assay_header_targets": 1012
+    },
+    {
+      "scope": "strict_donor",
+      "study": "CPTAC",
+      "specimens": 50,
+      "resolved_specimens": 50,
+      "resolved_donors": 50,
+      "assay_header_targets": 182
+    },
+    {
+      "scope": "strict_donor",
+      "study": "CPTAC_val",
+      "specimens": 71,
+      "resolved_specimens": 71,
+      "resolved_donors": 56,
+      "assay_header_targets": 130
+    },
+    {
+      "scope": "strict_donor",
+      "study": "RC18",
+      "specimens": 114,
+      "resolved_specimens": 114,
+      "resolved_donors": 17,
+      "assay_header_targets": 783
+    },
+    {
+      "scope": "strict_donor",
+      "study": "RC20",
+      "specimens": 70,
+      "resolved_specimens": 70,
+      "resolved_donors": 12,
+      "assay_header_targets": 1012
+    }
+  ],
+  "bootstrap_draws": 2000,
+  "gaze_mapped_targets_before_observation_filter": {
+    "cohort": 179,
+    "cohort_plus_targets": 15
+  }
+}

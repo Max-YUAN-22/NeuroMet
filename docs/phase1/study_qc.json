@@ -1,0 +1,4048 @@
+{
+  "PDC000113": {
+    "study": "PDC000113",
+    "cancer": "OV",
+    "rna_study": "PDC000113",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000113_rna_tumor_tidy.csv",
+      "sha256": "961a2e2d61452790dde0860e2d5ee812e083a0f3fd30f7160718dd04aa2c9da8",
+      "case_columns": 93,
+      "features": 19408,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 57245.4997
+    },
+    "protein": {
+      "source_member": "PDC000113_pro_tumor_tidy.csv",
+      "sha256": "d9543ffa45054a7bb9e3c86c95b1f6203af1ced816f62e9f6c80ddcdb7f28d79",
+      "case_columns": 122,
+      "features": 8597,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -4.84,
+      "maximum": 5.19
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 93,
+    "eligible_cases": 93,
+    "tcga_barcode_cases": 93,
+    "primary_tumor_case_matches": 93,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {
+      "unpaired RNA or protein": 29
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7264784946236559,
+    "median_rna_library_sum": 897369.7589,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 61,
+        "mean_protein_gene_coverage": 0.9022482893450635,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.7828981054787507,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9469534050179212,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 124,
+        "mean_protein_gene_coverage": 0.8495408523663763,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.8569566634082764,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.6132740081572117,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.8124731182795699,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7383512544802867,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 12,
+        "mean_protein_gene_coverage": 0.7318996415770609,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 6,
+        "mean_protein_gene_coverage": 0.5,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.887798036465638,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.5797491039426523,
+        "supported_cases": 92,
+        "supported_eligible_cases": 92
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9148745519713262,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.7193548387096774,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.7415514592933947,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 46,
+        "mean_protein_gene_coverage": 0.39751344086021506,
+        "supported_cases": 0,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7517106549364615,
+        "supported_cases": 93,
+        "supported_eligible_cases": 93
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.47090449082858954,
+        "supported_cases": 43,
+        "supported_eligible_cases": 43
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000116": {
+    "study": "PDC000116",
+    "cancer": "COAD",
+    "rna_study": "PDC000116",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000116_rna_tumor_tidy.csv",
+      "sha256": "7f3ac1b91dd2cfc78cfc04ef115aafc32b32a9c5239619e28336540853f66926",
+      "case_columns": 96,
+      "features": 19155,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 131241.2361
+    },
+    "protein": {
+      "source_member": "PDC000116_pro_tumor_tidy.csv",
+      "sha256": "b9d2703cf68836c9ced1c880176855c60990e3534e77adb7e8c52b585bdd7ed2",
+      "case_columns": 97,
+      "features": 7418,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -27.48,
+      "maximum": 10.87
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 96,
+    "eligible_cases": 96,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 96,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {
+      "unpaired RNA or protein": 1
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7214710202991453,
+    "median_rna_library_sum": 891703.458,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 60,
+        "mean_protein_gene_coverage": 0.892834595959596,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.7886904761904762,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9503472222222222,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 127,
+        "mean_protein_gene_coverage": 0.8764446472019465,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 28,
+        "mean_protein_gene_coverage": 0.83364898989899,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.5880028735632183,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.7541666666666668,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6875,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.6979166666666666,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6024305555555556,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8491847826086957,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6840277777777778,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8993055555555555,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6979166666666667,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6666666666666666,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.7723214285714286,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 41,
+        "mean_protein_gene_coverage": 0.3661024305555556,
+        "supported_cases": 0,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7727272727272727,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.5186887254901961,
+        "supported_cases": 66,
+        "supported_eligible_cases": 66
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000118": {
+    "study": "PDC000118",
+    "cancer": "OV",
+    "rna_study": "PDC000118",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000118_rna_tumor_tidy.csv",
+      "sha256": "9eeb606389ca36861c127a0b3f5b540cc1ab0f70deb480484dce52f2565f3e04",
+      "case_columns": 82,
+      "features": 19317,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 87864.7058
+    },
+    "protein": {
+      "source_member": "PDC000118_pro_tumor_tidy.csv",
+      "sha256": "5ad1f2dbb45e6e9b17f92df0c275ef57da2de736447bffe179869061e3fd174d",
+      "case_columns": 83,
+      "features": 8818,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -25.93,
+      "maximum": 11.26
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 82,
+    "eligible_cases": 82,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 82,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {
+      "unpaired RNA or protein": 1
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7527360850531583,
+    "median_rna_library_sum": 839415.7117999999,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 61,
+        "mean_protein_gene_coverage": 0.9155580192165559,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.8170731707317074,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9666666666666667,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 124,
+        "mean_protein_gene_coverage": 0.8798290902617055,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.876940133037694,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.6408746846089151,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.8146341463414635,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8560975609756097,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6788617886178862,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8695652173913043,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6615853658536586,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 12,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.7585365853658537,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7367886178861789,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.7713414634146342,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 44,
+        "mean_protein_gene_coverage": 0.42568597560975613,
+        "supported_cases": 0,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7580376940133037,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.5369440459110474,
+        "supported_cases": 82,
+        "supported_eligible_cases": 82
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000120": {
+    "study": "PDC000120",
+    "cancer": "BRCA",
+    "rna_study": "PDC000120",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000120_rna_tumor_tidy.csv",
+      "sha256": "3fc15d79bbff3bbba06e85c0b96fbea5791f23d29a137ba29e0ee17e097d83bf",
+      "case_columns": 121,
+      "features": 19363,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 106294.2575
+    },
+    "protein": {
+      "source_member": "PDC000120_pro_tumor_tidy.csv",
+      "sha256": "b9bbf9af497ce5e7787a6f421f3c77bdbcadf173605ea34d81f46f0f2dcd9439",
+      "case_columns": 125,
+      "features": 10491,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -27.27,
+      "maximum": 21.84
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 121,
+    "eligible_cases": 121,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 121,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {
+      "unpaired RNA or protein": 4
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7948982835346472,
+    "median_rna_library_sum": 878102.6314000001,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.924618081642875,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8705234159779613,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9421487603305785,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 127,
+        "mean_protein_gene_coverage": 0.9064366290643663,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 31,
+        "mean_protein_gene_coverage": 0.8885549711995993,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.6634368766030209,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.8783471074380165,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8112947658402204,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8584022038567494,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7396694214876033,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9464606539705354,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7224517906336088,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8942148760330578,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7837465564738292,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.8308736717827626,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 52,
+        "mean_protein_gene_coverage": 0.5049070247933884,
+        "supported_cases": 92,
+        "supported_eligible_cases": 92
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 36,
+        "mean_protein_gene_coverage": 0.7841848234410218,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.660427807486631,
+        "supported_cases": 121,
+        "supported_eligible_cases": 121
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000125": {
+    "study": "PDC000125",
+    "cancer": "UCEC",
+    "rna_study": "PDC000125",
+    "provenance": {
+      "platform": "TMT10",
+      "rna": "CPGTA tidy gene-symbol TPM from GDC",
+      "protein": "CDAP Unshared Log Ratio, rounded to 2 decimals in CPGTA tidy",
+      "normalization": "Gene-level CDAP ratios to shared discovery pool, median-centered separately within each sample; source paper matrices use a separate processing workflow",
+      "source": "https://doi.org/10.1016/j.cell.2020.01.026",
+      "comparison_group": "UCEC-CDAP-shared-discovery-POOL-v1",
+      "local_preprocessing": "train_only_tidy",
+      "cross_study_identity_evidence": "https://doi.org/10.1016/j.ccell.2023.07.007 (independent prospective cohort); corroborated by PDC case/sample/aliquot UUIDs",
+      "quantitation_scale_evidence": "docs/phase1/ucec_quantitation.json",
+      "reference_pool_source_study": "PDC000125",
+      "protein_sha256": "e4c3983d42db6ebd18db94394e2c47418855e578dda901c90ab1a668bb059973"
+    },
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000125_rna_tumor_tidy.csv",
+      "sha256": "155c6e370a58fda90fac9e3ee88b2d94f6074a2d2ce39eec4038ac97f3a0f077",
+      "case_columns": 95,
+      "features": 19504,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 56558.66415
+    },
+    "protein": {
+      "source_member": "PDC000125_pro_tumor_tidy.csv",
+      "sha256": "e4c3983d42db6ebd18db94394e2c47418855e578dda901c90ab1a668bb059973",
+      "case_columns": 95,
+      "features": 10768,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -18.12,
+      "maximum": 16.97
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 95,
+    "eligible_cases": 94,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 95,
+    "multiple_primary_tumor_aliquots": 1,
+    "exclusions": {
+      "missing or ambiguous primary tumor protein aliquot": 1
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8132085020242915,
+    "median_rna_library_sum": 586859.25625,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "documented",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.9279106858054227,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.8466165413533835,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 28,
+        "mean_protein_gene_coverage": 0.9189473684210526,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 128,
+        "mean_protein_gene_coverage": 0.9113330772185939,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.8995215311004785,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.6718693284936479,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.9284210526315789,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8903508771929824,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8666666666666667,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.9130434782608695,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7456140350877193,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.9,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8582706766917293,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 60,
+        "mean_protein_gene_coverage": 0.5763157894736842,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 37,
+        "mean_protein_gene_coverage": 0.810287081339713,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6520123839009289,
+        "supported_cases": 95,
+        "supported_eligible_cases": 94
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000127": {
+    "study": "PDC000127",
+    "cancer": "ccRCC",
+    "rna_study": "PDC000127",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000127_rna_tumor_tidy.csv",
+      "sha256": "30c6855f78588ac11957aacdc5da2eba440276a4a7f7899459028ae8b3eb9222",
+      "case_columns": 110,
+      "features": 19452,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 65926.1599
+    },
+    "protein": {
+      "source_member": "PDC000127_pro_tumor_tidy.csv",
+      "sha256": "54641753bf301964ae9f2c48ceec69ccd97911042dbedd6dd2d78ef80515c606",
+      "case_columns": 110,
+      "features": 9964,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -20.96,
+      "maximum": 11.71
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 110,
+    "eligible_cases": 110,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 110,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8078379953379954,
+    "median_rna_library_sum": 567907.103475,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.9393939393939394,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.8571428571428571,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9736363636363637,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 128,
+        "mean_protein_gene_coverage": 0.9213669542136695,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 31,
+        "mean_protein_gene_coverage": 0.9393939393939394,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.6705329153605015,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.7934545454545454,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.85,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8236363636363637,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6166666666666667,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.9798418972332016,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7295454545454545,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8227272727272726,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7795454545454547,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 27,
+        "mean_protein_gene_coverage": 0.9422077922077923,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 55,
+        "mean_protein_gene_coverage": 0.5193181818181818,
+        "supported_cases": 96,
+        "supported_eligible_cases": 96
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 36,
+        "mean_protein_gene_coverage": 0.7927685950413224,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.7149732620320856,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000153": {
+    "study": "PDC000153",
+    "cancer": "LUAD",
+    "rna_study": "PDC000153",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000153_rna_tumor_tidy.csv",
+      "sha256": "db5130e9153488501d338a92f50d907d8f36977f92cfd33230df002dc5f1858e",
+      "case_columns": 110,
+      "features": 19448,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 77224.4273
+    },
+    "protein": {
+      "source_member": "PDC000153_pro_tumor_tidy.csv",
+      "sha256": "a71b84fbcea6c8c6ee7288a4be477a23bf6c8631d2dd3fbb744940682153b461",
+      "case_columns": 110,
+      "features": 11029,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -27.47,
+      "maximum": 20.12
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 110,
+    "eligible_cases": 110,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 110,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8096736596736597,
+    "median_rna_library_sum": 533035.20185,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9453168044077135,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8896103896103897,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9296969696969697,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 126,
+        "mean_protein_gene_coverage": 0.8969475779694758,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9090909090909091,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.6623824451410659,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.9298181818181819,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8583333333333334,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8666666666666667,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7424242424242423,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.8992094861660079,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7583333333333333,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9143939393939394,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8963636363636363,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.7689393939393939,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8756493506493507,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 64,
+        "mean_protein_gene_coverage": 0.56875,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 36,
+        "mean_protein_gene_coverage": 0.7667355371900826,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6927807486631016,
+        "supported_cases": 110,
+        "supported_eligible_cases": 110
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000173": {
+    "study": "PDC000173",
+    "cancer": "BRCA",
+    "rna_study": "PDC000173",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000173_rna_tumor_tidy.csv",
+      "sha256": "fe650a2dc6b049bb33b09306c74f86fda4a6b8be10983eedf2425697521ace6a",
+      "case_columns": 105,
+      "features": 19369,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 123825.2278
+    },
+    "protein": {
+      "source_member": "PDC000173_pro_tumor_tidy.csv",
+      "sha256": "54a0ad1579d551c7d503b876cece149997878de82fc06995649ec773967e6237",
+      "case_columns": 105,
+      "features": 10625,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -6.56,
+      "maximum": 8.52
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 105,
+    "eligible_cases": 105,
+    "tcga_barcode_cases": 105,
+    "primary_tumor_case_matches": 105,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7791666666666667,
+    "median_rna_library_sum": 928712.3123999999,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.918037518037518,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8031746031746032,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.939047619047619,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 129,
+        "mean_protein_gene_coverage": 0.9060827250608273,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 31,
+        "mean_protein_gene_coverage": 0.8978354978354979,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.6151067323481116,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.8015238095238095,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8055555555555555,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 14,
+        "mean_protein_gene_coverage": 0.8457142857142856,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7341269841269842,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9325051759834367,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7182539682539683,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.9,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8126984126984128,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8418367346938777,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 52,
+        "mean_protein_gene_coverage": 0.45456349206349206,
+        "supported_cases": 5,
+        "supported_eligible_cases": 5
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 36,
+        "mean_protein_gene_coverage": 0.7779220779220779,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.6442577030812325,
+        "supported_cases": 105,
+        "supported_eligible_cases": 105
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000180": {
+    "study": "PDC000180",
+    "cancer": "BC",
+    "rna_study": "PDC000180",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000180_rna_tumor_tidy.csv",
+      "sha256": "08b51e849c9701decb37ccb176066f379814f557cc4baff40cf488d6da7a3024",
+      "case_columns": 186,
+      "features": 24819,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 488568.716055263
+    },
+    "protein": {
+      "source_member": "PDC000180_pro_tumor_tidy.csv",
+      "sha256": "a7edcf60cb237de7f38d6447e6d3c9d58b13d80b72605a89d5fbe6ed4d3cc921",
+      "case_columns": 199,
+      "features": 7154,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -29.68,
+      "maximum": 22.52
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 186,
+    "eligible_cases": 168,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 186,
+    "multiple_primary_tumor_aliquots": 18,
+    "exclusions": {
+      "unpaired RNA or protein": 13,
+      "missing or ambiguous primary tumor protein aliquot": 18
+    },
+    "mean_registry_rna_coverage": 0.9983974358974359,
+    "mean_registry_protein_coverage": 0.6151692169837331,
+    "median_rna_library_sum": 1000000.0,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 57,
+        "mean_protein_gene_coverage": 0.8234767025089607,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 15,
+        "mean_protein_gene_coverage": 0.6612903225806451,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9174347158218126,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 27,
+        "mean_protein_gene_coverage": 0.821326164874552,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 102,
+        "mean_protein_gene_coverage": 0.6439839886979044,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 27,
+        "mean_protein_gene_coverage": 0.7121212121212122,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.5383759733036707,
+        "supported_cases": 162,
+        "supported_eligible_cases": 147
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.5776344086021505,
+        "supported_cases": 166,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7128136200716847,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 14,
+        "mean_protein_gene_coverage": 0.8630824372759857,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6568100358422939,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8604488078541374,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.46639784946236557,
+        "supported_cases": 90,
+        "supported_eligible_cases": 82
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9086021505376344,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 6,
+        "mean_protein_gene_coverage": 0.4973118279569892,
+        "supported_cases": 127,
+        "supported_eligible_cases": 116
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6913082437275985,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.5240015360983102,
+        "supported_cases": 135,
+        "supported_eligible_cases": 123
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 36,
+        "mean_protein_gene_coverage": 0.29698700716845877,
+        "supported_cases": 0,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 33,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 186,
+        "supported_eligible_cases": 168
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.41666666666666663,
+        "supported_cases": 1,
+        "supported_eligible_cases": 1
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000198": {
+    "study": "PDC000198",
+    "cancer": "LIHC",
+    "rna_study": null,
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "state": "excluded",
+    "reason": "No RNA mapping in CPGTA registry",
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000204": {
+    "study": "PDC000204",
+    "cancer": "GBM",
+    "rna_study": "PDC000204",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000204_rna_tumor_tidy.csv",
+      "sha256": "1d03656879e13e0fd82fb552a809e83c7adb44233a264e552ed725c04dcd23c8",
+      "case_columns": 99,
+      "features": 19450,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 29068.0909
+    },
+    "protein": {
+      "source_member": "PDC000204_pro_tumor_tidy.csv",
+      "sha256": "293ba5281b640650d8e683f5c2176f7dc2d6ffb83debeb7b46a4503579d3d4fc",
+      "case_columns": 99,
+      "features": 10977,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -20.25,
+      "maximum": 27.91
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 99,
+    "eligible_cases": 99,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 99,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8343855218855218,
+    "median_rna_library_sum": 543997.5214,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9432200795837159,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.7917267917267917,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9784511784511785,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 132,
+        "mean_protein_gene_coverage": 0.9402049694020497,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.8677685950413223,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.7958899338209683,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.9773737373737375,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8333333333333334,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 14,
+        "mean_protein_gene_coverage": 0.9333333333333333,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9407114624505929,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7188552188552189,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.9,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8543771043771043,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.8080808080808081,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.6007996632996633,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 37,
+        "mean_protein_gene_coverage": 0.8370064279155188,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6806298276886512,
+        "supported_cases": 99,
+        "supported_eligible_cases": 99
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000214": {
+    "study": "PDC000214",
+    "cancer": "GC",
+    "rna_study": "PDC000214",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000214_rna_tumor_tidy.csv",
+      "sha256": "784b6d244e58aac562eb04046b420165501e4ef3bfa70e0c958393374e951574",
+      "case_columns": 80,
+      "features": 18465,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 92116.8962080768
+    },
+    "protein": {
+      "source_member": "PDC000214_pro_tumor_tidy.csv",
+      "sha256": "91fb7ab7436a2694f59317880b41846d1732b3b65d7ecf6ac69fcf40d0c067a8",
+      "case_columns": 80,
+      "features": 9745,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -5.225,
+      "maximum": 7.81
+    },
+    "state": "excluded",
+    "paired_cases": 23,
+    "eligible_cases": 0,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 0,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {
+      "unpaired RNA or protein": 114,
+      "missing or ambiguous primary tumor protein aliquot": 23
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7837931995540691,
+    "median_rna_library_sum": 1000000.0,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.8945981554677207,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8405797101449275,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9536231884057972,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 131,
+        "mean_protein_gene_coverage": 0.9190733100602984,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.8774703557312252,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.6476761619190405,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.8226086956521739,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8478260869565218,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8289855072463769,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.605072463768116,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9413988657844989,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6702898550724637,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 12,
+        "mean_protein_gene_coverage": 0.9311594202898551,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6920289855072465,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.7732919254658385,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 60,
+        "mean_protein_gene_coverage": 0.5394021739130435,
+        "supported_cases": 21,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7707509881422925,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6125319693094629,
+        "supported_cases": 23,
+        "supported_eligible_cases": 0
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000219": {
+    "study": "PDC000219",
+    "cancer": "LUAD",
+    "rna_study": null,
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "state": "excluded",
+    "reason": "No RNA mapping in CPGTA registry",
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000221": {
+    "study": "PDC000221",
+    "cancer": "HNSCC",
+    "rna_study": "PDC000221",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000221_rna_tumor_tidy.csv",
+      "sha256": "475811daef0936df7544431d439afad642c02d78c3867e45d25f7f32aa41a645",
+      "case_columns": 108,
+      "features": 19521,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 57930.43335
+    },
+    "protein": {
+      "source_member": "PDC000221_pro_tumor_tidy.csv",
+      "sha256": "35d675d00d9f2f70a7fa5043e6ccaee3f9baf209d84d8a20128d55d8f2d387d2",
+      "case_columns": 108,
+      "features": 10250,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -20.85,
+      "maximum": 27.91
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 108,
+    "eligible_cases": 107,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 108,
+    "multiple_primary_tumor_aliquots": 1,
+    "exclusions": {
+      "missing or ambiguous primary tumor protein aliquot": 1
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7972162867996201,
+    "median_rna_library_sum": 582723.3727249999,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9375701459034792,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.8606701940035273,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 28,
+        "mean_protein_gene_coverage": 0.9268518518518519,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 131,
+        "mean_protein_gene_coverage": 0.9224114625574479,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 31,
+        "mean_protein_gene_coverage": 0.8891694725028058,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.6941251596424011,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8981481481481481,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8726851851851851,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8530864197530864,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6620370370370371,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.9130434782608695,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7052469135802469,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 12,
+        "mean_protein_gene_coverage": 1.0,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8805555555555555,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6666666666666666,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.7784391534391535,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 55,
+        "mean_protein_gene_coverage": 0.5037615740740741,
+        "supported_cases": 81,
+        "supported_eligible_cases": 80
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 35,
+        "mean_protein_gene_coverage": 0.7729377104377104,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.6459694989106753,
+        "supported_cases": 108,
+        "supported_eligible_cases": 107
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000234": {
+    "study": "PDC000234",
+    "cancer": "LUSC",
+    "rna_study": "PDC000234",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000234_rna_tumor_tidy.csv",
+      "sha256": "7541a69930aa53395e8b8cc2dc9f782a82ee7f4108e62c0ff17de0492676095f",
+      "case_columns": 108,
+      "features": 19457,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 37137.8511
+    },
+    "protein": {
+      "source_member": "PDC000234_pro_tumor_tidy.csv",
+      "sha256": "5c0350ef3b3a1e8c82bd839d664218c77f70896b0746a713736addb2ebb7abab",
+      "case_columns": 108,
+      "features": 11485,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -28.38,
+      "maximum": 17.77
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 108,
+    "eligible_cases": 108,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 108,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8164767331433999,
+    "median_rna_library_sum": 525336.9735000001,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9271885521885521,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.8505291005291005,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 28,
+        "mean_protein_gene_coverage": 0.927469135802469,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 125,
+        "mean_protein_gene_coverage": 0.8918626655852934,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 31,
+        "mean_protein_gene_coverage": 0.9186307519640853,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.6756066411238825,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.9525925925925925,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8294753086419754,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.845679012345679,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7160493827160495,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.9090177133655395,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7762345679012346,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 12,
+        "mean_protein_gene_coverage": 0.9552469135802469,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.9,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7700617283950617,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8637566137566138,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 67,
+        "mean_protein_gene_coverage": 0.6132330246913581,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 36,
+        "mean_protein_gene_coverage": 0.7893518518518519,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6977124183006536,
+        "supported_cases": 108,
+        "supported_eligible_cases": 108
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000248": {
+    "study": "PDC000248",
+    "cancer": "PDAC",
+    "rna_study": "PDC000248",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000248_rna_tumor_tidy.csv",
+      "sha256": "25b013c0dc211258f10105c77f993eae9f8f746bfa16d29bbff6adf269da3036",
+      "case_columns": 196,
+      "features": 21912,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 654144.377816807
+    },
+    "protein": {
+      "source_member": "PDC000248_pro_tumor_tidy.csv",
+      "sha256": "e5c3fd3d786520471037b5fbae11c4ad6244d176ec2864aced49e04ed55df85a",
+      "case_columns": 150,
+      "features": 10503,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -24.44,
+      "maximum": 19.62
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 150,
+    "eligible_cases": 150,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 150,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {
+      "unpaired RNA or protein": 46
+    },
+    "mean_registry_rna_coverage": 0.9983974358974359,
+    "mean_registry_protein_coverage": 0.822991452991453,
+    "median_rna_library_sum": 1000000.0,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.9384848484848485,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.8822222222222222,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9744444444444444,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 128,
+        "mean_protein_gene_coverage": 0.9105596107055961,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9054545454545454,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.6937931034482759,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.9125333333333333,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8044444444444445,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8666666666666667,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7400000000000001,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9565217391304348,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7844444444444445,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8880000000000001,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8530952380952381,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 68,
+        "mean_protein_gene_coverage": 0.6333333333333333,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7727272727272727,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6698039215686274,
+        "supported_cases": 150,
+        "supported_eligible_cases": 150
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000270": {
+    "study": "PDC000270",
+    "cancer": "PDAC",
+    "rna_study": "PDC000270",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000270_rna_tumor_tidy.csv",
+      "sha256": "8ca6b638739f7c15d0e64f33c96a8e665a64e52ef283ff1a6eb8ca2c3f92ccd5",
+      "case_columns": 137,
+      "features": 19429,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 99899.721
+    },
+    "protein": {
+      "source_member": "PDC000270_pro_tumor_tidy.csv",
+      "sha256": "3f031857f4d4e1c577e9022929a55d6bde49c66f75686b1921317ca5967da965",
+      "case_columns": 137,
+      "features": 10116,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -12.76,
+      "maximum": 23.67
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 137,
+    "eligible_cases": 137,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 137,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7809400149728617,
+    "median_rna_library_sum": 550352.3192,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9358548993585489,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.8665276329509906,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9805352798053527,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 126,
+        "mean_protein_gene_coverage": 0.8852362938888593,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9079849590798496,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.6564309086332746,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.8446715328467154,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7901459854014599,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8520681265206812,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.6995133819951338,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.9120913995556966,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7256690997566909,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8963503649635036,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8126520681265207,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.775808133472367,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 54,
+        "mean_protein_gene_coverage": 0.47597323600973235,
+        "supported_cases": 18,
+        "supported_eligible_cases": 18
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7727272727272727,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.6367539716616574,
+        "supported_cases": 137,
+        "supported_eligible_cases": 137
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000434": {
+    "study": "PDC000434",
+    "cancer": "LUAD",
+    "rna_study": "PDC000434",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000434_rna_tumor_tidy.csv",
+      "sha256": "3ebed03b7a44b90bb8dbefdbc709407668e6f7863868bd1c28cb8c1e1ad63c66",
+      "case_columns": 87,
+      "features": 19418,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 66800.4398
+    },
+    "protein": {
+      "source_member": "PDC000434_pro_tumor_tidy.csv",
+      "sha256": "1597ed4d74220a7e682014c613c2552dda5b61e333801cf38f9c3f54e8c936c5",
+      "case_columns": 87,
+      "features": 9009,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -5.64,
+      "maximum": 4.33
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 87,
+    "eligible_cases": 87,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 87,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7555813439434129,
+    "median_rna_library_sum": 494523.43230000004,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 61,
+        "mean_protein_gene_coverage": 0.9061302681992337,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 16,
+        "mean_protein_gene_coverage": 0.6863711001642037,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.7857142857142857,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9528735632183908,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 118,
+        "mean_protein_gene_coverage": 0.8478060239953016,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.8871473354231975,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.5862068965517241,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.83816091954023,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7998084291187739,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8666666666666667,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 7,
+        "mean_protein_gene_coverage": 0.5833333333333334,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.9130434782608695,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6312260536398467,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.8764367816091955,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.8068965517241379,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8007662835249042,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8604269293924467,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 53,
+        "mean_protein_gene_coverage": 0.5092193486590039,
+        "supported_cases": 69,
+        "supported_eligible_cases": 69
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 33,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.6132521974306964,
+        "supported_cases": 87,
+        "supported_eligible_cases": 87
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000439": {
+    "study": "PDC000439",
+    "cancer": "UCEC",
+    "rna_study": "PDC000439",
+    "provenance": {
+      "platform": "TMT11",
+      "rna": "CPGTA tidy gene-symbol TPM from GDC",
+      "protein": "CDAP Unshared Log Ratio, rounded to 2 decimals in CPGTA tidy",
+      "normalization": "Gene-level CDAP ratios to shared discovery pool, median-centered separately within each sample; source paper matrices use a separate processing workflow",
+      "source": "https://doi.org/10.1016/j.ccell.2023.07.007",
+      "comparison_group": "UCEC-CDAP-shared-discovery-POOL-v1",
+      "local_preprocessing": "train_only_tidy",
+      "cross_study_identity_evidence": "https://doi.org/10.1016/j.ccell.2023.07.007 (independent prospective cohort); corroborated by PDC case/sample/aliquot UUIDs",
+      "quantitation_scale_evidence": "docs/phase1/ucec_quantitation.json",
+      "reference_pool_source_study": "PDC000125",
+      "protein_sha256": "6793427e9d399eeda5b94682a299b5edfa92e52f5b0676040d3d833ee24035b3"
+    },
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000439_rna_tumor_tidy.csv",
+      "sha256": "212360117e8c406ba57def07faeb51bf652e74ec31d742bb575c276dfb677cce",
+      "case_columns": 138,
+      "features": 19540,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 44206.9982
+    },
+    "protein": {
+      "source_member": "PDC000439_pro_tumor_tidy.csv",
+      "sha256": "6793427e9d399eeda5b94682a299b5edfa92e52f5b0676040d3d833ee24035b3",
+      "case_columns": 138,
+      "features": 10934,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -18.92,
+      "maximum": 27.51
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 138,
+    "eligible_cases": 136,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 138,
+    "multiple_primary_tumor_aliquots": 2,
+    "exclusions": {
+      "missing or ambiguous primary tumor protein aliquot": 2
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8172031772575251,
+    "median_rna_library_sum": 603508.7950250001,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "documented",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9411506368028107,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 20,
+        "mean_protein_gene_coverage": 0.9044168391994479,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9623188405797102,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 127,
+        "mean_protein_gene_coverage": 0.9125674389082831,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.901624945103206,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.7093953023488255,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.9176811594202898,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.890096618357488,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8666666666666667,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9105229993698802,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7391304347826088,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.9,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7445652173913043,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8553312629399585,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 58,
+        "mean_protein_gene_coverage": 0.572463768115942,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 38,
+        "mean_protein_gene_coverage": 0.8203227931488801,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.6427962489343564,
+        "supported_cases": 138,
+        "supported_eligible_cases": 136
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000446": {
+    "study": "PDC000446",
+    "cancer": "GBM",
+    "rna_study": "PDC000446",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000446_rna_tumor_tidy.csv",
+      "sha256": "82177c9123d454ca54c5bae80e382bcc3d941a5c3ba1604fab53ff1f79c50736",
+      "case_columns": 96,
+      "features": 19446,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 25064.106
+    },
+    "protein": {
+      "source_member": "PDC000446_pro_tumor_tidy.csv",
+      "sha256": "047f8880b54d4c7a2caffef7e56c79064813efae1067ddae112616ebf7e2007e",
+      "case_columns": 102,
+      "features": 11159,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -9.42,
+      "maximum": 6.97
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 96,
+    "eligible_cases": 95,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 96,
+    "multiple_primary_tumor_aliquots": 1,
+    "exclusions": {
+      "unpaired RNA or protein": 6,
+      "missing or ambiguous primary tumor protein aliquot": 1
+    },
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.8282251602564102,
+    "median_rna_library_sum": 532276.06345,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 63,
+        "mean_protein_gene_coverage": 0.9422348484848485,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 17,
+        "mean_protein_gene_coverage": 0.7881944444444444,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9711805555555556,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 131,
+        "mean_protein_gene_coverage": 0.9298965936739659,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.8683712121212122,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.7902298850574713,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.9570833333333333,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8333333333333334,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 14,
+        "mean_protein_gene_coverage": 0.9333333333333333,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.75,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9406702898550725,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7239583333333334,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.9,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7621527777777778,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 23,
+        "mean_protein_gene_coverage": 0.8154761904761905,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 65,
+        "mean_protein_gene_coverage": 0.6127387152777778,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 37,
+        "mean_protein_gene_coverage": 0.8053977272727273,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 24,
+        "mean_protein_gene_coverage": 0.6773897058823529,
+        "supported_cases": 96,
+        "supported_eligible_cases": 95
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000464": {
+    "study": "PDC000464",
+    "cancer": "Non-ccRCC",
+    "rna_study": "PDC000464",
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "rna": {
+      "source_member": "PDC000464_rna_tumor_tidy.csv",
+      "sha256": "953007cd1559e13cff184a9b7b8dc1dc1d2013d1a985bf63df5e2cbac4abb445",
+      "case_columns": 41,
+      "features": 19325,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": 0.0,
+      "maximum": 79508.0501
+    },
+    "protein": {
+      "source_member": "PDC000464_pro_tumor_tidy.csv",
+      "sha256": "5748ad55c167c0ad1db5f2e96048cc9e52bdb8ec20c4284989a53d6b47855b74",
+      "case_columns": 41,
+      "features": 8317,
+      "ambiguous_feature_rows_removed": 0,
+      "minimum": -14.64,
+      "maximum": 9.26
+    },
+    "state": "case_qc_pass",
+    "paired_cases": 41,
+    "eligible_cases": 41,
+    "tcga_barcode_cases": 0,
+    "primary_tumor_case_matches": 41,
+    "multiple_primary_tumor_aliquots": 0,
+    "exclusions": {},
+    "mean_registry_rna_coverage": 1.0,
+    "mean_registry_protein_coverage": 0.7865462789243277,
+    "median_rna_library_sum": 646576.902,
+    "gene_identifier": "source gene symbol; exact match only; ambiguous features removed",
+    "input_processing": "CPGTA tumor_tidy; normalized nor matrices and pan-study ComBat excluded",
+    "transfer_scale_status": "unapproved",
+    "coverage": [
+      {
+        "pathway": "R-HSA-70171",
+        "genes": 66,
+        "protein_genes_observed": 62,
+        "mean_protein_gene_coverage": 0.9356984478935698,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-70263",
+        "genes": 21,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.8455284552845529,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-71336",
+        "genes": 14,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.9285714285714286,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-71403",
+        "genes": 30,
+        "protein_genes_observed": 29,
+        "mean_protein_gene_coverage": 0.9666666666666667,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-611105",
+        "genes": 137,
+        "protein_genes_observed": 129,
+        "mean_protein_gene_coverage": 0.9382232508456471,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-77289",
+        "genes": 33,
+        "protein_genes_observed": 30,
+        "mean_protein_gene_coverage": 0.9090909090909091,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-75105",
+        "genes": 29,
+        "protein_genes_observed": 18,
+        "mean_protein_gene_coverage": 0.6122792262405383,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-191273",
+        "genes": 25,
+        "protein_genes_observed": 19,
+        "mean_protein_gene_coverage": 0.718048780487805,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-174403",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.7987804878048781,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-70221",
+        "genes": 15,
+        "protein_genes_observed": 13,
+        "mean_protein_gene_coverage": 0.8504065040650406,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-3322077",
+        "genes": 12,
+        "protein_genes_observed": 9,
+        "mean_protein_gene_coverage": 0.7296747967479674,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-70895",
+        "genes": 23,
+        "protein_genes_observed": 22,
+        "mean_protein_gene_coverage": 0.9501590668080595,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-70635",
+        "genes": 12,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.6666666666666666,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-74217",
+        "genes": 12,
+        "protein_genes_observed": 11,
+        "mean_protein_gene_coverage": 0.9166666666666666,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-73614",
+        "genes": 10,
+        "protein_genes_observed": 8,
+        "mean_protein_gene_coverage": 0.7878048780487805,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-8964539",
+        "genes": 12,
+        "protein_genes_observed": 10,
+        "mean_protein_gene_coverage": 0.8272357723577236,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-390918",
+        "genes": 28,
+        "protein_genes_observed": 25,
+        "mean_protein_gene_coverage": 0.8928571428571429,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-428157",
+        "genes": 96,
+        "protein_genes_observed": 46,
+        "mean_protein_gene_coverage": 0.4679878048780488,
+        "supported_cases": 0,
+        "supported_eligible_cases": 0
+      },
+      {
+        "pathway": "R-HSA-351202",
+        "genes": 44,
+        "protein_genes_observed": 34,
+        "mean_protein_gene_coverage": 0.7727272727272727,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      },
+      {
+        "pathway": "R-HSA-192105",
+        "genes": 34,
+        "protein_genes_observed": 21,
+        "mean_protein_gene_coverage": 0.6140602582496414,
+        "supported_cases": 41,
+        "supported_eligible_cases": 41
+      }
+    ],
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000514": {
+    "study": "PDC000514",
+    "cancer": "GBM",
+    "rna_study": null,
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "state": "excluded",
+    "reason": "No RNA mapping in CPGTA registry",
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  },
+  "PDC000519": {
+    "study": "PDC000519",
+    "cancer": "OSCC",
+    "rna_study": null,
+    "provenance": null,
+    "local_normalization": "fit on training partition only",
+    "paired_granularity": "case submitter ID; RNA aliquot crosswalk unavailable",
+    "state": "excluded",
+    "reason": "No RNA mapping in CPGTA registry",
+    "eligible_uuid_reuse": {
+      "case": 0,
+      "sample": 0,
+      "aliquot": 0
+    },
+    "eligible_exact_overlaps_with_other_studies": 0
+  }
+}

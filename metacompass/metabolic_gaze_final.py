@@ -13,8 +13,8 @@ STUDIES=("RC18","RC20")
 MODES=("cohort","cohort_plus_targets")
 
 
-def assessment_rows(path, rows):
-    """Decode only the selected rows of the author outcome member."""
+def assessment_rows(path, rows, columns=None):
+    """Decode only the requested coordinates of the author outcome member."""
     with ZipFile(path) as archive, archive.open("targets.npy") as matrix:
         version=np.lib.format.read_magic(matrix)
         readers={(1,0):np.lib.format.read_array_header_1_0,(2,0):np.lib.format.read_array_header_2_0}
@@ -25,10 +25,21 @@ def assessment_rows(path, rows):
             raise ValueError("Select a strictly increasing set of assessment rows")
         width=shape[1]*dtype.itemsize
         start=matrix.tell()
-        target=np.empty((len(rows),shape[1]),dtype=dtype)
+        if columns is None:
+            columns = np.arange(shape[1])
+        columns = np.asarray(columns)
+        if (columns.ndim != 1 or columns.dtype.kind not in "iu" or not len(columns)
+                or columns[0] < 0 or columns[-1] >= shape[1] or np.any(np.diff(columns) <= 0)):
+            raise ValueError("Select a strictly increasing set of assessment columns")
+        target=np.empty((len(rows),len(columns)),dtype=dtype)
+        blocks = np.split(columns, np.flatnonzero(np.diff(columns) != 1) + 1)
         for i,row in enumerate(rows):
-            matrix.seek(start+int(row)*width)
-            target[i]=np.frombuffer(matrix.read(width),dtype=dtype)
+            cursor = 0
+            for block in blocks:
+                matrix.seek(start+int(row)*width+int(block[0])*dtype.itemsize)
+                count = len(block)
+                target[i,cursor:cursor+count] = np.frombuffer(matrix.read(count*dtype.itemsize),dtype=dtype)
+                cursor += count
     return target
 
 

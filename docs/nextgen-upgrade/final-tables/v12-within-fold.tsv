@@ -1,0 +1,16 @@
+reference	endpoint	task	method	folds	targets	observations	mean_rho	paired_delta	ci95_low	ci95_high
+Ridge	all	metabolite	Ridge	3	2396	59630	0.1094326	0	0	0
+Ridge	all	metabolite	MetaRidge-BulkFormer	3	2396	59630	0.09726446	-0.01216818	-0.02274971	-0.0003191374
+Ridge	all	metabolite	ProgramHub Direct	3	2396	59630	0.05326638	-0.05616626	-0.08795353	-0.02373132
+Ridge	all	metabolite	RankNet (5-seed)	3	2396	59630	0.0929984	-0.01643424	-0.03904145	0.006735562
+Ridge	all	metabolite	DeepKernel-MetaRidge v2 raw	3	2396	59630	0.1019621	-0.007470513	-0.03103795	0.01765741
+Ridge	all	lipid	Ridge	3	768	16244	0.3091953	0	0	0
+Ridge	all	lipid	MetaRidge-BulkFormer	3	768	16244	0.3007233	-0.008472065	-0.02026735	0.004069532
+Ridge	all	lipid	ProgramHub Direct	3	768	16244	0.1878463	-0.1213491	-0.1568315	-0.07599072
+Ridge	all	lipid	RankNet (5-seed)	3	768	16244	0.314581	0.005385698	-0.01724027	0.02769864
+Ridge	all	lipid	DeepKernel-MetaRidge v2 raw	3	768	16244	0.2949594	-0.01423598	-0.03397167	0.008698337
+Ridge	verified	metabolite	Ridge	3	225	4800	0.2365081	0	0	0
+Ridge	verified	metabolite	MetaRidge-BulkFormer	3	225	4800	0.2278359	-0.008672182	-0.02439855	0.007409372
+Ridge	verified	metabolite	ProgramHub Direct	3	225	4800	0.0832358	-0.1532723	-0.2083618	-0.08701735
+Ridge	verified	metabolite	RankNet (5-seed)	3	225	4800	0.2365064	-1.741595e-06	-0.01928814	0.02159871
+Ridge	verified	metabolite	DeepKernel-MetaRidge v2 raw	3	225	4800	0.2289367	-0.007571427	-0.02623514	0.01159312

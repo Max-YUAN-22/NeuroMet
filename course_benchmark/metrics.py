@@ -21,6 +21,7 @@ class Panel:
     values: np.ndarray
     predictions: dict
     assay_units: bool=False
+    bootstrap_donors: np.ndarray | None=None
 
 
 def collapse_donors(panel):
@@ -34,7 +35,7 @@ def collapse_donors(panel):
         if measured.any():
             data[i,measured]=np.nanmedian(subset[:,measured],axis=0)
     return replace(panel,donors=donors,values=data[:,:,0],
-                   predictions=dict(zip(panel.predictions,np.moveaxis(data[:,:,1:],2,0),strict=True)))
+                   bootstrap_donors=None, predictions=dict(zip(panel.predictions,np.moveaxis(data[:,:,1:],2,0),strict=True)))
 
 
 def paired_values(panel):
@@ -113,7 +114,13 @@ def mean(values):
 
 
 def evaluate(panels, *, reference="Ridge", boot=2000, infer_bh=True, extra_pairs=()):
-    draws,_=donor_draws({p.name:p.donors for p in panels},{p.name:p.study for p in panels},boot,3019)
+    clusters = {}
+    for p in panels:
+        block = p.donors if p.bootstrap_donors is None else p.bootstrap_donors
+        if block.shape != p.donors.shape or (block == "").any():
+            raise ValueError(f"Invalid bootstrap donor axis in {p.name}")
+        clusters[p.name] = block
+    draws,_=donor_draws(clusters,{p.name:p.study for p in panels},boot,3019)
     out={"targets":[],"studies":[],"macro":[],"contrasts":[]}
     for endpoint in ("all","verified"):
         groups=defaultdict(list)

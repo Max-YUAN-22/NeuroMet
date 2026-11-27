@@ -206,7 +206,9 @@ def gaze(root, release, gem, raw, packets, source, parents):
     target_axis = packets[STUDIES[0]]["target_axis"]
     targets = paired_targets(names, nodes, annotation, target_axis, parents, xrefs)
     heldout_nodes = set(json.loads((assets/"heldout_target_nodes.json").read_text()))
-    truths = assessment_rows(path,row_ids)
+    common_columns = sorted(i for i, _, _ in targets)
+    truths = assessment_rows(path, row_ids, columns=common_columns)
+    truth_column = {col: i for i, col in enumerate(common_columns)}
     views = defaultdict(list)
     chemistry = []
     for mode in MODES:
@@ -234,7 +236,7 @@ def gaze(root, release, gem, raw, packets, source, parents):
             if len(set(take)) != len(take) or len(take) != len(order):
                 raise ValueError(f"GAZE bilateral specimen match is not one-to-one in {study}")
             y = reference_ranks(raw[study])[np.ix_(take, renal_cols)]
-            y = np.where(np.isfinite(truths[np.ix_(keep,gaze_cols)]), y, np.nan)
+            y = np.where(np.isfinite(truths[np.ix_(keep,[truth_column[c] for c in gaze_cols])]), y, np.nan)
             forecasts = {m:renal_pred[RENAL_FIELDS[m]][np.ix_(take,renal_cols)]
                          for m in ("Ridge","MetaRidge","UnitedMet")}
             forecasts["GAZE frozen"] = saved["forecast"][np.ix_(keep,forecast_cols)]

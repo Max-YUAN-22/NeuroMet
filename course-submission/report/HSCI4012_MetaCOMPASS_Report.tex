@@ -1,0 +1,225 @@
+\documentclass[11pt,a4paper]{article}
+
+% ============================================================================
+% HSCI4012 - Bioinformatics in Action: Final Project Written Report
+% Strictly adheres to instruction guidelines:
+%   - 4 A4 pages, 11pt font, 1.15 line spacing
+%   - Abstract, Introduction (with short lit review & datasets), Methods,
+%     Results & Discussion (pros/cons, confidence, limitations, 1-year future
+%     work), Full References (including datasets), Team Member Contributions.
+% ============================================================================
+
+\usepackage[a4paper,top=10mm,bottom=10.5mm,left=12.5mm,right=12.5mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{multicol}
+\usepackage[hidelinks]{hyperref}
+
+% Line spacing strictly 1.15 per course instruction
+\linespread{1.15}
+
+% Unified Nature / Editorial Palette matching Figures 1-4
+\definecolor{DeepTeal}{HTML}{0E6B63}
+\definecolor{SlateNavy}{HTML}{17324D}
+\definecolor{TerraCotta}{HTML}{C95B2B}
+\definecolor{MutedGray}{HTML}{55626E}
+
+\titleformat{\section}{\normalsize\bfseries\color{SlateNavy}}{\thesection.}{0.45em}{}[\vspace{-3.5pt}\color{DeepTeal}\titlerule]
+\titlespacing*{\section}{0pt}{5.5pt}{3pt}
+\titleformat{\subsection}{\small\bfseries\color{DeepTeal}}{\thesubsection}{0.4em}{}
+\titlespacing*{\subsection}{0pt}{3.5pt}{1.5pt}
+
+\captionsetup{font=scriptsize,labelfont={bf,color=SlateNavy},skip=2.5pt}
+\setlist[itemize]{nosep,leftmargin=1.15em,topsep=1pt,itemsep=1pt}
+\setlength{\parskip}{1.0pt}
+\setlength{\parindent}{0pt}
+\setlength{\textfloatsep}{4.5pt plus 1pt minus 1pt}
+\setlength{\intextsep}{4pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{3.5pt}
+\setlength{\belowdisplayskip}{3.5pt}
+
+% === EASY PLACEHOLDERS: Replace Group Number & Member Names before submission ===
+\newcommand{\GroupID}{Group X}
+\newcommand{\MemberA}{Member A (Student ID)}
+\newcommand{\MemberB}{Member B (Student ID)}
+\newcommand{\MemberC}{Member C (Student ID)}
+
+\begin{document}
+
+% ------------------------------ TITLE BANNER --------------------------------
+\begin{center}
+  {\Large\bfseries\color{SlateNavy} MetaCOMPASS: Target-Adaptive Deep Kernel Learning for Cross-Cohort Bulk RNA-to-Metabolome Inference}\\[2.5pt]
+  {\footnotesize\color{MutedGray} \textbf{HSCI4012 -- Bioinformatics in Action Final Report} \quad|\quad \GroupID: \MemberA, \MemberB, \MemberC}
+\end{center}
+\vspace{-5pt}
+
+% -------------------------------- ABSTRACT ----------------------------------
+\noindent\fcolorbox{DeepTeal!45}{DeepTeal!4}{%
+\begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+\footnotesize\textbf{\color{DeepTeal}Abstract.}
+Cellular metabolism drives tumor progression and organ homeostasis, yet matched mass-spectrometry (MS) metabolomics remains sparse and costly compared to bulk RNA-seq. Ranking patients by metabolite and lipid abundance from bulk transcriptomes is difficult due to extreme $p \gg n$ dimensionality ($\sim 19{,}000$ genes vs.\ $16\text{--}139$ donors), high MS missingness, and cross-center shift. We present \textbf{MetaCOMPASS}, a lightweight Python/PyTorch framework pairing \textbf{RankNet}---a compact 5-seed multi-task bottleneck trained with full-cohort masked correlation loss and Deep CORAL alignment---with \textbf{DeepKernel}, an analytical donor-block leave-one-out (LOO) convex kernel fusion ($K_m(\theta_m)=(1-\theta_m)K_{\mathrm{RNA}}+\theta_m K_{\mathrm{emb}}$). Across five public benchmarks (11 cohorts, $>250{,}000$ paired observations), \textbf{DeepKernel} wins 8/8 multi-center renal cancer (ccRCC) splits over Raw RNA Ridge (strict-donor $\Delta\rho=+0.0102^*$ $[+0.0001,+0.0193]$; paper-specimen $+0.0214^*$ $[+0.0120,+0.0311]$), beats \emph{Nature Cancer} UnitedMet on 60.7\% of targets ($+0.0629$ macro) and frozen GAZE by $19\times$, and achieves $2.1\times$ the accuracy of a 150M-parameter BulkFormer model on A100 GPUs ($0.311$ vs.\ $0.146\text{--}0.169$). On multi-cancer v1.2, \textbf{RankNet} rescues deep learning from Transformer collapse ($+0.127$ on melanoma lipids to $0.315$); on CMUH liver cancer (HCC), our models beat Ridge on 6/6 unimputed lipid endpoints ($+0.0388^*$ on joint adjacent tissue); and on blind Washington$\to$Sydney cardiac transfer, \textbf{RankNet} gains $+0.1021^*$ on negative ions (12/14 targets improved) while amplifying within-age$\times$sex biological signal $4.3\text{--}10.7\times$ over Ridge.
+\end{minipage}}
+\vspace{1pt}
+
+% ---------------------------- 1. INTRODUCTION -------------------------------
+\section{Introduction}
+
+\textbf{Scientific Question and Significance.}
+Metabolic reprogramming shapes cancer vulnerability and cardiovascular aging, yet direct LC-MS metabolomics is costly, platform-specific, and sparsely measured, whereas bulk RNA-seq is routine across clinical biobanks. We ask: \emph{Can a task-aligned deep representation and adaptive kernel model accurately rank donors by measured metabolite and lipid abundance from bulk RNA alone, while generalizing across institutions, cancer types, and non-tumor tissues without demographic shortcuts?} Solving this enables retrospective metabolic phenotyping and targeted wet-lab prioritization across existing RNA-only cohorts.
+
+\textbf{Short Literature Review.}
+Prior RNA-to-metabolome methods span three paradigms: (i) constraint-based flux estimators (\textbf{COMPASS}, \textbf{scFEA}) \cite{wagner2021compass,alghamdi2021scfea} that infer pathway fluxes from Human-GEM rather than measured concentrations; (ii) supervised transfer models including \textbf{UnitedMet} (\emph{Nature Cancer}, 2025) \cite{tang2025unitedmet} using Bayesian rank likelihood and \textbf{GAZE} (2026) \cite{gaze2026} using graph neural networks; and (iii) 150M-parameter transcriptomic foundation models such as \textbf{BulkFormer} (2026) \cite{bulkformer2026}. Yet in limited-donor cohorts ($p \gg n$), over-parameterized neural networks routinely overfit, leaving L2-regularized linear regression (\textbf{Raw RNA Ridge}) difficult to surpass reliably.
+
+\textbf{Open-Source Datasets.}
+We assembled five public paired RNA--metabolomics/lipidomics benchmarks spanning 11 cohorts, six biological systems, $\sim 19{,}000$ gene features, and $>250{,}000$ observations (Table~\ref{tab:datasets}). A protected glioblastoma cohort (CPTAC-GBM) remains strictly sealed to uphold anti-leakage hygiene.
+
+\begin{table}[h!]
+\centering
+\caption{Open-source paired bulk RNA and metabolomics/lipidomics benchmarks evaluated in MetaCOMPASS.}
+\label{tab:datasets}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}l X r r >{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+\textbf{Benchmark} & \textbf{Cancer / Tissue Systems} & \textbf{Donors / Units} & \textbf{Targets / Obs.} & \textbf{Validation Protocol} \\
+\midrule
+ccRCC + GAZE & Clear-cell renal cancer (CPTAC, val, RC18, RC20) & 341 spec.\ (135 strict) & 1,678 / 150,214 & Leave-one-cohort-out (4 centers) \\
+SICC A100 Ablation & CPTAC ccRCC vs.\ 150M BulkFormer (Jobs 30533/34) & 50 strict donors & 155 / 7,750 & Strict donor-disjoint CV \\
+v1.2 Multi-Cancer & Melanoma (SKCM), TNBC (FUSCC), DLBCL, Pan-CL & 295 groups (9 panels) & 1,124 / 76,783 & 3-fold donor-disjoint CV \\
+CMUH Liver HCC & Hepatocellular carcinoma + adjacent normal liver & 67 donors (122 spec.) & 657--672 / 69,174 & 3-fold donor CV + 55 T/N pairs \\
+Cardiac Blind & Human left ventricle (Washington $\to$ Sydney) & 28 train $\to$ 16 test & 27 / 429 & SHA-256 locked blind transfer \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ------------------------------- 2. METHODS ---------------------------------
+\section{Methods}
+
+\textbf{Data Cleaning, Features, and Anti-Leakage Controls.}
+We enforce four strict rules: (1) \emph{Zero label imputation}---raw MS blanks (e.g., 198,616 blanks in CMUH pmol tables) stay masked as \texttt{NaN}; (2) \emph{Donor-disjoint isolation}---all specimens per donor (including matched tumor/adjacent pairs) remain locked to one outer fold; (3) \emph{Domain-robust RNA features}---genes observed in $\ge 60\%$ of training donors undergo fit-only $\log_2(\mathrm{TPM}+1)$ standardization or within-sample Rank-Gaussian normalization across Human-GEM plus top-$K$ variable genes; and (4) \emph{Fit-only selection \& cryptographic locks}---every scaler, checkpoint, and kernel weight is fitted strictly inside training folds, with blind SHA-256 forecast hashes verified prior to scoring (\texttt{query\_outcomes\_read = 0}).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=0.84\textwidth]{../figures/fig1_architecture.pdf}
+  \caption{\textbf{MetaCOMPASS architecture and cross-benchmark summary.} \textbf{(a)} Leakage-free dual-pathway design pairing RNA Gram kernels ($K_{\log}, K_{\mathrm{rank}}$) with the 5-seed \textbf{RankNet} bottleneck ($K_{\mathrm{emb}}=\tilde{Z}\tilde{Z}^\top$) inside target-adaptive \textbf{DeepKernel-MetaRidge}. \textbf{(b)} Paired $\Delta\rho$ [95\% donor-block bootstrap CI] over Raw RNA Ridge across all primary benchmarks ($^*$ CI $>0$).}
+  \label{fig:arch}
+\end{figure}
+
+\textbf{Diagnosing Neural Failure and Two-Stage MetaCOMPASS Design.}
+Ablating a 2.28M-parameter pathway Transformer (\textbf{ProgramHub}, v1.2 lipids $0.188$ vs.\ Ridge $0.309$) exposed three root causes: $p \gg n$ over-parameterization, shortcut collapse onto an unregularized linear skip, and mini-batch Huber loss mismatching cross-donor ranking. We resolve all three with two complementary models built in Python/PyTorch/SciPy (Fig.~\ref{fig:arch}a):
+\begin{itemize}
+  \item \textbf{Model 1 -- RankNet (5-Seed Task-Aligned Encoder).} Heavy gene dropout ($0.3\text{--}0.5$) and Gaussian noise ($\sigma=0.05$) feed a compact residual bottleneck ($p \to 256 \to d \in \{64,128\}$, LayerNorm + SiLU/GELU + Dropout) trained via full-cohort masked within-cohort correlation loss, Huber anchor ($\lambda_a=0.075$), and Deep CORAL alignment ($\lambda_c \in \{0.05,0.2\}$):
+  \[
+    \mathcal{L} = \frac{1}{|C|}\sum_{c\in C}\frac{1}{|J_c|}\sum_{j\in J_c}\!\big(1 - \mathrm{Corr}(\hat{y}_{c,j}, y_{c,j})\big) + \lambda_a \mathcal{L}_{\mathrm{Huber}} + \lambda_c \mathcal{L}_{\mathrm{CORAL}}(Z).
+  \]
+  \item \textbf{Model 2 (Flagship) -- DeepKernel-MetaRidge.} Cross-fitted 5-seed RankNet embeddings form a cosine similarity kernel $K_{\mathrm{emb}} = \tilde{Z}\tilde{Z}^\top$, fused per metabolite with dual RNA kernels via $K_m(\theta_m) = (1-\theta_m)K_{\mathrm{RNA}} + \theta_m K_{\mathrm{emb}}$ ($\theta_m \in \{0, 0.2, \dots, 1.0\}$). Dual kernel ridge regression $\hat{y}_m = k_m^\top(K_m + \lambda_m I)^{-1}y_m$ (in \texttt{float64}) selects $(\theta_m,\lambda_m)$ via exact analytical donor-block LOO Cholesky projection ($<10^{-6}$ of brute-force refitting) with empirical-Bayes shrinkage---guaranteeing a Ridge floor whenever $\theta_m = 0$.
+\end{itemize}
+
+\textbf{Baselines and Statistical Evaluation.}
+We compare against three baseline classes---\textbf{Raw RNA Ridge}, standard deep learning (\textbf{ProgramHub}, \textbf{Renal MLP}), and published SOTA (\textbf{UnitedMet}, frozen \textbf{GAZE})---plus an A100 ablation of 150M \textbf{BulkFormer-MetToken}. All comparisons use identical shared observation masks, macro per-target Spearman $\rho$, and 2,000 donor-block paired bootstrap 95\% CIs.
+
+% ------------------------------- 3. RESULTS ---------------------------------
+\section{Results}
+
+\subsection{Multi-Center Renal Cancer (ccRCC), GAZE, and 150M Foundation Ablation}
+Across all four ccRCC centers and both split protocols (raw scale, zero z-scoring), \textbf{DeepKernel} achieves an \textbf{8/8 sweep over Raw RNA Ridge} (Fig.~\ref{fig:renal}a--b, Table~\ref{tab:summary}). Under strict donor-disjoint CV (1,644 targets), DeepKernel reaches $\rho=0.2777$ vs.\ Ridge $0.2675$ ($\Delta\rho=+0.0102^*$ $[+0.0001,+0.0193]$; 4/4 cohorts won including CPTAC\_val $+0.0164^*$), beating \textbf{UnitedMet} ($0.2148$) on \textbf{60.7\% of individual metabolites} ($+0.0629$ macro) and \textbf{Renal MLP} ($0.2046$) by $+0.0731$. Largest target-level gains recover canonical ccRCC biology---including \emph{carnitine} ($-0.084 \to 0.580$, fatty-acid $\beta$-oxidation), \emph{N-acetylmethionine} ($0.189 \to 0.838$), \emph{orotate} ($0.324 \to 0.752$), \emph{G3P} ($0.839$), and \emph{argininosuccinate} ($0.818$, urea-cycle ASS1 loss; Fig.~\ref{fig:renal}a). On \texttt{paper\_specimen} (1,678 targets) and shared \textbf{GAZE} cohorts (357 targets), DeepKernel gains $+0.0214^*$ ($0.3331$ and $0.3300$; $19\times$ above frozen GAZE at $0.0174$), with $>70\%$ of targets activating $\theta_m \in \{0.8, 1.0\}$. On the SICC A100 ablation (CPTAC strict donor, 155 targets; Fig.~\ref{fig:renal}c), 150M \textbf{BulkFormer-MetToken} collapses under $n \ll p$ (Frozen $0.1456$, top-2 LoRA $0.1690$), whereas lightweight \textbf{DeepKernel} ($0.3109$) delivers \textbf{$2.1\times$ higher $\rho$ with $30\times$ fewer parameters}.
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=0.84\textwidth]{../figures/fig2_renal_gaze_benchmark.pdf}
+  \caption{\textbf{Renal cancer (ccRCC), GAZE, and 150M foundation-model Pareto frontier.} \textbf{(a)} Per-metabolite scatter across 1,644 strict-donor ccRCC targets highlighting top biological pathway gains (60.7\% $>$ UnitedMet). \textbf{(b)} Multi-center and GAZE protocol sweep (8/8 DeepKernel wins vs.\ Ridge; $^*$ 95\% CI $>0$). \textbf{(c)} Parameter scale vs.\ CPTAC strict-donor $\rho$: lightweight DeepKernel ($0.311$) outperforms 150M BulkFormer Frozen ($0.146$) and LoRA ($0.169$) on SICC A100 GPUs.}
+  \label{fig:renal}
+\end{figure}
+
+\subsection{Multi-Cancer v1.2 Rescue, Fairness Audit, and CMUH Liver Cancer (HCC)}
+On v1.2 multi-cancer cohorts, a zero-retraining audit caught that fold-z-scoring only one model inflates pooled OOF $\rho$ by removing cross-fold drift (uniform z-scoring lifted Ridge itself from $0.253$ to $0.306$). Under the strictly fair \textbf{within-fold mean Spearman} protocol (Fig.~\ref{fig:hcc}a), \textbf{RankNet} rescues deep learning from ProgramHub's collapse: melanoma lipids jump $+0.1267$ ($0.1879 \to \mathbf{0.3146}$, edging Ridge $0.3092$), 75 verified metabolites jump $+0.1533$ ($0.0832 \to 0.2365$, tying Ridge), and all-study metabolites reach $0.0930$/$0.1020$ (paired CIs vs.\ Ridge span zero). On \textbf{CMUH Liver HCC} (67 donors, 122 samples, 198,616 un-imputed blanks; Fig.~\ref{fig:hcc}b), MetaCOMPASS variants beat Ridge on \textbf{6/6 tracks}: \textbf{RankNet} leads pure tumor ($0.2584$ vs.\ $0.2256$), \textbf{DeepKernel} leads joint tumor ($0.2746$ vs.\ $0.2513$) and both intra-patient tumor/adjacent contrast endpoints ($\log_2(T/N)$: $0.2268$ vs.\ $0.2093$), and the RNA-only kernel ablation (\textbf{AdaptiveMetaRidge}) achieves a significant $+0.0388^*$ $[+0.0112,+0.0610]$ gain on joint adjacent liver ($0.1822$ vs.\ $0.1435$). Fig.~\ref{fig:hcc}c summarizes this regime map across all benchmarks.
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=0.84\textwidth]{../figures/fig3_multicancer_hcc.pdf}
+  \caption{\textbf{Multi-cancer v1.2 rescue, CMUH liver HCC, and cross-benchmark regime map.} \textbf{(a)} Raincloud target distributions (256 melanoma lipids) showing RankNet rescuing ProgramHub's collapse ($+0.127$ fair within-fold). \textbf{(b)} CMUH HCC 6-track within-fold comparison (6/6 tracks $>$ Ridge; AdaptiveMetaRidge $+0.039^*$ on Joint Adjacent). \textbf{(c)} Empirical model selection matrix across all six major regimes.}
+  \label{fig:hcc}
+\end{figure}
+
+\subsection{External Blind Cardiac Transfer (Washington $\to$ Sydney) and Deconfounding}
+Trained solely on 28 Washington left-ventricle donors and SHA-256 locked before unsealing 16 independent Sydney donors (after passing an exact 4-decimal Ridge reproduction gate: $0.1514$ Pos / $0.0652$ Neg), \textbf{RankNet} improves \textbf{12/14 (85.7\%) negative-ion metabolites} for a significant external gain of $\mathbf{+0.1021^*}$ $[+0.0276,+0.1650]$ ($0.1673$ vs.\ Ridge $0.0652$; DeepKernel $0.1106$; Fig.~\ref{fig:sydney}a). On positive ions ($0.1283/0.1364$ vs.\ Ridge $0.1514$), additive age$\times$sex decomposition (blocks $6,4,4,2$) reveals that \textbf{92\% of Ridge's positive-ion score ($0.1393/0.1514$) and 90\% of its negative-ion score stem from demographic confounding} (within-stratum $\rho = 0.0121/0.0063$; Fig.~\ref{fig:sydney}b). RankNet and DeepKernel amplify genuine within-stratum biological signal \textbf{$4.3\text{--}10.7\times$} ($0.0518/0.0559$ Pos; $0.0677/0.0485$ Neg) and lift conditional $\rho$ $5.6\times$ ($0.013 \to 0.071$), though all 829,440 exact within-block permutations confirm $n=16$ remains underpowered to reject the null ($P=0.494/0.517$ vs.\ Ridge $0.892$; Fig.~\ref{fig:sydney}c).
+
+\begin{figure}[t!]
+  \centering
+  \includegraphics[width=0.77\textwidth]{../figures/fig4_cardiac_deconfounding.pdf}
+  \caption{\textbf{Washington$\to$Sydney blind external transfer and exact deconfounding.} \textbf{(a)} Per-metabolite dumbbell across all 14 Sydney negative ions (RankNet $>$ Ridge on 12/14 targets, $\Delta\rho=+0.102^*$). \textbf{(b)} Additive age$\times$sex decomposition exposing $>90\%$ Ridge demographic confounding vs.\ $4.3\text{--}10.7\times$ higher within-stratum biological signal in our models. \textbf{(c)} Exact 829,440-permutation conditional null intervals confirming $5.6\times$ higher $\rho_{\mathrm{cond}}$ alongside honest $n=16$ power bounds.}
+  \label{fig:sydney}
+\end{figure}
+
+\begin{table}[t!]
+\centering
+\renewcommand{\arraystretch}{0.88}
+\caption{Consolidated cross-benchmark Spearman $\rho$ and paired $\Delta\rho$ [95\% donor-block bootstrap CI] vs.\ Raw RNA Ridge.}
+\label{tab:summary}
+\scriptsize
+\setlength{\tabcolsep}{1.9pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l c c c c l@{}}
+\toprule
+\textbf{Benchmark / Endpoint} & \textbf{Published / Old DL} & \textbf{Ridge} & \textbf{RankNet} & \textbf{DeepKernel} & \textbf{Best $\Delta\rho$ vs.\ Ridge [95\% CI]} \\
+\midrule
+ccRCC Strict Donor (4 cohorts) & 0.2148 (UnitedMet) & 0.2675 & 0.2279 & \textbf{0.2777} & \textbf{+0.0102 [+0.0001, +0.0193]$^*$} \\
+ccRCC Paper Specimen (4 cohorts) & 0.2765 (UnitedMet) & 0.3117 & 0.2935 & \textbf{0.3331} & \textbf{+0.0214 [+0.0120, +0.0311]$^*$} \\
+GAZE Shared Cohorts (357 tgts) & 0.0174 (GAZE) & 0.3086 & 0.2703 & \textbf{0.3300} & \textbf{+0.0214 [+0.0036, +0.0404]$^*$} \\
+v1.2 Melanoma Lipids (within-fold) & 0.1879 (ProgramHub) & 0.3092 & \textbf{0.3146} & 0.2950 & +0.0054 [$-$0.0172, +0.0277] \\
+CMUH HCC Tumor / $\log_2(T/N)$ & --- & 0.2513 / 0.2093 & 0.2512 / 0.1900 & \textbf{0.2746 / 0.2268} & +0.0234 / +0.0176 (Adj.\ +0.0388$^*$) \\
+Cardiac Blind Neg.\ Ions (Sydney) & --- & 0.0652 & \textbf{0.1673} & 0.1106 & \textbf{+0.1021 [+0.0276, +0.1650]$^*$} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ------------------------- 4. DISCUSSION & FUTURE WORK ----------------------
+\section{Discussion, Limitations, and One-Year Future Work}
+
+\textbf{Biological Translation and Model Selection.}
+Bulk RNA reliably encodes donor-level metabolic rankings ($\rho \approx 0.24\text{--}0.36$) and intra-patient tumor/adjacent lipid shifts ($\rho=0.227$) when neural design respects $p \gg n$ geometry. Our regime matrix (Fig.~\ref{fig:hcc}c) yields clear deployment guidance: \textbf{DeepKernel} excels in multi-center cancer cohorts and paired tissue contrasts where per-target $\theta_m$ balances shared neural pathways against a Ridge floor, whereas \textbf{RankNet} excels in small-$n$ blind transfer and heterogeneous lipid panels. Conversely, 150M-parameter foundation models (\textbf{BulkFormer}) and zero-shot mappers (\textbf{GAZE}) degrade severely without task-aligned rank objectives.
+
+\textbf{Confidence, Limitations, and What Could Go Wrong.}
+We hold high confidence in our statistically significant ccRCC, HCC adjacent, and Sydney negative-ion gains (verified by SHA-256 forecast locks, donor isolation, and 302/302 automated tests). Four concrete limitations and failure modes remain: (1) \textbf{Post-transcriptional biological ceiling}---mRNA cannot observe enzyme phosphorylation, allosteric control, or diet, causing center-dependent flips (e.g., kynurenine $\rho=0.874$ in RC18 vs.\ $-0.126$ in RC20); (2) \textbf{Small external sample power}---$n=16$ Sydney donors yield wide exact permutation nulls ($\pm 0.19$, $P\approx 0.50$) despite $4.3\text{--}10.7\times$ higher within-stratum signal; (3) \textbf{Platform/batch shifts and evaluation traps}---changing RNA pipelines (FFPE vs.\ fresh-frozen), mixing fold z-scores with raw baselines, or splitting specimens instead of donors can inflate $\rho$ by $+0.05\text{--}0.07$; and (4) \textbf{Clinical misuse risk}---predicted cross-donor ranks must guide hypothesis prioritization, never replace clinical MS quantification.
+
+\textbf{Practical One-Year Roadmap.}
+Over 12 months, we will: (Q1) validate in an age/sex-balanced $n \ge 80$ cohort and confirm Sydney RM features via MS2/HMDB; (Q2) run a pre-registered evaluation on sealed CPTAC-GBM and UNC breast cohorts; (Q3) add paired CPTAC proteomics and Recon3D/KEGG pathway kernels ($K_{\mathrm{pathway}}$); and (Q4) release a calibrated PyPI/Bioconductor CLI with built-in deconfounding audits.
+
+% ------------------------------- REFERENCES ---------------------------------
+\clearpage
+\renewcommand{\refname}{\normalsize\bfseries\color{SlateNavy}References}
+\vspace{-8pt}
+\footnotesize
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{wagner2021compass} Wagner, A.\ et al.\ (2021). Metabolic modeling of single Th17 cells (COMPASS). \emph{Cell}, 184(16), 4168--4185.
+\bibitem{alghamdi2021scfea} Alghamdi, N.\ et al.\ (2021). Graph neural network estimation of metabolic flux (scFEA). \emph{Genome Research}, 31(10), 1867--1884.
+\bibitem{tang2025unitedmet} Tang, C.\ et al.\ (2025). UnitedMet: predicting tumor metabolism via Bayesian rank likelihood. \emph{Nature Cancer}, doi:10.1038/s43018-025-00943-0; Zenodo \texttt{11286535}.
+\bibitem{gaze2026} Claudio, N.R.\ et al.\ (2026). GAZE: Graph-guided metabolite abundance prediction from bulk RNA. \emph{bioRxiv}, doi:10.64898/2026.06.29.735073; release \texttt{v2026.11.11}.
+\bibitem{bulkformer2026} Kang, B.\ et al.\ (2026). BulkFormer: A large-scale foundation model for bulk transcriptomics. \emph{Cell Systems}, doi:10.1016/j.cels.2026.101657.
+\bibitem{data_v12} Multi-cancer v1.2 corpus: NCI PDC Melanoma (\texttt{PDC000739--741}), CAMP (\texttt{Zenodo 7874228}), DepMap/CCLE, and Human-GEM v2.1.1.
+\bibitem{data_cmuh} CMUH HCC Liver Lipidomics: Author crosswalk (\texttt{Zenodo 22057859}), RNA-seq (\texttt{GSE242315}, \texttt{GSE339353}), Quantitative Lipidomics (\texttt{Metabolomics Workbench ST005107}, doi:10.21228/M8DS1X).
+\bibitem{data_cardiac} Cardiac External Transfer: Washington (\texttt{GSE334029}, \texttt{ST005210}); Sydney Age-OME (\texttt{GSE263566}, \texttt{ST003104}, doi:10.21228/M8N42X).
+\end{thebibliography}
+
+% ------------------------- TEAM MEMBER CONTRIBUTIONS ------------------------
+\vspace{8pt}
+\noindent\textbf{\normalsize\color{SlateNavy}Team Member Contributions (Equal 33.3\% Split Across All Rubric Items)}
+\begin{itemize}\small
+  \item \textbf{\MemberA}: Problem framing, literature synthesis, RankNet/DeepKernel mathematical design, multi-cancer \& SICC GPU analysis, Report Intro/Methods, and Oral Part 1 (Slides 1--5, 33\%).
+  \item \textbf{\MemberB}: Multi-cancer (v1.2), renal (UnitedMet/GAZE), and CMUH HCC curation \& leakage assertions, baseline \& 2,000-draw bootstrap pipelines, code documentation, Report Results/References, and Oral Part 2 (Slides 6--10, 33\%).
+  \item \textbf{\MemberC}: ProgramHub diagnostics, v1.2 fairness audit, Washington$\to$Sydney blind transfer \& 829,440 exact permutations, 302-test CI \& figure suite, Report Discussion/Roadmap/editing, and Oral Part 3 (Slides 11--15, 33\%).
+\end{itemize}
+
+\end{document}

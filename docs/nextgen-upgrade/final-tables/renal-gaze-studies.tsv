@@ -1,0 +1,185 @@
+lane	endpoint	study	task	method	mean_rho	median_rho	targets	observations	positive_bh_fraction	paired_delta	ci95_low	ci95_high
+renal_paper_specimen	all	CPTAC	metabolite	Ridge	0.3073753	0.3535654	155	7750	0.5677419	0	0	0
+renal_paper_specimen	all	CPTAC	metabolite	MetaRidge	0.3015169	0.3307083	155	7750	0.5612903	-0.005858343	-0.02105026	0.008677658
+renal_paper_specimen	all	CPTAC	metabolite	UnitedMet	0.2664433	0.2739496	155	7750	0.4903226	-0.04093198	-0.06479956	-0.01552361
+renal_paper_specimen	all	CPTAC	metabolite	DeepKernel-MetaRidge v2	0.3277794	0.347515	155	7750	0.6258065	0.02040414	0.001238266	0.0380604
+renal_paper_specimen	all	CPTAC	metabolite	RankNet-RidgeReadout	0.289496	0.3018968	155	7750	0.5548387	-0.01787925	-0.04559157	0.01039829
+renal_paper_specimen	all	CPTAC	metabolite	DeepKernel-MetaRidge	0.3159159	0.3413685	155	7750	0.6129032	0.008540603	-0.01345729	0.0295263
+renal_paper_specimen	all	CPTAC_val	metabolite	Ridge	0.334707	0.3935278	129	9113	0.6821705	0	0	0
+renal_paper_specimen	all	CPTAC_val	metabolite	MetaRidge	0.3276612	0.401945	129	9113	0.6744186	-0.007045786	-0.01425444	0.0004969827
+renal_paper_specimen	all	CPTAC_val	metabolite	UnitedMet	0.3009568	0.3306841	129	9113	0.6821705	-0.03375019	-0.05790839	-0.0105061
+renal_paper_specimen	all	CPTAC_val	metabolite	DeepKernel-MetaRidge v2	0.3641398	0.4282025	129	9113	0.7364341	0.02943281	0.01607749	0.04185672
+renal_paper_specimen	all	CPTAC_val	metabolite	RankNet-RidgeReadout	0.3040198	0.3593226	129	9113	0.627907	-0.03068723	-0.05771163	-0.003143709
+renal_paper_specimen	all	CPTAC_val	metabolite	DeepKernel-MetaRidge	0.3255534	0.3805835	129	9113	0.7054264	-0.009153651	-0.02760086	0.009097068
+renal_paper_specimen	all	RC18	metabolite	Ridge	0.29528	0.2994205	689	85172	0.7053701	0	0	0
+renal_paper_specimen	all	RC18	metabolite	MetaRidge	0.3061759	0.3143374	689	85172	0.7169811	0.0108959	0.002468699	0.02002561
+renal_paper_specimen	all	RC18	metabolite	UnitedMet	0.2482816	0.2336026	689	85172	0.6153846	-0.04699838	-0.06498557	-0.02625531
+renal_paper_specimen	all	RC18	metabolite	DeepKernel-MetaRidge v2	0.3121996	0.3144648	689	85172	0.7140784	0.01691959	0.008240203	0.02763717
+renal_paper_specimen	all	RC18	metabolite	RankNet-RidgeReadout	0.2927902	0.3077314	689	85172	0.7039187	-0.002489834	-0.01667769	0.01425537
+renal_paper_specimen	all	RC18	metabolite	DeepKernel-MetaRidge	0.311004	0.3198577	689	85172	0.712627	0.01572403	0.008832873	0.02427609
+renal_paper_specimen	all	RC20	metabolite	Ridge	0.3095352	0.3184416	705	48179	0.6368794	0	0	0
+renal_paper_specimen	all	RC20	metabolite	MetaRidge	0.3409074	0.3590612	705	48179	0.6851064	0.0313722	0.01021461	0.06167519
+renal_paper_specimen	all	RC20	metabolite	UnitedMet	0.2901872	0.3032671	705	48179	0.5985816	-0.01934802	-0.033419	-0.0006242628
+renal_paper_specimen	all	RC20	metabolite	DeepKernel-MetaRidge v2	0.3282838	0.3603286	705	48179	0.6695035	0.01874861	-0.005735453	0.04986663
+renal_paper_specimen	all	RC20	metabolite	RankNet-RidgeReadout	0.3150338	0.3487902	705	48179	0.6468085	0.005498594	-0.02517569	0.04242306
+renal_paper_specimen	all	RC20	metabolite	DeepKernel-MetaRidge	0.3258914	0.3479152	705	48179	0.6879433	0.01635622	-0.004156773	0.03960744
+renal_paper_specimen	verified	RC18	metabolite	Ridge	0.3167985	0.344818	278	34590	0.7410072	0	0	0
+renal_paper_specimen	verified	RC18	metabolite	MetaRidge	0.3291186	0.3496634	278	34590	0.7517986	0.01232011	0.004054786	0.02247395
+renal_paper_specimen	verified	RC18	metabolite	UnitedMet	0.2478546	0.2500951	278	34590	0.6402878	-0.06894386	-0.09412951	-0.04167664
+renal_paper_specimen	verified	RC18	metabolite	DeepKernel-MetaRidge v2	0.3327922	0.3546584	278	34590	0.7374101	0.01599371	0.005846476	0.02764303
+renal_paper_specimen	verified	RC18	metabolite	RankNet-RidgeReadout	0.3104938	0.3373821	278	34590	0.7302158	-0.006304712	-0.02174047	0.01170618
+renal_paper_specimen	verified	RC18	metabolite	DeepKernel-MetaRidge	0.3322934	0.352418	278	34590	0.7374101	0.0154949	0.006857026	0.02515224
+renal_paper_specimen	verified	RC20	metabolite	Ridge	0.3204075	0.3267806	279	19472	0.655914	0	0	0
+renal_paper_specimen	verified	RC20	metabolite	MetaRidge	0.3596527	0.3785373	279	19472	0.7096774	0.03924525	0.0154243	0.07336929
+renal_paper_specimen	verified	RC20	metabolite	UnitedMet	0.2960209	0.3206562	279	19472	0.6200717	-0.02438658	-0.04746052	-0.0001660015
+renal_paper_specimen	verified	RC20	metabolite	DeepKernel-MetaRidge v2	0.3435779	0.37419	279	19472	0.6810036	0.0231704	-0.005675479	0.05576686
+renal_paper_specimen	verified	RC20	metabolite	RankNet-RidgeReadout	0.3316184	0.3596858	279	19472	0.6666667	0.01121089	-0.02356669	0.05386373
+renal_paper_specimen	verified	RC20	metabolite	DeepKernel-MetaRidge	0.3357394	0.3549902	279	19472	0.6917563	0.01533195	-0.00820594	0.04042764
+renal_strict_donor	all	CPTAC	metabolite	Ridge	0.2953779	0.3138055	155	7750	0.5548387	0	0	0
+renal_strict_donor	all	CPTAC	metabolite	MetaRidge	0.2841197	0.3212965	155	7750	0.5548387	-0.01125818	-0.02573423	0.003830413
+renal_strict_donor	all	CPTAC	metabolite	UnitedMet	0.2462319	0.259928	155	7750	0.4516129	-0.049146	-0.07476117	-0.02211074
+renal_strict_donor	all	CPTAC	metabolite	DeepKernel-MetaRidge v2	0.3108717	0.3446339	155	7750	0.5935484	0.01549378	-0.0002533072	0.03166816
+renal_strict_donor	all	CPTAC	metabolite	RankNet-RidgeReadout	0.2937855	0.315054	155	7750	0.5806452	-0.001592379	-0.02708109	0.02109808
+renal_strict_donor	all	CPTAC	metabolite	DeepKernel-MetaRidge	0.3048851	0.3248499	155	7750	0.5870968	0.009507184	-0.007129869	0.02654039
+renal_strict_donor	all	CPTAC_val	metabolite	Ridge	0.3479015	0.4024745	129	7196	0.6744186	0	0	0
+renal_strict_donor	all	CPTAC_val	metabolite	MetaRidge	0.3541569	0.4068219	129	7196	0.6511628	0.006255393	-0.006691688	0.02000847
+renal_strict_donor	all	CPTAC_val	metabolite	UnitedMet	0.2631215	0.2719645	129	7196	0.5271318	-0.08478001	-0.111694	-0.05789563
+renal_strict_donor	all	CPTAC_val	metabolite	DeepKernel-MetaRidge v2	0.3643065	0.4350872	129	7196	0.6976744	0.01640502	0.002625588	0.0302685
+renal_strict_donor	all	CPTAC_val	metabolite	RankNet-RidgeReadout	0.338311	0.3677564	129	7196	0.6589147	-0.009590487	-0.03130979	0.012882
+renal_strict_donor	all	CPTAC_val	metabolite	DeepKernel-MetaRidge	0.3657149	0.4266475	129	7196	0.7131783	0.01781336	0.003717302	0.03217458
+renal_strict_donor	all	RC18	metabolite	Ridge	0.2004844	0.2102358	676	11190	0.08579882	0	0	0
+renal_strict_donor	all	RC18	metabolite	MetaRidge	0.1999661	0.2086535	676	11190	0.09319527	-0.0005182649	-0.01267614	0.0120634
+renal_strict_donor	all	RC18	metabolite	UnitedMet	0.1698723	0.1740196	676	11190	0.0147929	-0.03061207	-0.05746871	-0.001143342
+renal_strict_donor	all	RC18	metabolite	DeepKernel-MetaRidge v2	0.204698	0.2169118	676	11190	0.1005917	0.004213657	-0.02145036	0.02722562
+renal_strict_donor	all	RC18	metabolite	RankNet-RidgeReadout	0.1657755	0.1862745	676	11190	0.07692308	-0.03470889	-0.06822559	-0.002316508
+renal_strict_donor	all	RC18	metabolite	DeepKernel-MetaRidge	0.2069636	0.2303922	676	11190	0.09171598	0.006479244	-0.01133669	0.0227439
+renal_strict_donor	all	RC20	metabolite	Ridge	0.2262472	0.2556922	684	8128	0.05701754	0	0	0
+renal_strict_donor	all	RC20	metabolite	MetaRidge	0.2006079	0.2309715	684	8128	0.007309942	-0.02563933	-0.05646342	0.007263966
+renal_strict_donor	all	RC20	metabolite	UnitedMet	0.1799254	0.2082228	684	8128	0.01169591	-0.04632178	-0.08470319	-0.000767969
+renal_strict_donor	all	RC20	metabolite	DeepKernel-MetaRidge v2	0.2309942	0.2657343	684	8128	0.04385965	0.004746935	-0.01746291	0.02376323
+renal_strict_donor	all	RC20	metabolite	RankNet-RidgeReadout	0.2214273	0.2362193	684	8128	0.05701754	-0.004819896	-0.05125587	0.03829745
+renal_strict_donor	all	RC20	metabolite	DeepKernel-MetaRidge	0.2289993	0.2587413	684	8128	0.04093567	0.002752108	-0.02133217	0.02401228
+renal_strict_donor	verified	RC18	metabolite	Ridge	0.2140477	0.2397303	272	4495	0.09558824	0	0	0
+renal_strict_donor	verified	RC18	metabolite	MetaRidge	0.2109989	0.2248663	272	4495	0.09926471	-0.00304881	-0.01931546	0.01532846
+renal_strict_donor	verified	RC18	metabolite	UnitedMet	0.1725685	0.1710605	272	4495	0.007352941	-0.04147918	-0.07651222	-0.001782368
+renal_strict_donor	verified	RC18	metabolite	DeepKernel-MetaRidge v2	0.2219346	0.2254902	272	4495	0.1433824	0.007886938	-0.03147341	0.04084556
+renal_strict_donor	verified	RC18	metabolite	RankNet-RidgeReadout	0.1953664	0.2164247	272	4495	0.08823529	-0.01868131	-0.06011111	0.02555018
+renal_strict_donor	verified	RC18	metabolite	DeepKernel-MetaRidge	0.2234112	0.2427215	272	4495	0.08455882	0.009363486	-0.0189711	0.03689968
+renal_strict_donor	verified	RC20	metabolite	Ridge	0.2636056	0.2972028	272	3237	0.08088235	0	0	0
+renal_strict_donor	verified	RC20	metabolite	MetaRidge	0.2065763	0.2416766	272	3237	0	-0.0570293	-0.1095225	-0.003678952
+renal_strict_donor	verified	RC20	metabolite	UnitedMet	0.1926782	0.2027972	272	3237	0.01470588	-0.0709274	-0.1253592	0.00525319
+renal_strict_donor	verified	RC20	metabolite	DeepKernel-MetaRidge v2	0.2609002	0.295715	272	3237	0.06617647	-0.002705466	-0.02821746	0.02523285
+renal_strict_donor	verified	RC20	metabolite	RankNet-RidgeReadout	0.2593994	0.2867133	272	3237	0.07720588	-0.004206273	-0.05553942	0.05279811
+renal_strict_donor	verified	RC20	metabolite	DeepKernel-MetaRidge	0.2435183	0.2747115	272	3237	0.07352941	-0.02008731	-0.06347729	0.0236997
+gaze_cohort_paper_specimen	all	RC18	metabolite	Ridge	0.3053399	0.344818	178	22193	0.7303371	0	0	0
+gaze_cohort_paper_specimen	all	RC18	metabolite	MetaRidge	0.3109311	0.3317255	178	22193	0.741573	0.005591214	-0.004421802	0.01736302
+gaze_cohort_paper_specimen	all	RC18	metabolite	UnitedMet	0.2325928	0.2356764	178	22193	0.6516854	-0.07274706	-0.10166	-0.04101892
+gaze_cohort_paper_specimen	all	RC18	metabolite	GAZE frozen	0.02459121	0.02001569	178	22193	0.2921348	-0.2807487	-0.3175848	-0.2387164
+gaze_cohort_paper_specimen	all	RC18	metabolite	DeepKernel-MetaRidge v2	0.3188085	0.34954	178	22193	0.7134831	0.01346858	0.002046462	0.02670849
+gaze_cohort_paper_specimen	all	RC18	metabolite	RankNet-RidgeReadout	0.2941955	0.3284138	178	22193	0.7247191	-0.0111444	-0.02787579	0.01036545
+gaze_cohort_paper_specimen	all	RC18	metabolite	DeepKernel-MetaRidge	0.3184457	0.3440828	178	22193	0.7247191	0.01310586	0.003365941	0.02392671
+gaze_cohort_paper_specimen	all	RC20	metabolite	Ridge	0.3118355	0.3063841	179	12486	0.6424581	0	0	0
+gaze_cohort_paper_specimen	all	RC20	metabolite	MetaRidge	0.3598518	0.3652325	179	12486	0.6927374	0.04801627	0.01693472	0.09261622
+gaze_cohort_paper_specimen	all	RC20	metabolite	UnitedMet	0.2875281	0.3183049	179	12486	0.6201117	-0.0243074	-0.05357354	0.01149571
+gaze_cohort_paper_specimen	all	RC20	metabolite	GAZE frozen	0.01017481	-0.02012303	179	12486	0.2011173	-0.3016607	-0.372893	-0.2164935
+gaze_cohort_paper_specimen	all	RC20	metabolite	DeepKernel-MetaRidge v2	0.3412258	0.3611483	179	12486	0.6815642	0.02939035	-0.004433464	0.06687874
+gaze_cohort_paper_specimen	all	RC20	metabolite	RankNet-RidgeReadout	0.3308076	0.3571292	179	12486	0.6703911	0.01897207	-0.02218012	0.06883367
+gaze_cohort_paper_specimen	all	RC20	metabolite	DeepKernel-MetaRidge	0.3278127	0.3321941	179	12486	0.6927374	0.01597725	-0.01090556	0.0453908
+gaze_cohort_paper_specimen	verified	RC18	metabolite	Ridge	0.3053399	0.344818	178	22193	0.7303371	0	0	0
+gaze_cohort_paper_specimen	verified	RC18	metabolite	MetaRidge	0.3109311	0.3317255	178	22193	0.741573	0.005591214	-0.004421802	0.01736302
+gaze_cohort_paper_specimen	verified	RC18	metabolite	UnitedMet	0.2325928	0.2356764	178	22193	0.6516854	-0.07274706	-0.10166	-0.04101892
+gaze_cohort_paper_specimen	verified	RC18	metabolite	GAZE frozen	0.02459121	0.02001569	178	22193	0.2921348	-0.2807487	-0.3175848	-0.2387164
+gaze_cohort_paper_specimen	verified	RC18	metabolite	DeepKernel-MetaRidge v2	0.3188085	0.34954	178	22193	0.7134831	0.01346858	0.002046462	0.02670849
+gaze_cohort_paper_specimen	verified	RC18	metabolite	RankNet-RidgeReadout	0.2941955	0.3284138	178	22193	0.7247191	-0.0111444	-0.02787579	0.01036545
+gaze_cohort_paper_specimen	verified	RC18	metabolite	DeepKernel-MetaRidge	0.3184457	0.3440828	178	22193	0.7247191	0.01310586	0.003365941	0.02392671
+gaze_cohort_paper_specimen	verified	RC20	metabolite	Ridge	0.3118355	0.3063841	179	12486	0.6424581	0	0	0
+gaze_cohort_paper_specimen	verified	RC20	metabolite	MetaRidge	0.3598518	0.3652325	179	12486	0.6927374	0.04801627	0.01693472	0.09261622
+gaze_cohort_paper_specimen	verified	RC20	metabolite	UnitedMet	0.2875281	0.3183049	179	12486	0.6201117	-0.0243074	-0.05357354	0.01149571
+gaze_cohort_paper_specimen	verified	RC20	metabolite	GAZE frozen	0.01017481	-0.02012303	179	12486	0.2011173	-0.3016607	-0.372893	-0.2164935
+gaze_cohort_paper_specimen	verified	RC20	metabolite	DeepKernel-MetaRidge v2	0.3412258	0.3611483	179	12486	0.6815642	0.02939035	-0.004433464	0.06687874
+gaze_cohort_paper_specimen	verified	RC20	metabolite	RankNet-RidgeReadout	0.3308076	0.3571292	179	12486	0.6703911	0.01897207	-0.02218012	0.06883367
+gaze_cohort_paper_specimen	verified	RC20	metabolite	DeepKernel-MetaRidge	0.3278127	0.3321941	179	12486	0.6927374	0.01597725	-0.01090556	0.0453908
+gaze_cohort_strict_donor	all	RC18	metabolite	Ridge	0.2120404	0.25	173	2860	0.06358382	0	0	0
+gaze_cohort_strict_donor	all	RC18	metabolite	MetaRidge	0.2026956	0.2426471	173	2860	0.06358382	-0.009344808	-0.03056339	0.01545187
+gaze_cohort_strict_donor	all	RC18	metabolite	UnitedMet	0.1669843	0.1643164	173	2860	0.005780347	-0.04505611	-0.09260984	0.009823211
+gaze_cohort_strict_donor	all	RC18	metabolite	GAZE frozen	0.01847397	0.05027591	173	2860	0.005780347	-0.1935665	-0.2554652	-0.1073829
+gaze_cohort_strict_donor	all	RC18	metabolite	DeepKernel-MetaRidge v2	0.2214145	0.2230392	173	2860	0.150289	0.009374026	-0.03121558	0.04751506
+gaze_cohort_strict_donor	all	RC18	metabolite	RankNet-RidgeReadout	0.1961933	0.2197802	173	2860	0.1098266	-0.01584709	-0.0519006	0.02561856
+gaze_cohort_strict_donor	all	RC18	metabolite	DeepKernel-MetaRidge	0.218361	0.2426471	173	2860	0.0867052	0.006320597	-0.02104296	0.03629531
+gaze_cohort_strict_donor	all	RC20	metabolite	Ridge	0.2645924	0.2937063	173	2060	0.07514451	0	0	0
+gaze_cohort_strict_donor	all	RC20	metabolite	MetaRidge	0.1888576	0.2027972	173	2060	0	-0.07573486	-0.1376307	-0.0126434
+gaze_cohort_strict_donor	all	RC20	metabolite	UnitedMet	0.1970451	0.2027972	173	2060	0.005780347	-0.06754738	-0.1392203	0.01914267
+gaze_cohort_strict_donor	all	RC20	metabolite	GAZE frozen	0.05639496	0.02727273	173	2060	0.01156069	-0.2081975	-0.2889724	-0.09683804
+gaze_cohort_strict_donor	all	RC20	metabolite	DeepKernel-MetaRidge v2	0.2654886	0.3076923	173	2060	0.04046243	0.0008961964	-0.03131425	0.03363571
+gaze_cohort_strict_donor	all	RC20	metabolite	RankNet-RidgeReadout	0.2696509	0.2797203	173	2060	0.0867052	0.005058425	-0.04977865	0.06921413
+gaze_cohort_strict_donor	all	RC20	metabolite	DeepKernel-MetaRidge	0.2365421	0.2657343	173	2060	0.04046243	-0.02805034	-0.07563889	0.02484107
+gaze_cohort_strict_donor	verified	RC18	metabolite	Ridge	0.2120404	0.25	173	2860	0.06358382	0	0	0
+gaze_cohort_strict_donor	verified	RC18	metabolite	MetaRidge	0.2026956	0.2426471	173	2860	0.06358382	-0.009344808	-0.03056339	0.01545187
+gaze_cohort_strict_donor	verified	RC18	metabolite	UnitedMet	0.1669843	0.1643164	173	2860	0.005780347	-0.04505611	-0.09260984	0.009823211
+gaze_cohort_strict_donor	verified	RC18	metabolite	GAZE frozen	0.01847397	0.05027591	173	2860	0.005780347	-0.1935665	-0.2554652	-0.1073829
+gaze_cohort_strict_donor	verified	RC18	metabolite	DeepKernel-MetaRidge v2	0.2214145	0.2230392	173	2860	0.150289	0.009374026	-0.03121558	0.04751506
+gaze_cohort_strict_donor	verified	RC18	metabolite	RankNet-RidgeReadout	0.1961933	0.2197802	173	2860	0.1098266	-0.01584709	-0.0519006	0.02561856
+gaze_cohort_strict_donor	verified	RC18	metabolite	DeepKernel-MetaRidge	0.218361	0.2426471	173	2860	0.0867052	0.006320597	-0.02104296	0.03629531
+gaze_cohort_strict_donor	verified	RC20	metabolite	Ridge	0.2645924	0.2937063	173	2060	0.07514451	0	0	0
+gaze_cohort_strict_donor	verified	RC20	metabolite	MetaRidge	0.1888576	0.2027972	173	2060	0	-0.07573486	-0.1376307	-0.0126434
+gaze_cohort_strict_donor	verified	RC20	metabolite	UnitedMet	0.1970451	0.2027972	173	2060	0.005780347	-0.06754738	-0.1392203	0.01914267
+gaze_cohort_strict_donor	verified	RC20	metabolite	GAZE frozen	0.05639496	0.02727273	173	2060	0.01156069	-0.2081975	-0.2889724	-0.09683804
+gaze_cohort_strict_donor	verified	RC20	metabolite	DeepKernel-MetaRidge v2	0.2654886	0.3076923	173	2060	0.04046243	0.0008961964	-0.03131425	0.03363571
+gaze_cohort_strict_donor	verified	RC20	metabolite	RankNet-RidgeReadout	0.2696509	0.2797203	173	2060	0.0867052	0.005058425	-0.04977865	0.06921413
+gaze_cohort_strict_donor	verified	RC20	metabolite	DeepKernel-MetaRidge	0.2365421	0.2657343	173	2060	0.04046243	-0.02805034	-0.07563889	0.02484107
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	Ridge	0.1879151	0.188144	15	1974	0.6666667	0	0	0
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	MetaRidge	0.1728836	0.2064384	15	1974	0.6	-0.01503155	-0.04348832	0.01559598
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	UnitedMet	0.1780161	0.2057029	15	1974	0.6666667	-0.009898994	-0.0787396	0.04517723
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	GAZE frozen	0.04735405	0.02537977	15	1974	0.2	-0.1405611	-0.2360492	-0.05659082
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	DeepKernel-MetaRidge v2	0.185685	0.1164979	15	1974	0.4666667	-0.002230095	-0.02468661	0.02060367
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	RankNet-RidgeReadout	0.1471487	0.1403304	15	1974	0.4	-0.0407664	-0.08520989	5.750964e-05
+gaze_cohort_plus_targets_paper_specimen	all	RC18	metabolite	DeepKernel-MetaRidge	0.1926636	0.2051845	15	1974	0.6	0.004748484	-0.01847486	0.03469304
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	Ridge	0.192364	0.1919617	15	1113	0.4	0	0	0
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	MetaRidge	0.2080519	0.1833493	15	1113	0.2666667	0.01568793	-0.03571703	0.07870771
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	UnitedMet	0.1647557	0.1759125	15	1113	0.2666667	-0.02760827	-0.09567308	0.03600977
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	GAZE frozen	-0.05038728	-0.01375256	15	1113	0.06666667	-0.2427512	-0.3611892	-0.0964886
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	DeepKernel-MetaRidge v2	0.1986646	0.2301846	15	1113	0.5333333	0.00630065	-0.04756135	0.06585869
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	RankNet-RidgeReadout	0.1718294	0.2219002	15	1113	0.5333333	-0.02053459	-0.1041053	0.08248779
+gaze_cohort_plus_targets_paper_specimen	all	RC20	metabolite	DeepKernel-MetaRidge	0.1954115	0.2284839	15	1113	0.4666667	0.003047572	-0.04744149	0.05739507
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	Ridge	0.1879151	0.188144	15	1974	0.6666667	0	0	0
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	MetaRidge	0.1728836	0.2064384	15	1974	0.6	-0.01503155	-0.04348832	0.01559598
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	UnitedMet	0.1780161	0.2057029	15	1974	0.6666667	-0.009898994	-0.0787396	0.04517723
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	GAZE frozen	0.04735405	0.02537977	15	1974	0.2	-0.1405611	-0.2360492	-0.05659082
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	DeepKernel-MetaRidge v2	0.185685	0.1164979	15	1974	0.4666667	-0.002230095	-0.02468661	0.02060367
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	RankNet-RidgeReadout	0.1471487	0.1403304	15	1974	0.4	-0.0407664	-0.08520989	5.750964e-05
+gaze_cohort_plus_targets_paper_specimen	verified	RC18	metabolite	DeepKernel-MetaRidge	0.1926636	0.2051845	15	1974	0.6	0.004748484	-0.01847486	0.03469304
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	Ridge	0.192364	0.1919617	15	1113	0.4	0	0	0
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	MetaRidge	0.2080519	0.1833493	15	1113	0.2666667	0.01568793	-0.03571703	0.07870771
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	UnitedMet	0.1647557	0.1759125	15	1113	0.2666667	-0.02760827	-0.09567308	0.03600977
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	GAZE frozen	-0.05038728	-0.01375256	15	1113	0.06666667	-0.2427512	-0.3611892	-0.0964886
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	DeepKernel-MetaRidge v2	0.1986646	0.2301846	15	1113	0.5333333	0.00630065	-0.04756135	0.06585869
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	RankNet-RidgeReadout	0.1718294	0.2219002	15	1113	0.5333333	-0.02053459	-0.1041053	0.08248779
+gaze_cohort_plus_targets_paper_specimen	verified	RC20	metabolite	DeepKernel-MetaRidge	0.1954115	0.2284839	15	1113	0.4666667	0.003047572	-0.04744149	0.05739507
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	Ridge	0.09533223	0.1330044	14	238	0.07142857	0	0	0
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	MetaRidge	0.08807418	0.192402	14	238	0.07142857	-0.007258051	-0.07728749	0.06171283
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	UnitedMet	0.1393909	0.1740196	14	238	0.07142857	0.04405862	-0.09177685	0.173991
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	GAZE frozen	0.05078008	0.1004902	14	238	0	-0.04455215	-0.2253878	0.1438021
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	DeepKernel-MetaRidge v2	0.09332338	0.1421569	14	238	0.07142857	-0.002008849	-0.08362084	0.08871226
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	RankNet-RidgeReadout	0.02748997	0.0747549	14	238	0	-0.06784227	-0.1902502	0.06967353
+gaze_cohort_plus_targets_strict_donor	all	RC18	metabolite	DeepKernel-MetaRidge	0.06679743	0.1066545	14	238	0	-0.0285348	-0.1141043	0.05870298
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	Ridge	0.1874869	0.2132867	14	168	0.07142857	0	0	0
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	MetaRidge	0.1034807	0.1785423	14	168	0	-0.08400627	-0.2220654	0.06853951
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	UnitedMet	0.0344918	0.05944056	14	168	0	-0.1529951	-0.3412278	0.03769929
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	GAZE frozen	-0.01030586	0.02797203	14	168	0	-0.1977928	-0.3940806	-0.0212467
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	DeepKernel-MetaRidge v2	0.2322154	0.2097902	14	168	0.1428571	0.0447285	-0.1026563	0.1640222
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	RankNet-RidgeReadout	0.2266675	0.1837411	14	168	0.07142857	0.03918058	-0.1145258	0.1935864
+gaze_cohort_plus_targets_strict_donor	all	RC20	metabolite	DeepKernel-MetaRidge	0.1657214	0.1538462	14	168	0	-0.02176548	-0.1362262	0.0861912
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	Ridge	0.09533223	0.1330044	14	238	0.07142857	0	0	0
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	MetaRidge	0.08807418	0.192402	14	238	0.07142857	-0.007258051	-0.07728749	0.06171283
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	UnitedMet	0.1393909	0.1740196	14	238	0.07142857	0.04405862	-0.09177685	0.173991
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	GAZE frozen	0.05078008	0.1004902	14	238	0	-0.04455215	-0.2253878	0.1438021
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	DeepKernel-MetaRidge v2	0.09332338	0.1421569	14	238	0.07142857	-0.002008849	-0.08362084	0.08871226
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	RankNet-RidgeReadout	0.02748997	0.0747549	14	238	0	-0.06784227	-0.1902502	0.06967353
+gaze_cohort_plus_targets_strict_donor	verified	RC18	metabolite	DeepKernel-MetaRidge	0.06679743	0.1066545	14	238	0	-0.0285348	-0.1141043	0.05870298
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	Ridge	0.1874869	0.2132867	14	168	0.07142857	0	0	0
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	MetaRidge	0.1034807	0.1785423	14	168	0	-0.08400627	-0.2220654	0.06853951
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	UnitedMet	0.0344918	0.05944056	14	168	0	-0.1529951	-0.3412278	0.03769929
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	GAZE frozen	-0.01030586	0.02797203	14	168	0	-0.1977928	-0.3940806	-0.0212467
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	DeepKernel-MetaRidge v2	0.2322154	0.2097902	14	168	0.1428571	0.0447285	-0.1026563	0.1640222
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	RankNet-RidgeReadout	0.2266675	0.1837411	14	168	0.07142857	0.03918058	-0.1145258	0.1935864
+gaze_cohort_plus_targets_strict_donor	verified	RC20	metabolite	DeepKernel-MetaRidge	0.1657214	0.1538462	14	168	0	-0.02176548	-0.1362262	0.0861912

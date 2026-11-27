@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
@@ -48,6 +49,25 @@ class MetricsTest(unittest.TestCase):
         self.assertAlmostEqual(main["mean_rho"], 0.)
         self.assertAlmostEqual(main["paired_delta"], 1.)
         np.testing.assert_allclose(main["paired_ci95"], contrast["paired_ci95"])
+
+    def test_specimen_points_can_use_donor_bootstrap_blocks(self):
+        from course_benchmark import metrics
+
+        panel = example(size=12)
+        panel.bootstrap_donors = panel.donors.copy()
+        panel.bootstrap_donors[1] = panel.bootstrap_donors[0]
+        original = metrics.donor_draws
+
+        def check(clusters, studies, n, seed):
+            draws, counts = original(clusters, studies, n, seed)
+            np.testing.assert_array_equal(draws["panel"][:, 0], draws["panel"][:, 1])
+            self.assertEqual(counts["study"], 11)
+            return draws, counts
+
+        with patch.object(metrics, "donor_draws", check):
+            observed = evaluate([panel], boot=32)["targets"]
+        self.assertEqual(observed[0]["n"], 12)
+        self.assertEqual(observed[0]["donors"], 12)
 
     def test_bh_preserves_order_and_positive_fraction(self):
         np.testing.assert_allclose(bh([.04,.001,.03,.3]), [.053333333,.004,.053333333,.3])

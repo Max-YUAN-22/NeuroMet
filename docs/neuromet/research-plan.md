@@ -9,11 +9,12 @@ Test whether plaque-associated, region-specific glial metabolic programs in Alzh
 - Preserve the Max-YUAN-22/Meta-COMPASS `main` snapshot, history, and team provenance. Record collaborator reuse terms and third-party data/code licenses before public release.
 - Catalog GSE152506 section, animal, age, genotype, sex, region, coordinate, and plaque fields. Reproduce SpaTemGRN's eight selected sections, then assess the full 20. Investigate its reported 6-month expression anomaly using raw counts before adopting a correction.
 - Select measured metabolomics with documented compound identities, compatible brain tissue, biological replicates, assay coverage, missingness, and access rights. Bulk tissue can validate region/donor-level signals, not spot-level abundance.
+- Follow the [public-data validation plan](public-data-validation.md) for independent mouse RNA and plaque validation, human RNA replication, and measured chemistry at the available resolution. Use new controlled-access requests only for a defined endpoint that requires otherwise unavailable linked fields.
 
 ## Phase 1: evaluation
 
 - Define discovery, model-selection, and locked external sets by **animal/donor**. Keep all sections from one specimen together. Avoid label and pretraining exposure across folds. If an age/genotype cell has one animal, report descriptive maps only.
-- Primary endpoint: prediction of measured, exactly mapped metabolite/lipid ranks or abundance. Report target coverage, per-compound and per-donor metrics, paired biological-unit uncertainty, and multiple-testing control. Freeze mapping and comparisons before external scoring.
+- Initial endpoints: transfer of prespecified RNA contrasts and orthogonal checks of identified lipids at their measured resolution. The supervised prediction endpoint requires aligned RNA and chemistry from independent animals or donors. Report target coverage, per-compound and per-unit metrics, paired biological-unit uncertainty, and multiple-testing control. Freeze mapping and comparisons before external scoring.
 - Controls: training-fold mean, raw RNA Ridge, matched-size local RNA kernel, GPR/Human-GEM pathway kernel, and relevant region/age-only or shuffled-prior controls. Adapt RankNet/DeepKernel only if chemistry and sample size justify them. Use identical targets, folds, input exposure, and fit budgets.
 - Do not interpret inferred metabolic scores as measured concentration or flux.
 

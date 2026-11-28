@@ -9,8 +9,10 @@ This is an input ledger, not a list of completed analyses. Store downloaded data
 | [GSE174321](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174321) | Four 5xFAD/WT mouse spatial RNA sections at 3 and 7 months; SpaTemGRN used it as a batch-correction reference | Audit preprocessing dependency | Different AD model and age scheme; cannot be untouched external validation if used for correction |
 | [GSE233208](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233208) | [Metadata audit](gse233208-metadata-audit.json) found 80 unique mouse sample IDs across six public sheets and 97 Mouse_Visium GEO records. At 12M, two sample sheets label mice `5X?`. | Independent mouse RNA stage replication | Confirm the two 12M labels with the published table or authors, join the processed expression object by sample ID and harmonize regions. The published cohort includes human spatial RNA with a [metadata correction notice](https://github.com/swaruplabUCI/DSAD_Spatial_Miyoshi_Morabito_2024). |
 | [GSE168137](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168137) | 5xFAD and WT cortex and hippocampus bulk RNA at 4, 8, 12 and 18 months. After excluding two conflicting genotype IDs, 188 tissue profiles from 94 paired groups entered the [RNA pilot](plaque-region-and-bulk-rna-pilot.md). | Independent cross-model check of RNA direction | Spatial localization and measured lipid validation require additional paired assays. |
-| Measured metabolomics | **Not yet selected or verified** | Primary validation endpoint | Species, region, AD/control status, donor count, spatial resolution, compound identity, standards, registration, access |
-| Independent human AD cohort | **Not yet selected or verified** | External biological replication | Donor metadata, pathology, region, sex/age, assay and rights |
+| [GSE263791](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263791) / [GSE263789](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263789) | Public CosMx plaque-stained sections and Stereo-seq from the same independent AppNL-G-F study | Cross-platform and plaque-neighborhood RNA replication | Confirm animal/field map, region coverage, panel overlap and plaque registration |
+| [GSE318590](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318590) | Public early-stage AppNL-G-F/WT posterior-cortex CosMx, with 16 mouse IDs in eight capture records | Early-stage spatial and cell-type RNA replication | Confirm the field-to-mouse and pathology links in the processed object |
+| Measured metabolomics | Public mouse spatial MSI, sorted brain-cell measurements and human bulk tissue chemistry nominated in the [validation ledger](public-data-validation.md). OpenFISH pairing is already audited. | Orthogonal measured chemistry and a technical paired benchmark | Independent spatial RNA/MSI pair coverage, compound IDs, sample linkage and applied access terms |
+| Independent human AD cohorts | Public GSE233208 human spatial RNA, GSE269906 prefrontal Stereo-seq and SEA-AD processed cell-resolved RNA with pathology and donor metadata | Donor-level external biological replication | Corrected annotations, brain regions, ortholog and donor-level joins |
 
 ## SpaTemGRN's selected GSE152506 sections
 
@@ -25,7 +27,7 @@ With one representative section per genotype and age in SpaTemGRN, spot-level co
 
 The [source registry](../../configs/neuromet/gse152506_sources.json) pins URLs, the SpaTemGRN commit, and checksums. The [audit script](../../scripts/audit_gse152506.py) verifies those files and the selected-spot joins. GEO matrices and SpaTemGRN reference files remain outside Git.
 
-See the [clinical and spatial access plan](cohort-access-and-endpoints.md) for ADNI, AIBL, SCAN/NACC, ROSMAP and paired spatial lipidomics.
+See the [public-data validation plan](public-data-validation.md) for the analysis order and the [access plan](cohort-access-and-endpoints.md) for existing clinical access and conditional requests.
 
 ### Reproduce the GSE233208 metadata audit
 

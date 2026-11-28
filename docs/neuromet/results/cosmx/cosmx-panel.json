@@ -1,0 +1,61 @@
+{
+  "panel": {
+    "Complement": [
+      "C1qa",
+      "C3"
+    ],
+    "Glial lipid state": [
+      "Apoe",
+      "Trem2",
+      "Gfap",
+      "Ugt8a"
+    ],
+    "Hexb": [
+      "Hexb"
+    ]
+  },
+  "cell_markers": {
+    "Microglia": [
+      "P2ry12",
+      "Tmem119",
+      "Cx3cr1",
+      "Csf1r",
+      "C1qb",
+      "C1qc"
+    ],
+    "Astrocytes": [
+      "Aldh1l1",
+      "Aldoc",
+      "Aqp4",
+      "Slc1a2",
+      "Slc1a3",
+      "Glul"
+    ],
+    "Oligodendrocytes": [
+      "Mag",
+      "Mog",
+      "Mobp",
+      "Olig2"
+    ],
+    "Neurons": [
+      "Rbfox3",
+      "Syt1",
+      "Slc17a7",
+      "Gad1",
+      "Gad2"
+    ],
+    "Vascular": [
+      "Pecam1",
+      "Cldn5",
+      "Kdr",
+      "Rgs5",
+      "Pdgfrb"
+    ],
+    "OPCs": [
+      "Pdgfra",
+      "Vcan",
+      "Sox6",
+      "Olig2"
+    ]
+  }
+}

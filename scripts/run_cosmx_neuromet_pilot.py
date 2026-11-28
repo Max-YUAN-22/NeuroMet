@@ -125,13 +125,60 @@ def summarize(cells, endpoints):
     return {endpoint: float(scaled[genes].mean()) for endpoint, genes in endpoints.items()}
 
 
-def early_tables(root, soft, panel, cell_markers):
+def load_author_annotations(path):
+    columns = ["Run_Tissue_name", "fov", "cell_ID", "brain_ID", "cell_types_rc", "genotype", "age"]
+    if path.suffix.lower() == ".rds":
+        # Read the original Seurat metadata without converting expression or image slots.
+        import rdata
+
+        entry = rdata.parser.parse_file(path).object.attributes
+        while entry is not None and entry.value is not None:
+            tag = entry.tag.referenced_object or entry.tag
+            value, entry = entry.value
+            if tag.value.value == b"meta.data":
+                author = rdata.conversion.convert(value)[columns].copy()
+                break
+        else:
+            raise ValueError(f"No meta.data slot in {path}")
+    else:
+        author = pd.read_csv(path, usecols=columns)
+    ids = author.cell_ID.str.extract(r"^c_\d+_(\d+)_(\d+)$").astype(int)
+    if not ids[0].eq(author.fov).all():
+        raise ValueError("Author cell IDs disagree with the FOV column")
+    author["cell_ID"] = ids[1]
+    return author
+
+
+def join_author_capture(cells, author, capture, genotype, age):
+    subset = author[author.Run_Tissue_name == capture]
+    expected_genotype = "WT" if genotype == "WT" else "AD"
+    expected_age = {"3-4": "4m", "6-8": "8m"}[age]
+    if set(subset.genotype) != {expected_genotype} or set(subset.age) != {expected_age}:
+        raise ValueError(f"GEO and author stage or genotype disagree for {capture}")
+    joined = cells.merge(subset[[*KEYS, "brain_ID", "cell_types_rc"]],
+                         on=KEYS, validate="one_to_one")
+    if (len(joined) / len(subset) < .98 or joined.brain_ID.nunique() != 2
+            or not joined.groupby("Mouse").brain_ID.nunique().eq(1).all()
+            or not joined.groupby("brain_ID").Mouse.nunique().eq(1).all()):
+        raise ValueError(f"Author cell and animal annotations failed to align for {capture}")
+    joined["Mouse"] = joined.brain_ID
+    joined["Cell type"] = joined.cell_types_rc.map({"MGL": "Microglia", "ASTRO": "Astrocytes"})
+    return joined
+
+
+def early_tables(root, soft, panel, cell_markers, author=None):
     rows, audit = [], []
     for accession, info in dataset_samples(soft).items():
         cells, cell_audit, endpoints = load_capture(root, accession, panel, cell_markers)
         genotype = "WT" if info["genotype"] == "WT" else "App"
         age = info["age"].split()[0]
         cell_audit.update(age=age, genotype=genotype, title=info["title"])
+        if author is not None:
+            filename = path_for(root, accession, "metadata_file.csv.gz").name
+            capture = filename.split("_", 1)[1].removesuffix("_metadata_file.csv.gz")
+            cells = join_author_capture(cells, author, capture, genotype, age)
+            cell_audit.update(author_matched_cells=len(cells), author_mice=sorted(cells.Mouse.unique()))
+            endpoints.update({f"gene:{gene}": [gene] for gene in sorted(set(sum(panel.values(), [])))})
         audit.append(cell_audit)
         for (mouse, cell_type), group in cells.groupby(["Mouse", "Cell type"]):
             if cell_type not in CELL_TYPES or len(group) < 20:
@@ -297,6 +344,8 @@ def main():
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--soft-dir", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--author-annotations", type=Path,
+                        help="GSE318590 Seurat .rds (requires rdata) or its exported metadata CSV")
     parser.add_argument("--part", choices=("early", "late", "both"), default="both")
     parser.add_argument("--quantile", type=float, default=.90)
     parser.add_argument("--trim-negative", action="store_true")
@@ -320,9 +369,12 @@ def main():
         cell_markers["Microglia"] = [g for g in cell_markers["Microglia"] if g not in {"C1qb", "C1qc"}]
     audit = {}
     if args.part in ("early", "both"):
-        early, audit["early"] = early_tables(args.data, args.soft_dir / "GSE318590_family.soft.gz", panel, cell_markers)
-        early.to_csv(args.output / "gse318590-pilot-mouse-scores.csv", index=False)
-        plot_early(early, args.output / "gse318590-early-glial-rna.png")
+        author = load_author_annotations(args.author_annotations) if args.author_annotations else None
+        early, audit["early"] = early_tables(args.data, args.soft_dir / "GSE318590_family.soft.gz",
+                                            panel, cell_markers, author)
+        version = "author-annotated" if author is not None else "pilot"
+        early.to_csv(args.output / f"gse318590-{version}-mouse-scores.csv", index=False)
+        plot_early(early, args.output / "gse318590-early-glial-rna.png", author_labels=author is not None)
         means = early.groupby(["Age", "Cell type", "Genotype"])[list(ENDPOINTS)].mean()
         print("Early App minus WT\n", (means.xs("App",level="Genotype")-means.xs("WT",level="Genotype")).round(3))
     if args.part in ("late", "both"):

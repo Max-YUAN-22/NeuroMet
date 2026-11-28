@@ -2,7 +2,13 @@
 
 Spatial immunometabolic modeling and therapeutic target discovery in Alzheimer's disease.
 
-**Status: research preparation.** No Alzheimer disease metabolite prediction, therapeutic target, or treatment effect has yet been validated by this repository.
+**Status: exploratory spatial RNA analyses.** Validation against measured lipids and therapeutic testing are planned.
+
+## Latest results
+
+[Figure 1 (PDF)](docs/neuromet/figures/NeuroMet-Figure1.pdf) · [Figure caption](docs/neuromet/figures/NeuroMet-Figure1-caption.md) · [Analysis and reproducibility](docs/neuromet/cosmx-pilot.md) · [Derived results](docs/neuromet/results/cosmx/)
+
+[![NeuroMet Figure 1 showing study design and public CosMx results](docs/neuromet/figures/NeuroMet-Figure1.png)](docs/neuromet/figures/NeuroMet-Figure1.pdf)
 
 ## Research question
 

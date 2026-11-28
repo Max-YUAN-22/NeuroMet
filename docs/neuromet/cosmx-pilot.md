@@ -16,11 +16,19 @@ The frozen panel is reduced to assayed genes. The complement score uses C1qa and
 
 ## Reproduce
 
+The [Figure 1 preview](figures/NeuroMet-Figure1.png), [vector PDF](figures/NeuroMet-Figure1.pdf), [caption](figures/NeuroMet-Figure1-caption.md) and [derived tables](results/cosmx/) accompany these results. Install NumPy, pandas, SciPy, Matplotlib and Pillow. Reading the Seurat file directly also requires `rdata` and enough memory to parse the serialized object. The same option accepts an exported `meta.data` CSV.
+
 ```bash
 python3 scripts/run_cosmx_neuromet_pilot.py \
   --data /path/to/geo_cosmx \
   --soft-dir /path/to/geo_family_soft_files \
+  --author-annotations /path/to/GSE318590_seu_object_fin.rds \
   --output /path/to/results
+
+python3 scripts/render_cosmx_figure1.py \
+  --data /path/to/geo_cosmx \
+  --results /path/to/results \
+  --output /path/to/figures
 ```
 
 Late sensitivity runs use `--part late --quantile .95`, `--part late --trim-negative` and `--part late --near 30 --far 65` in separate output directories. Marker sensitivity uses `--omit-complement-markers`. GEO supplements should retain the original file names. Keep the expression and image files outside Git.

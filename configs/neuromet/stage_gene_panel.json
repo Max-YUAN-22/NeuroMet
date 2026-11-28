@@ -1,0 +1,10 @@
+{
+  "purpose": "Predefined exploratory RNA stage panel; no prognosis or metabolite outcome labels",
+  "programs": {
+    "complement": ["C1qa", "C4a", "C4b", "C3"],
+    "lysosome_ganglioside": ["Hexa", "Hexb", "Ctsa", "Glb1", "Asah1"],
+    "glial_lipid_state": ["Apoe", "Trem2", "Gfap", "Abca1", "Pld4", "Ugt8a"],
+    "myelin": ["Mbp", "Plp1"],
+    "synapse": ["Syp", "Snap25"]
+  }
+}

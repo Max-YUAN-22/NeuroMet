@@ -58,6 +58,7 @@ def summarize(logcpm: Path, soft: Path, panel_path: Path) -> dict:
         raise ValueError("Unexpected section/spot coverage")
     slide_results = {}
     grouped: dict[tuple[str, str], list[str]] = defaultdict(list)
+    animal_slides: dict[str, list[str]] = defaultdict(list)
     for slide in sorted(samples):
         sample = samples[slide]
         if sample["genotype"] not in ("TG", "WT") or sample["age"] not in ("3M", "6M", "12M", "18M"):
@@ -65,9 +66,12 @@ def summarize(logcpm: Path, soft: Path, panel_path: Path) -> dict:
         arm = "AD" if sample["genotype"] == "TG" else sample["genotype"]
         age = sample["age"]
         grouped[(age, arm)].append(slide)
+        animal = slide.split("_", 1)[0]
+        animal_slides[animal].append(slide)
         slide_results[slide] = {
             "age": age,
             "genotype": arm,
+            "inferred_animal_prefix": animal,
             "spot_count": len(by_slide[slide][genes[0]]),
             "median_logcpm": {
                 gene: round(statistics.median(by_slide[slide][gene]), 6)
@@ -83,17 +87,41 @@ def summarize(logcpm: Path, soft: Path, panel_path: Path) -> dict:
                 for gene in genes
             },
         }
+    if len(animal_slides) != 12:
+        raise ValueError(f"Expected 12 inferred animal prefixes, found {len(animal_slides)}")
+    animal_results = {}
+    for animal, slides in sorted(animal_slides.items()):
+        contexts = {(slide_results[s]["age"], slide_results[s]["genotype"]) for s in slides}
+        if len(contexts) != 1 or len(slides) not in (1, 2):
+            raise ValueError(f"Inconsistent section grouping for prefix {animal}")
+        age, arm = contexts.pop()
+        animal_results[animal] = {
+            "age": age,
+            "genotype": arm,
+            "slides": sorted(slides),
+            "mean_of_slide_means": {
+                gene: round(statistics.mean(slide_results[s]["mean_logcpm"][gene] for s in slides), 6)
+                for gene in genes
+            },
+        }
     stage_results = {}
     for (age, arm), slides in sorted(grouped.items()):
+        animals = sorted({slide_results[s]["inferred_animal_prefix"] for s in slides})
         stage_results[f"{arm}_{age}"] = {
             "slide_count": len(slides),
             "slides": sorted(slides),
+            "inferred_animal_count": len(animals),
+            "inferred_animals": animals,
             "mean_of_slide_medians": {
                 gene: round(statistics.mean(slide_results[s]["median_logcpm"][gene] for s in slides), 6)
                 for gene in genes
             },
             "mean_of_slide_means": {
                 gene: round(statistics.mean(slide_results[s]["mean_logcpm"][gene] for s in slides), 6)
+                for gene in genes
+            },
+            "mean_of_inferred_animal_means": {
+                gene: round(statistics.mean(animal_results[a]["mean_of_slide_means"][gene] for a in animals), 6)
                 for gene in genes
             },
             "mean_of_slide_fractions_above_zero": {
@@ -108,12 +136,14 @@ def summarize(logcpm: Path, soft: Path, panel_path: Path) -> dict:
         "panel": panel,
         "spot_count": len(spot_ids),
         "slide_count": len(slide_results),
+        "inferred_animal_count": len(animal_results),
         "slides": slide_results,
+        "inferred_animals": animal_results,
         "stages": stage_results,
         "limitations": [
             "Ages are cross-sectional; these are not repeated measurements of the same animals.",
-            "GEO metadata lacks explicit animal IDs.",
-            "Each genotype has only one slide at 6M and 12M; no population inference from stage contrasts.",
+            "Animal grouping uses slide-name prefixes and the original study's 12-mouse design; GEO SOFT lacks explicit animal IDs and the map awaits Table S1 verification.",
+            "Each genotype has only one animal/slide at 6M and 12M; 3M and 18M have two inferred animals per genotype. No population inference from these summaries.",
             "The 6M expression anomaly reported by SpaTemGRN is not corrected here.",
             "RNA medians are neither measured metabolites nor clinical prognosis labels.",
         ],

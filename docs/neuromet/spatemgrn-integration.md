@@ -2,7 +2,7 @@
 
 ## What can be reused now
 
-NeuroMet contains the original Meta-COMPASS code and history. Its RNA Ridge, GPR/Human-GEM and neural components provide candidate implementations and matched baselines. They were developed/evaluated outside Alzheimer brain tissue; neither their trained parameters nor their reported performance transfer automatically. Existing `fit_predict` methods require measured metabolite targets `y` and biological donor identifiers. GSE152506 supplies neither metabolite targets nor explicit animal IDs.
+NeuroMet contains the original Meta-COMPASS code and history. Its RNA Ridge, GPR/Human-GEM and neural components provide candidate implementations and matched baselines. They were developed/evaluated outside Alzheimer brain tissue; neither their trained parameters nor their reported performance transfer automatically. Existing `fit_predict` methods require measured metabolite targets `y` and biological donor identifiers. GSE152506 supplies no metabolite targets; the original study reports 12 mice, but GEO SOFT lacks an explicit section-to-animal field.
 
 SpaTemGRN's [paper](https://doi.org/10.64898/2026.07.28.738702) and [MIT-licensed code](https://github.com/yibingjiang/SpaTemGRN) supply a spatial-temporal GRN reference, processed 56-gene expression and metadata for eight selected GSE152506 sections. Its two-stage conditional VAE first learns a global putative network, then estimates target-specific networks using spatial and earlier-stage weighting. Its reported edges are oriented statistical dependencies, not causal regulation. Its age series consists of different animals/sections, not longitudinal observations of the same brain.
 
@@ -27,7 +27,7 @@ The script verifies file checksums, GEO slide metadata, selected spot IDs, ages,
 
 ## Next analysis gates
 
-1. Resolve section-to-animal IDs from the original study before defining animal-level train/test splits. Until then, use GSE152506 for descriptive maps and preprocessing development only.
+1. Confirm the 12 inferred animal groups from section-name prefixes against the original study's Table S1 before defining animal-level train/test splits. The 6M/12M groups each have one animal per genotype, so even a confirmed map will not make those ages suitable for within-stage population inference. Until then, use GSE152506 for descriptive maps and preprocessing development only.
 2. Build a mouse-gene to metabolic-reaction mapping with pinned identifiers and orthology rules; preserve unmapped genes and metabolites in the coverage report. Train any mapping or normalization inside folds.
 3. Acquire measured brain metabolomics or lipidomics with compatible species, region/stage, sample identity, and chemical annotation. If only bulk tissue is available, compare at the matched animal/region level, not per spot.
 4. Pre-register identical held-out units and measured targets for age/region-only, RNA Ridge, GPR/pathway, and adapted neural comparisons. Report calibration, target coverage, animal-level uncertainty and external replication.

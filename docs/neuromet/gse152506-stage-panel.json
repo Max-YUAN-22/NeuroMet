@@ -40,10 +40,12 @@
   },
   "spot_count": 10327,
   "slide_count": 20,
+  "inferred_animal_count": 12,
   "slides": {
     "B02_D1": {
       "age": "3M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B02",
       "spot_count": 582,
       "median_logcpm": {
         "Abca1": 3.637112,
@@ -112,6 +114,7 @@
     "B02_E1": {
       "age": "3M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B02",
       "spot_count": 582,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -180,6 +183,7 @@
     "B03_C2": {
       "age": "3M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B03",
       "spot_count": 554,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -248,6 +252,7 @@
     "B03_D2": {
       "age": "3M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B03",
       "spot_count": 559,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -316,6 +321,7 @@
     "B04_D1": {
       "age": "18M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B04",
       "spot_count": 485,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -384,6 +390,7 @@
     "B04_E1": {
       "age": "18M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B04",
       "spot_count": 531,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -452,6 +459,7 @@
     "B05_D2": {
       "age": "18M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B05",
       "spot_count": 530,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -520,6 +528,7 @@
     "B05_E2": {
       "age": "18M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B05",
       "spot_count": 511,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -588,6 +597,7 @@
     "B06_E1": {
       "age": "12M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B06",
       "spot_count": 447,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -656,6 +666,7 @@
     "B07_C2": {
       "age": "6M",
       "genotype": "WT",
+      "inferred_animal_prefix": "B07",
       "spot_count": 537,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -724,6 +735,7 @@
     "N02_C1": {
       "age": "3M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N02",
       "spot_count": 511,
       "median_logcpm": {
         "Abca1": 4.484678,
@@ -792,6 +804,7 @@
     "N02_D1": {
       "age": "3M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N02",
       "spot_count": 488,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -860,6 +873,7 @@
     "N03_C2": {
       "age": "3M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N03",
       "spot_count": 456,
       "median_logcpm": {
         "Abca1": 4.63298,
@@ -928,6 +942,7 @@
     "N03_D2": {
       "age": "3M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N03",
       "spot_count": 560,
       "median_logcpm": {
         "Abca1": 4.552473,
@@ -996,6 +1011,7 @@
     "N04_D1": {
       "age": "18M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N04",
       "spot_count": 460,
       "median_logcpm": {
         "Abca1": 4.921091,
@@ -1064,6 +1080,7 @@
     "N04_E1": {
       "age": "18M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N04",
       "spot_count": 490,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -1132,6 +1149,7 @@
     "N05_C2": {
       "age": "18M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N05",
       "spot_count": 523,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -1200,6 +1218,7 @@
     "N05_D2": {
       "age": "18M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N05",
       "spot_count": 555,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -1268,6 +1287,7 @@
     "N06_D2": {
       "age": "12M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N06",
       "spot_count": 488,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -1336,6 +1356,7 @@
     "N07_C1": {
       "age": "6M",
       "genotype": "AD",
+      "inferred_animal_prefix": "N07",
       "spot_count": 478,
       "median_logcpm": {
         "Abca1": 2.982974,
@@ -1402,11 +1423,361 @@
       }
     }
   },
+  "inferred_animals": {
+    "B02": {
+      "age": "3M",
+      "genotype": "WT",
+      "slides": [
+        "B02_D1",
+        "B02_E1"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.205143,
+        "Apoe": 10.603844,
+        "Asah1": 5.371935,
+        "C1qa": 4.737669,
+        "C3": 3.066476,
+        "C4a": 3.523353,
+        "C4b": 3.768671,
+        "Ctsa": 5.816394,
+        "Gfap": 5.300235,
+        "Glb1": 3.999344,
+        "Hexa": 5.734673,
+        "Hexb": 5.913633,
+        "Mbp": 10.842275,
+        "Pld4": 3.45081,
+        "Plp1": 10.52821,
+        "Snap25": 10.96279,
+        "Syp": 7.942003,
+        "Trem2": 3.929,
+        "Ugt8a": 5.498093
+      }
+    },
+    "B03": {
+      "age": "3M",
+      "genotype": "WT",
+      "slides": [
+        "B03_C2",
+        "B03_D2"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.127933,
+        "Apoe": 10.545932,
+        "Asah1": 5.420581,
+        "C1qa": 4.810474,
+        "C3": 3.07946,
+        "C4a": 3.399418,
+        "C4b": 3.743439,
+        "Ctsa": 5.65824,
+        "Gfap": 5.660073,
+        "Glb1": 3.962686,
+        "Hexa": 5.539947,
+        "Hexb": 5.793679,
+        "Mbp": 10.813562,
+        "Pld4": 3.386986,
+        "Plp1": 10.416881,
+        "Snap25": 11.101827,
+        "Syp": 8.083292,
+        "Trem2": 3.759571,
+        "Ugt8a": 5.276267
+      }
+    },
+    "B04": {
+      "age": "18M",
+      "genotype": "WT",
+      "slides": [
+        "B04_D1",
+        "B04_E1"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 3.943692,
+        "Apoe": 10.67157,
+        "Asah1": 4.627127,
+        "C1qa": 4.514059,
+        "C3": 3.045306,
+        "C4a": 3.694223,
+        "C4b": 4.136767,
+        "Ctsa": 4.821823,
+        "Gfap": 5.34252,
+        "Glb1": 3.444999,
+        "Hexa": 4.738789,
+        "Hexb": 5.408752,
+        "Mbp": 11.250896,
+        "Pld4": 3.330805,
+        "Plp1": 10.315839,
+        "Snap25": 11.039378,
+        "Syp": 7.3855,
+        "Trem2": 3.722549,
+        "Ugt8a": 5.261292
+      }
+    },
+    "B05": {
+      "age": "18M",
+      "genotype": "WT",
+      "slides": [
+        "B05_D2",
+        "B05_E2"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 3.959292,
+        "Apoe": 10.487564,
+        "Asah1": 4.6784,
+        "C1qa": 4.46347,
+        "C3": 3.08627,
+        "C4a": 3.702199,
+        "C4b": 4.127781,
+        "Ctsa": 4.7343,
+        "Gfap": 5.470436,
+        "Glb1": 3.611808,
+        "Hexa": 4.723199,
+        "Hexb": 5.363625,
+        "Mbp": 11.207673,
+        "Pld4": 3.28689,
+        "Plp1": 10.127697,
+        "Snap25": 11.042313,
+        "Syp": 7.312003,
+        "Trem2": 3.684392,
+        "Ugt8a": 5.365436
+      }
+    },
+    "B06": {
+      "age": "12M",
+      "genotype": "WT",
+      "slides": [
+        "B06_E1"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 3.876323,
+        "Apoe": 10.363881,
+        "Asah1": 4.619727,
+        "C1qa": 4.109074,
+        "C3": 3.107656,
+        "C4a": 3.518163,
+        "C4b": 3.716236,
+        "Ctsa": 4.470232,
+        "Gfap": 5.116314,
+        "Glb1": 3.335152,
+        "Hexa": 4.588898,
+        "Hexb": 5.032794,
+        "Mbp": 11.225453,
+        "Pld4": 3.161746,
+        "Plp1": 10.245822,
+        "Snap25": 11.251021,
+        "Syp": 6.984836,
+        "Trem2": 3.464379,
+        "Ugt8a": 4.898352
+      }
+    },
+    "B07": {
+      "age": "6M",
+      "genotype": "WT",
+      "slides": [
+        "B07_C2"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 3.66307,
+        "Apoe": 10.236684,
+        "Asah1": 4.727865,
+        "C1qa": 3.938349,
+        "C3": 3.033624,
+        "C4a": 3.261528,
+        "C4b": 3.429522,
+        "Ctsa": 4.211865,
+        "Gfap": 4.180431,
+        "Glb1": 3.399082,
+        "Hexa": 4.211748,
+        "Hexb": 4.844169,
+        "Mbp": 10.847936,
+        "Pld4": 3.252215,
+        "Plp1": 9.597496,
+        "Snap25": 10.38455,
+        "Syp": 5.494702,
+        "Trem2": 3.433489,
+        "Ugt8a": 4.723744
+      }
+    },
+    "N02": {
+      "age": "3M",
+      "genotype": "AD",
+      "slides": [
+        "N02_C1",
+        "N02_D1"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.163994,
+        "Apoe": 10.382772,
+        "Asah1": 5.132465,
+        "C1qa": 4.665998,
+        "C3": 3.063551,
+        "C4a": 3.347595,
+        "C4b": 3.681808,
+        "Ctsa": 5.259454,
+        "Gfap": 5.478877,
+        "Glb1": 3.817473,
+        "Hexa": 5.178389,
+        "Hexb": 5.936423,
+        "Mbp": 11.368679,
+        "Pld4": 3.421775,
+        "Plp1": 10.766233,
+        "Snap25": 11.00998,
+        "Syp": 7.616435,
+        "Trem2": 3.75966,
+        "Ugt8a": 6.157194
+      }
+    },
+    "N03": {
+      "age": "3M",
+      "genotype": "AD",
+      "slides": [
+        "N03_C2",
+        "N03_D2"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.323105,
+        "Apoe": 10.458357,
+        "Asah1": 5.476562,
+        "C1qa": 5.129826,
+        "C3": 3.049687,
+        "C4a": 3.506058,
+        "C4b": 3.835526,
+        "Ctsa": 5.607203,
+        "Gfap": 5.70502,
+        "Glb1": 3.993739,
+        "Hexa": 5.533088,
+        "Hexb": 6.17785,
+        "Mbp": 11.255869,
+        "Pld4": 3.466998,
+        "Plp1": 10.89619,
+        "Snap25": 11.265273,
+        "Syp": 8.03408,
+        "Trem2": 4.118018,
+        "Ugt8a": 6.095
+      }
+    },
+    "N04": {
+      "age": "18M",
+      "genotype": "AD",
+      "slides": [
+        "N04_D1",
+        "N04_E1"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.447797,
+        "Apoe": 11.167025,
+        "Asah1": 5.456837,
+        "C1qa": 6.882173,
+        "C3": 3.157128,
+        "C4a": 5.833403,
+        "C4b": 6.94109,
+        "Ctsa": 6.203238,
+        "Gfap": 8.158352,
+        "Glb1": 3.912667,
+        "Hexa": 6.546196,
+        "Hexb": 7.374019,
+        "Mbp": 11.6817,
+        "Pld4": 3.777072,
+        "Plp1": 11.005288,
+        "Snap25": 11.001931,
+        "Syp": 7.696744,
+        "Trem2": 6.232232,
+        "Ugt8a": 6.234276
+      }
+    },
+    "N05": {
+      "age": "18M",
+      "genotype": "AD",
+      "slides": [
+        "N05_C2",
+        "N05_D2"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.151546,
+        "Apoe": 10.919242,
+        "Asah1": 5.198396,
+        "C1qa": 6.731508,
+        "C3": 3.096024,
+        "C4a": 5.596123,
+        "C4b": 6.532977,
+        "Ctsa": 5.942547,
+        "Gfap": 7.824601,
+        "Glb1": 3.950831,
+        "Hexa": 6.354129,
+        "Hexb": 7.184901,
+        "Mbp": 11.190524,
+        "Pld4": 3.71425,
+        "Plp1": 10.421653,
+        "Snap25": 11.097496,
+        "Syp": 7.745512,
+        "Trem2": 5.985638,
+        "Ugt8a": 5.45939
+      }
+    },
+    "N06": {
+      "age": "12M",
+      "genotype": "AD",
+      "slides": [
+        "N06_D2"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.05054,
+        "Apoe": 11.196334,
+        "Asah1": 5.534437,
+        "C1qa": 6.020615,
+        "C3": 3.158303,
+        "C4a": 5.00611,
+        "C4b": 5.656008,
+        "Ctsa": 5.821493,
+        "Gfap": 7.569391,
+        "Glb1": 3.919395,
+        "Hexa": 6.098473,
+        "Hexb": 6.912068,
+        "Mbp": 11.407925,
+        "Pld4": 3.594318,
+        "Plp1": 10.385841,
+        "Snap25": 11.083827,
+        "Syp": 7.438032,
+        "Trem2": 5.736176,
+        "Ugt8a": 4.911024
+      }
+    },
+    "N07": {
+      "age": "6M",
+      "genotype": "AD",
+      "slides": [
+        "N07_C1"
+      ],
+      "mean_of_slide_means": {
+        "Abca1": 4.131358,
+        "Apoe": 9.620797,
+        "Asah1": 4.208079,
+        "C1qa": 4.140657,
+        "C3": 3.023311,
+        "C4a": 3.407059,
+        "C4b": 3.599998,
+        "Ctsa": 4.37958,
+        "Gfap": 5.391147,
+        "Glb1": 3.399086,
+        "Hexa": 4.244138,
+        "Hexb": 5.029314,
+        "Mbp": 10.404147,
+        "Pld4": 3.122582,
+        "Plp1": 9.834908,
+        "Snap25": 9.967146,
+        "Syp": 5.888593,
+        "Trem2": 3.659575,
+        "Ugt8a": 4.858062
+      }
+    }
+  },
   "stages": {
     "AD_12M": {
       "slide_count": 1,
       "slides": [
         "N06_D2"
+      ],
+      "inferred_animal_count": 1,
+      "inferred_animals": [
+        "N06"
       ],
       "mean_of_slide_medians": {
         "Abca1": 2.982974,
@@ -1430,6 +1801,27 @@
         "Ugt8a": 5.459345
       },
       "mean_of_slide_means": {
+        "Abca1": 4.05054,
+        "Apoe": 11.196334,
+        "Asah1": 5.534437,
+        "C1qa": 6.020615,
+        "C3": 3.158303,
+        "C4a": 5.00611,
+        "C4b": 5.656008,
+        "Ctsa": 5.821493,
+        "Gfap": 7.569391,
+        "Glb1": 3.919395,
+        "Hexa": 6.098473,
+        "Hexb": 6.912068,
+        "Mbp": 11.407925,
+        "Pld4": 3.594318,
+        "Plp1": 10.385841,
+        "Snap25": 11.083827,
+        "Syp": 7.438032,
+        "Trem2": 5.736176,
+        "Ugt8a": 4.911024
+      },
+      "mean_of_inferred_animal_means": {
         "Abca1": 4.05054,
         "Apoe": 11.196334,
         "Asah1": 5.534437,
@@ -1478,6 +1870,10 @@
       "slides": [
         "B06_E1"
       ],
+      "inferred_animal_count": 1,
+      "inferred_animals": [
+        "B06"
+      ],
       "mean_of_slide_medians": {
         "Abca1": 2.982974,
         "Apoe": 10.42574,
@@ -1500,6 +1896,27 @@
         "Ugt8a": 5.289243
       },
       "mean_of_slide_means": {
+        "Abca1": 3.876323,
+        "Apoe": 10.363881,
+        "Asah1": 4.619727,
+        "C1qa": 4.109074,
+        "C3": 3.107656,
+        "C4a": 3.518163,
+        "C4b": 3.716236,
+        "Ctsa": 4.470232,
+        "Gfap": 5.116314,
+        "Glb1": 3.335152,
+        "Hexa": 4.588898,
+        "Hexb": 5.032794,
+        "Mbp": 11.225453,
+        "Pld4": 3.161746,
+        "Plp1": 10.245822,
+        "Snap25": 11.251021,
+        "Syp": 6.984836,
+        "Trem2": 3.464379,
+        "Ugt8a": 4.898352
+      },
+      "mean_of_inferred_animal_means": {
         "Abca1": 3.876323,
         "Apoe": 10.363881,
         "Asah1": 4.619727,
@@ -1551,6 +1968,11 @@
         "N05_C2",
         "N05_D2"
       ],
+      "inferred_animal_count": 2,
+      "inferred_animals": [
+        "N04",
+        "N05"
+      ],
       "mean_of_slide_medians": {
         "Abca1": 3.467503,
         "Apoe": 11.042909,
@@ -1593,6 +2015,27 @@
         "Trem2": 6.108935,
         "Ugt8a": 5.846833
       },
+      "mean_of_inferred_animal_means": {
+        "Abca1": 4.299671,
+        "Apoe": 11.043133,
+        "Asah1": 5.327616,
+        "C1qa": 6.80684,
+        "C3": 3.126576,
+        "C4a": 5.714763,
+        "C4b": 6.737033,
+        "Ctsa": 6.072893,
+        "Gfap": 7.991477,
+        "Glb1": 3.931749,
+        "Hexa": 6.450163,
+        "Hexb": 7.27946,
+        "Mbp": 11.436112,
+        "Pld4": 3.745661,
+        "Plp1": 10.71347,
+        "Snap25": 11.049713,
+        "Syp": 7.721128,
+        "Trem2": 6.108935,
+        "Ugt8a": 5.846833
+      },
       "mean_of_slide_fractions_above_zero": {
         "Abca1": 1.0,
         "Apoe": 1.0,
@@ -1623,6 +2066,11 @@
         "B04_E1",
         "B05_D2",
         "B05_E2"
+      ],
+      "inferred_animal_count": 2,
+      "inferred_animals": [
+        "B04",
+        "B05"
       ],
       "mean_of_slide_medians": {
         "Abca1": 2.982974,
@@ -1666,6 +2114,27 @@
         "Trem2": 3.70347,
         "Ugt8a": 5.313364
       },
+      "mean_of_inferred_animal_means": {
+        "Abca1": 3.951492,
+        "Apoe": 10.579567,
+        "Asah1": 4.652763,
+        "C1qa": 4.488765,
+        "C3": 3.065788,
+        "C4a": 3.698211,
+        "C4b": 4.132274,
+        "Ctsa": 4.778061,
+        "Gfap": 5.406478,
+        "Glb1": 3.528404,
+        "Hexa": 4.730994,
+        "Hexb": 5.386188,
+        "Mbp": 11.229284,
+        "Pld4": 3.308847,
+        "Plp1": 10.221768,
+        "Snap25": 11.040845,
+        "Syp": 7.348752,
+        "Trem2": 3.70347,
+        "Ugt8a": 5.313364
+      },
       "mean_of_slide_fractions_above_zero": {
         "Abca1": 1.0,
         "Apoe": 1.0,
@@ -1696,6 +2165,11 @@
         "N02_D1",
         "N03_C2",
         "N03_D2"
+      ],
+      "inferred_animal_count": 2,
+      "inferred_animals": [
+        "N02",
+        "N03"
       ],
       "mean_of_slide_medians": {
         "Abca1": 4.163276,
@@ -1739,6 +2213,27 @@
         "Trem2": 3.938839,
         "Ugt8a": 6.126097
       },
+      "mean_of_inferred_animal_means": {
+        "Abca1": 4.24355,
+        "Apoe": 10.420564,
+        "Asah1": 5.304514,
+        "C1qa": 4.897912,
+        "C3": 3.056619,
+        "C4a": 3.426826,
+        "C4b": 3.758667,
+        "Ctsa": 5.433329,
+        "Gfap": 5.591948,
+        "Glb1": 3.905606,
+        "Hexa": 5.355739,
+        "Hexb": 6.057137,
+        "Mbp": 11.312274,
+        "Pld4": 3.444386,
+        "Plp1": 10.831212,
+        "Snap25": 11.137626,
+        "Syp": 7.825257,
+        "Trem2": 3.938839,
+        "Ugt8a": 6.126097
+      },
       "mean_of_slide_fractions_above_zero": {
         "Abca1": 1.0,
         "Apoe": 1.0,
@@ -1769,6 +2264,11 @@
         "B02_E1",
         "B03_C2",
         "B03_D2"
+      ],
+      "inferred_animal_count": 2,
+      "inferred_animals": [
+        "B02",
+        "B03"
       ],
       "mean_of_slide_medians": {
         "Abca1": 3.146508,
@@ -1812,6 +2312,27 @@
         "Trem2": 3.844286,
         "Ugt8a": 5.38718
       },
+      "mean_of_inferred_animal_means": {
+        "Abca1": 4.166538,
+        "Apoe": 10.574888,
+        "Asah1": 5.396258,
+        "C1qa": 4.774071,
+        "C3": 3.072968,
+        "C4a": 3.461386,
+        "C4b": 3.756055,
+        "Ctsa": 5.737317,
+        "Gfap": 5.480154,
+        "Glb1": 3.981015,
+        "Hexa": 5.63731,
+        "Hexb": 5.853656,
+        "Mbp": 10.827918,
+        "Pld4": 3.418898,
+        "Plp1": 10.472545,
+        "Snap25": 11.032308,
+        "Syp": 8.012647,
+        "Trem2": 3.844285,
+        "Ugt8a": 5.38718
+      },
       "mean_of_slide_fractions_above_zero": {
         "Abca1": 1.0,
         "Apoe": 1.0,
@@ -1840,6 +2361,10 @@
       "slides": [
         "N07_C1"
       ],
+      "inferred_animal_count": 1,
+      "inferred_animals": [
+        "N07"
+      ],
       "mean_of_slide_medians": {
         "Abca1": 2.982974,
         "Apoe": 9.688504,
@@ -1862,6 +2387,27 @@
         "Ugt8a": 5.207509
       },
       "mean_of_slide_means": {
+        "Abca1": 4.131358,
+        "Apoe": 9.620797,
+        "Asah1": 4.208079,
+        "C1qa": 4.140657,
+        "C3": 3.023311,
+        "C4a": 3.407059,
+        "C4b": 3.599998,
+        "Ctsa": 4.37958,
+        "Gfap": 5.391147,
+        "Glb1": 3.399086,
+        "Hexa": 4.244138,
+        "Hexb": 5.029314,
+        "Mbp": 10.404147,
+        "Pld4": 3.122582,
+        "Plp1": 9.834908,
+        "Snap25": 9.967146,
+        "Syp": 5.888593,
+        "Trem2": 3.659575,
+        "Ugt8a": 4.858062
+      },
+      "mean_of_inferred_animal_means": {
         "Abca1": 4.131358,
         "Apoe": 9.620797,
         "Asah1": 4.208079,
@@ -1910,6 +2456,10 @@
       "slides": [
         "B07_C2"
       ],
+      "inferred_animal_count": 1,
+      "inferred_animals": [
+        "B07"
+      ],
       "mean_of_slide_medians": {
         "Abca1": 2.982974,
         "Apoe": 10.342703,
@@ -1932,6 +2482,27 @@
         "Ugt8a": 2.982974
       },
       "mean_of_slide_means": {
+        "Abca1": 3.66307,
+        "Apoe": 10.236684,
+        "Asah1": 4.727865,
+        "C1qa": 3.938349,
+        "C3": 3.033624,
+        "C4a": 3.261528,
+        "C4b": 3.429522,
+        "Ctsa": 4.211865,
+        "Gfap": 4.180431,
+        "Glb1": 3.399082,
+        "Hexa": 4.211748,
+        "Hexb": 4.844169,
+        "Mbp": 10.847936,
+        "Pld4": 3.252215,
+        "Plp1": 9.597496,
+        "Snap25": 10.38455,
+        "Syp": 5.494702,
+        "Trem2": 3.433489,
+        "Ugt8a": 4.723744
+      },
+      "mean_of_inferred_animal_means": {
         "Abca1": 3.66307,
         "Apoe": 10.236684,
         "Asah1": 4.727865,
@@ -1978,8 +2549,8 @@
   },
   "limitations": [
     "Ages are cross-sectional; these are not repeated measurements of the same animals.",
-    "GEO metadata lacks explicit animal IDs.",
-    "Each genotype has only one slide at 6M and 12M; no population inference from stage contrasts.",
+    "Animal grouping uses slide-name prefixes and the original study's 12-mouse design; GEO SOFT lacks explicit animal IDs and the map awaits Table S1 verification.",
+    "Each genotype has only one animal/slide at 6M and 12M; 3M and 18M have two inferred animals per genotype. No population inference from these summaries.",
     "The 6M expression anomaly reported by SpaTemGRN is not corrected here.",
     "RNA medians are neither measured metabolites nor clinical prognosis labels."
   ]

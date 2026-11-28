@@ -11,7 +11,7 @@ python3 scripts/summarize_stage_panel.py \
 
 ## Design and calculation
 
-The GEO series contains 20 sections / 10,327 tissue spots. Section counts by genotype are 4 AD + 4 WT at 3 months, **1 + 1 at 6 months**, **1 + 1 at 12 months**, and 4 + 4 at 18 months. For each gene and section, the script calculates spot mean, median and fraction above zero from GEO's logCPM file. It then averages section means with equal section weight within each age/genotype cell. Values below are AD minus WT differences in those *section means on the supplied logCPM scale*; they are not log fold changes. No spot-level tests or unverified animal-level tests were run.
+The GEO series contains 20 sections / 10,327 tissue spots. The [original study](https://doi.org/10.1016/j.cell.2020.06.038) and a [subsequent methods account](https://pmc.ncbi.nlm.nih.gov/articles/PMC11402150/) describe **12 mice**: per genotype, two mice/two sections each at 3M and 18M, and one mouse/one section each at 6M and 12M. Section-name prefixes form exactly 12 groups matching that design; we use them as *inferred animal groups*, pending explicit Table S1 confirmation. For each gene and section, the script calculates spot mean, median and fraction above zero from GEO's logCPM file. It first averages section means within each inferred animal, then averages animals with equal weight within age/genotype. Values below are AD minus WT differences in those *animal-group means on the supplied logCPM scale*; they are not log fold changes. No spot-level or population-level tests were run.
 
 | Gene | 3M AD − WT | 18M AD − WT | Interpretation boundary |
 | --- | ---: | ---: | --- |
@@ -26,7 +26,7 @@ The GEO series contains 20 sections / 10,327 tissue spots. Section counts by gen
 | Mbp | +0.48 | +0.21 | May reflect tissue composition; does not quantify myelin integrity. |
 | Syp | −0.19 | +0.37 | **A higher whole-section Syp RNA value at 18M does not support a simple global synaptic-loss transcript claim.** Synapse number/function require direct readouts and region/cell adjustment. |
 
-At 18M, each of the four AD section means exceeds each of the four WT section means for C1qa, C4b, Gfap, Hexa, Hexb, Ctsa and Trem2. This is a descriptive range check, not a population-level effect estimate. It does not establish that the sections correspond to eight independent animals; GEO SOFT lacks explicit animal IDs. The 6M and 12M cells have no within-cell section replication, and SpaTemGRN reports a 6M expression anomaly and applies a correction. We leave those ages in the JSON for transparency but do not interpret their between-genotype differences here.
+At 18M, each of the **two inferred AD animal means** exceeds each of the two inferred WT animal means for C1qa, C4b, Gfap, Hexa, Hexb, Ctsa and Trem2. This is a descriptive range check, not a population-level effect estimate. GEO SOFT lacks explicit animal IDs, so the prefix mapping remains provisional. The 6M and 12M cells have just one mouse per genotype, and SpaTemGRN reports a 6M expression anomaly and applies a correction. We leave those ages in the JSON for transparency but do not interpret their between-genotype differences here.
 
 ## Decisions from this pass
 

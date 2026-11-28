@@ -23,6 +23,13 @@ Test whether plaque-associated, region-specific glial metabolic programs in Alzh
 - Test plaque and neuronal/synaptic associations while accounting for region, animal/donor, age, sex when available, and cell composition. Replicate direction in independent human tissue before a human AD claim.
 - Rank intervention candidates by measured metabolite support, biochemical plausibility, cell localization, human replication, perturbation availability, and safety. Require perturbation plus metabolite and functional readouts before calling a target therapeutic.
 
+## Time, progression, and prognosis: distinct endpoints
+
+- **Now: cross-sectional stage analysis.** GSE152506 samples different mouse brain sections at 3, 6, 12 and 18 months. It can describe age-associated spatial programs and test whether early/late signatures recur across available animals. It cannot observe an individual spot or animal evolve over time, and age is not itself a clinical prognosis label. In the public 20-section series, the 6- and 12-month genotype groups each have only one section, so those stage contrasts remain descriptive pending biological replication.
+- **Next: prospective biological prediction.** In a cohort with multiple animals per stage and measured outcomes, freeze an early-stage RNA/metabolite signature and predict later group-level pathology, synaptic/myelin function or cognitive performance in independently followed animals. If animals are sacrificed for brain assays, follow-up observations must come from a separate longitudinal cohort or nonterminal repeated measures; do not pretend serial sections from different mice are repeated measures of one mouse.
+- **Later: patient prognosis.** A human longitudinal dataset with baseline biomarkers and later cognitive/clinical outcomes is required to claim prognosis. The [ADNI](https://adni.loni.usc.edu/) program is a candidate for clinical outcomes, but its longitudinal measures must be checked for a valid bridge to NeuroMet's spatial lipid signature. Without matched human chemistry and outcome data, report only external association, not individual risk prediction.
+- Evaluate stage reconstruction separately from forward prediction. For genuine prognosis, define baseline time, horizon, event/continuous outcome, censoring, patient-level split, calibration and external validation before fitting. Compare to age, APOE, pathology and established biomarker baselines; never use post-baseline information as an input.
+
 ## Go/no-go gates
 
 1. **Metadata:** trustworthy animal/donor and section map; otherwise GSE152506 is descriptive only.

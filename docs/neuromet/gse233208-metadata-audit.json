@@ -1,0 +1,548 @@
+{
+  "accession": "GSE233208",
+  "status": "metadata_audit_before_expression_validation",
+  "sources": {
+    "GSE233208_pilot_samples.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_pilot_samples.csv.gz",
+      "sha256": "2a62e9218c0555955dd61add3c6c5ef98eed52893bb3dc80d3ffd0e23c9bed95"
+    },
+    "GSE233208_5XFAD_8samples.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_5XFAD_8samples.csv.gz",
+      "sha256": "89b830d91c3e8419c8a44a69933f007f58dbbcab09a7e5bc0695b55fb61eccb5"
+    },
+    "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz",
+      "sha256": "a2818e07871f41b8caa5ebb8313d107e77151db228ed0e30690962e884a4b80c"
+    },
+    "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz",
+      "sha256": "f7f1c56c831190b7d76fb501d5c4c4cde72d23c4e5819bc4c648e8035aaba888"
+    },
+    "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz",
+      "sha256": "ccea33ccab42b957eb945b8c48da1b8fc0ecd7e4e18bbb45b3cd163d0509f1eb"
+    },
+    "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/suppl/GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz",
+      "sha256": "d17909e7a9687e15dade7281bd52fdb26134eae7dce0ca6742a03c9502c5deea"
+    },
+    "GSE233208_family.soft.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE233nnn/GSE233208/soft/GSE233208_family.soft.gz",
+      "sha256": "6f9c5c7677aa9bc608fb938f623ebb874430208d2312bae1f3325ee91712d7cd"
+    }
+  },
+  "geo_records_by_group": {
+    "Human_Visium": 47,
+    "Human_snRNA-seq": 41,
+    "Mouse_Visium": 97
+  },
+  "mouse_sample_ids": 80,
+  "mouse_counts_by_age": {
+    "4mo": {
+      "WT": 10,
+      "5X": 10,
+      "5X?": 0
+    },
+    "6mo": {
+      "WT": 10,
+      "5X": 10,
+      "5X?": 0
+    },
+    "8mo": {
+      "WT": 10,
+      "5X": 10,
+      "5X?": 0
+    },
+    "12mo": {
+      "WT": 8,
+      "5X": 10,
+      "5X?": 2
+    }
+  },
+  "ambiguous_genotype_ids": [
+    "314",
+    "315"
+  ],
+  "mouse_samples": {
+    "211": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "221": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "222": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "223": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "231": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "235": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "241": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": null,
+      "source_file": "GSE233208_pilot_samples.csv.gz"
+    },
+    "242": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "311": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "313": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "314": {
+      "age": "12mo",
+      "reported_genotype": "5X?",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "315": {
+      "age": "12mo",
+      "reported_genotype": "5X?",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "321": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "331": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "332": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "333": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "342": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": null,
+      "source_file": "GSE233208_pilot_samples.csv.gz"
+    },
+    "343": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "351": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "355": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "361": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "365": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "411": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "412": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "413": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "414": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "421": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "422": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "435": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "445": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "5101": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "5105": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "5112": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "5114": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "5115": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "513": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "514": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "522": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "523": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "524": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "531": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "533": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "541": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "542": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "551": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "552": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "572": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "573": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": null,
+      "source_file": "GSE233208_pilot_samples.csv.gz"
+    },
+    "581": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "582": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "585": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "591": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "592": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": null,
+      "source_file": "GSE233208_pilot_samples.csv.gz"
+    },
+    "594": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "595": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "611": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "612": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "621": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "622": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "623": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "624": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "631": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-15-21_sample_meta.csv.gz"
+    },
+    "632": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "645": {
+      "age": "8mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "652": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    },
+    "655": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "671": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "675": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "711": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "712": {
+      "age": "12mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "714": {
+      "age": "12mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "715": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "721": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "731": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "735": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "741": {
+      "age": "6mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "751": {
+      "age": "4mo",
+      "reported_genotype": "WT",
+      "sex": "M",
+      "source_file": "GSE233208_visium_5xFAD_11-24-21_sample_meta.csv.gz"
+    },
+    "765": {
+      "age": "4mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-13-21_sample_meta.csv.gz"
+    },
+    "784": {
+      "age": "8mo",
+      "reported_genotype": "5X",
+      "sex": "F",
+      "source_file": "GSE233208_visium_5xFAD_12-20-21_sample_meta.csv.gz"
+    },
+    "785": {
+      "age": "6mo",
+      "reported_genotype": "WT",
+      "sex": "F",
+      "source_file": "GSE233208_5XFAD_8samples.csv.gz"
+    }
+  }
+}

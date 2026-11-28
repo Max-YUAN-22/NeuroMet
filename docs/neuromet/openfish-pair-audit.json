@@ -1,0 +1,42 @@
+{
+  "source": "https://zenodo.org/records/17659890",
+  "source_archive": "processed.zip",
+  "status": "paired_rows_verified",
+  "stage_panel_gene_count": 19,
+  "5xFAD": {
+    "source_files": {
+      "9AA_20_6_5xFAD_transferFISH.h5ad": "96ca130e71ecd155a22b8c5c4d75badb497ad0bf243532166edaf19b7b2c37a6",
+      "9AA_20_6_5xFAD_transferMALDI.h5ad": "7eb2bd75d411de19e880d9f7d4c22e7a143e813647a2364da0fa763f1630c116"
+    },
+    "sample_labels": [
+      "9AA_5M_20um_8um_A4"
+    ],
+    "paired_spatial_rows": 16169,
+    "rna_gene_count": 99,
+    "stage_panel_genes_present": [],
+    "maldi_ion_features": 1000,
+    "mz_range": [
+      130.04958,
+      1018.35765
+    ]
+  },
+  "Control": {
+    "source_files": {
+      "9AA_20_6_Control_transferFISH.h5ad": "aa54af52cd63f545af5d8c5e3bdaf4fb33dee9c5de2763024e6059b027d37467",
+      "9AA_20_6_Control_transferMALDI.h5ad": "db73f22622123a9d51ade062111c0ee114754ea2630e428b0b7fb49f83e2f92c"
+    },
+    "sample_labels": [
+      "9AA_5M_20um_8um_B6"
+    ],
+    "paired_spatial_rows": 18367,
+    "rna_gene_count": 99,
+    "stage_panel_genes_present": [],
+    "maldi_ion_features": 1000,
+    "mz_range": [
+      130.04958,
+      1018.35765
+    ]
+  },
+  "common_rna_genes": 99,
+  "identical_mz_label_count": 1000
+}

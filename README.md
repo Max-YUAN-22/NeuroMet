@@ -24,4 +24,4 @@ Imported methods include RNA Ridge, GPR/Human-GEM components, RankNet, and DeepK
 4. Benchmark raw RNA Ridge, GPR/pathway kernels, and adapted neural models on identical measured targets and held-out units.
 5. Advance candidate mechanisms only after independent replication and perturbation with functional readouts.
 
-See the [data inventory](docs/neuromet/data-inventory.md) and [research plan](docs/neuromet/research-plan.md). For the imported source project's reproduction instructions, see [PROJECT-OVERVIEW.md](PROJECT-OVERVIEW.md) and [SUBMISSION_README.md](SUBMISSION_README.md).
+See the [data inventory](docs/neuromet/data-inventory.md), [SpaTemGRN integration notes](docs/neuromet/spatemgrn-integration.md), and [research plan](docs/neuromet/research-plan.md). The first reproducible source audit is [scripts/audit_gse152506.py](scripts/audit_gse152506.py). For the imported source project's reproduction instructions, see [PROJECT-OVERVIEW.md](PROJECT-OVERVIEW.md) and [SUBMISSION_README.md](SUBMISSION_README.md).

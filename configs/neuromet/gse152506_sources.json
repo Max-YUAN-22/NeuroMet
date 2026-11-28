@@ -1,0 +1,21 @@
+{
+  "accession": "GSE152506",
+  "geo_soft_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152506/soft/GSE152506_family.soft.gz",
+  "geo_soft_sha256": "55b8c62c64d36fcdfd35ed500c6adb9b1f3c669b691ebe7bf6dcab907f3bd384",
+  "raw_counts_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152506/suppl/GSE152506_raw_counts.txt.gz",
+  "raw_counts_sha256": "6b6ebe44cf71bf6bfdd4f56dfb7aa190fff9ab1934f15ed08c85ee5a75e80325",
+  "logcpm_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE152nnn/GSE152506/suppl/GSE152506_logCPM_counts.txt.gz",
+  "logcpm_sha256": "603b2e667e2b577bb2df957f67d78168ef5f354b384e18453750e1719baef341",
+  "spatemgrn_url": "https://github.com/yibingjiang/SpaTemGRN",
+  "spatemgrn_commit": "596ff07603e4bed7c3759d5f8f9be0cbe02da99c",
+  "spatemgrn_files": {
+    "processed_data/ad_pig.csv": "82fef20d500a62a00593fe4a3d409809da4eb25b023620ca3a8da0d6f0e8494f",
+    "processed_data/wt_pig.csv": "c93359f9d00ed38866073eec3dbc356d3c276d072ae53f315604219605fce01f",
+    "meta_data/ad_pig_meta.csv": "f010b96dc216abd30456be0bc2021ee780440c60d12e00a3f31703db0b82778f",
+    "meta_data/wt_pig_meta.csv": "e259b99f57c871d05e4f47c8d0baadb65608e7e09bce00c018e97ecba78dca05"
+  },
+  "selected_slides": {
+    "AD": ["N02_D1", "N07_C1", "N06_D2", "N04_E1"],
+    "WT": ["B02_D1", "B07_C2", "B06_E1", "B04_D1"]
+  }
+}

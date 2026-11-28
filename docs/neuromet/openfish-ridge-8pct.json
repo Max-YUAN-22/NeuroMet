@@ -1,0 +1,105 @@
+{
+  "status": "within_section_technical_benchmark",
+  "alpha": 100.0,
+  "buffer_fraction": 0.08,
+  "target": "natural log1p of MALDI feature intensity divided by sampling area",
+  "source": "https://zenodo.org/records/17659890",
+  "sections": {
+    "5xFAD": {
+      "spatial_rows": 16169,
+      "valid_mz_features": 1000,
+      "folds": [
+        {
+          "quadrant_signs": [
+            -1,
+            -1
+          ],
+          "test_rows": 3917,
+          "train_rows": 10797,
+          "buffer_rows": 1455
+        },
+        {
+          "quadrant_signs": [
+            -1,
+            1
+          ],
+          "test_rows": 4167,
+          "train_rows": 10314,
+          "buffer_rows": 1688
+        },
+        {
+          "quadrant_signs": [
+            1,
+            -1
+          ],
+          "test_rows": 4167,
+          "train_rows": 10230,
+          "buffer_rows": 1772
+        },
+        {
+          "quadrant_signs": [
+            1,
+            1
+          ],
+          "test_rows": 3918,
+          "train_rows": 10332,
+          "buffer_rows": 1919
+        }
+      ],
+      "median_relative_mse_reduction_vs_train_mean": {
+        "train_mean": 0.0,
+        "coordinates": -0.129347,
+        "rna": 0.014438,
+        "rna_plus_coordinates": 0.002508
+      }
+    },
+    "Control": {
+      "spatial_rows": 18367,
+      "valid_mz_features": 1000,
+      "folds": [
+        {
+          "quadrant_signs": [
+            -1,
+            -1
+          ],
+          "test_rows": 4847,
+          "train_rows": 11381,
+          "buffer_rows": 2139
+        },
+        {
+          "quadrant_signs": [
+            -1,
+            1
+          ],
+          "test_rows": 4336,
+          "train_rows": 11713,
+          "buffer_rows": 2318
+        },
+        {
+          "quadrant_signs": [
+            1,
+            -1
+          ],
+          "test_rows": 4336,
+          "train_rows": 12168,
+          "buffer_rows": 1863
+        },
+        {
+          "quadrant_signs": [
+            1,
+            1
+          ],
+          "test_rows": 4848,
+          "train_rows": 11403,
+          "buffer_rows": 2116
+        }
+      ],
+      "median_relative_mse_reduction_vs_train_mean": {
+        "train_mean": 0.0,
+        "coordinates": -0.113126,
+        "rna": 0.059401,
+        "rna_plus_coordinates": -0.032836
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# NeuroMet research plan — preparation version
+
+## Question and claim boundary
+
+Test whether plaque-associated, region-specific glial metabolic programs in Alzheimer's disease are supported by measured metabolite/lipid changes and relate to neuronal or synaptic injury. This is a hypothesis, not a finding. GSE152506 supplies RNA and spatial/pathology context; it does not measure metabolite abundance, flux, cell-specific uptake, or drug response.
+
+## Phase 0: source and data audit
+
+- Preserve the Max-YUAN-22/Meta-COMPASS `main` snapshot, history, and team provenance. Record collaborator reuse terms and third-party data/code licenses before public release.
+- Catalog GSE152506 section, animal, age, genotype, sex, region, coordinate, and plaque fields. Reproduce SpaTemGRN's eight selected sections, then assess the full 20. Investigate its reported 6-month expression anomaly using raw counts before adopting a correction.
+- Select measured metabolomics with documented compound identities, compatible brain tissue, biological replicates, assay coverage, missingness, and access rights. Bulk tissue can validate region/donor-level signals, not spot-level abundance.
+
+## Phase 1: evaluation
+
+- Define discovery, model-selection, and locked external sets by **animal/donor**. Keep all sections from one specimen together. Avoid label and pretraining exposure across folds. If an age/genotype cell has one animal, report descriptive maps only.
+- Primary endpoint: prediction of measured, exactly mapped metabolite/lipid ranks or abundance. Report target coverage, per-compound and per-donor metrics, paired biological-unit uncertainty, and multiple-testing control. Freeze mapping and comparisons before external scoring.
+- Controls: training-fold mean, raw RNA Ridge, matched-size local RNA kernel, GPR/Human-GEM pathway kernel, and relevant region/age-only or shuffled-prior controls. Adapt RankNet/DeepKernel only if chemistry and sample size justify them. Use identical targets, folds, input exposure, and fit budgets.
+- Do not interpret inferred metabolic scores as measured concentration or flux.
+
+## Phase 2: biological validation
+
+- Predefine candidate pathways such as lipid handling, lysosomal metabolism, oxidative stress, and complement-linked glial response. Separate RNA markers, enzyme activity, measured compounds, and causal evidence.
+- Test plaque and neuronal/synaptic associations while accounting for region, animal/donor, age, sex when available, and cell composition. Replicate direction in independent human tissue before a human AD claim.
+- Rank intervention candidates by measured metabolite support, biochemical plausibility, cell localization, human replication, perturbation availability, and safety. Require perturbation plus metabolite and functional readouts before calling a target therapeutic.
+
+## Go/no-go gates
+
+1. **Metadata:** trustworthy animal/donor and section map; otherwise GSE152506 is descriptive only.
+2. **Measurement:** suitable measured metabolomics; otherwise no abundance-prediction claim from RNA alone.
+3. **Model:** locked common-support comparison against Ridge and GPR. Keep complexity only for robust biological-unit improvement.
+4. **Mechanism:** independent human evidence and perturbation/functional validation before therapeutic claims.
+
+Sources: [SpaTemGRN preprint](https://doi.org/10.64898/2026.07.28.738702), [GSE152506 GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152506), [imported source snapshot](https://github.com/Max-YUAN-22/Meta-COMPASS/tree/cc4a55552da6f5fb00d3d3f14eaa2a3bd6560d8a), and [team provenance](../../IMPORT-PROVENANCE.md).

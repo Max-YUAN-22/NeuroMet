@@ -1,0 +1,4139 @@
+{
+  "status": "exploratory_cross_sectional_rna",
+  "source_sha256": {
+    "geo_logcpm": "603b2e667e2b577bb2df957f67d78168ef5f354b384e18453750e1719baef341",
+    "geo_soft": "55b8c62c64d36fcdfd35ed500c6adb9b1f3c669b691ebe7bf6dcab907f3bd384",
+    "spatemgrn_ad_metadata": "f010b96dc216abd30456be0bc2021ee780440c60d12e00a3f31703db0b82778f",
+    "stage_gene_panel": "16b264c0f6071874aae97d7a869e36a34d6fd79aae9cfe0285ec9c3cf4cdf637"
+  },
+  "spatemgrn_commit": "596ff07603e4bed7c3759d5f8f9be0cbe02da99c",
+  "ad_slides": [
+    "N02_D1",
+    "N07_C1",
+    "N06_D2",
+    "N04_E1"
+  ],
+  "matched_ad_spots": 1944,
+  "min_region_spots": 12,
+  "tail_fractions": [
+    0.25,
+    0.2,
+    0.3333333333333333
+  ],
+  "candidate_regions": [
+    "AUD",
+    "SSp",
+    "PTL",
+    "RSP",
+    "TH",
+    "FB"
+  ],
+  "regions_with_quartile_contrasts_at_all_ages": [
+    "AUD",
+    "CTXsp",
+    "FB",
+    "HY",
+    "OLF",
+    "PTL",
+    "TH"
+  ],
+  "programs": {
+    "complement": [
+      "C1qa",
+      "C4a",
+      "C4b",
+      "C3"
+    ],
+    "lysosome_ganglioside": [
+      "Hexa",
+      "Hexb",
+      "Ctsa",
+      "Glb1",
+      "Asah1"
+    ],
+    "glial_lipid_state": [
+      "Apoe",
+      "Trem2",
+      "Gfap",
+      "Abca1",
+      "Pld4",
+      "Ugt8a"
+    ],
+    "myelin": [
+      "Mbp",
+      "Plp1"
+    ],
+    "synapse": [
+      "Syp",
+      "Snap25"
+    ]
+  },
+  "section_region_contrasts": [
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "AUD",
+      "spot_count": 23,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 115.21466,
+          "plaque_index_mean_high": 1866.35617,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.18299,
+            "Apoe": 0.29604,
+            "Asah1": -1.59824,
+            "C1qa": -0.23392,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 0.32552,
+            "Ctsa": 0.53568,
+            "Gfap": -0.76993,
+            "Glb1": -0.50477,
+            "Hexa": -1.11007,
+            "Hexb": 0.03309,
+            "Mbp": 0.1182,
+            "Pld4": 0.01355,
+            "Plp1": -0.28515,
+            "Snap25": 0.28508,
+            "Syp": 0.42193,
+            "Trem2": -1.29105,
+            "Ugt8a": 0.28841
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.0229,
+            "lysosome_ganglioside": -0.52886,
+            "glial_lipid_state": -0.27433,
+            "myelin": -0.08347,
+            "synapse": 0.3535
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 111.71388,
+          "plaque_index_mean_high": 2190.17291,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.22874,
+            "Apoe": 0.33157,
+            "Asah1": -1.51082,
+            "C1qa": -0.2924,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 0.4069,
+            "Ctsa": 0.6183,
+            "Gfap": -0.7146,
+            "Glb1": -0.87982,
+            "Hexa": -1.43888,
+            "Hexb": -0.00756,
+            "Mbp": 0.23015,
+            "Pld4": -0.51298,
+            "Plp1": -0.24471,
+            "Snap25": 0.32538,
+            "Syp": 0.52624,
+            "Trem2": -0.79902,
+            "Ugt8a": 0.08584
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.02863,
+            "lysosome_ganglioside": -0.64376,
+            "glial_lipid_state": -0.30632,
+            "myelin": -0.00728,
+            "synapse": 0.42581
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 121.53108,
+          "plaque_index_mean_high": 1426.1334,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.09713,
+            "Apoe": 0.25072,
+            "Asah1": -1.20803,
+            "C1qa": -0.43679,
+            "C3": -0.24111,
+            "C4a": 0.26206,
+            "C4b": 0.79887,
+            "Ctsa": 0.00762,
+            "Gfap": -0.54531,
+            "Glb1": -0.80982,
+            "Hexa": -1.29631,
+            "Hexb": 0.1983,
+            "Mbp": 0.15385,
+            "Pld4": 0.37131,
+            "Plp1": -0.07144,
+            "Snap25": 0.09177,
+            "Syp": 0.40281,
+            "Trem2": -1.38703,
+            "Ugt8a": 0.14958
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.09576,
+            "lysosome_ganglioside": -0.62165,
+            "glial_lipid_state": -0.17727,
+            "myelin": 0.04121,
+            "synapse": 0.24729
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "CTXsp",
+      "spot_count": 36,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 118.62233,
+          "plaque_index_mean_high": 920.97153,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.11482,
+            "Apoe": 0.06565,
+            "Asah1": -0.26228,
+            "C1qa": 0.49625,
+            "C3": 0.0,
+            "C4a": 0.42335,
+            "C4b": 1.10534,
+            "Ctsa": 0.07145,
+            "Gfap": 0.06758,
+            "Glb1": -1.01094,
+            "Hexa": 0.9671,
+            "Hexb": -0.46315,
+            "Mbp": 0.4138,
+            "Pld4": 0.68875,
+            "Plp1": 0.32194,
+            "Snap25": -0.00134,
+            "Syp": 0.27657,
+            "Trem2": 0.87601,
+            "Ugt8a": 1.03858
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.50624,
+            "lysosome_ganglioside": -0.13956,
+            "glial_lipid_state": 0.43696,
+            "myelin": 0.36787,
+            "synapse": 0.13762
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 114.60625,
+          "plaque_index_mean_high": 1054.16357,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.24806,
+            "Apoe": 0.16097,
+            "Asah1": -0.33696,
+            "C1qa": 1.11179,
+            "C3": -0.0,
+            "C4a": 0.47385,
+            "C4b": 1.39466,
+            "Ctsa": -0.17024,
+            "Gfap": 0.34719,
+            "Glb1": -1.5925,
+            "Hexa": 1.19545,
+            "Hexb": 0.03856,
+            "Mbp": 0.49001,
+            "Pld4": 0.88554,
+            "Plp1": 0.35231,
+            "Snap25": -0.10589,
+            "Syp": 0.35825,
+            "Trem2": 0.87755,
+            "Ugt8a": 1.11335
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.74507,
+            "lysosome_ganglioside": -0.17314,
+            "glial_lipid_state": 0.60544,
+            "myelin": 0.42116,
+            "synapse": 0.12618
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 12,
+          "plaque_index_mean_low": 123.52309,
+          "plaque_index_mean_high": 780.25386,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.51122,
+            "Apoe": -0.02043,
+            "Asah1": -0.18439,
+            "C1qa": 0.25783,
+            "C3": -0.0,
+            "C4a": 0.00477,
+            "C4b": 1.00423,
+            "Ctsa": 0.16701,
+            "Gfap": 0.13356,
+            "Glb1": -0.91818,
+            "Hexa": 0.99308,
+            "Hexb": -0.412,
+            "Mbp": 0.23229,
+            "Pld4": 0.37373,
+            "Plp1": 0.18428,
+            "Snap25": 0.03265,
+            "Syp": 0.20182,
+            "Trem2": 0.31635,
+            "Ugt8a": 0.48279
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.31671,
+            "lysosome_ganglioside": -0.0709,
+            "glial_lipid_state": 0.12913,
+            "myelin": 0.20828,
+            "synapse": 0.11723
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "FB",
+      "spot_count": 58,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 14,
+          "plaque_index_mean_low": 269.37541,
+          "plaque_index_mean_high": 1227.6732,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.60268,
+            "Apoe": 0.22275,
+            "Asah1": -0.39083,
+            "C1qa": 0.42885,
+            "C3": -0.12338,
+            "C4a": -0.18771,
+            "C4b": 0.1008,
+            "Ctsa": 0.56828,
+            "Gfap": 0.56414,
+            "Glb1": -0.45909,
+            "Hexa": -0.33145,
+            "Hexb": 0.55149,
+            "Mbp": 0.64577,
+            "Pld4": -0.23997,
+            "Plp1": 1.13231,
+            "Snap25": -0.17046,
+            "Syp": -0.27104,
+            "Trem2": 0.71249,
+            "Ugt8a": 0.48767
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.05464,
+            "lysosome_ganglioside": -0.01232,
+            "glial_lipid_state": 0.39163,
+            "myelin": 0.88904,
+            "synapse": -0.22075
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 11,
+          "plaque_index_mean_low": 244.89203,
+          "plaque_index_mean_high": 1408.74493,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.09101,
+            "Apoe": 0.0852,
+            "Asah1": 0.01122,
+            "C1qa": 0.16673,
+            "C3": -0.15703,
+            "C4a": -0.23891,
+            "C4b": 0.02733,
+            "Ctsa": 0.42233,
+            "Gfap": 0.03884,
+            "Glb1": -0.4216,
+            "Hexa": 0.09629,
+            "Hexb": 0.70742,
+            "Mbp": 0.71578,
+            "Pld4": 0.00703,
+            "Plp1": 1.32378,
+            "Snap25": -0.18687,
+            "Syp": -0.17415,
+            "Trem2": 1.0695,
+            "Ugt8a": 0.70433
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.05047,
+            "lysosome_ganglioside": 0.16313,
+            "glial_lipid_state": 0.30232,
+            "myelin": 1.01978,
+            "synapse": -0.18051
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 19,
+          "plaque_index_mean_low": 299.20886,
+          "plaque_index_mean_high": 1047.12243,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.44756,
+            "Apoe": 0.29069,
+            "Asah1": -0.60648,
+            "C1qa": 0.54715,
+            "C3": -0.09091,
+            "C4a": -0.19501,
+            "C4b": 0.21433,
+            "Ctsa": 0.139,
+            "Gfap": 0.66943,
+            "Glb1": -0.33828,
+            "Hexa": -0.29675,
+            "Hexb": 0.45052,
+            "Mbp": 0.45565,
+            "Pld4": -0.06857,
+            "Plp1": 0.87942,
+            "Snap25": -0.12437,
+            "Syp": -0.08513,
+            "Trem2": 0.52557,
+            "Ugt8a": 0.47355
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.11889,
+            "lysosome_ganglioside": -0.1304,
+            "glial_lipid_state": 0.38971,
+            "myelin": 0.66753,
+            "synapse": -0.10475
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "HPd_CA1_sr",
+      "spot_count": 15,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 85.05414,
+          "plaque_index_mean_high": 182.75293,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.06197,
+            "Apoe": -0.6142,
+            "Asah1": -0.80917,
+            "C1qa": 1.82013,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 1.04139,
+            "Ctsa": -0.28552,
+            "Gfap": 0.0785,
+            "Glb1": 0.6473,
+            "Hexa": -1.28434,
+            "Hexb": 0.46672,
+            "Mbp": -0.14741,
+            "Pld4": 0.0,
+            "Plp1": 0.20407,
+            "Snap25": -0.29044,
+            "Syp": -0.88284,
+            "Trem2": 0.0,
+            "Ugt8a": 0.47185
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.71538,
+            "lysosome_ganglioside": -0.253,
+            "glial_lipid_state": -0.02097,
+            "myelin": 0.02833,
+            "synapse": -0.58664
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 85.05414,
+          "plaque_index_mean_high": 182.75293,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.06197,
+            "Apoe": -0.6142,
+            "Asah1": -0.80917,
+            "C1qa": 1.82013,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 1.04139,
+            "Ctsa": -0.28552,
+            "Gfap": 0.0785,
+            "Glb1": 0.6473,
+            "Hexa": -1.28434,
+            "Hexb": 0.46672,
+            "Mbp": -0.14741,
+            "Pld4": 0.0,
+            "Plp1": 0.20407,
+            "Snap25": -0.29044,
+            "Syp": -0.88284,
+            "Trem2": 0.0,
+            "Ugt8a": 0.47185
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.71538,
+            "lysosome_ganglioside": -0.253,
+            "glial_lipid_state": -0.02097,
+            "myelin": 0.02833,
+            "synapse": -0.58664
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 88.97431,
+          "plaque_index_mean_high": 169.44129,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.63952,
+            "Apoe": -0.36949,
+            "Asah1": -0.28437,
+            "C1qa": 0.87027,
+            "C3": 0.0,
+            "C4a": 0.56375,
+            "C4b": 0.62483,
+            "Ctsa": 0.45186,
+            "Gfap": 0.26483,
+            "Glb1": -0.04769,
+            "Hexa": -0.55635,
+            "Hexb": -0.19153,
+            "Mbp": 0.06853,
+            "Pld4": -0.60323,
+            "Plp1": 0.14138,
+            "Snap25": -0.09807,
+            "Syp": -0.55662,
+            "Trem2": -0.40674,
+            "Ugt8a": 0.2192
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.51471,
+            "lysosome_ganglioside": -0.12561,
+            "glial_lipid_state": -0.25582,
+            "myelin": 0.10495,
+            "synapse": -0.32734
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "HPs_CA1_sp",
+      "spot_count": 13,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 113.45994,
+          "plaque_index_mean_high": 313.70439,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.53822,
+            "Apoe": 0.24579,
+            "Asah1": 0.7296,
+            "C1qa": 0.83351,
+            "C3": 0.0,
+            "C4a": 0.75719,
+            "C4b": 1.69092,
+            "Ctsa": -1.31093,
+            "Gfap": -0.20266,
+            "Glb1": -0.51758,
+            "Hexa": -0.56335,
+            "Hexb": 1.4383,
+            "Mbp": 0.43722,
+            "Pld4": 0.47686,
+            "Plp1": 0.27339,
+            "Snap25": -0.07035,
+            "Syp": -1.19367,
+            "Trem2": 1.74948,
+            "Ugt8a": 0.32481
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.82041,
+            "lysosome_ganglioside": -0.04479,
+            "glial_lipid_state": 0.34268,
+            "myelin": 0.3553,
+            "synapse": -0.63201
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 2,
+          "plaque_index_mean_low": 108.87259,
+          "plaque_index_mean_high": 323.46989,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.0,
+            "Apoe": 0.1059,
+            "Asah1": 0.34861,
+            "C1qa": -0.30284,
+            "C3": 0.0,
+            "C4a": 1.13579,
+            "C4b": 2.53638,
+            "Ctsa": -0.78764,
+            "Gfap": -0.25241,
+            "Glb1": -1.68765,
+            "Hexa": -1.33904,
+            "Hexb": 1.22142,
+            "Mbp": 0.30339,
+            "Pld4": 0.71529,
+            "Plp1": 0.56774,
+            "Snap25": -0.06719,
+            "Syp": -1.41822,
+            "Trem2": 2.62423,
+            "Ugt8a": 0.38326
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.84233,
+            "lysosome_ganglioside": -0.44886,
+            "glial_lipid_state": 0.59604,
+            "myelin": 0.43556,
+            "synapse": -0.7427
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 116.46632,
+          "plaque_index_mean_high": 298.1676,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.39178,
+            "Apoe": 0.41275,
+            "Asah1": 0.71965,
+            "C1qa": 0.60008,
+            "C3": 0.0,
+            "C4a": 1.03894,
+            "C4b": 1.24314,
+            "Ctsa": -1.01524,
+            "Gfap": -0.54049,
+            "Glb1": 0.08286,
+            "Hexa": -0.91861,
+            "Hexb": 0.92148,
+            "Mbp": 0.32449,
+            "Pld4": -0.13845,
+            "Plp1": 0.3246,
+            "Snap25": -0.05661,
+            "Syp": -1.05117,
+            "Trem2": 1.31211,
+            "Ugt8a": 0.21478
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.72054,
+            "lysosome_ganglioside": -0.04197,
+            "glial_lipid_state": 0.27541,
+            "myelin": 0.32455,
+            "synapse": -0.55389
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "HY",
+      "spot_count": 68,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 17,
+          "plaque_index_mean_low": 110.55843,
+          "plaque_index_mean_high": 561.38997,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.53158,
+            "Apoe": -0.29203,
+            "Asah1": -0.03947,
+            "C1qa": -0.11836,
+            "C3": -0.07398,
+            "C4a": -0.08367,
+            "C4b": -0.08118,
+            "Ctsa": 0.02564,
+            "Gfap": 0.85517,
+            "Glb1": 0.57035,
+            "Hexa": -0.13882,
+            "Hexb": -0.41654,
+            "Mbp": 0.76304,
+            "Pld4": -0.04221,
+            "Plp1": 1.17996,
+            "Snap25": 0.47409,
+            "Syp": 0.23354,
+            "Trem2": -0.26593,
+            "Ugt8a": 0.74853
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.0893,
+            "lysosome_ganglioside": 0.00023,
+            "glial_lipid_state": 0.07866,
+            "myelin": 0.9715,
+            "synapse": 0.35381
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 13,
+          "plaque_index_mean_low": 105.97007,
+          "plaque_index_mean_high": 640.335,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.32414,
+            "Apoe": -0.29831,
+            "Asah1": -0.29176,
+            "C1qa": -0.74019,
+            "C3": 0.0359,
+            "C4a": 0.02284,
+            "C4b": -0.22512,
+            "Ctsa": -0.2929,
+            "Gfap": 0.74507,
+            "Glb1": 0.52485,
+            "Hexa": 0.09024,
+            "Hexb": -0.16574,
+            "Mbp": 0.77827,
+            "Pld4": 0.07706,
+            "Plp1": 1.1741,
+            "Snap25": 0.50661,
+            "Syp": 0.28918,
+            "Trem2": -0.21511,
+            "Ugt8a": 1.09126
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.22664,
+            "lysosome_ganglioside": -0.02706,
+            "glial_lipid_state": 0.1793,
+            "myelin": 0.97618,
+            "synapse": 0.39789
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 22,
+          "plaque_index_mean_low": 116.45403,
+          "plaque_index_mean_high": 494.75197,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.20582,
+            "Apoe": -0.27432,
+            "Asah1": 0.0571,
+            "C1qa": 0.16142,
+            "C3": 0.0205,
+            "C4a": -0.22592,
+            "C4b": -0.23105,
+            "Ctsa": -0.03281,
+            "Gfap": 0.77044,
+            "Glb1": 0.48265,
+            "Hexa": 0.08762,
+            "Hexb": -0.22011,
+            "Mbp": 0.71477,
+            "Pld4": 0.05225,
+            "Plp1": 0.94996,
+            "Snap25": 0.42174,
+            "Syp": 0.18278,
+            "Trem2": -0.2622,
+            "Ugt8a": 0.78333
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.06876,
+            "lysosome_ganglioside": 0.07489,
+            "glial_lipid_state": 0.14395,
+            "myelin": 0.83236,
+            "synapse": 0.30226
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "OLF",
+      "spot_count": 41,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 10,
+          "plaque_index_mean_low": 108.94101,
+          "plaque_index_mean_high": 893.6206,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.19641,
+            "Apoe": 0.00105,
+            "Asah1": 1.21471,
+            "C1qa": 0.67088,
+            "C3": 0.0,
+            "C4a": 0.15842,
+            "C4b": -0.28314,
+            "Ctsa": -0.5559,
+            "Gfap": 0.29306,
+            "Glb1": 0.32201,
+            "Hexa": 0.56697,
+            "Hexb": -0.18043,
+            "Mbp": -0.02234,
+            "Pld4": 0.89041,
+            "Plp1": -0.0913,
+            "Snap25": 0.00955,
+            "Syp": -0.08125,
+            "Trem2": 0.02988,
+            "Ugt8a": 0.27309
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.13654,
+            "lysosome_ganglioside": 0.27347,
+            "glial_lipid_state": 0.21518,
+            "myelin": -0.05682,
+            "synapse": -0.03585
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 104.96352,
+          "plaque_index_mean_high": 997.60603,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.42313,
+            "Apoe": -0.09696,
+            "Asah1": 1.1428,
+            "C1qa": 0.54856,
+            "C3": 0.0,
+            "C4a": 0.48223,
+            "C4b": -0.35419,
+            "Ctsa": -0.73061,
+            "Gfap": 0.28064,
+            "Glb1": 0.20429,
+            "Hexa": 0.41532,
+            "Hexb": -0.39403,
+            "Mbp": -0.02422,
+            "Pld4": 1.11302,
+            "Plp1": -0.14959,
+            "Snap25": 0.05944,
+            "Syp": -0.32187,
+            "Trem2": -0.228,
+            "Ugt8a": 0.16109
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.16915,
+            "lysosome_ganglioside": 0.12755,
+            "glial_lipid_state": 0.13444,
+            "myelin": -0.0869,
+            "synapse": -0.13121
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 13,
+          "plaque_index_mean_low": 114.59544,
+          "plaque_index_mean_high": 759.48867,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.15043,
+            "Apoe": -0.05376,
+            "Asah1": 0.57077,
+            "C1qa": 0.18268,
+            "C3": 0.0,
+            "C4a": 0.28503,
+            "C4b": 0.10228,
+            "Ctsa": -0.60199,
+            "Gfap": 0.28669,
+            "Glb1": 0.30941,
+            "Hexa": 0.46577,
+            "Hexb": -0.32854,
+            "Mbp": 0.00817,
+            "Pld4": 0.68493,
+            "Plp1": -0.02925,
+            "Snap25": 0.09472,
+            "Syp": -0.17112,
+            "Trem2": 0.06534,
+            "Ugt8a": 0.19057
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.1425,
+            "lysosome_ganglioside": 0.08308,
+            "glial_lipid_state": 0.17056,
+            "myelin": -0.01054,
+            "synapse": -0.0382
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "PTL",
+      "spot_count": 26,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 150.63608,
+          "plaque_index_mean_high": 2019.36212,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.60008,
+            "Apoe": -0.1417,
+            "Asah1": -0.05918,
+            "C1qa": -0.31625,
+            "C3": 0.0,
+            "C4a": -0.08057,
+            "C4b": 0.02575,
+            "Ctsa": 0.31421,
+            "Gfap": 1.06005,
+            "Glb1": -0.18926,
+            "Hexa": -0.61585,
+            "Hexb": 0.65816,
+            "Mbp": 0.18057,
+            "Pld4": -0.16553,
+            "Plp1": 0.04486,
+            "Snap25": 0.25135,
+            "Syp": 0.21302,
+            "Trem2": -0.32615,
+            "Ugt8a": 0.26861
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.09277,
+            "lysosome_ganglioside": 0.02162,
+            "glial_lipid_state": 0.01587,
+            "myelin": 0.11271,
+            "synapse": 0.23218
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 141.80771,
+          "plaque_index_mean_high": 2203.67615,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.15597,
+            "Apoe": -0.09645,
+            "Asah1": 0.28866,
+            "C1qa": -0.36749,
+            "C3": 0.0,
+            "C4a": -0.09669,
+            "C4b": -0.31676,
+            "Ctsa": 0.56585,
+            "Gfap": 0.77125,
+            "Glb1": 0.13257,
+            "Hexa": -0.50469,
+            "Hexb": 0.73088,
+            "Mbp": 0.21063,
+            "Pld4": -0.19863,
+            "Plp1": 0.03334,
+            "Snap25": 0.24459,
+            "Syp": 0.35329,
+            "Trem2": -0.39138,
+            "Ugt8a": -0.17848
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.19523,
+            "lysosome_ganglioside": 0.24265,
+            "glial_lipid_state": 0.01038,
+            "myelin": 0.12198,
+            "synapse": 0.29894
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 166.20641,
+          "plaque_index_mean_high": 1761.66154,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.45006,
+            "Apoe": -0.15973,
+            "Asah1": -0.29191,
+            "C1qa": -0.17751,
+            "C3": 0.0,
+            "C4a": -0.06043,
+            "C4b": -0.47129,
+            "Ctsa": 0.13228,
+            "Gfap": 0.79504,
+            "Glb1": -0.10358,
+            "Hexa": -0.5043,
+            "Hexb": 0.69223,
+            "Mbp": -0.00221,
+            "Pld4": 0.17504,
+            "Plp1": -0.01565,
+            "Snap25": 0.19042,
+            "Syp": 0.26137,
+            "Trem2": 0.1883,
+            "Ugt8a": -0.01656
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.17731,
+            "lysosome_ganglioside": -0.01506,
+            "glial_lipid_state": 0.08867,
+            "myelin": -0.00893,
+            "synapse": 0.2259
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "SSp",
+      "spot_count": 28,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 133.35267,
+          "plaque_index_mean_high": 1572.76505,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.2401,
+            "Apoe": 0.10146,
+            "Asah1": -0.79588,
+            "C1qa": 0.13057,
+            "C3": 0.0,
+            "C4a": 0.01813,
+            "C4b": -1.17412,
+            "Ctsa": 1.39468,
+            "Gfap": 1.93763,
+            "Glb1": -1.01731,
+            "Hexa": -1.00114,
+            "Hexb": -0.09709,
+            "Mbp": -0.16002,
+            "Pld4": 0.31308,
+            "Plp1": -0.16861,
+            "Snap25": -0.01718,
+            "Syp": -0.39032,
+            "Trem2": 0.1448,
+            "Ugt8a": 0.08993
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.25636,
+            "lysosome_ganglioside": -0.30335,
+            "glial_lipid_state": 0.47116,
+            "myelin": -0.16432,
+            "synapse": -0.20375
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 123.98055,
+          "plaque_index_mean_high": 1879.33313,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.35867,
+            "Apoe": 0.15138,
+            "Asah1": -0.86248,
+            "C1qa": 0.41009,
+            "C3": 0.0,
+            "C4a": -0.32413,
+            "C4b": -1.59529,
+            "Ctsa": 1.42533,
+            "Gfap": 1.7285,
+            "Glb1": -1.02625,
+            "Hexa": -0.70899,
+            "Hexb": 0.60715,
+            "Mbp": -0.15407,
+            "Pld4": 0.8363,
+            "Plp1": -0.08208,
+            "Snap25": -0.02798,
+            "Syp": -0.25795,
+            "Trem2": 0.63819,
+            "Ugt8a": 0.28488
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.37733,
+            "lysosome_ganglioside": -0.11305,
+            "glial_lipid_state": 0.66632,
+            "myelin": -0.11808,
+            "synapse": -0.14296
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 140.00007,
+          "plaque_index_mean_high": 1327.20866,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.27761,
+            "Apoe": -0.01064,
+            "Asah1": -1.17647,
+            "C1qa": 0.402,
+            "C3": 0.0,
+            "C4a": -0.20198,
+            "C4b": -0.89254,
+            "Ctsa": 0.64514,
+            "Gfap": 1.48076,
+            "Glb1": -0.93004,
+            "Hexa": -1.36201,
+            "Hexb": -0.34308,
+            "Mbp": 0.07958,
+            "Pld4": 0.2435,
+            "Plp1": 0.10155,
+            "Snap25": -0.00153,
+            "Syp": -0.54923,
+            "Trem2": -0.35173,
+            "Ugt8a": 0.47987
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.17313,
+            "lysosome_ganglioside": -0.63329,
+            "glial_lipid_state": 0.26069,
+            "myelin": 0.09057,
+            "synapse": -0.27538
+          }
+        }
+      }
+    },
+    {
+      "slide": "N02_D1",
+      "age": "3M",
+      "region": "TH",
+      "spot_count": 102,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 25,
+          "plaque_index_mean_low": 149.28466,
+          "plaque_index_mean_high": 742.80627,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.31875,
+            "Apoe": -0.07587,
+            "Asah1": 0.40519,
+            "C1qa": 0.48043,
+            "C3": 0.03391,
+            "C4a": 0.08665,
+            "C4b": 0.11086,
+            "Ctsa": -0.68988,
+            "Gfap": -0.05353,
+            "Glb1": 0.07661,
+            "Hexa": -0.06783,
+            "Hexb": -0.37552,
+            "Mbp": 0.91698,
+            "Pld4": -0.2117,
+            "Plp1": 0.78166,
+            "Snap25": -0.00263,
+            "Syp": 0.00332,
+            "Trem2": 0.31694,
+            "Ugt8a": 0.7091
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.17796,
+            "lysosome_ganglioside": -0.13029,
+            "glial_lipid_state": 0.16728,
+            "myelin": 0.84932,
+            "synapse": 0.00034
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 20,
+          "plaque_index_mean_low": 142.70813,
+          "plaque_index_mean_high": 823.99475,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.24817,
+            "Apoe": -0.09304,
+            "Asah1": 0.33141,
+            "C1qa": 0.66131,
+            "C3": 0.04239,
+            "C4a": 0.32236,
+            "C4b": 0.22979,
+            "Ctsa": -0.22666,
+            "Gfap": 0.14045,
+            "Glb1": 0.35122,
+            "Hexa": -0.28908,
+            "Hexb": -0.22283,
+            "Mbp": 0.99515,
+            "Pld4": -0.10155,
+            "Plp1": 0.8689,
+            "Snap25": -0.05341,
+            "Syp": 0.07361,
+            "Trem2": 0.3949,
+            "Ugt8a": 0.97365
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.31396,
+            "lysosome_ganglioside": -0.01119,
+            "glial_lipid_state": 0.26043,
+            "myelin": 0.93203,
+            "synapse": 0.0101
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 34,
+          "plaque_index_mean_low": 159.15983,
+          "plaque_index_mean_high": 636.13777,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.25487,
+            "Apoe": 0.03338,
+            "Asah1": -0.04725,
+            "C1qa": 0.01814,
+            "C3": 0.08193,
+            "C4a": 0.01968,
+            "C4b": 0.02444,
+            "Ctsa": -0.58525,
+            "Gfap": 0.25482,
+            "Glb1": -0.11927,
+            "Hexa": 0.14969,
+            "Hexb": -0.2714,
+            "Mbp": 0.78429,
+            "Pld4": -0.19976,
+            "Plp1": 0.76413,
+            "Snap25": -0.04896,
+            "Syp": -0.09891,
+            "Trem2": 0.25145,
+            "Ugt8a": 0.72682
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.03605,
+            "lysosome_ganglioside": -0.1747,
+            "glial_lipid_state": 0.22026,
+            "myelin": 0.77421,
+            "synapse": -0.07394
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "AUD",
+      "spot_count": 36,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 649.04083,
+          "plaque_index_mean_high": 3422.91978,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.30238,
+            "Apoe": 0.39815,
+            "Asah1": 0.2319,
+            "C1qa": 0.71478,
+            "C3": 0.55565,
+            "C4a": -0.4178,
+            "C4b": -0.30142,
+            "Ctsa": 0.31462,
+            "Gfap": -0.06242,
+            "Glb1": -0.55803,
+            "Hexa": -0.56543,
+            "Hexb": 0.31013,
+            "Mbp": -0.16903,
+            "Pld4": 0.01822,
+            "Plp1": -0.53257,
+            "Snap25": 0.20584,
+            "Syp": 0.43948,
+            "Trem2": 1.62271,
+            "Ugt8a": -1.35251
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.1378,
+            "lysosome_ganglioside": -0.05336,
+            "glial_lipid_state": 0.05363,
+            "myelin": -0.3508,
+            "synapse": 0.32266
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 599.2403,
+          "plaque_index_mean_high": 3725.28015,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.38878,
+            "Apoe": 0.29119,
+            "Asah1": 0.35284,
+            "C1qa": 0.70449,
+            "C3": 0.7144,
+            "C4a": -0.5297,
+            "C4b": -0.42416,
+            "Ctsa": 0.08438,
+            "Gfap": -0.20609,
+            "Glb1": -1.39601,
+            "Hexa": -0.72255,
+            "Hexb": 0.01678,
+            "Mbp": -0.31057,
+            "Pld4": 0.02343,
+            "Plp1": -0.6269,
+            "Snap25": 0.28966,
+            "Syp": 0.21741,
+            "Trem2": 1.97111,
+            "Ugt8a": -1.23501
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.11626,
+            "lysosome_ganglioside": -0.33291,
+            "glial_lipid_state": 0.07597,
+            "myelin": -0.46873,
+            "synapse": 0.25353
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 12,
+          "plaque_index_mean_low": 715.45796,
+          "plaque_index_mean_high": 3123.09506,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.37362,
+            "Apoe": 0.50648,
+            "Asah1": -0.03351,
+            "C1qa": 0.95298,
+            "C3": 0.62293,
+            "C4a": -0.3145,
+            "C4b": -0.13276,
+            "Ctsa": 0.37675,
+            "Gfap": 0.0748,
+            "Glb1": -0.37612,
+            "Hexa": -0.11865,
+            "Hexb": 0.53296,
+            "Mbp": -0.0745,
+            "Pld4": 0.34356,
+            "Plp1": -0.37691,
+            "Snap25": 0.06806,
+            "Syp": 0.35169,
+            "Trem2": 1.78934,
+            "Ugt8a": -1.33253
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.28216,
+            "lysosome_ganglioside": 0.07629,
+            "glial_lipid_state": 0.29255,
+            "myelin": -0.22571,
+            "synapse": 0.20987
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "CTXsp",
+      "spot_count": 32,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 1110.0769,
+          "plaque_index_mean_high": 4678.91378,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.12687,
+            "Apoe": 0.12974,
+            "Asah1": -0.42325,
+            "C1qa": 0.07635,
+            "C3": 0.0,
+            "C4a": -1.62357,
+            "C4b": -0.13114,
+            "Ctsa": 1.14345,
+            "Gfap": -0.00234,
+            "Glb1": 1.27321,
+            "Hexa": 0.67555,
+            "Hexb": 0.16061,
+            "Mbp": -0.25006,
+            "Pld4": 0.59548,
+            "Plp1": 0.05349,
+            "Snap25": -0.25189,
+            "Syp": -0.26187,
+            "Trem2": 0.2677,
+            "Ugt8a": 0.70245
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.41959,
+            "lysosome_ganglioside": 0.56591,
+            "glial_lipid_state": 0.30332,
+            "myelin": -0.09829,
+            "synapse": -0.25688
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 977.7581,
+          "plaque_index_mean_high": 4900.53252,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.32573,
+            "Apoe": -0.05347,
+            "Asah1": -0.11396,
+            "C1qa": -0.03573,
+            "C3": 0.0,
+            "C4a": -1.84853,
+            "C4b": -0.85588,
+            "Ctsa": 0.87779,
+            "Gfap": -0.14099,
+            "Glb1": 1.72056,
+            "Hexa": 0.82231,
+            "Hexb": 0.01666,
+            "Mbp": -0.3221,
+            "Pld4": 0.79397,
+            "Plp1": -0.00685,
+            "Snap25": -0.09257,
+            "Syp": 0.04066,
+            "Trem2": -0.12477,
+            "Ugt8a": -0.03491
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.68504,
+            "lysosome_ganglioside": 0.66467,
+            "glial_lipid_state": 0.12759,
+            "myelin": -0.16447,
+            "synapse": -0.02595
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 10,
+          "plaque_index_mean_low": 1229.13829,
+          "plaque_index_mean_high": 4433.42773,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.32311,
+            "Apoe": 0.14191,
+            "Asah1": -0.51254,
+            "C1qa": 0.2823,
+            "C3": 0.0,
+            "C4a": -1.20447,
+            "C4b": -0.42095,
+            "Ctsa": 0.87538,
+            "Gfap": 0.11493,
+            "Glb1": 1.32375,
+            "Hexa": 0.34592,
+            "Hexb": 0.11166,
+            "Mbp": -0.13301,
+            "Pld4": 0.0295,
+            "Plp1": 0.13525,
+            "Snap25": -0.27393,
+            "Syp": -0.1999,
+            "Trem2": 0.20661,
+            "Ugt8a": 0.30153
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.33578,
+            "lysosome_ganglioside": 0.42883,
+            "glial_lipid_state": 0.18627,
+            "myelin": 0.00112,
+            "synapse": -0.23692
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "FB",
+      "spot_count": 59,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 14,
+          "plaque_index_mean_low": 253.46537,
+          "plaque_index_mean_high": 4075.06092,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.28574,
+            "Apoe": 0.04339,
+            "Asah1": -0.15352,
+            "C1qa": 0.09415,
+            "C3": -0.45256,
+            "C4a": 1.38105,
+            "C4b": 0.34299,
+            "Ctsa": 0.6249,
+            "Gfap": -0.05423,
+            "Glb1": 1.00988,
+            "Hexa": 1.05085,
+            "Hexb": 1.11825,
+            "Mbp": -0.34462,
+            "Pld4": 0.2648,
+            "Plp1": -0.41314,
+            "Snap25": 0.28467,
+            "Syp": -1.09389,
+            "Trem2": -0.43878,
+            "Ugt8a": -0.13088
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.34141,
+            "lysosome_ganglioside": 0.73007,
+            "glial_lipid_state": -0.005,
+            "myelin": -0.37888,
+            "synapse": -0.40461
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 11,
+          "plaque_index_mean_low": 236.04989,
+          "plaque_index_mean_high": 4531.51102,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.15189,
+            "Apoe": 0.05684,
+            "Asah1": -0.58742,
+            "C1qa": -0.23263,
+            "C3": -0.57599,
+            "C4a": 1.33316,
+            "C4b": -0.15079,
+            "Ctsa": 0.97047,
+            "Gfap": -0.04477,
+            "Glb1": 1.0372,
+            "Hexa": 1.19999,
+            "Hexb": 0.98367,
+            "Mbp": -0.3796,
+            "Pld4": 0.62374,
+            "Plp1": -0.44218,
+            "Snap25": 0.22839,
+            "Syp": -1.16943,
+            "Trem2": -0.7827,
+            "Ugt8a": -0.14164
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.09344,
+            "lysosome_ganglioside": 0.72078,
+            "glial_lipid_state": -0.0734,
+            "myelin": -0.41089,
+            "synapse": -0.47052
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 19,
+          "plaque_index_mean_low": 282.21336,
+          "plaque_index_mean_high": 3438.98538,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.24751,
+            "Apoe": 0.07344,
+            "Asah1": 0.32556,
+            "C1qa": -0.26631,
+            "C3": -0.37057,
+            "C4a": 0.55178,
+            "C4b": -0.0333,
+            "Ctsa": 0.18182,
+            "Gfap": -0.11151,
+            "Glb1": 1.00782,
+            "Hexa": 0.84046,
+            "Hexb": 1.1801,
+            "Mbp": -0.2124,
+            "Pld4": 0.35738,
+            "Plp1": -0.33454,
+            "Snap25": 0.18812,
+            "Syp": -0.59516,
+            "Trem2": -0.428,
+            "Ugt8a": 0.02089
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.0296,
+            "lysosome_ganglioside": 0.70715,
+            "glial_lipid_state": 0.02662,
+            "myelin": -0.27347,
+            "synapse": -0.20352
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "HY",
+      "spot_count": 58,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 14,
+          "plaque_index_mean_low": 140.77747,
+          "plaque_index_mean_high": 2788.79901,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.02695,
+            "Apoe": 0.31845,
+            "Asah1": 0.47265,
+            "C1qa": 0.73338,
+            "C3": 0.0,
+            "C4a": 0.41499,
+            "C4b": 0.44041,
+            "Ctsa": 1.02385,
+            "Gfap": 1.4523,
+            "Glb1": 1.05728,
+            "Hexa": 0.86338,
+            "Hexb": 1.23387,
+            "Mbp": 0.16383,
+            "Pld4": 1.24988,
+            "Plp1": 0.29139,
+            "Snap25": 0.26618,
+            "Syp": -0.29856,
+            "Trem2": 1.16401,
+            "Ugt8a": 0.43203
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.39719,
+            "lysosome_ganglioside": 0.93021,
+            "glial_lipid_state": 0.77394,
+            "myelin": 0.22761,
+            "synapse": -0.01619
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 11,
+          "plaque_index_mean_low": 131.09789,
+          "plaque_index_mean_high": 3121.19299,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.11331,
+            "Apoe": 0.37494,
+            "Asah1": 0.33413,
+            "C1qa": 0.8236,
+            "C3": 0.0,
+            "C4a": 0.67654,
+            "C4b": -0.09115,
+            "Ctsa": 1.46113,
+            "Gfap": 1.15385,
+            "Glb1": 0.90158,
+            "Hexa": 0.30439,
+            "Hexb": 1.56675,
+            "Mbp": 0.21537,
+            "Pld4": 1.40303,
+            "Plp1": 0.3296,
+            "Snap25": 0.3234,
+            "Syp": -0.07601,
+            "Trem2": 1.1234,
+            "Ugt8a": 0.79359
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.35225,
+            "lysosome_ganglioside": 0.9136,
+            "glial_lipid_state": 0.82702,
+            "myelin": 0.27249,
+            "synapse": 0.1237
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 19,
+          "plaque_index_mean_low": 160.43119,
+          "plaque_index_mean_high": 2409.93814,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.17042,
+            "Apoe": 0.27018,
+            "Asah1": 0.69601,
+            "C1qa": 0.68724,
+            "C3": 0.14177,
+            "C4a": 0.17374,
+            "C4b": 0.23419,
+            "Ctsa": 0.6633,
+            "Gfap": 1.38136,
+            "Glb1": 0.535,
+            "Hexa": 0.13029,
+            "Hexb": 1.16864,
+            "Mbp": 0.13304,
+            "Pld4": 0.84782,
+            "Plp1": 0.23687,
+            "Snap25": 0.08395,
+            "Syp": -0.346,
+            "Trem2": 0.39081,
+            "Ugt8a": 0.27235
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.30924,
+            "lysosome_ganglioside": 0.63865,
+            "glial_lipid_state": 0.55549,
+            "myelin": 0.18495,
+            "synapse": -0.13102
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "OLF",
+      "spot_count": 25,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 451.24592,
+          "plaque_index_mean_high": 3551.58205,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.20162,
+            "Apoe": 0.07052,
+            "Asah1": 1.21177,
+            "C1qa": 0.73959,
+            "C3": -0.07934,
+            "C4a": -0.20566,
+            "C4b": -0.29652,
+            "Ctsa": -0.2747,
+            "Gfap": -0.01639,
+            "Glb1": -0.16686,
+            "Hexa": 0.1985,
+            "Hexb": 1.10322,
+            "Mbp": -0.28754,
+            "Pld4": -1.46915,
+            "Plp1": -0.01142,
+            "Snap25": 0.01596,
+            "Syp": 0.23461,
+            "Trem2": -0.45798,
+            "Ugt8a": 1.28483
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.03952,
+            "lysosome_ganglioside": 0.41439,
+            "glial_lipid_state": -0.2983,
+            "myelin": -0.14948,
+            "synapse": 0.12528
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 423.22404,
+          "plaque_index_mean_high": 3899.84231,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.93554,
+            "Apoe": 0.14371,
+            "Asah1": 0.7399,
+            "C1qa": 0.34982,
+            "C3": 0.41121,
+            "C4a": -0.4546,
+            "C4b": -0.09154,
+            "Ctsa": 0.01522,
+            "Gfap": 0.12068,
+            "Glb1": 0.48009,
+            "Hexa": 0.2043,
+            "Hexb": 0.92845,
+            "Mbp": -0.25179,
+            "Pld4": -1.25657,
+            "Plp1": 0.00159,
+            "Snap25": 0.02253,
+            "Syp": 0.28857,
+            "Trem2": -0.39747,
+            "Ugt8a": 1.43909
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.05372,
+            "lysosome_ganglioside": 0.47359,
+            "glial_lipid_state": -0.14768,
+            "myelin": -0.1251,
+            "synapse": 0.15555
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 524.15666,
+          "plaque_index_mean_high": 3101.32435,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.60332,
+            "Apoe": -0.04953,
+            "Asah1": 1.30857,
+            "C1qa": 0.54641,
+            "C3": -0.0595,
+            "C4a": -0.06616,
+            "C4b": -0.26881,
+            "Ctsa": -0.72365,
+            "Gfap": -0.21696,
+            "Glb1": -0.16915,
+            "Hexa": 0.21056,
+            "Hexb": 0.97896,
+            "Mbp": -0.31619,
+            "Pld4": -0.82386,
+            "Plp1": -0.01317,
+            "Snap25": 0.0704,
+            "Syp": 0.30154,
+            "Trem2": -0.11763,
+            "Ugt8a": 0.52182
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.03798,
+            "lysosome_ganglioside": 0.32106,
+            "glial_lipid_state": -0.38158,
+            "myelin": -0.16468,
+            "synapse": 0.18597
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "PTL",
+      "spot_count": 33,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 612.49272,
+          "plaque_index_mean_high": 4977.19292,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.81591,
+            "Apoe": 0.51644,
+            "Asah1": -0.35244,
+            "C1qa": 0.7904,
+            "C3": -0.08664,
+            "C4a": -0.57676,
+            "C4b": 1.27787,
+            "Ctsa": 0.22725,
+            "Gfap": 0.14656,
+            "Glb1": -0.06603,
+            "Hexa": -0.56258,
+            "Hexb": 0.31437,
+            "Mbp": 0.18566,
+            "Pld4": 0.03708,
+            "Plp1": 0.12358,
+            "Snap25": 0.15024,
+            "Syp": -0.5697,
+            "Trem2": -0.18295,
+            "Ugt8a": 0.42419
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.35122,
+            "lysosome_ganglioside": -0.08789,
+            "glial_lipid_state": 0.0209,
+            "myelin": 0.15462,
+            "synapse": -0.20973
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 561.13942,
+          "plaque_index_mean_high": 5446.72361,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.54225,
+            "Apoe": 0.52811,
+            "Asah1": -0.28691,
+            "C1qa": 1.13683,
+            "C3": -0.11552,
+            "C4a": -0.45008,
+            "C4b": 1.60232,
+            "Ctsa": 0.75464,
+            "Gfap": 0.35482,
+            "Glb1": -0.04536,
+            "Hexa": -0.247,
+            "Hexb": 0.59357,
+            "Mbp": 0.07317,
+            "Pld4": 0.59507,
+            "Plp1": 0.29896,
+            "Snap25": 0.03277,
+            "Syp": -1.29774,
+            "Trem2": -0.28443,
+            "Ugt8a": 0.81106
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.54339,
+            "lysosome_ganglioside": 0.15379,
+            "glial_lipid_state": 0.24373,
+            "myelin": 0.18606,
+            "synapse": -0.63249
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 11,
+          "plaque_index_mean_low": 696.47492,
+          "plaque_index_mean_high": 4498.14158,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.53165,
+            "Apoe": 0.38167,
+            "Asah1": -0.23802,
+            "C1qa": 0.14914,
+            "C3": -0.06301,
+            "C4a": -0.98349,
+            "C4b": 0.73476,
+            "Ctsa": -0.15069,
+            "Gfap": 0.16622,
+            "Glb1": -0.58417,
+            "Hexa": -0.37528,
+            "Hexb": 0.49277,
+            "Mbp": 0.10562,
+            "Pld4": -0.53764,
+            "Plp1": 0.02516,
+            "Snap25": 0.05979,
+            "Syp": -0.45903,
+            "Trem2": -0.36566,
+            "Ugt8a": 0.15569
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.04065,
+            "lysosome_ganglioside": -0.17108,
+            "glial_lipid_state": -0.12189,
+            "myelin": 0.06539,
+            "synapse": -0.19962
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "RSP",
+      "spot_count": 18,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 436.07111,
+          "plaque_index_mean_high": 4514.2475,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.50955,
+            "Apoe": -0.05186,
+            "Asah1": 0.01642,
+            "C1qa": 1.00801,
+            "C3": -0.52565,
+            "C4a": -1.2172,
+            "C4b": -0.0076,
+            "Ctsa": -1.19048,
+            "Gfap": 0.10815,
+            "Glb1": -0.31749,
+            "Hexa": 2.72763,
+            "Hexb": 0.87454,
+            "Mbp": -0.13141,
+            "Pld4": 0.64899,
+            "Plp1": -0.53167,
+            "Snap25": 0.25489,
+            "Syp": -0.70937,
+            "Trem2": 0.9043,
+            "Ugt8a": -0.44682
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.18561,
+            "lysosome_ganglioside": 0.42213,
+            "glial_lipid_state": 0.27872,
+            "myelin": -0.33154,
+            "synapse": -0.22724
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 398.90875,
+          "plaque_index_mean_high": 4761.35247,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.17908,
+            "Apoe": -0.30295,
+            "Asah1": -0.79119,
+            "C1qa": -0.42124,
+            "C3": -0.70087,
+            "C4a": -0.4852,
+            "C4b": -0.36289,
+            "Ctsa": -0.71584,
+            "Gfap": -0.33916,
+            "Glb1": -0.42332,
+            "Hexa": 2.77371,
+            "Hexb": 0.3656,
+            "Mbp": -0.51242,
+            "Pld4": 0.86532,
+            "Plp1": -1.16055,
+            "Snap25": 0.72219,
+            "Syp": -0.45427,
+            "Trem2": 0.9624,
+            "Ugt8a": 0.54198
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.49255,
+            "lysosome_ganglioside": 0.24179,
+            "glial_lipid_state": 0.31778,
+            "myelin": -0.83648,
+            "synapse": 0.13396
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 519.15117,
+          "plaque_index_mean_high": 3998.53962,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.04253,
+            "Apoe": 0.06809,
+            "Asah1": -0.60979,
+            "C1qa": 0.64831,
+            "C3": -0.35043,
+            "C4a": -0.4184,
+            "C4b": 0.02929,
+            "Ctsa": -1.53374,
+            "Gfap": 0.49735,
+            "Glb1": -0.33888,
+            "Hexa": 2.21047,
+            "Hexb": 1.20696,
+            "Mbp": 0.05904,
+            "Pld4": 0.04969,
+            "Plp1": -0.08346,
+            "Snap25": 0.21001,
+            "Syp": -0.32394,
+            "Trem2": 1.1722,
+            "Ugt8a": -0.81452
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.02281,
+            "lysosome_ganglioside": 0.18701,
+            "glial_lipid_state": 0.16922,
+            "myelin": -0.01221,
+            "synapse": -0.05697
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "SSp",
+      "spot_count": 18,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 855.37332,
+          "plaque_index_mean_high": 3661.10563,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.21565,
+            "Apoe": -0.00891,
+            "Asah1": -0.05257,
+            "C1qa": -1.85453,
+            "C3": 0.0,
+            "C4a": 1.46459,
+            "C4b": 1.22633,
+            "Ctsa": -1.45714,
+            "Gfap": 0.09656,
+            "Glb1": 0.00325,
+            "Hexa": 0.46523,
+            "Hexb": -0.4137,
+            "Mbp": -0.31596,
+            "Pld4": -0.09074,
+            "Plp1": -0.55214,
+            "Snap25": 0.20148,
+            "Syp": 0.23816,
+            "Trem2": 0.04318,
+            "Ugt8a": -0.38066
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.2091,
+            "lysosome_ganglioside": -0.29099,
+            "glial_lipid_state": -0.02082,
+            "myelin": -0.43405,
+            "synapse": 0.21982
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 840.36822,
+          "plaque_index_mean_high": 3834.0219,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.28754,
+            "Apoe": -0.16368,
+            "Asah1": 0.19322,
+            "C1qa": -2.3274,
+            "C3": 0.0,
+            "C4a": 2.51414,
+            "C4b": 1.62695,
+            "Ctsa": -2.07696,
+            "Gfap": -0.1109,
+            "Glb1": 0.9446,
+            "Hexa": -0.05498,
+            "Hexb": -0.66327,
+            "Mbp": -0.25137,
+            "Pld4": -0.12098,
+            "Plp1": -0.38709,
+            "Snap25": 0.17207,
+            "Syp": 0.30937,
+            "Trem2": -0.49504,
+            "Ugt8a": 0.15373
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.45342,
+            "lysosome_ganglioside": -0.33148,
+            "glial_lipid_state": -0.07489,
+            "myelin": -0.31923,
+            "synapse": 0.24072
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 933.29683,
+          "plaque_index_mean_high": 3379.48159,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.22974,
+            "Apoe": -0.01372,
+            "Asah1": -1.12591,
+            "C1qa": -1.11648,
+            "C3": 0.0,
+            "C4a": 1.18115,
+            "C4b": 1.05484,
+            "Ctsa": -1.22306,
+            "Gfap": 0.39874,
+            "Glb1": 0.00217,
+            "Hexa": -0.10063,
+            "Hexb": -0.57179,
+            "Mbp": -0.22311,
+            "Pld4": -0.06049,
+            "Plp1": -0.05666,
+            "Snap25": -0.1111,
+            "Syp": -0.23247,
+            "Trem2": 0.07614,
+            "Ugt8a": -0.77963
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.27988,
+            "lysosome_ganglioside": -0.60384,
+            "glial_lipid_state": -0.10145,
+            "myelin": -0.13988,
+            "synapse": -0.17178
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "TE",
+      "spot_count": 13,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 469.34204,
+          "plaque_index_mean_high": 3516.41711,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.63363,
+            "Apoe": -0.1165,
+            "Asah1": -0.8378,
+            "C1qa": 0.10387,
+            "C3": 0.0,
+            "C4a": -2.12388,
+            "C4b": -1.19768,
+            "Ctsa": 2.95544,
+            "Gfap": 1.87886,
+            "Glb1": -0.22463,
+            "Hexa": 0.05353,
+            "Hexb": -0.21844,
+            "Mbp": -0.2952,
+            "Pld4": 0.0,
+            "Plp1": -0.34643,
+            "Snap25": 0.11349,
+            "Syp": 0.0627,
+            "Trem2": 2.64966,
+            "Ugt8a": -0.66701
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.80442,
+            "lysosome_ganglioside": 0.34562,
+            "glial_lipid_state": 0.89644,
+            "myelin": -0.32081,
+            "synapse": 0.0881
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 2,
+          "plaque_index_mean_low": 393.76103,
+          "plaque_index_mean_high": 3687.91827,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.36739,
+            "Apoe": -0.34926,
+            "Asah1": -1.2567,
+            "C1qa": -0.35842,
+            "C3": 0.0,
+            "C4a": -3.02632,
+            "C4b": -1.7045,
+            "Ctsa": 1.92436,
+            "Gfap": -0.00123,
+            "Glb1": -1.42,
+            "Hexa": 0.05349,
+            "Hexb": -0.72441,
+            "Mbp": -0.24629,
+            "Pld4": 0.0,
+            "Plp1": -0.48029,
+            "Snap25": 0.09903,
+            "Syp": -0.29459,
+            "Trem2": 3.20523,
+            "Ugt8a": -2.08357
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -1.27231,
+            "lysosome_ganglioside": -0.28465,
+            "glial_lipid_state": 0.35643,
+            "myelin": -0.36329,
+            "synapse": -0.09778
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 530.17622,
+          "plaque_index_mean_high": 3273.12917,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.14847,
+            "Apoe": 0.26447,
+            "Asah1": -0.49627,
+            "C1qa": 0.44896,
+            "C3": 0.55309,
+            "C4a": -1.46084,
+            "C4b": -0.99075,
+            "Ctsa": 2.41625,
+            "Gfap": 1.72796,
+            "Glb1": -0.25349,
+            "Hexa": 0.35897,
+            "Hexb": 0.66003,
+            "Mbp": -0.19685,
+            "Pld4": 0.0,
+            "Plp1": -0.35461,
+            "Snap25": 0.05304,
+            "Syp": 0.32752,
+            "Trem2": 3.50062,
+            "Ugt8a": -0.49234
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.36238,
+            "lysosome_ganglioside": 0.5371,
+            "glial_lipid_state": 1.02486,
+            "myelin": -0.27573,
+            "synapse": 0.19028
+          }
+        }
+      }
+    },
+    {
+      "slide": "N04_E1",
+      "age": "18M",
+      "region": "TH",
+      "spot_count": 114,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 28,
+          "plaque_index_mean_low": 181.99476,
+          "plaque_index_mean_high": 3214.91338,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.13474,
+            "Apoe": 0.36949,
+            "Asah1": 0.20044,
+            "C1qa": 0.92947,
+            "C3": 0.16248,
+            "C4a": 0.92457,
+            "C4b": -0.11218,
+            "Ctsa": -0.04457,
+            "Gfap": 0.78466,
+            "Glb1": 0.05953,
+            "Hexa": 0.65367,
+            "Hexb": 1.20094,
+            "Mbp": -0.17266,
+            "Pld4": -0.11666,
+            "Plp1": -0.3239,
+            "Snap25": 0.2566,
+            "Syp": -0.16613,
+            "Trem2": 0.6563,
+            "Ugt8a": -0.14576
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.47609,
+            "lysosome_ganglioside": 0.414,
+            "glial_lipid_state": 0.23555,
+            "myelin": -0.24828,
+            "synapse": 0.04523
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 22,
+          "plaque_index_mean_low": 167.73867,
+          "plaque_index_mean_high": 3528.05597,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.15627,
+            "Apoe": 0.3768,
+            "Asah1": 0.14334,
+            "C1qa": 0.9788,
+            "C3": 0.20679,
+            "C4a": 1.2999,
+            "C4b": -0.24848,
+            "Ctsa": 0.10779,
+            "Gfap": 0.73024,
+            "Glb1": 0.11987,
+            "Hexa": 1.24602,
+            "Hexb": 1.01121,
+            "Mbp": -0.20348,
+            "Pld4": -0.17252,
+            "Plp1": -0.2569,
+            "Snap25": 0.30095,
+            "Syp": -0.24444,
+            "Trem2": 0.82989,
+            "Ugt8a": -0.13158
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.55925,
+            "lysosome_ganglioside": 0.52565,
+            "glial_lipid_state": 0.29818,
+            "myelin": -0.23019,
+            "synapse": 0.02826
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 38,
+          "plaque_index_mean_low": 212.056,
+          "plaque_index_mean_high": 2780.83827,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.34063,
+            "Apoe": 0.39499,
+            "Asah1": 0.10356,
+            "C1qa": 0.76901,
+            "C3": 0.03769,
+            "C4a": 0.60361,
+            "C4b": -0.31108,
+            "Ctsa": -0.30642,
+            "Gfap": 0.559,
+            "Glb1": -0.19691,
+            "Hexa": 0.77282,
+            "Hexb": 1.21719,
+            "Mbp": -0.15192,
+            "Pld4": 0.22067,
+            "Plp1": -0.25768,
+            "Snap25": 0.13023,
+            "Syp": -0.20252,
+            "Trem2": 0.54195,
+            "Ugt8a": -0.08362
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.27481,
+            "lysosome_ganglioside": 0.31805,
+            "glial_lipid_state": 0.32894,
+            "myelin": -0.2048,
+            "synapse": -0.03615
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "AUD",
+      "spot_count": 50,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 12,
+          "plaque_index_mean_low": 444.80813,
+          "plaque_index_mean_high": 3141.56876,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.27338,
+            "Apoe": 0.56041,
+            "Asah1": -0.72992,
+            "C1qa": 1.13635,
+            "C3": 0.0,
+            "C4a": 0.10088,
+            "C4b": -0.16461,
+            "Ctsa": 0.83463,
+            "Gfap": 0.89684,
+            "Glb1": -0.14417,
+            "Hexa": -0.21359,
+            "Hexb": 1.05258,
+            "Mbp": -0.12049,
+            "Pld4": -0.19679,
+            "Plp1": 0.08931,
+            "Snap25": 0.3202,
+            "Syp": 0.33919,
+            "Trem2": 0.7179,
+            "Ugt8a": -0.33238
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.26815,
+            "lysosome_ganglioside": 0.15991,
+            "glial_lipid_state": 0.22877,
+            "myelin": -0.01559,
+            "synapse": 0.32969
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 10,
+          "plaque_index_mean_low": 425.98111,
+          "plaque_index_mean_high": 3290.43174,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.04434,
+            "Apoe": 0.65475,
+            "Asah1": -0.93113,
+            "C1qa": 1.41937,
+            "C3": 0.0,
+            "C4a": -0.16892,
+            "C4b": 0.23831,
+            "Ctsa": 1.06254,
+            "Gfap": 1.1301,
+            "Glb1": -0.173,
+            "Hexa": -0.0821,
+            "Hexb": 0.92672,
+            "Mbp": -0.116,
+            "Pld4": -0.23614,
+            "Plp1": 0.08302,
+            "Snap25": 0.34252,
+            "Syp": 0.27732,
+            "Trem2": 0.6551,
+            "Ugt8a": -0.52213
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.37219,
+            "lysosome_ganglioside": 0.1606,
+            "glial_lipid_state": 0.28767,
+            "myelin": -0.01649,
+            "synapse": 0.30992
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 16,
+          "plaque_index_mean_low": 487.80019,
+          "plaque_index_mean_high": 2871.26916,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.33667,
+            "Apoe": 0.45533,
+            "Asah1": -0.59649,
+            "C1qa": 1.34617,
+            "C3": 0.0,
+            "C4a": 0.31574,
+            "C4b": 0.13445,
+            "Ctsa": 1.14531,
+            "Gfap": 0.49707,
+            "Glb1": 0.02474,
+            "Hexa": -0.26457,
+            "Hexb": 0.78017,
+            "Mbp": -0.1323,
+            "Pld4": -0.37428,
+            "Plp1": 0.11994,
+            "Snap25": 0.133,
+            "Syp": 0.27381,
+            "Trem2": 0.87807,
+            "Ugt8a": 0.20171
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.44909,
+            "lysosome_ganglioside": 0.21783,
+            "glial_lipid_state": 0.2202,
+            "myelin": -0.00618,
+            "synapse": 0.2034
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "CTXsp",
+      "spot_count": 36,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 625.59811,
+          "plaque_index_mean_high": 3480.80532,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.27291,
+            "Apoe": 0.01154,
+            "Asah1": 0.43866,
+            "C1qa": -0.72923,
+            "C3": -0.25995,
+            "C4a": -0.06039,
+            "C4b": -0.08046,
+            "Ctsa": -0.99342,
+            "Gfap": 0.33369,
+            "Glb1": -0.20946,
+            "Hexa": -0.15021,
+            "Hexb": 0.20609,
+            "Mbp": -0.31815,
+            "Pld4": -0.76981,
+            "Plp1": -0.31455,
+            "Snap25": 0.11597,
+            "Syp": 0.1225,
+            "Trem2": -0.74633,
+            "Ugt8a": -1.09302
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.28251,
+            "lysosome_ganglioside": -0.14167,
+            "glial_lipid_state": -0.42281,
+            "myelin": -0.31635,
+            "synapse": 0.11924
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 558.54085,
+          "plaque_index_mean_high": 3800.41081,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.01354,
+            "Apoe": 0.1029,
+            "Asah1": 0.39616,
+            "C1qa": -0.88764,
+            "C3": -0.33423,
+            "C4a": -0.62952,
+            "C4b": -0.7288,
+            "Ctsa": -1.37878,
+            "Gfap": 0.43529,
+            "Glb1": -0.40775,
+            "Hexa": -0.18758,
+            "Hexb": 0.25579,
+            "Mbp": -0.35293,
+            "Pld4": -1.28635,
+            "Plp1": -0.22043,
+            "Snap25": 0.14115,
+            "Syp": 0.13207,
+            "Trem2": -0.91844,
+            "Ugt8a": -1.87109
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.64505,
+            "lysosome_ganglioside": -0.26443,
+            "glial_lipid_state": -0.58736,
+            "myelin": -0.28668,
+            "synapse": 0.13661
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 12,
+          "plaque_index_mean_low": 711.95001,
+          "plaque_index_mean_high": 3121.2822,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.41135,
+            "Apoe": 0.03039,
+            "Asah1": 0.51572,
+            "C1qa": -0.23196,
+            "C3": -0.03789,
+            "C4a": -0.57289,
+            "C4b": -0.28556,
+            "Ctsa": -0.11926,
+            "Gfap": 0.25198,
+            "Glb1": 0.37588,
+            "Hexa": -0.36397,
+            "Hexb": 0.23297,
+            "Mbp": -0.31576,
+            "Pld4": -0.57736,
+            "Plp1": -0.34615,
+            "Snap25": 0.09136,
+            "Syp": 0.24344,
+            "Trem2": -0.01838,
+            "Ugt8a": -0.96276
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.28207,
+            "lysosome_ganglioside": 0.12827,
+            "glial_lipid_state": -0.28125,
+            "myelin": -0.33096,
+            "synapse": 0.1674
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "FB",
+      "spot_count": 72,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 18,
+          "plaque_index_mean_low": 226.3993,
+          "plaque_index_mean_high": 2559.92979,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.69551,
+            "Apoe": 0.09214,
+            "Asah1": -0.07368,
+            "C1qa": 0.29612,
+            "C3": -0.21575,
+            "C4a": -0.82299,
+            "C4b": -0.50816,
+            "Ctsa": 0.6285,
+            "Gfap": -0.03446,
+            "Glb1": 0.51352,
+            "Hexa": -0.12623,
+            "Hexb": 0.69543,
+            "Mbp": -0.37308,
+            "Pld4": 0.77464,
+            "Plp1": -0.61995,
+            "Snap25": -0.18403,
+            "Syp": -0.97545,
+            "Trem2": 0.49996,
+            "Ugt8a": 0.22959
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.31269,
+            "lysosome_ganglioside": 0.32751,
+            "glial_lipid_state": 0.37623,
+            "myelin": -0.49652,
+            "synapse": -0.57974
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 14,
+          "plaque_index_mean_low": 210.88961,
+          "plaque_index_mean_high": 2989.07109,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.1713,
+            "Apoe": 0.0391,
+            "Asah1": 0.64709,
+            "C1qa": -0.41135,
+            "C3": -0.37832,
+            "C4a": -1.34453,
+            "C4b": -0.43089,
+            "Ctsa": 0.95653,
+            "Gfap": -0.37032,
+            "Glb1": 0.66023,
+            "Hexa": 0.25565,
+            "Hexb": 0.15937,
+            "Mbp": -0.60262,
+            "Pld4": 0.73853,
+            "Plp1": -1.02443,
+            "Snap25": -0.17874,
+            "Syp": -0.46483,
+            "Trem2": 0.36625,
+            "Ugt8a": -0.03464
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.64127,
+            "lysosome_ganglioside": 0.53578,
+            "glial_lipid_state": 0.1517,
+            "myelin": -0.81353,
+            "synapse": -0.32179
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 24,
+          "plaque_index_mean_low": 248.88984,
+          "plaque_index_mean_high": 2107.14304,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.72854,
+            "Apoe": -0.03727,
+            "Asah1": -0.12796,
+            "C1qa": 0.05272,
+            "C3": -0.00154,
+            "C4a": -0.52594,
+            "C4b": 0.00717,
+            "Ctsa": 0.31627,
+            "Gfap": -0.26744,
+            "Glb1": 0.21511,
+            "Hexa": 0.15322,
+            "Hexb": 0.60007,
+            "Mbp": -0.32548,
+            "Pld4": 0.58098,
+            "Plp1": -0.55865,
+            "Snap25": -0.13512,
+            "Syp": -1.11749,
+            "Trem2": 0.44652,
+            "Ugt8a": 0.05272
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.1169,
+            "lysosome_ganglioside": 0.23134,
+            "glial_lipid_state": 0.25068,
+            "myelin": -0.44206,
+            "synapse": -0.62631
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "HPd_CA1_sr",
+      "spot_count": 12,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 250.42899,
+          "plaque_index_mean_high": 2218.38898,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.88954,
+            "Apoe": 0.41525,
+            "Asah1": 0.80566,
+            "C1qa": 2.78615,
+            "C3": 0.0,
+            "C4a": 0.21022,
+            "C4b": 2.21337,
+            "Ctsa": 0.3324,
+            "Gfap": 2.56445,
+            "Glb1": -0.11835,
+            "Hexa": 0.95303,
+            "Hexb": -0.2979,
+            "Mbp": 0.00386,
+            "Pld4": 0.04308,
+            "Plp1": 0.14516,
+            "Snap25": 0.31159,
+            "Syp": 0.3611,
+            "Trem2": -0.854,
+            "Ugt8a": 1.54377
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 1.30243,
+            "lysosome_ganglioside": 0.33497,
+            "glial_lipid_state": 0.93368,
+            "myelin": 0.07451,
+            "synapse": 0.33635
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 2,
+          "plaque_index_mean_low": 215.78632,
+          "plaque_index_mean_high": 2509.30854,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.5422,
+            "Apoe": 0.70193,
+            "Asah1": 1.97043,
+            "C1qa": 3.40914,
+            "C3": 0.0,
+            "C4a": -0.97678,
+            "C4b": 3.05307,
+            "Ctsa": 1.04634,
+            "Gfap": 3.17567,
+            "Glb1": -1.46964,
+            "Hexa": 2.89897,
+            "Hexb": 0.22728,
+            "Mbp": 0.20072,
+            "Pld4": 0.06463,
+            "Plp1": 0.49265,
+            "Snap25": 0.37679,
+            "Syp": 0.12062,
+            "Trem2": -1.34361,
+            "Ugt8a": 2.24709
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 1.37136,
+            "lysosome_ganglioside": 0.93468,
+            "glial_lipid_state": 1.06465,
+            "myelin": 0.34669,
+            "synapse": 0.2487
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 293.85981,
+          "plaque_index_mean_high": 1990.7934,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.41715,
+            "Apoe": 0.31185,
+            "Asah1": 0.78871,
+            "C1qa": 1.74376,
+            "C3": 0.0,
+            "C4a": 1.35282,
+            "C4b": 1.78462,
+            "Ctsa": 0.73485,
+            "Gfap": 1.496,
+            "Glb1": -0.08876,
+            "Hexa": 0.66514,
+            "Hexb": -0.5537,
+            "Mbp": 0.2062,
+            "Pld4": 0.03231,
+            "Plp1": 0.17866,
+            "Snap25": 0.17988,
+            "Syp": 1.58357,
+            "Trem2": -0.59312,
+            "Ugt8a": 0.44822
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 1.2203,
+            "lysosome_ganglioside": 0.30925,
+            "glial_lipid_state": 0.51874,
+            "myelin": 0.19243,
+            "synapse": 0.88173
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "HY",
+      "spot_count": 42,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 10,
+          "plaque_index_mean_low": 157.32819,
+          "plaque_index_mean_high": 2456.86253,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.1512,
+            "Apoe": 0.21618,
+            "Asah1": -0.65648,
+            "C1qa": 1.34874,
+            "C3": 0.34242,
+            "C4a": -0.7964,
+            "C4b": -0.51248,
+            "Ctsa": 0.87158,
+            "Gfap": 0.19696,
+            "Glb1": 1.02659,
+            "Hexa": 0.45065,
+            "Hexb": 0.89476,
+            "Mbp": 0.08621,
+            "Pld4": 0.38851,
+            "Plp1": 0.0756,
+            "Snap25": -0.26691,
+            "Syp": 0.04465,
+            "Trem2": 0.74051,
+            "Ugt8a": -0.05051
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.09557,
+            "lysosome_ganglioside": 0.51742,
+            "glial_lipid_state": 0.22341,
+            "myelin": 0.0809,
+            "synapse": -0.11113
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 146.49126,
+          "plaque_index_mean_high": 2711.38959,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.189,
+            "Apoe": 0.15627,
+            "Asah1": -0.44883,
+            "C1qa": 1.51116,
+            "C3": 0.0,
+            "C4a": -0.65828,
+            "C4b": -0.37763,
+            "Ctsa": 0.82626,
+            "Gfap": 0.66388,
+            "Glb1": 1.28324,
+            "Hexa": 0.70879,
+            "Hexb": 1.20246,
+            "Mbp": 0.07205,
+            "Pld4": 0.48564,
+            "Plp1": 0.16908,
+            "Snap25": -0.31518,
+            "Syp": -0.04719,
+            "Trem2": 0.92563,
+            "Ugt8a": 0.52871
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.11881,
+            "lysosome_ganglioside": 0.71438,
+            "glial_lipid_state": 0.42852,
+            "myelin": 0.12056,
+            "synapse": -0.18118
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 14,
+          "plaque_index_mean_low": 182.80144,
+          "plaque_index_mean_high": 2072.43627,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.40483,
+            "Apoe": 0.13072,
+            "Asah1": -0.89156,
+            "C1qa": 0.94664,
+            "C3": 0.05364,
+            "C4a": -0.07645,
+            "C4b": 0.14617,
+            "Ctsa": 0.13569,
+            "Gfap": -0.02463,
+            "Glb1": 1.04516,
+            "Hexa": -0.0099,
+            "Hexb": 0.60907,
+            "Mbp": 0.15594,
+            "Pld4": 0.27751,
+            "Plp1": -0.18679,
+            "Snap25": -0.05476,
+            "Syp": 0.00355,
+            "Trem2": 0.51993,
+            "Ugt8a": -0.02826
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.2675,
+            "lysosome_ganglioside": 0.17769,
+            "glial_lipid_state": 0.07841,
+            "myelin": -0.01542,
+            "synapse": -0.0256
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "OLF",
+      "spot_count": 29,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 408.70379,
+          "plaque_index_mean_high": 3109.32374,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.07609,
+            "Apoe": 0.05482,
+            "Asah1": 1.6054,
+            "C1qa": -1.23232,
+            "C3": -0.1132,
+            "C4a": 0.27016,
+            "C4b": 0.58762,
+            "Ctsa": 0.64543,
+            "Gfap": -0.41934,
+            "Glb1": 0.63397,
+            "Hexa": -0.63033,
+            "Hexb": -1.56532,
+            "Mbp": -0.11956,
+            "Pld4": -0.56523,
+            "Plp1": -0.12237,
+            "Snap25": -0.17806,
+            "Syp": 0.26644,
+            "Trem2": -1.56941,
+            "Ugt8a": -0.11853
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.12193,
+            "lysosome_ganglioside": 0.13783,
+            "glial_lipid_state": -0.61563,
+            "myelin": -0.12096,
+            "synapse": 0.04419
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 351.69508,
+          "plaque_index_mean_high": 3499.59919,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.58111,
+            "Apoe": -0.05858,
+            "Asah1": 2.41012,
+            "C1qa": -0.58647,
+            "C3": -0.58575,
+            "C4a": 1.07971,
+            "C4b": 1.0927,
+            "Ctsa": 0.34157,
+            "Gfap": -0.54305,
+            "Glb1": 0.88755,
+            "Hexa": -0.29091,
+            "Hexb": -0.78918,
+            "Mbp": -0.15116,
+            "Pld4": -1.21859,
+            "Plp1": -0.2164,
+            "Snap25": -0.03315,
+            "Syp": 0.1117,
+            "Trem2": -1.85641,
+            "Ugt8a": -0.16594
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.25005,
+            "lysosome_ganglioside": 0.51183,
+            "glial_lipid_state": -0.73728,
+            "myelin": -0.18378,
+            "synapse": 0.03928
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 449.49769,
+          "plaque_index_mean_high": 2823.47327,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.44282,
+            "Apoe": -0.03874,
+            "Asah1": 2.03803,
+            "C1qa": -1.27277,
+            "C3": -0.08804,
+            "C4a": 0.30294,
+            "C4b": 0.5572,
+            "Ctsa": 0.31381,
+            "Gfap": -0.36307,
+            "Glb1": 0.09872,
+            "Hexa": -0.68314,
+            "Hexb": -1.379,
+            "Mbp": -0.03291,
+            "Pld4": -0.43962,
+            "Plp1": -0.20348,
+            "Snap25": -0.09673,
+            "Syp": 0.09135,
+            "Trem2": -1.93941,
+            "Ugt8a": -0.35621
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.12517,
+            "lysosome_ganglioside": 0.07769,
+            "glial_lipid_state": -0.59665,
+            "myelin": -0.1182,
+            "synapse": -0.00269
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "PTL",
+      "spot_count": 26,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 520.10164,
+          "plaque_index_mean_high": 3282.60732,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.53167,
+            "Apoe": 0.30811,
+            "Asah1": -0.17727,
+            "C1qa": -1.49802,
+            "C3": 0.0,
+            "C4a": -0.21985,
+            "C4b": 1.27124,
+            "Ctsa": -1.70646,
+            "Gfap": -0.59458,
+            "Glb1": 1.17581,
+            "Hexa": -0.44804,
+            "Hexb": 0.59501,
+            "Mbp": -0.00287,
+            "Pld4": 1.18966,
+            "Plp1": 0.27027,
+            "Snap25": -0.00362,
+            "Syp": 0.08952,
+            "Trem2": 0.55213,
+            "Ugt8a": -0.83975
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.11166,
+            "lysosome_ganglioside": -0.11219,
+            "glial_lipid_state": 0.01398,
+            "myelin": 0.1337,
+            "synapse": 0.04295
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 509.77286,
+          "plaque_index_mean_high": 3440.82172,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.17741,
+            "Apoe": 0.50642,
+            "Asah1": -0.48201,
+            "C1qa": -2.03939,
+            "C3": 0.0,
+            "C4a": 0.66567,
+            "C4b": 1.33504,
+            "Ctsa": -1.94335,
+            "Gfap": -0.47408,
+            "Glb1": 1.41097,
+            "Hexa": -0.61924,
+            "Hexb": 0.56641,
+            "Mbp": 0.13306,
+            "Pld4": 1.42759,
+            "Plp1": 0.43297,
+            "Snap25": 0.12032,
+            "Syp": 0.10053,
+            "Trem2": 0.66255,
+            "Ugt8a": -1.54711
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.00967,
+            "lysosome_ganglioside": -0.21344,
+            "glial_lipid_state": -0.10034,
+            "myelin": 0.28302,
+            "synapse": 0.11042
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 580.74349,
+          "plaque_index_mean_high": 3026.89745,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.39875,
+            "Apoe": 0.14159,
+            "Asah1": -0.30481,
+            "C1qa": -1.115,
+            "C3": 0.0,
+            "C4a": 0.27449,
+            "C4b": 1.03609,
+            "Ctsa": -1.84408,
+            "Gfap": -0.57974,
+            "Glb1": 0.96452,
+            "Hexa": -0.5813,
+            "Hexb": -0.39558,
+            "Mbp": 0.27401,
+            "Pld4": 0.89224,
+            "Plp1": 0.19155,
+            "Snap25": -0.3021,
+            "Syp": -0.00772,
+            "Trem2": 1.00218,
+            "Ugt8a": -1.58226
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.0489,
+            "lysosome_ganglioside": -0.43225,
+            "glial_lipid_state": -0.08746,
+            "myelin": 0.23278,
+            "synapse": -0.15491
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "RSP",
+      "spot_count": 14,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 47.943,
+          "plaque_index_mean_high": 4872.21518,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.13542,
+            "Apoe": 0.2183,
+            "Asah1": -0.12549,
+            "C1qa": -2.30287,
+            "C3": 0.0,
+            "C4a": -2.37762,
+            "C4b": -1.9853,
+            "Ctsa": -1.57996,
+            "Gfap": -2.39385,
+            "Glb1": 0.13542,
+            "Hexa": 3.4193,
+            "Hexb": 3.04795,
+            "Mbp": 0.19667,
+            "Pld4": -0.11409,
+            "Plp1": 0.27731,
+            "Snap25": -1.04644,
+            "Syp": -1.11057,
+            "Trem2": -1.83169,
+            "Ugt8a": 0.2035
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -1.66645,
+            "lysosome_ganglioside": 0.97944,
+            "glial_lipid_state": -0.6304,
+            "myelin": 0.23699,
+            "synapse": -1.0785
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 2,
+          "plaque_index_mean_low": 11.22104,
+          "plaque_index_mean_high": 6345.49543,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.68201,
+            "Apoe": -0.16286,
+            "Asah1": -0.15944,
+            "C1qa": -3.45431,
+            "C3": 0.0,
+            "C4a": -1.63553,
+            "C4b": -0.4165,
+            "Ctsa": -0.89106,
+            "Gfap": -3.59077,
+            "Glb1": 1.68201,
+            "Hexa": 2.46893,
+            "Hexb": 1.91191,
+            "Mbp": 0.06162,
+            "Pld4": -0.17113,
+            "Plp1": 0.19421,
+            "Snap25": -0.71704,
+            "Syp": -1.15418,
+            "Trem2": -0.5409,
+            "Ugt8a": 0.30525
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -1.37658,
+            "lysosome_ganglioside": 1.00247,
+            "glial_lipid_state": -0.41307,
+            "myelin": 0.12792,
+            "synapse": -0.93561
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 88.42043,
+          "plaque_index_mean_high": 4065.39089,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.9429,
+            "Apoe": 0.31155,
+            "Asah1": 0.74722,
+            "C1qa": -1.65351,
+            "C3": 0.0,
+            "C4a": -1.47751,
+            "C4b": -1.48898,
+            "Ctsa": -0.49549,
+            "Gfap": -1.57749,
+            "Glb1": -0.66613,
+            "Hexa": 3.77793,
+            "Hexb": 2.12539,
+            "Mbp": 0.17707,
+            "Pld4": -0.08557,
+            "Plp1": -0.18301,
+            "Snap25": -0.71401,
+            "Syp": 0.03825,
+            "Trem2": -1.29593,
+            "Ugt8a": 0.15262
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -1.155,
+            "lysosome_ganglioside": 1.09779,
+            "glial_lipid_state": -0.25865,
+            "myelin": -0.00297,
+            "synapse": -0.33788
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "SSp",
+      "spot_count": 32,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 340.85522,
+          "plaque_index_mean_high": 3071.15869,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.90892,
+            "Apoe": 0.00766,
+            "Asah1": 0.5501,
+            "C1qa": 0.478,
+            "C3": -0.29422,
+            "C4a": 0.35974,
+            "C4b": 0.48026,
+            "Ctsa": 0.40845,
+            "Gfap": 0.6076,
+            "Glb1": -0.68544,
+            "Hexa": -0.21405,
+            "Hexb": 0.13586,
+            "Mbp": 0.01141,
+            "Pld4": 0.66965,
+            "Plp1": 0.14323,
+            "Snap25": 0.00167,
+            "Syp": -0.38544,
+            "Trem2": 1.71193,
+            "Ugt8a": 0.45965
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.25595,
+            "lysosome_ganglioside": 0.03898,
+            "glial_lipid_state": 0.25793,
+            "myelin": 0.07732,
+            "synapse": -0.19189
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 318.12257,
+          "plaque_index_mean_high": 3450.79464,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.59467,
+            "Apoe": -0.03502,
+            "Asah1": -0.06442,
+            "C1qa": 1.4969,
+            "C3": -0.39229,
+            "C4a": 0.45051,
+            "C4b": 0.76338,
+            "Ctsa": 0.40626,
+            "Gfap": 0.3776,
+            "Glb1": 0.11471,
+            "Hexa": -0.3535,
+            "Hexb": 1.09443,
+            "Mbp": -0.20742,
+            "Pld4": 0.48579,
+            "Plp1": 0.0503,
+            "Snap25": 0.20667,
+            "Syp": -0.69479,
+            "Trem2": 1.39899,
+            "Ugt8a": 0.16442
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.57963,
+            "lysosome_ganglioside": 0.2395,
+            "glial_lipid_state": 0.13285,
+            "myelin": -0.07856,
+            "synapse": -0.24406
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 10,
+          "plaque_index_mean_low": 379.63241,
+          "plaque_index_mean_high": 2804.95778,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.25464,
+            "Apoe": 0.06428,
+            "Asah1": 0.672,
+            "C1qa": -0.08033,
+            "C3": -0.23537,
+            "C4a": 0.10573,
+            "C4b": 0.52915,
+            "Ctsa": 0.27927,
+            "Gfap": 0.55844,
+            "Glb1": -0.27585,
+            "Hexa": -0.28661,
+            "Hexb": -0.01945,
+            "Mbp": 0.07843,
+            "Pld4": 0.60792,
+            "Plp1": 0.14498,
+            "Snap25": -0.02319,
+            "Syp": -0.14764,
+            "Trem2": 1.67865,
+            "Ugt8a": 0.48944
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.07979,
+            "lysosome_ganglioside": 0.07387,
+            "glial_lipid_state": 0.35735,
+            "myelin": 0.11171,
+            "synapse": -0.08541
+          }
+        }
+      }
+    },
+    {
+      "slide": "N06_D2",
+      "age": "12M",
+      "region": "TH",
+      "spot_count": 88,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 22,
+          "plaque_index_mean_low": 206.36998,
+          "plaque_index_mean_high": 2753.72754,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.23179,
+            "Apoe": 0.26883,
+            "Asah1": 0.98951,
+            "C1qa": 1.44614,
+            "C3": 0.28554,
+            "C4a": 0.1076,
+            "C4b": -0.63293,
+            "Ctsa": -0.05382,
+            "Gfap": 1.07031,
+            "Glb1": -0.71301,
+            "Hexa": 0.94711,
+            "Hexb": 0.31665,
+            "Mbp": -0.00757,
+            "Pld4": 0.62352,
+            "Plp1": -0.16009,
+            "Snap25": 0.05994,
+            "Syp": 0.26464,
+            "Trem2": 0.68622,
+            "Ugt8a": 0.46359
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.30158,
+            "lysosome_ganglioside": 0.29729,
+            "glial_lipid_state": 0.48011,
+            "myelin": -0.08383,
+            "synapse": 0.16229
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 17,
+          "plaque_index_mean_low": 185.81076,
+          "plaque_index_mean_high": 3094.55204,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.12948,
+            "Apoe": 0.27156,
+            "Asah1": 0.98997,
+            "C1qa": 1.50281,
+            "C3": 0.19235,
+            "C4a": -0.02329,
+            "C4b": -0.70121,
+            "Ctsa": -0.00255,
+            "Gfap": 1.27072,
+            "Glb1": -0.27632,
+            "Hexa": 1.0274,
+            "Hexb": 0.25192,
+            "Mbp": 0.06064,
+            "Pld4": 1.05553,
+            "Plp1": -0.09154,
+            "Snap25": 0.04716,
+            "Syp": 0.42648,
+            "Trem2": 0.23743,
+            "Ugt8a": 0.98857
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.24267,
+            "lysosome_ganglioside": 0.39808,
+            "glial_lipid_state": 0.61572,
+            "myelin": -0.01545,
+            "synapse": 0.23682
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 29,
+          "plaque_index_mean_low": 240.53208,
+          "plaque_index_mean_high": 2419.56937,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.04342,
+            "Apoe": 0.1693,
+            "Asah1": 0.51954,
+            "C1qa": 1.03963,
+            "C3": 0.33601,
+            "C4a": 0.2935,
+            "C4b": -0.39457,
+            "Ctsa": -0.49334,
+            "Gfap": 0.68548,
+            "Glb1": -0.72459,
+            "Hexa": 0.63765,
+            "Hexb": 0.42234,
+            "Mbp": 0.00643,
+            "Pld4": 0.47301,
+            "Plp1": -0.18084,
+            "Snap25": 0.11261,
+            "Syp": 0.2322,
+            "Trem2": 0.38935,
+            "Ugt8a": 0.57455
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.31864,
+            "lysosome_ganglioside": 0.07232,
+            "glial_lipid_state": 0.37471,
+            "myelin": -0.08721,
+            "synapse": 0.17241
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "AUD",
+      "spot_count": 45,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 11,
+          "plaque_index_mean_low": 89.9514,
+          "plaque_index_mean_high": 2618.99944,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.32702,
+            "Apoe": 0.07953,
+            "Asah1": -0.09633,
+            "C1qa": 0.9053,
+            "C3": 0.0,
+            "C4a": 0.32179,
+            "C4b": 0.72304,
+            "Ctsa": -0.89076,
+            "Gfap": 0.72275,
+            "Glb1": 0.0,
+            "Hexa": -0.54838,
+            "Hexb": 0.24721,
+            "Mbp": 0.07695,
+            "Pld4": -0.00704,
+            "Plp1": 0.4053,
+            "Snap25": -0.52262,
+            "Syp": 0.44898,
+            "Trem2": -0.1122,
+            "Ugt8a": 0.30929
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.48753,
+            "lysosome_ganglioside": -0.25765,
+            "glial_lipid_state": 0.21989,
+            "myelin": 0.24113,
+            "synapse": -0.03682
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 81.57463,
+          "plaque_index_mean_high": 2999.57366,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.04763,
+            "Apoe": 0.16908,
+            "Asah1": 0.42406,
+            "C1qa": 1.21346,
+            "C3": 0.0,
+            "C4a": 0.3933,
+            "C4b": 0.3933,
+            "Ctsa": -0.66425,
+            "Gfap": 1.20225,
+            "Glb1": 0.0,
+            "Hexa": -0.67025,
+            "Hexb": 0.84307,
+            "Mbp": 0.55643,
+            "Pld4": -0.0086,
+            "Plp1": 0.62697,
+            "Snap25": 0.3024,
+            "Syp": 1.62641,
+            "Trem2": -0.13714,
+            "Ugt8a": 0.38992
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.50002,
+            "lysosome_ganglioside": -0.01347,
+            "glial_lipid_state": 0.44386,
+            "myelin": 0.5917,
+            "synapse": 0.96441
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 15,
+          "plaque_index_mean_low": 108.39089,
+          "plaque_index_mean_high": 2105.91975,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.24396,
+            "Apoe": 0.10495,
+            "Asah1": -0.50935,
+            "C1qa": 0.85401,
+            "C3": 0.0,
+            "C4a": 0.4684,
+            "C4b": 0.53023,
+            "Ctsa": -0.36365,
+            "Gfap": 0.76868,
+            "Glb1": 0.60368,
+            "Hexa": -0.21722,
+            "Hexb": 0.86061,
+            "Mbp": -0.06108,
+            "Pld4": -0.00516,
+            "Plp1": 0.03467,
+            "Snap25": -0.47502,
+            "Syp": 0.21835,
+            "Trem2": 0.10309,
+            "Ugt8a": -0.03792
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.46316,
+            "lysosome_ganglioside": 0.07481,
+            "glial_lipid_state": 0.19627,
+            "myelin": -0.0132,
+            "synapse": -0.12833
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "CTXsp",
+      "spot_count": 33,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 99.31709,
+          "plaque_index_mean_high": 3466.93792,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.71135,
+            "Apoe": 0.18331,
+            "Asah1": -0.58562,
+            "C1qa": 2.46976,
+            "C3": -0.0,
+            "C4a": -0.59911,
+            "C4b": -1.28538,
+            "Ctsa": -0.22359,
+            "Gfap": 1.38045,
+            "Glb1": -0.22497,
+            "Hexa": 1.44941,
+            "Hexb": 1.71841,
+            "Mbp": 0.2513,
+            "Pld4": -0.0,
+            "Plp1": -0.27296,
+            "Snap25": 0.29334,
+            "Syp": 0.07469,
+            "Trem2": 1.08881,
+            "Ugt8a": -0.3469
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.14632,
+            "lysosome_ganglioside": 0.42673,
+            "glial_lipid_state": 0.26572,
+            "myelin": -0.01083,
+            "synapse": 0.18402
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 6,
+          "plaque_index_mean_low": 87.373,
+          "plaque_index_mean_high": 4040.72219,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.55063,
+            "Apoe": 0.28389,
+            "Asah1": -0.78083,
+            "C1qa": 2.58208,
+            "C3": 0.0,
+            "C4a": -0.40097,
+            "C4b": -1.68665,
+            "Ctsa": -0.27092,
+            "Gfap": 1.27861,
+            "Glb1": 0.4652,
+            "Hexa": 0.99993,
+            "Hexb": 2.1723,
+            "Mbp": 0.01865,
+            "Pld4": 0.0,
+            "Plp1": -0.38266,
+            "Snap25": 0.12759,
+            "Syp": 0.07411,
+            "Trem2": 1.51626,
+            "Ugt8a": -0.0952
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.12361,
+            "lysosome_ganglioside": 0.51714,
+            "glial_lipid_state": 0.40549,
+            "myelin": -0.182,
+            "synapse": 0.10085
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 11,
+          "plaque_index_mean_low": 113.0818,
+          "plaque_index_mean_high": 2848.65632,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.45784,
+            "Apoe": -0.20695,
+            "Asah1": -0.40866,
+            "C1qa": 1.89387,
+            "C3": 0.0,
+            "C4a": -0.49489,
+            "C4b": -0.93482,
+            "Ctsa": -0.22178,
+            "Gfap": 1.2836,
+            "Glb1": -0.35345,
+            "Hexa": 1.06728,
+            "Hexb": 1.78193,
+            "Mbp": 0.07609,
+            "Pld4": -0.18983,
+            "Plp1": -0.14107,
+            "Snap25": 0.36734,
+            "Syp": 0.2753,
+            "Trem2": 1.21025,
+            "Ugt8a": -0.06002
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.11604,
+            "lysosome_ganglioside": 0.37306,
+            "glial_lipid_state": 0.2632,
+            "myelin": -0.03249,
+            "synapse": 0.32132
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "FB",
+      "spot_count": 43,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 10,
+          "plaque_index_mean_low": 91.99925,
+          "plaque_index_mean_high": 3201.04153,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.74165,
+            "Apoe": 0.25717,
+            "Asah1": 0.13078,
+            "C1qa": -0.30745,
+            "C3": 0.0,
+            "C4a": 0.84493,
+            "C4b": 0.68815,
+            "Ctsa": 0.90263,
+            "Gfap": 1.39051,
+            "Glb1": 0.0,
+            "Hexa": 1.11406,
+            "Hexb": 2.68572,
+            "Mbp": 0.30084,
+            "Pld4": 0.0,
+            "Plp1": 0.56023,
+            "Snap25": -0.22536,
+            "Syp": -1.93024,
+            "Trem2": 2.363,
+            "Ugt8a": 0.10351
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.30641,
+            "lysosome_ganglioside": 0.96664,
+            "glial_lipid_state": 0.80931,
+            "myelin": 0.43053,
+            "synapse": -1.0778
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 8,
+          "plaque_index_mean_low": 83.40654,
+          "plaque_index_mean_high": 3787.97946,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.37186,
+            "Apoe": 0.31397,
+            "Asah1": 0.16348,
+            "C1qa": -0.23013,
+            "C3": 0.0,
+            "C4a": 0.66349,
+            "C4b": 0.51074,
+            "Ctsa": 0.73562,
+            "Gfap": 1.8344,
+            "Glb1": 0.0,
+            "Hexa": 0.88543,
+            "Hexb": 2.56289,
+            "Mbp": 0.29498,
+            "Pld4": 0.0,
+            "Plp1": 0.45057,
+            "Snap25": -0.20839,
+            "Syp": -1.82274,
+            "Trem2": 2.4466,
+            "Ugt8a": 0.25386
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.23602,
+            "lysosome_ganglioside": 0.86948,
+            "glial_lipid_state": 1.03678,
+            "myelin": 0.37277,
+            "synapse": -1.01556
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 14,
+          "plaque_index_mean_low": 106.5439,
+          "plaque_index_mean_high": 2389.90566,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.79618,
+            "Apoe": -0.03983,
+            "Asah1": -0.16725,
+            "C1qa": -0.46283,
+            "C3": 0.0,
+            "C4a": 0.3149,
+            "C4b": 0.48954,
+            "Ctsa": 0.38659,
+            "Gfap": 1.48584,
+            "Glb1": 0.0,
+            "Hexa": 0.83554,
+            "Hexb": 1.66394,
+            "Mbp": 0.01322,
+            "Pld4": 0.0,
+            "Plp1": 0.38887,
+            "Snap25": -0.17088,
+            "Syp": -0.77056,
+            "Trem2": 1.3487,
+            "Ugt8a": -0.48584
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.0854,
+            "lysosome_ganglioside": 0.54377,
+            "glial_lipid_state": 0.51751,
+            "myelin": 0.20104,
+            "synapse": -0.47072
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "HPd_CA3_sr",
+      "spot_count": 14,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 48.83943,
+          "plaque_index_mean_high": 1489.29618,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.35801,
+            "Apoe": -0.14058,
+            "Asah1": -1.28645,
+            "C1qa": -0.73879,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 0.968,
+            "Ctsa": 1.40405,
+            "Gfap": 2.91898,
+            "Glb1": 0.0,
+            "Hexa": 0.0,
+            "Hexb": 1.10518,
+            "Mbp": -0.0866,
+            "Pld4": 0.0,
+            "Plp1": 0.26676,
+            "Snap25": -0.4896,
+            "Syp": 0.24573,
+            "Trem2": 1.07509,
+            "Ugt8a": 1.56785
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.0573,
+            "lysosome_ganglioside": 0.24456,
+            "glial_lipid_state": 1.12989,
+            "myelin": 0.09008,
+            "synapse": -0.12193
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 2,
+          "plaque_index_mean_low": 45.81828,
+          "plaque_index_mean_high": 1720.33195,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.61263,
+            "Apoe": 0.38821,
+            "Asah1": 0.0,
+            "C1qa": 0.0,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 0.0,
+            "Ctsa": 2.10608,
+            "Gfap": 1.84705,
+            "Glb1": 0.0,
+            "Hexa": 0.0,
+            "Hexb": 1.65777,
+            "Mbp": -0.35551,
+            "Pld4": 0.0,
+            "Plp1": -0.52676,
+            "Snap25": -0.59679,
+            "Syp": -2.00723,
+            "Trem2": 1.61263,
+            "Ugt8a": 2.35177
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.0,
+            "lysosome_ganglioside": 0.75277,
+            "glial_lipid_state": 1.30205,
+            "myelin": -0.44114,
+            "synapse": -1.30201
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 52.08483,
+          "plaque_index_mean_high": 1323.00586,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.42917,
+            "Apoe": 0.15022,
+            "Asah1": -0.96484,
+            "C1qa": -0.55409,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": 0.13665,
+            "Ctsa": 1.05304,
+            "Gfap": 2.55055,
+            "Glb1": 0.0,
+            "Hexa": 0.0,
+            "Hexb": 1.4652,
+            "Mbp": -0.12801,
+            "Pld4": 0.0,
+            "Plp1": 0.45573,
+            "Snap25": -0.48353,
+            "Syp": -0.84797,
+            "Trem2": 0.80632,
+            "Ugt8a": 0.14362
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.10436,
+            "lysosome_ganglioside": 0.31068,
+            "glial_lipid_state": 0.67998,
+            "myelin": 0.16386,
+            "synapse": -0.66575
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "HY",
+      "spot_count": 64,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 16,
+          "plaque_index_mean_low": 55.99544,
+          "plaque_index_mean_high": 416.35706,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.01685,
+            "Apoe": 0.37335,
+            "Asah1": -0.52958,
+            "C1qa": -0.25659,
+            "C3": 0.0,
+            "C4a": 0.37272,
+            "C4b": 0.63988,
+            "Ctsa": 0.82724,
+            "Gfap": 0.72784,
+            "Glb1": 0.38985,
+            "Hexa": -0.70867,
+            "Hexb": 0.54187,
+            "Mbp": 0.39024,
+            "Pld4": -0.45852,
+            "Plp1": 0.58161,
+            "Snap25": 0.19219,
+            "Syp": 0.63152,
+            "Trem2": -0.18829,
+            "Ugt8a": -0.19062
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.189,
+            "lysosome_ganglioside": 0.10414,
+            "glial_lipid_state": 0.04677,
+            "myelin": 0.48592,
+            "synapse": 0.41186
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 12,
+          "plaque_index_mean_low": 53.68921,
+          "plaque_index_mean_high": 506.31318,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.03109,
+            "Apoe": 0.43353,
+            "Asah1": -0.59953,
+            "C1qa": -0.61188,
+            "C3": 0.0,
+            "C4a": 0.03111,
+            "C4b": 0.31638,
+            "Ctsa": 1.27655,
+            "Gfap": 0.83068,
+            "Glb1": 0.86435,
+            "Hexa": -0.4389,
+            "Hexb": 1.05028,
+            "Mbp": 0.59922,
+            "Pld4": -0.61136,
+            "Plp1": 0.52629,
+            "Snap25": 0.35674,
+            "Syp": 1.10003,
+            "Trem2": -0.25106,
+            "Ugt8a": -0.29822
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.0661,
+            "lysosome_ganglioside": 0.43055,
+            "glial_lipid_state": 0.02244,
+            "myelin": 0.56275,
+            "synapse": 0.72838
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 21,
+          "plaque_index_mean_low": 58.71984,
+          "plaque_index_mean_high": 345.30471,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.13889,
+            "Apoe": 0.4961,
+            "Asah1": -0.24224,
+            "C1qa": -0.52218,
+            "C3": -0.0,
+            "C4a": 0.45539,
+            "C4b": 0.69415,
+            "Ctsa": 1.18474,
+            "Gfap": 0.71511,
+            "Glb1": 0.17714,
+            "Hexa": -0.65093,
+            "Hexb": 0.61303,
+            "Mbp": 0.41346,
+            "Pld4": -0.24411,
+            "Plp1": 0.93648,
+            "Snap25": 0.38249,
+            "Syp": 0.41235,
+            "Trem2": -0.01422,
+            "Ugt8a": 0.24942
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.15684,
+            "lysosome_ganglioside": 0.21635,
+            "glial_lipid_state": 0.17724,
+            "myelin": 0.67497,
+            "synapse": 0.39742
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "OLF",
+      "spot_count": 29,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 7,
+          "plaque_index_mean_low": 112.97923,
+          "plaque_index_mean_high": 2100.64003,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.95957,
+            "Apoe": -0.13979,
+            "Asah1": -0.6109,
+            "C1qa": 2.03433,
+            "C3": 0.0,
+            "C4a": -1.35699,
+            "C4b": 0.5181,
+            "Ctsa": -1.04589,
+            "Gfap": 0.71535,
+            "Glb1": -0.89534,
+            "Hexa": -1.42669,
+            "Hexb": -0.26628,
+            "Mbp": 0.77435,
+            "Pld4": -0.60504,
+            "Plp1": -0.0734,
+            "Snap25": 0.01884,
+            "Syp": -0.26266,
+            "Trem2": -0.56746,
+            "Ugt8a": -0.36587
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.29886,
+            "lysosome_ganglioside": -0.84902,
+            "glial_lipid_state": -0.00054,
+            "myelin": 0.35048,
+            "synapse": -0.12191
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 5,
+          "plaque_index_mean_low": 88.92924,
+          "plaque_index_mean_high": 2436.64231,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.3434,
+            "Apoe": -0.02539,
+            "Asah1": -0.85526,
+            "C1qa": 2.40497,
+            "C3": 0.0,
+            "C4a": -1.35926,
+            "C4b": 0.72533,
+            "Ctsa": -0.92372,
+            "Gfap": 0.86357,
+            "Glb1": -0.42713,
+            "Hexa": -1.2799,
+            "Hexb": 0.93107,
+            "Mbp": 1.10479,
+            "Pld4": -0.84706,
+            "Plp1": -0.17446,
+            "Snap25": -0.42099,
+            "Syp": -0.34253,
+            "Trem2": -0.79444,
+            "Ugt8a": -0.51221
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.44276,
+            "lysosome_ganglioside": -0.51099,
+            "glial_lipid_state": 0.00465,
+            "myelin": 0.46516,
+            "synapse": -0.38176
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 9,
+          "plaque_index_mean_low": 134.60022,
+          "plaque_index_mean_high": 1769.55083,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 1.00581,
+            "Apoe": -0.20834,
+            "Asah1": -0.41806,
+            "C1qa": 1.58225,
+            "C3": -0.26516,
+            "C4a": -1.05544,
+            "C4b": 0.61344,
+            "Ctsa": -0.89899,
+            "Gfap": 1.1801,
+            "Glb1": -0.69637,
+            "Hexa": -1.10964,
+            "Hexb": -0.62651,
+            "Mbp": 0.61969,
+            "Pld4": -0.47059,
+            "Plp1": 0.00953,
+            "Snap25": -0.24408,
+            "Syp": 0.18037,
+            "Trem2": -0.10032,
+            "Ugt8a": -0.54972
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.21878,
+            "lysosome_ganglioside": -0.74992,
+            "glial_lipid_state": 0.14282,
+            "myelin": 0.31461,
+            "synapse": -0.03186
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "PTL",
+      "spot_count": 12,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 3,
+          "plaque_index_mean_low": 87.67404,
+          "plaque_index_mean_high": 2122.3055,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -0.23365,
+            "Apoe": 0.49025,
+            "Asah1": 0.35139,
+            "C1qa": 0.48577,
+            "C3": 0.0,
+            "C4a": -0.92924,
+            "C4b": -1.04875,
+            "Ctsa": 0.17994,
+            "Gfap": 0.50331,
+            "Glb1": 0.0,
+            "Hexa": -1.12616,
+            "Hexb": -0.7811,
+            "Mbp": 0.07305,
+            "Pld4": 0.0,
+            "Plp1": -0.093,
+            "Snap25": 0.39472,
+            "Syp": 1.41357,
+            "Trem2": 0.72948,
+            "Ugt8a": -0.92924
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.37306,
+            "lysosome_ganglioside": -0.27519,
+            "glial_lipid_state": 0.09336,
+            "myelin": -0.00997,
+            "synapse": 0.90414
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 2,
+          "plaque_index_mean_low": 73.72729,
+          "plaque_index_mean_high": 2699.97763,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": -1.57313,
+            "Apoe": 1.35785,
+            "Asah1": 0.0,
+            "C1qa": -0.92453,
+            "C3": 0.0,
+            "C4a": 0.0,
+            "C4b": -1.57313,
+            "Ctsa": 0.01059,
+            "Gfap": 2.86807,
+            "Glb1": 0.0,
+            "Hexa": -0.44588,
+            "Hexb": 0.66799,
+            "Mbp": -0.01783,
+            "Pld4": 0.0,
+            "Plp1": -0.18313,
+            "Snap25": 0.16335,
+            "Syp": -0.14867,
+            "Trem2": 1.09422,
+            "Ugt8a": 0.0
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.62442,
+            "lysosome_ganglioside": 0.04654,
+            "glial_lipid_state": 0.6245,
+            "myelin": -0.10048,
+            "synapse": 0.00734
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 4,
+          "plaque_index_mean_low": 96.13426,
+          "plaque_index_mean_high": 1698.67378,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.53693,
+            "Apoe": -0.10363,
+            "Asah1": 1.33693,
+            "C1qa": 0.36433,
+            "C3": 0.0,
+            "C4a": -0.69693,
+            "C4b": -0.78657,
+            "Ctsa": 1.07118,
+            "Gfap": -0.29159,
+            "Glb1": 0.0,
+            "Hexa": -1.51369,
+            "Hexb": -0.54272,
+            "Mbp": -0.10023,
+            "Pld4": 0.0,
+            "Plp1": 0.33457,
+            "Snap25": 0.11984,
+            "Syp": 1.05526,
+            "Trem2": 0.54711,
+            "Ugt8a": -0.69693
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.27979,
+            "lysosome_ganglioside": 0.07034,
+            "glial_lipid_state": -0.00135,
+            "myelin": 0.11717,
+            "synapse": 0.58755
+          }
+        }
+      }
+    },
+    {
+      "slide": "N07_C1",
+      "age": "6M",
+      "region": "TH",
+      "spot_count": 118,
+      "contrasts": {
+        "0.2500": {
+          "spots_per_tail": 29,
+          "plaque_index_mean_low": 62.00219,
+          "plaque_index_mean_high": 1312.75563,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.37663,
+            "Apoe": 0.05102,
+            "Asah1": -0.66993,
+            "C1qa": -0.36406,
+            "C3": 0.0,
+            "C4a": 0.2707,
+            "C4b": -0.14138,
+            "Ctsa": 0.07919,
+            "Gfap": 0.95798,
+            "Glb1": -0.06889,
+            "Hexa": 1.07013,
+            "Hexb": 0.83279,
+            "Mbp": 0.4731,
+            "Pld4": 0.12463,
+            "Plp1": 0.42688,
+            "Snap25": 0.20741,
+            "Syp": -1.22413,
+            "Trem2": 0.79661,
+            "Ugt8a": 0.344
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": -0.05869,
+            "lysosome_ganglioside": 0.24866,
+            "glial_lipid_state": 0.44181,
+            "myelin": 0.44999,
+            "synapse": -0.50836
+          }
+        },
+        "0.2000": {
+          "spots_per_tail": 23,
+          "plaque_index_mean_low": 59.81596,
+          "plaque_index_mean_high": 1596.31095,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.56446,
+            "Apoe": 0.06267,
+            "Asah1": -0.55359,
+            "C1qa": 0.06219,
+            "C3": 0.0,
+            "C4a": 0.34131,
+            "C4b": -0.21946,
+            "Ctsa": 0.16831,
+            "Gfap": 0.88516,
+            "Glb1": 0.14378,
+            "Hexa": 0.80047,
+            "Hexb": 1.00314,
+            "Mbp": 0.43889,
+            "Pld4": 0.15714,
+            "Plp1": 0.2982,
+            "Snap25": 0.04956,
+            "Syp": -1.91418,
+            "Trem2": 0.83144,
+            "Ugt8a": 0.18394
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.04601,
+            "lysosome_ganglioside": 0.31242,
+            "glial_lipid_state": 0.44747,
+            "myelin": 0.36855,
+            "synapse": -0.93231
+          }
+        },
+        "0.3333": {
+          "spots_per_tail": 39,
+          "plaque_index_mean_low": 66.84522,
+          "plaque_index_mean_high": 1018.81271,
+          "gene_high_minus_low_logcpm": {
+            "Abca1": 0.32878,
+            "Apoe": 0.06306,
+            "Asah1": -0.90338,
+            "C1qa": -0.42617,
+            "C3": 0.0,
+            "C4a": 0.40503,
+            "C4b": 0.12105,
+            "Ctsa": -0.09036,
+            "Gfap": 1.04846,
+            "Glb1": -0.06722,
+            "Hexa": 0.99521,
+            "Hexb": 0.31675,
+            "Mbp": 0.36963,
+            "Pld4": 0.09267,
+            "Plp1": 0.27195,
+            "Snap25": 0.15561,
+            "Syp": -0.87093,
+            "Trem2": 0.70184,
+            "Ugt8a": 0.02843
+          },
+          "program_mean_high_minus_low_logcpm": {
+            "complement": 0.02498,
+            "lysosome_ganglioside": 0.0502,
+            "glial_lipid_state": 0.37721,
+            "myelin": 0.32079,
+            "synapse": -0.35766
+          }
+        }
+      }
+    }
+  ]
+}
